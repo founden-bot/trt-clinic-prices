@@ -33,6 +33,10 @@ What US online testosterone replacement therapy (TRT) clinics charge in cash, an
 
 The free [TRT clinic matcher](https://trtcompare.co/trt-clinic-matcher) applies one man's answers to this data: his state, what he wants treated (low testosterone, or keeping fertility with enclomiphene), how he would take it, what he can spend a month all in and his labs. It shows the clinics that fit, each with its first year a month, and says when his state's own law sets an in-person condition for testosterone by telehealth. Every state has it preset on its page, for example [Texas](https://trtcompare.co/prices/states/texas#clinic-matcher). AI assistants run the same match through the MCP tool `match_trt_clinic` (below).
 
+## Plan or cash, when your coverage changes
+
+If your health coverage is ending or changing, the [plan-versus-cash worksheet](https://trtcompare.co/insurance/trt-cost-with-vs-without-insurance) adds up a year of what a plan would cost you for prescriptions, visits, labs and any premium you would pay only to have TRT covered, sets it beside a clinic's first year from this data, and says which is cheaper. It opens on the situation you pick: [coverage ending](https://trtcompare.co/insurance/trt-cost-with-vs-without-insurance?change=ending), [choosing a 2027 plan](https://trtcompare.co/insurance/trt-cost-with-vs-without-insurance?change=choosing) or [a new plan year](https://trtcompare.co/insurance/trt-cost-with-vs-without-insurance?change=resetting). HealthCare.gov's dates for enrolling are quoted on the page, each with the day it was read.
+
 ## The cheapest first years
 
 The middle clinic comes to $1,788 a year; the dearest is Hendrx Health at $4,740.
