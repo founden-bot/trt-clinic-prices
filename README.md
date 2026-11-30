@@ -17,6 +17,8 @@ configs:
   data_files: trt-clinic-prices.csv
 - config_name: first_year_cost
   data_files: trt-first-year-cost.csv
+- config_name: clinic_reviews
+  data_files: trt-clinic-reviews.csv
 ---
 
 # US online TRT clinic prices
@@ -27,6 +29,7 @@ What US online testosterone replacement therapy (TRT) clinics charge in cash, an
 
 - **64 cash prices** from **32 clinics**: testosterone injections, cream and oral capsules, enclomiphene, clomiphene, hCG and anastrozole (`trt-clinic-prices.csv`).
 - **First-year cost at 28 clinics**, cheapest first, each total broken into medicine, membership, labs and fees, with the clinic's Trustpilot score, BBB grade and FDA warning letters (`trt-first-year-cost.csv`).
+- **Who writes 20 clinics' Trustpilot reviews** (read 2026-11-30): each clinic's newest reviews by Trustpilot's own label (invited, redirected, unprompted) with each group's average stars, and what its newest 1- and 2-star reviews mention (`trt-clinic-reviews.csv`).
 - Both tables with the column dictionary and the license in one file (`trt-clinic-prices.json`).
 
 ## Find the clinics that fit you
@@ -103,7 +106,7 @@ The same data is served live, with no key:
 
 - **MCP server** (Streamable HTTP): `https://trtcompare.co/api/mcp`, listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=co.trtcompare) as `co.trtcompare/trt-clinic-prices` and on [Glama](https://glama.ai/mcp/connectors/co.trtcompare/trt-clinic-prices). Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, and `read_testosterone_results`, which sets a man's own total and free testosterone, SHBG and estradiol against cited reference ranges and guideline cutoffs (the same reader as a web page: https://trtcompare.co/testosterone-levels).
 - **Web API** (OpenAPI 3.1): `https://trtcompare.co/openapi.json`, for example `GET https://trtcompare.co/api/v1/clinics?state=TX`.
-- **Current files**: https://trtcompare.co/data/trt-clinic-prices.csv and https://trtcompare.co/data/trt-first-year-cost.csv
+- **Current files**: https://trtcompare.co/data/trt-clinic-prices.csv, https://trtcompare.co/data/trt-first-year-cost.csv and https://trtcompare.co/data/trt-clinic-reviews.csv
 
 ## Columns: trt-clinic-prices.csv
 
@@ -158,6 +161,34 @@ The same data is served live, with no key:
 | `source_url` | The clinic's page the testosterone price was read on. |
 | `referral_program` | yes when TRTcompare.co may earn a referral fee from this clinic. It never changes the rank. |
 | `trtcompare_page` | The clinic's page on TRTcompare.co. |
+
+## Who writes the clinics' reviews
+
+Of the 1,691 newest Trustpilot reviews of 20 online TRT clinics (read 2026-11-30), 897 came through the clinic itself, labelled by Trustpilot as invited (the clinic sent the invitation) or redirected (its site sent the reviewer); they average 4.6 stars. The 794 written unprompted average 3.5. The gap is widest at Hone Health (invited 5.0, unprompted 1.5), Taurus Meds (4.7 against 1.5), Male Excel (4.3 against 1.6) and Hims (3.3 against 1.7). Each clinic's split, its star counts, its replies to negative reviews and what its 1- and 2-star reviews mention are in `trt-clinic-reviews.csv`, and on its reviews page at TRTcompare.co, for example [Hone Health reviews](https://trtcompare.co/providers/hone-health/reviews); every clinic side by side: [online TRT clinic reviews](https://trtcompare.co/providers/ratings).
+
+## Columns: trt-clinic-reviews.csv
+
+| Column | Meaning |
+|---|---|
+| `clinic` | The online clinic. |
+| `trustscore` | Trustpilot's own TrustScore, out of 5. |
+| `reviews` | Reviews on the profile. |
+| `reviews_last_12_months` | Of them, written in the last 12 months (Trustpilot's count). |
+| `five_star_share` | Share of all reviews giving 5 stars, in percent. |
+| `one_star_share` | Share of all reviews giving 1 star, in percent. |
+| `newest_read` | Newest English reviews read (up to 100). |
+| `newest_through_clinic` | Of them, labelled invited or redirected by Trustpilot: the clinic sent the invitation or its site sent the reviewer. |
+| `newest_through_clinic_average` | Their average stars. |
+| `newest_unprompted` | Of them, written without an invitation or a link from the clinic. |
+| `newest_unprompted_average` | Their average stars. |
+| `low_star_reviews_read` | Newest English 1- and 2-star reviews read (up to 40). |
+| `top_complaint_subject` | The subject those mention most, counted by the words each review uses (billing, cancel, shipping, contact, care, labs, medicine). |
+| `top_complaint_count` | How many of them mention it. |
+| `negative_reviews_replied_12m` | Negative reviews of the last 12 months the clinic replied to (Trustpilot's count). |
+| `negative_reviews_12m` | Negative reviews of the last 12 months (Trustpilot's count). |
+| `page` | The clinic's reviews page on TRTcompare.co. |
+| `trustpilot_page` | The Trustpilot profile read. |
+| `checked_on` | The day it was read (YYYY-MM-DD). |
 
 ## How the prices are read
 
