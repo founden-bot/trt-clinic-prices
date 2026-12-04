@@ -7,7 +7,7 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "attribution": "TRTcompare.co, US online TRT clinic prices, https://trtcompare.co/data",
- "date_modified": "2026-12-03",
+ "date_modified": "2026-12-04",
  "columns": [
   {
    "name": "quote_id",
@@ -143,7 +143,7 @@
    "price_usd": 159,
    "plan_months": 3,
    "price_terms": "\"Starting at $129 per Month*\"; \"3-Month Commitment: $159 per month 6-Month Commitment: $139 per month 12-Month Commitment: $129 per month\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-04",
    "review_status": "current",
    "source_url": "https://www.alphamd.net/featured-treatments/enclomiphene-treatment",
    "referral_program": "no",
@@ -592,6 +592,27 @@
    "notes": "Its page also lists TRT with hCG at $299 a month."
   },
   {
+   "quote_id": "alphamd-testosterone-injections-via-alphamd",
+   "clinic": "AlphaMD",
+   "product": "Testosterone injections via AlphaMD",
+   "medicine": "Testosterone",
+   "form": "injection",
+   "compounded": "no",
+   "fda_approved": "not stated",
+   "price_kind": "medicine; membership billed apart",
+   "membership_fee": "separate",
+   "advertised_price": "$129/mo",
+   "price_usd": 129,
+   "plan_months": 3,
+   "price_terms": "\"3-month commitment: $129 per month\"; \"6-month commitment: $109 per month\"; \"12-month commitment: $98 per month\"; \"With AlphaMD, TRT pricing is $129 per month with a 3-month commitment, $109 per month with a 6-month commitment, or $98 per month with a 12-month commitment.\"",
+   "checked_on": "2026-12-04",
+   "review_status": "current",
+   "source_url": "https://www.alphamd.net/featured-treatments/testosterone-replacement-therapy-trt",
+   "referral_program": "no",
+   "trtcompare_page": "https://trtcompare.co/providers/alphamd",
+   "notes": "Testosterone cypionate or enanthate (doses up to 200 mg/week in the standard plan), injection supplies, shipping and follow-up visits included; 3-month commitment billed monthly, 6-month ($654) and 12-month ($1,176) plans billed up front. Required baseline labs are covered; mandatory consultation ($49) and follow-up lab panel ($88) are billed apart. Veterans, active military and first responders receive 20% off."
+  },
+  {
    "quote_id": "arsynl-rx-testosterone-cypionate-injections-via-arsynl-rx",
    "clinic": "ARSYNL Rx",
    "product": "Testosterone cypionate injections via ARSYNL Rx",
@@ -737,6 +758,27 @@
    "referral_program": "yes",
    "trtcompare_page": "https://trtcompare.co/providers/dudemeds",
    "notes": "Prepaid supplies: 12 weeks for $345, 24 weeks for $690, 48 weeks for $1,176, with injection supplies and a lab panel included. A live video visit is required. Its pages say the first 3 months of medication are non-refundable; it takes no insurance."
+  },
+  {
+   "quote_id": "elevated-health-compounded-testosterone-injections-via-elevated-health",
+   "clinic": "Elevated Health",
+   "product": "Compounded testosterone injections via Elevated Health",
+   "medicine": "Testosterone",
+   "form": "injection",
+   "compounded": "yes",
+   "fda_approved": "no",
+   "price_kind": "medicine",
+   "membership_fee": "none",
+   "advertised_price": "$169/mo",
+   "price_usd": 169,
+   "plan_months": 1,
+   "price_terms": "\"First month, if prescribed: $169 total. If you choose to start treatment, your $39 lab fee is credited, leaving $130 due.\"; \"Ongoing treatment: $169 per month after the first month, including medication, shipping, follow-up labs and provider care.\"; \"Cancel anytime.\"",
+   "checked_on": "2026-12-04",
+   "review_status": "current",
+   "source_url": "https://trt.elevatedhealth.com/",
+   "referral_program": "yes",
+   "trtcompare_page": "https://trtcompare.co/providers/elevated-health",
+   "notes": "Compounded injectable testosterone (not FDA-approved) prepared by state-licensed US pharmacies. Month-to-month with no membership fee; includes medication, injection kit, shipping, provider visits and follow-up labs. Starts with a $39 Quest/Labcorp lab assessment credited to month 1 (refunded if ineligible), or upload recent labs for 20% off month 1 ($135.20) with code LABS20."
   },
   {
    "quote_id": "feel30-testosterone-cypionate-injections-via-feel30",
@@ -2158,6 +2200,33 @@
    },
    {
     "rank": 13,
+    "clinic": "AlphaMD",
+    "first_year_cost_usd": 1685,
+    "starting_price": "no",
+    "testosterone_product": "Testosterone injections via AlphaMD",
+    "advertised_price": "$129/mo",
+    "plan": "12 months at $129 a month (a 3-month plan)",
+    "medicine_usd": 1548,
+    "membership_usd": 0,
+    "labs_usd": 88,
+    "fees_usd": 49,
+    "made_up_of": "12 months at $129 a month (a 3-month plan); 1 later panel at $88 (every 6 months); $49 for a mandatory initial consultation",
+    "not_priced": null,
+    "prepaid_first_year_usd": 1313,
+    "prepaid_plan": "$98 a month on its 12-month plan",
+    "states_served": "all 50 states",
+    "trustpilot_score": 4.5,
+    "trustpilot_reviews": 67,
+    "bbb_rating": null,
+    "fda_warning_letters": 0,
+    "clean_public_record": "no",
+    "checked_on": "2026-12-04",
+    "source_url": "https://www.alphamd.net/featured-treatments/testosterone-replacement-therapy-trt",
+    "referral_program": "no",
+    "trtcompare_page": "https://trtcompare.co/providers/alphamd"
+   },
+   {
+    "rank": 14,
     "clinic": "PeterMD",
     "first_year_cost_usd": 1763,
     "starting_price": "no",
@@ -2184,7 +2253,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/petermd"
    },
    {
-    "rank": 14,
+    "rank": 15,
     "clinic": "Heva Health",
     "first_year_cost_usd": 1788,
     "starting_price": "no",
@@ -2211,7 +2280,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/heva-health"
    },
    {
-    "rank": 15,
+    "rank": 16,
     "clinic": "MangoRx",
     "first_year_cost_usd": 1788,
     "starting_price": "no",
@@ -2238,7 +2307,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/mangorx"
    },
    {
-    "rank": 16,
+    "rank": 17,
     "clinic": "Taurus Meds",
     "first_year_cost_usd": 1837,
     "starting_price": "no",
@@ -2265,7 +2334,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/taurus-meds"
    },
    {
-    "rank": 17,
+    "rank": 18,
     "clinic": "Gala",
     "first_year_cost_usd": 1838,
     "starting_price": "no",
@@ -2292,7 +2361,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/gala"
    },
    {
-    "rank": 18,
+    "rank": 19,
     "clinic": "Blokes",
     "first_year_cost_usd": 1840,
     "starting_price": "no",
@@ -2319,7 +2388,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/blokes"
    },
    {
-    "rank": 19,
+    "rank": 20,
     "clinic": "FEEL30",
     "first_year_cost_usd": 1887,
     "starting_price": "yes",
@@ -2346,7 +2415,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/feel30"
    },
    {
-    "rank": 20,
+    "rank": 21,
     "clinic": "VevaMD",
     "first_year_cost_usd": 1887,
     "starting_price": "no",
@@ -2373,7 +2442,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/vevamd"
    },
    {
-    "rank": 21,
+    "rank": 22,
     "clinic": "TRTBOSS",
     "first_year_cost_usd": 1937,
     "starting_price": "yes",
@@ -2400,7 +2469,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/trtboss"
    },
    {
-    "rank": 22,
+    "rank": 23,
     "clinic": "ARSYNL Rx",
     "first_year_cost_usd": 2028,
     "starting_price": "no",
@@ -2427,7 +2496,34 @@
     "trtcompare_page": "https://trtcompare.co/providers/arsynl-rx"
    },
    {
-    "rank": 23,
+    "rank": 24,
+    "clinic": "Elevated Health",
+    "first_year_cost_usd": 2028,
+    "starting_price": "no",
+    "testosterone_product": "Compounded testosterone injections via Elevated Health",
+    "advertised_price": "$169/mo",
+    "plan": "12 months at $169 a month (month to month)",
+    "medicine_usd": 2028,
+    "membership_usd": 0,
+    "labs_usd": 0,
+    "fees_usd": 0,
+    "made_up_of": "12 months at $169 a month (month to month); labs in the price",
+    "not_priced": null,
+    "prepaid_first_year_usd": null,
+    "prepaid_plan": null,
+    "states_served": "all but 8 states",
+    "trustpilot_score": 4.5,
+    "trustpilot_reviews": 28,
+    "bbb_rating": null,
+    "fda_warning_letters": 1,
+    "clean_public_record": "no",
+    "checked_on": "2026-12-04",
+    "source_url": "https://trt.elevatedhealth.com/",
+    "referral_program": "yes",
+    "trtcompare_page": "https://trtcompare.co/providers/elevated-health"
+   },
+   {
+    "rank": 25,
     "clinic": "GobyMeds",
     "first_year_cost_usd": 2056,
     "starting_price": "yes",
@@ -2454,7 +2550,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/gobymeds"
    },
    {
-    "rank": 24,
+    "rank": 26,
     "clinic": "HealthRX",
     "first_year_cost_usd": 2148,
     "starting_price": "no",
@@ -2481,7 +2577,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/healthrx"
    },
    {
-    "rank": 25,
+    "rank": 27,
     "clinic": "Maximus",
     "first_year_cost_usd": 2260,
     "starting_price": "no",
@@ -2508,7 +2604,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/maximus"
    },
    {
-    "rank": 26,
+    "rank": 28,
     "clinic": "Fountain TRT",
     "first_year_cost_usd": 2388,
     "starting_price": "yes",
@@ -2535,7 +2631,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/fountain-trt"
    },
    {
-    "rank": 27,
+    "rank": 29,
     "clinic": "Nu Image Medical",
     "first_year_cost_usd": 2397,
     "starting_price": "no",
@@ -2562,7 +2658,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/nu-image-medical"
    },
    {
-    "rank": 28,
+    "rank": 30,
     "clinic": "Precision Telemed",
     "first_year_cost_usd": 2400,
     "starting_price": "no",
@@ -2589,7 +2685,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/precision-telemed"
    },
    {
-    "rank": 29,
+    "rank": 31,
     "clinic": "Tmates",
     "first_year_cost_usd": 2400,
     "starting_price": "no",
@@ -2616,7 +2712,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/tmates"
    },
    {
-    "rank": 30,
+    "rank": 32,
     "clinic": "Tuyo Health",
     "first_year_cost_usd": 2544,
     "starting_price": "no",
@@ -2643,7 +2739,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/tuyo-health"
    },
    {
-    "rank": 31,
+    "rank": 33,
     "clinic": "Rex MD",
     "first_year_cost_usd": 3099,
     "starting_price": "yes",
@@ -2670,7 +2766,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/rex-md"
    },
    {
-    "rank": 32,
+    "rank": 34,
     "clinic": "Male Excel",
     "first_year_cost_usd": 3225,
     "starting_price": "yes",
@@ -2697,7 +2793,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/male-excel"
    },
    {
-    "rank": 33,
+    "rank": 35,
     "clinic": "Hendrx Health",
     "first_year_cost_usd": 4740,
     "starting_price": "no",
