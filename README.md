@@ -4,20 +4,21 @@
 
 What US online testosterone replacement therapy (TRT) clinics charge in cash, and what a first year at each one comes to once its required membership, lab work and fees are added. Every figure is read on the clinic's own website, quoted in its own words, and dated. Published by [TRTcompare.co](https://trtcompare.co/data), which re-reads the clinics and keeps the live copy current; this repository holds the snapshot read by **2026-12-04**.
 
-- **80 cash prices** from **40 clinics**: testosterone injections, cream and oral capsules, enclomiphene, clomiphene, hCG and anastrozole (`trt-clinic-prices.csv`).
-- **First-year cost at 35 clinics**, cheapest first, each total broken into medicine, membership, labs and fees, with the clinic's Trustpilot score, BBB grade and FDA warning letters (`trt-first-year-cost.csv`).
+- **85 cash prices** from **45 clinics**: testosterone injections, cream and oral capsules, enclomiphene, clomiphene, hCG and anastrozole (`trt-clinic-prices.csv`).
+- **First-year cost at 38 clinics**, cheapest first, each total broken into medicine, membership, labs and fees, with the clinic's Trustpilot score, BBB grade and FDA warning letters (`trt-first-year-cost.csv`).
 - **Who writes 20 clinics' Trustpilot reviews** (read 2026-11-30): each clinic's newest reviews by Trustpilot's own label (invited, redirected, unprompted) with each group's average stars, and what its newest 1- and 2-star reviews mention (`trt-clinic-reviews.csv`).
 - Both tables with the column dictionary and the license in one file (`trt-clinic-prices.json`).
 
 ## How much does online TRT cost a month?
 
-Counted over a first year, with the membership, first lab work and fees each clinic requires, testosterone from a US online TRT clinic costs from **$701 a year at Hone Health** (about $58 a month) to **$4,740 at Hendrx Health** (about $395 a month). The middle of 35 clinics comes to **$1,838 a year, about $153 a month**. Advertised injection prices start lower because labs and memberships are billed apart: Hone Health "from $28/mo + membership", Hims "from $79/mo + Care+", Atlas HRT "from $92/mo". These are cash prices, which is what TRT costs without insurance. Each was read on the clinic's own page between 22 Nov 2026 and 4 Dec 2026; the live figures are at [trtcompare.co/trt-cost](https://trtcompare.co/trt-cost) and every clinic ranked by its first year at [trtcompare.co/cheapest/online-trt-clinics](https://trtcompare.co/cheapest/online-trt-clinics).
+Counted over a first year, with the membership, first lab work and fees each clinic requires, testosterone from a US online TRT clinic costs from **$701 a year at Hone Health** (about $58 a month) to **$4,740 at Hendrx Health** (about $395 a month). The middle of 38 clinics comes to **$1,839 a year, about $153 a month**. Advertised injection prices start lower because labs and memberships are billed apart: Hone Health "from $28/mo + membership", HormonesForMe "$78/mo", Hims "from $79/mo + Care+". These are cash prices, which is what TRT costs without insurance. Each was read on the clinic's own page between 22 Nov 2026 and 4 Dec 2026; the live figures are at [trtcompare.co/trt-cost](https://trtcompare.co/trt-cost) and every clinic ranked by its first year at [trtcompare.co/cheapest/online-trt-clinics](https://trtcompare.co/cheapest/online-trt-clinics).
 
 ## Key facts, one clinic a line
 
 Each line: the clinic's advertised testosterone price in its own words, the day it was read, what a first year comes to all in, its public record and where it was read.
 
 - **Hone Health** TRT price (22 Nov 2026): from $28/mo + membership; a first year counted at from $701: 12 months at $28 a month (month to month); $300 for a membership its TRT page prices at $25 a month (Basic) or $155 a month (Premium) (12 x $25); $65 for a biomarker test and a video consult. Not priced on its page: later labs; extra vials for higher doses. States: its page lists none. Public record: Trustpilot 4.8 from 12,583 reviews, BBB A+, no FDA warning letter. Read on honehealth.com/mens/testosterone-replacement-therapy; compared at https://trtcompare.co/providers/hone-health
+- **HormonesForMe** TRT price (4 Dec 2026): $78/mo; a first year counted at $940: 12 months at $78.33 a month (a 3-month plan). Not priced on its page: labs (self-pay). States: its page lists none. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on goh4m.com/pricing; compared at https://trtcompare.co/providers/hormones-for-me
 - **Vyta** TRT price (28 Nov 2026): $109/mo; a first year counted at $1,308: 12 months at $109 a month (month to month); labs in the price. States: Florida, Michigan and Ohio only. Public record: Trustpilot 4 from 4 reviews, no BBB grade, no FDA warning letter. Read on vyta.co/testosterone-replacement-therapy; compared at https://trtcompare.co/providers/vyta
 - **Yes Clinic** TRT price (22 Nov 2026): $110/mo; a first year counted at $1,320: 12 months at $110 a month (a 3-month plan). Not priced on its page: labs. States: its page lists none. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on yesclinic.com/product/trt; compared at https://trtcompare.co/providers/yes-clinic
 - **TRT Nation** TRT price (3 Dec 2026): $99.99/mo, 2.5-month minimum; a first year counted at $1,329: 12 months at $99.99 a month (month to month); $129 for its TRT bloodwork panel. Not priced on its page: later labs. States: its page lists none. Public record: Trustpilot 2.2 from 33 reviews, BBB B, no FDA warning letter. Read on trtnation.com/testosterone-therapy; compared at https://trtcompare.co/providers/trt-nation
@@ -38,12 +39,14 @@ Each line: the clinic's advertised testosterone price in its own words, the day 
 - **Blokes** TRT price (3 Dec 2026): $149/mo; a first year counted at $1,840: 12 months at $149 a month (a 3-month plan); $52 for initial lab testing. States: all but 16 states. Public record: Trustpilot 4.5 from 1,436 reviews, BBB A+, 1 FDA warning letter. Read on joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy; compared at https://trtcompare.co/providers/blokes
 - **FEEL30** TRT price (22 Nov 2026): from $149/mo; a first year counted at from $1,887: 12 months at $149 a month (a 12-month plan); $99 for first labs (at-home kit or a nurse visit). States: its page lists none. Public record: Trustpilot 3.7 from 8 reviews, no BBB grade, no FDA warning letter. Read on feel30.com; compared at https://trtcompare.co/providers/feel30
 - **VevaMD** TRT price (1 Dec 2026): $149/mo + $99 setup; a first year counted at $1,887: 12 months at $149 a month (month to month); labs in the price; $99 for a one-time setup fee for labs and the first doctor visit on the monthly plan. States: 30 states. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on vevamd.com/trt/cost; compared at https://trtcompare.co/providers/vevamd
+- **Verge** TRT price (4 Dec 2026): $160/mo; a first year counted at $1,920: 12 months at $160 a month (a 3-month plan); labs in the price. States: all 50 states. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on startverge.com/mens-hormones-product; compared at https://trtcompare.co/providers/verge
 - **TRTBOSS** TRT price (22 Nov 2026): from $149/mo; a first year counted at from $1,937: 12 months at $149 a month (month to month); $149 for initial lab work and a consult. Not priced on its page: later labs. States: its page lists none. Public record: no rated Trustpilot profile, BBB NR, no FDA warning letter. Read on trtboss.com; compared at https://trtcompare.co/providers/trtboss
 - **ARSYNL Rx** TRT price (2 Dec 2026): $169/mo; a first year counted at $2,028: 12 months at $169 a month (month to month); labs in the price. Not priced on its page: the first lab panel. States: all 50 states. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on arsynl.com/products/trt-cypionate; compared at https://trtcompare.co/providers/arsynl-rx
 - **Elevated Health** TRT price (4 Dec 2026): $169/mo; a first year counted at $2,028: 12 months at $169 a month (month to month); labs in the price. States: all but 8 states. Public record: Trustpilot 4.5 from 28 reviews, no BBB grade, 1 FDA warning letter. Read on trt.elevatedhealth.com; compared at https://trtcompare.co/providers/elevated-health
 - **GobyMeds** TRT price (22 Nov 2026): from $133/mo; a first year counted at from $2,056: 12 months at $133 a month (month to month); $115 for a lab panel; 3 later panels at $115 (every 3 months). States: its page lists none. Public record: Trustpilot 4.6 from 1,481 reviews, BBB F, no FDA warning letter. Read on gobymeds.com/treatments/trt; compared at https://trtcompare.co/providers/gobymeds
 - **HealthRX** TRT price (1 Dec 2026): $179/mo; a first year counted at $2,148: 12 months at $179 a month (month to month). Not priced on its page: labs. States: its page lists none. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on healthrx.com/products/testosterone-cypionate; compared at https://trtcompare.co/providers/healthrx
 - **Maximus** TRT price (2 Dec 2026): $179.99/mo; a first year counted at $2,260: 12 months at $179.99 a month (month to month); $99.99 for its at-home testosterone test. Not priced on its page: later labs. States: every state but Connecticut. Public record: Trustpilot 4.4 from 1,125 reviews, BBB A+, 1 FDA warning letter. Read on maximustribe.com/testosterone/Testosterone-Cream; compared at https://trtcompare.co/providers/maximus
+- **Royal Medical Center** TRT price (4 Dec 2026): $195/mo; a first year counted at $2,340: 12 months at $195 a month (month to month); labs in the price. States: its page does not say. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on royalmedicalcenters.com/product/all-inclusive-testosterone-replacement-therapy-trt; compared at https://trtcompare.co/providers/royal-medical-center
 - **Fountain TRT** TRT price (22 Nov 2026): from $199/mo; a first year counted at from $2,388: 12 months at $199 a month (month to month). Not priced on its page: labs. States: 20 states. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on fountaintrt.com; compared at https://trtcompare.co/providers/fountain-trt
 - **Nu Image Medical** TRT price (3 Dec 2026): $189/mo; a first year counted at $2,397: 12 months at $189 a month (a 3-month plan); $129 for an at-home Tasso+ lab kit (shipping included). Not priced on its page: later labs. States: its page does not say. Public record: no rated Trustpilot profile, no BBB grade, no FDA warning letter. Read on nuimage.com/testosterone-injection; compared at https://trtcompare.co/providers/nu-image-medical
 - **Precision Telemed** TRT price (28 Nov 2026): $199.99/mo; a first year counted at $2,400: 12 months at $199.99 a month (month to month); labs in the price. States: its page does not say. Public record: Trustpilot 4.8 from 101 reviews, BBB NR, no FDA warning letter. Read on precisiontelemed.com/testosterone; compared at https://trtcompare.co/providers/precision-telemed
@@ -59,57 +62,57 @@ The clinic with the lowest first year among those whose own page says it treats 
 
 | State | Cheapest clinic that names the state | First year | Clinics naming it | State law on controlled drugs by telehealth | Page |
 |---|---|---|---|---|---|
-| Alabama | DudeMeds ($345 per 84 days) | $1,499 | 7 | in-person encounter first | [Alabama TRT prices](https://trtcompare.co/prices/states/alabama) |
-| Alaska | DudeMeds ($345 per 84 days) | $1,499 | 10 | no in-person rule of its own | [Alaska TRT prices](https://trtcompare.co/prices/states/alaska) |
-| Arizona | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Arizona TRT prices](https://trtcompare.co/prices/states/arizona) |
-| Arkansas | DudeMeds ($345 per 84 days) | $1,499 | 7 | in-person exam first | [Arkansas TRT prices](https://trtcompare.co/prices/states/arkansas) |
-| California | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [California TRT prices](https://trtcompare.co/prices/states/california) |
-| Colorado | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Colorado TRT prices](https://trtcompare.co/prices/states/colorado) |
-| Connecticut | DudeMeds ($345 per 84 days) | $1,499 | 8 | bars Schedule III by telehealth outside named exceptions | [Connecticut TRT prices](https://trtcompare.co/prices/states/connecticut) |
-| Delaware | DudeMeds ($345 per 84 days) | $1,499 | 10 | no in-person rule of its own | [Delaware TRT prices](https://trtcompare.co/prices/states/delaware) |
+| Alabama | DudeMeds ($345 per 84 days) | $1,499 | 8 | in-person encounter first | [Alabama TRT prices](https://trtcompare.co/prices/states/alabama) |
+| Alaska | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [Alaska TRT prices](https://trtcompare.co/prices/states/alaska) |
+| Arizona | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [Arizona TRT prices](https://trtcompare.co/prices/states/arizona) |
+| Arkansas | DudeMeds ($345 per 84 days) | $1,499 | 8 | in-person exam first | [Arkansas TRT prices](https://trtcompare.co/prices/states/arkansas) |
+| California | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [California TRT prices](https://trtcompare.co/prices/states/california) |
+| Colorado | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [Colorado TRT prices](https://trtcompare.co/prices/states/colorado) |
+| Connecticut | DudeMeds ($345 per 84 days) | $1,499 | 9 | bars Schedule III by telehealth outside named exceptions | [Connecticut TRT prices](https://trtcompare.co/prices/states/connecticut) |
+| Delaware | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [Delaware TRT prices](https://trtcompare.co/prices/states/delaware) |
 | District of Columbia | DudeMeds ($345 per 84 days) | $1,499 | 1 | no in-person rule of its own | [District of Columbia TRT prices](https://trtcompare.co/prices/states/district-of-columbia) |
-| Florida | Vyta ($109/mo) | $1,308 | 17 | no in-person rule of its own | [Florida TRT prices](https://trtcompare.co/prices/states/florida) |
-| Georgia | DudeMeds ($345 per 84 days) | $1,499 | 12 | in-person exam first | [Georgia TRT prices](https://trtcompare.co/prices/states/georgia) |
-| Hawaii | DudeMeds ($345 per 84 days) | $1,499 | 9 | no in-person rule of its own | [Hawaii TRT prices](https://trtcompare.co/prices/states/hawaii) |
-| Idaho | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [Idaho TRT prices](https://trtcompare.co/prices/states/idaho) |
-| Illinois | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Illinois TRT prices](https://trtcompare.co/prices/states/illinois) |
-| Indiana | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Indiana TRT prices](https://trtcompare.co/prices/states/indiana) |
-| Iowa | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [Iowa TRT prices](https://trtcompare.co/prices/states/iowa) |
-| Kansas | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Kansas TRT prices](https://trtcompare.co/prices/states/kansas) |
-| Kentucky | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Kentucky TRT prices](https://trtcompare.co/prices/states/kentucky) |
-| Louisiana | DudeMeds ($345 per 84 days) | $1,499 | 9 | in-person exam first | [Louisiana TRT prices](https://trtcompare.co/prices/states/louisiana) |
-| Maine | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Maine TRT prices](https://trtcompare.co/prices/states/maine) |
-| Maryland | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [Maryland TRT prices](https://trtcompare.co/prices/states/maryland) |
-| Massachusetts | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Massachusetts TRT prices](https://trtcompare.co/prices/states/massachusetts) |
-| Michigan | Vyta ($109/mo) | $1,308 | 15 | no in-person rule of its own | [Michigan TRT prices](https://trtcompare.co/prices/states/michigan) |
-| Minnesota | DudeMeds ($345 per 84 days) | $1,499 | 9 | in-person exam first | [Minnesota TRT prices](https://trtcompare.co/prices/states/minnesota) |
-| Mississippi | DudeMeds ($345 per 84 days) | $1,499 | 10 | no in-person rule of its own | [Mississippi TRT prices](https://trtcompare.co/prices/states/mississippi) |
-| Missouri | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [Missouri TRT prices](https://trtcompare.co/prices/states/missouri) |
-| Montana | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Montana TRT prices](https://trtcompare.co/prices/states/montana) |
-| Nebraska | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Nebraska TRT prices](https://trtcompare.co/prices/states/nebraska) |
-| Nevada | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Nevada TRT prices](https://trtcompare.co/prices/states/nevada) |
-| New Hampshire | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [New Hampshire TRT prices](https://trtcompare.co/prices/states/new-hampshire) |
-| New Jersey | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [New Jersey TRT prices](https://trtcompare.co/prices/states/new-jersey) |
-| New Mexico | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [New Mexico TRT prices](https://trtcompare.co/prices/states/new-mexico) |
-| New York | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [New York TRT prices](https://trtcompare.co/prices/states/new-york) |
-| North Carolina | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [North Carolina TRT prices](https://trtcompare.co/prices/states/north-carolina) |
-| North Dakota | DudeMeds ($345 per 84 days) | $1,499 | 10 | no in-person rule of its own | [North Dakota TRT prices](https://trtcompare.co/prices/states/north-dakota) |
-| Ohio | Vyta ($109/mo) | $1,308 | 15 | no in-person rule of its own | [Ohio TRT prices](https://trtcompare.co/prices/states/ohio) |
-| Oklahoma | DudeMeds ($345 per 84 days) | $1,499 | 11 | in-person exam first | [Oklahoma TRT prices](https://trtcompare.co/prices/states/oklahoma) |
-| Oregon | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Oregon TRT prices](https://trtcompare.co/prices/states/oregon) |
-| Pennsylvania | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [Pennsylvania TRT prices](https://trtcompare.co/prices/states/pennsylvania) |
-| Rhode Island | DudeMeds ($345 per 84 days) | $1,499 | 7 | in-person exam first | [Rhode Island TRT prices](https://trtcompare.co/prices/states/rhode-island) |
-| South Carolina | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [South Carolina TRT prices](https://trtcompare.co/prices/states/south-carolina) |
-| South Dakota | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [South Dakota TRT prices](https://trtcompare.co/prices/states/south-dakota) |
-| Tennessee | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Tennessee TRT prices](https://trtcompare.co/prices/states/tennessee) |
-| Texas | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Texas TRT prices](https://trtcompare.co/prices/states/texas) |
-| Utah | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Utah TRT prices](https://trtcompare.co/prices/states/utah) |
-| Vermont | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Vermont TRT prices](https://trtcompare.co/prices/states/vermont) |
-| Virginia | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Virginia TRT prices](https://trtcompare.co/prices/states/virginia) |
-| Washington | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Washington TRT prices](https://trtcompare.co/prices/states/washington) |
-| West Virginia | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [West Virginia TRT prices](https://trtcompare.co/prices/states/west-virginia) |
-| Wisconsin | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Wisconsin TRT prices](https://trtcompare.co/prices/states/wisconsin) |
-| Wyoming | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Wyoming TRT prices](https://trtcompare.co/prices/states/wyoming) |
+| Florida | Vyta ($109/mo) | $1,308 | 18 | no in-person rule of its own | [Florida TRT prices](https://trtcompare.co/prices/states/florida) |
+| Georgia | DudeMeds ($345 per 84 days) | $1,499 | 13 | in-person exam first | [Georgia TRT prices](https://trtcompare.co/prices/states/georgia) |
+| Hawaii | DudeMeds ($345 per 84 days) | $1,499 | 10 | no in-person rule of its own | [Hawaii TRT prices](https://trtcompare.co/prices/states/hawaii) |
+| Idaho | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [Idaho TRT prices](https://trtcompare.co/prices/states/idaho) |
+| Illinois | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Illinois TRT prices](https://trtcompare.co/prices/states/illinois) |
+| Indiana | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [Indiana TRT prices](https://trtcompare.co/prices/states/indiana) |
+| Iowa | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Iowa TRT prices](https://trtcompare.co/prices/states/iowa) |
+| Kansas | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Kansas TRT prices](https://trtcompare.co/prices/states/kansas) |
+| Kentucky | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Kentucky TRT prices](https://trtcompare.co/prices/states/kentucky) |
+| Louisiana | DudeMeds ($345 per 84 days) | $1,499 | 10 | in-person exam first | [Louisiana TRT prices](https://trtcompare.co/prices/states/louisiana) |
+| Maine | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Maine TRT prices](https://trtcompare.co/prices/states/maine) |
+| Maryland | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [Maryland TRT prices](https://trtcompare.co/prices/states/maryland) |
+| Massachusetts | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Massachusetts TRT prices](https://trtcompare.co/prices/states/massachusetts) |
+| Michigan | Vyta ($109/mo) | $1,308 | 16 | no in-person rule of its own | [Michigan TRT prices](https://trtcompare.co/prices/states/michigan) |
+| Minnesota | DudeMeds ($345 per 84 days) | $1,499 | 10 | in-person exam first | [Minnesota TRT prices](https://trtcompare.co/prices/states/minnesota) |
+| Mississippi | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [Mississippi TRT prices](https://trtcompare.co/prices/states/mississippi) |
+| Missouri | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [Missouri TRT prices](https://trtcompare.co/prices/states/missouri) |
+| Montana | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Montana TRT prices](https://trtcompare.co/prices/states/montana) |
+| Nebraska | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Nebraska TRT prices](https://trtcompare.co/prices/states/nebraska) |
+| Nevada | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Nevada TRT prices](https://trtcompare.co/prices/states/nevada) |
+| New Hampshire | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [New Hampshire TRT prices](https://trtcompare.co/prices/states/new-hampshire) |
+| New Jersey | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [New Jersey TRT prices](https://trtcompare.co/prices/states/new-jersey) |
+| New Mexico | DudeMeds ($345 per 84 days) | $1,499 | 13 | no in-person rule of its own | [New Mexico TRT prices](https://trtcompare.co/prices/states/new-mexico) |
+| New York | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [New York TRT prices](https://trtcompare.co/prices/states/new-york) |
+| North Carolina | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [North Carolina TRT prices](https://trtcompare.co/prices/states/north-carolina) |
+| North Dakota | DudeMeds ($345 per 84 days) | $1,499 | 11 | no in-person rule of its own | [North Dakota TRT prices](https://trtcompare.co/prices/states/north-dakota) |
+| Ohio | Vyta ($109/mo) | $1,308 | 16 | no in-person rule of its own | [Ohio TRT prices](https://trtcompare.co/prices/states/ohio) |
+| Oklahoma | DudeMeds ($345 per 84 days) | $1,499 | 12 | in-person exam first | [Oklahoma TRT prices](https://trtcompare.co/prices/states/oklahoma) |
+| Oregon | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Oregon TRT prices](https://trtcompare.co/prices/states/oregon) |
+| Pennsylvania | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [Pennsylvania TRT prices](https://trtcompare.co/prices/states/pennsylvania) |
+| Rhode Island | DudeMeds ($345 per 84 days) | $1,499 | 8 | in-person exam first | [Rhode Island TRT prices](https://trtcompare.co/prices/states/rhode-island) |
+| South Carolina | DudeMeds ($345 per 84 days) | $1,499 | 12 | no in-person rule of its own | [South Carolina TRT prices](https://trtcompare.co/prices/states/south-carolina) |
+| South Dakota | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [South Dakota TRT prices](https://trtcompare.co/prices/states/south-dakota) |
+| Tennessee | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [Tennessee TRT prices](https://trtcompare.co/prices/states/tennessee) |
+| Texas | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [Texas TRT prices](https://trtcompare.co/prices/states/texas) |
+| Utah | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Utah TRT prices](https://trtcompare.co/prices/states/utah) |
+| Vermont | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Vermont TRT prices](https://trtcompare.co/prices/states/vermont) |
+| Virginia | DudeMeds ($345 per 84 days) | $1,499 | 16 | no in-person rule of its own | [Virginia TRT prices](https://trtcompare.co/prices/states/virginia) |
+| Washington | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Washington TRT prices](https://trtcompare.co/prices/states/washington) |
+| West Virginia | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [West Virginia TRT prices](https://trtcompare.co/prices/states/west-virginia) |
+| Wisconsin | DudeMeds ($345 per 84 days) | $1,499 | 15 | no in-person rule of its own | [Wisconsin TRT prices](https://trtcompare.co/prices/states/wisconsin) |
+| Wyoming | DudeMeds ($345 per 84 days) | $1,499 | 14 | no in-person rule of its own | [Wyoming TRT prices](https://trtcompare.co/prices/states/wyoming) |
 
 ## Find the clinics that fit you
 
@@ -121,20 +124,20 @@ If your health coverage is ending or changing, the [plan-versus-cash worksheet](
 
 ## The cheapest first years
 
-The middle clinic comes to $1,838 a year; the dearest is Hendrx Health at $4,740.
+The middle clinic comes to $1,839 a year; the dearest is Hendrx Health at $4,740.
 
 | # | Clinic | First year | Advertised price | Trustpilot |
 |---|---|---|---|---|
 | 1 | [Hone Health](https://trtcompare.co/providers/hone-health) | from $701 | from $28/mo + membership | 4.8 (12,583 reviews) |
-| 2 | [Vyta](https://trtcompare.co/providers/vyta) | $1,308 | $109/mo | 4 (4 reviews) |
-| 3 | [Yes Clinic](https://trtcompare.co/providers/yes-clinic) | $1,320 | $110/mo | no rated profile |
-| 4 | [TRT Nation](https://trtcompare.co/providers/trt-nation) | $1,329 | $99.99/mo, 2.5-month minimum | 2.2 (33 reviews) |
-| 5 | [Atlas HRT](https://trtcompare.co/providers/atlas-hrt) | from $1,353 | from $92/mo | no rated profile |
-| 6 | [Matrix Reformed](https://trtcompare.co/providers/matrix-reformed) | $1,440 | $120/mo | no rated profile |
-| 7 | [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) | $1,486 | $99/mo | no rated profile |
-| 8 | [DudeMeds](https://trtcompare.co/providers/dudemeds) | $1,499 | $345 per 84 days | 2.3 (11 reviews) |
-| 9 | [Hims](https://trtcompare.co/providers/hims) | from $1,536 | from $79/mo + Care+ | 2.9 (9,861 reviews) |
-| 10 | [Fridays](https://trtcompare.co/providers/fridays) | from $1,548 | from $129/mo | 4.2 (5,507 reviews) |
+| 2 | [HormonesForMe](https://trtcompare.co/providers/hormones-for-me) | $940 | $78/mo | no rated profile |
+| 3 | [Vyta](https://trtcompare.co/providers/vyta) | $1,308 | $109/mo | 4 (4 reviews) |
+| 4 | [Yes Clinic](https://trtcompare.co/providers/yes-clinic) | $1,320 | $110/mo | no rated profile |
+| 5 | [TRT Nation](https://trtcompare.co/providers/trt-nation) | $1,329 | $99.99/mo, 2.5-month minimum | 2.2 (33 reviews) |
+| 6 | [Atlas HRT](https://trtcompare.co/providers/atlas-hrt) | from $1,353 | from $92/mo | no rated profile |
+| 7 | [Matrix Reformed](https://trtcompare.co/providers/matrix-reformed) | $1,440 | $120/mo | no rated profile |
+| 8 | [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) | $1,486 | $99/mo | no rated profile |
+| 9 | [DudeMeds](https://trtcompare.co/providers/dudemeds) | $1,499 | $345 per 84 days | 2.3 (11 reviews) |
+| 10 | [Hims](https://trtcompare.co/providers/hims) | from $1,536 | from $79/mo + Care+ | 2.9 (9,861 reviews) |
 
 A first year is twelve months of the clinic's cheapest month-to-month testosterone (its shortest plan where it sells no monthly one), plus any membership the medicine cannot be had without, the first labs, the later panels its page prices within the year, and its fixed fees. Whatever a clinic's page leaves unpriced is named in `not_priced`, never guessed. Prepaid plans are given beside the total, not ranked.
 
