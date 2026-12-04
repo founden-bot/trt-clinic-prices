@@ -4,7 +4,7 @@
 
 What US online testosterone replacement therapy (TRT) clinics charge in cash, and what a first year at each one comes to once its required membership, lab work and fees are added. Every figure is read on the clinic's own website, quoted in its own words, and dated. Published by [TRTcompare.co](https://trtcompare.co/data), which re-reads the clinics and keeps the live copy current; this repository holds the snapshot read by **2026-12-04**.
 
-- **85 cash prices** from **45 clinics**: testosterone injections, cream and oral capsules, enclomiphene, clomiphene, hCG and anastrozole (`trt-clinic-prices.csv`).
+- **87 cash prices** from **46 clinics**: testosterone injections, cream and oral capsules, enclomiphene, clomiphene, hCG and anastrozole (`trt-clinic-prices.csv`).
 - **First-year cost at 38 clinics**, cheapest first, each total broken into medicine, membership, labs and fees, with the clinic's Trustpilot score, BBB grade and FDA warning letters (`trt-first-year-cost.csv`).
 - **Who writes 20 clinics' Trustpilot reviews** (read 2026-11-30): each clinic's newest reviews by Trustpilot's own label (invited, redirected, unprompted) with each group's average stars, and what its newest 1- and 2-star reviews mention (`trt-clinic-reviews.csv`).
 - Both tables with the column dictionary and the license in one file (`trt-clinic-prices.json`).
