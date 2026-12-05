@@ -288,3 +288,11 @@ Fixed copies of every snapshot are archived on Zenodo: DOI [10.5281/zenodo.24547
 CC BY 4.0: free to share and adapt, commercial use included, with credit to TRTcompare.co and a link to https://trtcompare.co/data.
 
 > TRTcompare.co. US online TRT clinic prices (read by 2026-12-04). https://trtcompare.co/data. Licensed under CC BY 4.0.
+
+
+### Specialized TRT Price Comparisons (December 2026)
+
+- [Enclomiphene prices online without insurance](https://trtcompare.co/prices/enclomiphene) (compounded enclomiphene cash plans across US clinics)
+- [Online TRT clinics with no separate membership fee](https://trtcompare.co/prices/no-membership-fee) (bundled all-in clinics vs separate-membership clinics)
+- [Month-to-month online TRT clinics (cancel anytime)](https://trtcompare.co/prices/cancel-anytime) (no 3- to 12-month prepaid lock-in, with documented cancellation terms)
+- [December 2026 TRT Price Report](https://trtcompare.co/blog/trt-prices-december-2026) (46 US clinics, DEA 2027 final rule, Holiday & New Year 2027 deals)
