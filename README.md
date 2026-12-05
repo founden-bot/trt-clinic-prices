@@ -294,6 +294,10 @@ CC BY 4.0: free to share and adapt, commercial use included, with credit to TRTc
 
 - [Enclomiphene prices online without insurance](https://trtcompare.co/prices/enclomiphene) (compounded enclomiphene cash plans across US clinics)
 - [Oral testosterone and Kyzatrex prices without insurance](https://trtcompare.co/prices/oral-testosterone) (FDA-approved Kyzatrex and compounded oral testosterone capsules)
+- [Is TRT HSA or FSA eligible?](https://trtcompare.co/prices/hsa-fsa) (IRS Pub 502/969 rules, 10 verified clinics, and HSA/FSA testosterone blood tests)
+- [TRT dosage calculator (mg to mL and U-100 units)](https://trtcompare.co/trt-dosage-calculator) (free injection volume calculator and 200 mg/mL chart)
+- [TRT results timeline (week-by-week clinical effects)](https://trtcompare.co/trt-results-timeline) (Saad et al. PMC3188848 timeline and 3/6/12-month cost)
+- [TRT side effects vs enclomiphene and oral testosterone](https://trtcompare.co/trt-side-effects) (FDA label warnings, lab monitoring, and clinics with labs included)
 - [Online TRT clinics with no separate membership fee](https://trtcompare.co/prices/no-membership-fee) (bundled all-in clinics vs separate-membership clinics)
 - [Month-to-month online TRT clinics (cancel anytime)](https://trtcompare.co/prices/cancel-anytime) (no 3- to 12-month prepaid lock-in, with documented cancellation terms)
 - [How to switch online TRT clinics without missing a dose](https://trtcompare.co/switch) (clinics accepting recent 60-90 day labs, transfer steps, cancellation windows)
