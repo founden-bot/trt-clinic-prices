@@ -295,4 +295,5 @@ CC BY 4.0: free to share and adapt, commercial use included, with credit to TRTc
 - [Enclomiphene prices online without insurance](https://trtcompare.co/prices/enclomiphene) (compounded enclomiphene cash plans across US clinics)
 - [Online TRT clinics with no separate membership fee](https://trtcompare.co/prices/no-membership-fee) (bundled all-in clinics vs separate-membership clinics)
 - [Month-to-month online TRT clinics (cancel anytime)](https://trtcompare.co/prices/cancel-anytime) (no 3- to 12-month prepaid lock-in, with documented cancellation terms)
+- [How to switch online TRT clinics without missing a dose](https://trtcompare.co/switch) (clinics accepting recent 60-90 day labs, transfer steps, cancellation windows)
 - [December 2026 TRT Price Report](https://trtcompare.co/blog/trt-prices-december-2026) (46 US clinics, DEA 2027 final rule, Holiday & New Year 2027 deals)
