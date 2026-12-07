@@ -7,7 +7,7 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "attribution": "TRTcompare.co, US online TRT clinic prices, https://trtcompare.co/data",
- "date_modified": "2026-12-04",
+ "date_modified": "2026-12-07",
  "columns": [
   {
    "name": "quote_id",
@@ -101,7 +101,7 @@
    "price_usd": 22,
    "plan_months": 1,
    "price_terms": "\"Anastrozole ... $22 /mo + membership\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://honehealth.com/mens/testosterone-replacement-therapy/",
    "referral_program": "no",
@@ -122,7 +122,7 @@
    "price_usd": 38,
    "plan_months": 1,
    "price_terms": "\"Clomiphene Citrate ... From $38 /mo + membership\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://honehealth.com/mens/testosterone-replacement-therapy/",
    "referral_program": "no",
@@ -191,6 +191,27 @@
    "referral_program": "no",
    "trtcompare_page": "https://trtcompare.co/providers/ascend-vitality",
    "notes": "Daily oral compounded enclomiphene tablet prepared by a licensed 503A US pharmacy (not FDA-approved). Includes clinician visit, medication, shipping and check-ins in all 50 states; HSA/FSA accepted and you only pay if prescribed."
+  },
+  {
+   "quote_id": "biltrx-compounded-enclomiphene-capsules-via-biltrx",
+   "clinic": "BiltRx",
+   "product": "Compounded enclomiphene capsules via BiltRx",
+   "medicine": "Enclomiphene",
+   "form": "capsule",
+   "compounded": "yes",
+   "fda_approved": "no",
+   "price_kind": "medicine; membership billed apart",
+   "membership_fee": "separate",
+   "advertised_price": "$65/mo + $80 consult and shipping an order",
+   "price_usd": 65,
+   "plan_months": 3,
+   "price_terms": "its TRT options table: \"Enclomiphene | Capsule | Compounded, not FDA approved | $195 / 3 mo\"; \"Plus a $50 consult fee and $30 shipping per order. Labs are billed separately.\"",
+   "checked_on": "2026-12-06",
+   "review_status": "current",
+   "source_url": "https://biltrx.com/all-medications/testosterone-injections/",
+   "referral_program": "yes",
+   "trtcompare_page": "https://trtcompare.co/providers/biltrx",
+   "notes": "Enclomiphene has no FDA-approved product: it is compounded. BiltRx prices it in the options table of its testosterone pages; every order adds a $50 consult fee and $30 shipping, and labs are paid apart."
   },
   {
    "quote_id": "blokes-compounded-enclomiphene-via-blokes",
@@ -374,7 +395,7 @@
    "price_usd": 42,
    "plan_months": 1,
    "price_terms": "\"Enclomiphene ... From $42 /mo + membership\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://honehealth.com/mens/testosterone-replacement-therapy/",
    "referral_program": "no",
@@ -395,7 +416,7 @@
    "price_usd": 174,
    "plan_months": 1,
    "price_terms": "medication \"From $75 /month\"; membership \"$99/mo paid monthly\" (\"$79/mo on the annual plan, paid upfront\")",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://maleexcel.com/treatments/hrt-costs/",
    "referral_program": "no",
@@ -485,6 +506,27 @@
    "referral_program": "yes",
    "trtcompare_page": "https://trtcompare.co/providers/strut-health",
    "notes": "Priced by strength: 6.25 mg $79, 12.5 mg $99, 25 mg $119 for 30 days. Testosterone labs are needed before starting and every 6 months, at your cost."
+  },
+  {
+   "quote_id": "t-time-compounded-enclomiphene-12-5-or-25-mg-tablets-via-t-time",
+   "clinic": "T·TIME",
+   "product": "Compounded enclomiphene 12.5 or 25 mg tablets via T·TIME",
+   "medicine": "Enclomiphene",
+   "form": "tablet",
+   "compounded": "yes",
+   "fda_approved": "no",
+   "price_kind": "medicine",
+   "membership_fee": "none",
+   "advertised_price": "$207 per 90 days",
+   "price_usd": 207,
+   "plan_months": 3,
+   "price_terms": "\"Compounded enclomiphene 12.5 / 25 mg, as prescribed.\" \"Enclomiphene Pills 90-day supply delivered to your door quarterly.\" \"$69 /month Monthly equivalent on a 90-day plan. Required labs are separate.\"; \"The 90-day plan is $69 per month and renews automatically every 85 days to allow time for delivery. Both strengths cost the same within your plan. Cancel future renewals anytime.\"; its own 90-day table: \"T·TIME 25 mg $207\"; \"Incl.: MD Review, Rx & Meds\"; \"Upload your own labs. Free.\" \"Need a test? Choose Quest ($49) or a home kit ($79) during intake.\"",
+   "checked_on": "2026-12-07",
+   "review_status": "current",
+   "source_url": "https://ttime.men/enclomiphene",
+   "referral_program": "yes",
+   "trtcompare_page": "https://trtcompare.co/providers/t-time",
+   "notes": "Compounded, not FDA-approved: enclomiphene has no approved product. $69 a month at 12.5 mg or 25 mg, paid as $207 for each 90-day supply, which renews every 85 days until you stop it in the patient portal. Blood tests are extra unless you upload recent results. It also sells CHARGE, a gum with 12.5 mg enclomiphene and 5 mg tadalafil, at the same $69 a month on a 90-day plan."
   },
   {
    "quote_id": "talon-wellness-compounded-enclomiphene-25-mg-capsules-per-capsule-via-talon-wellness",
@@ -718,6 +760,48 @@
    "notes": "Florida only. The full price is confirmed before payment, per its page."
   },
   {
+   "quote_id": "biltrx-compounded-testosterone-cream-via-biltrx",
+   "clinic": "BiltRx",
+   "product": "Compounded testosterone cream via BiltRx",
+   "medicine": "Testosterone",
+   "form": "topical",
+   "compounded": "yes",
+   "fda_approved": "no",
+   "price_kind": "medicine; membership billed apart",
+   "membership_fee": "separate",
+   "advertised_price": "$97.33/mo + $80 consult and shipping an order",
+   "price_usd": 97.33,
+   "plan_months": 3,
+   "price_terms": "\"3 months | 25 mg daily pump | $292\"; 50 mg $292, 75 mg $299, 100 mg $305; \"Plus a $50 consult fee and $30 shipping per order. Labs are billed separately.\"; \"Compounded, not FDA approved\"",
+   "checked_on": "2026-12-06",
+   "review_status": "current",
+   "source_url": "https://biltrx.com/all-medications/testosterone-cream/",
+   "referral_program": "yes",
+   "trtcompare_page": "https://trtcompare.co/providers/biltrx",
+   "notes": "Sold as a 3-month supply. Every order adds a $50 consult fee and $30 shipping, so a first 3-month order of injections at 75 mg is $275 before labs; labs and a consult to start are $130 at a lab or $145 with an at-home kit. Its pages say the medication is compounded and not FDA-approved, that it serves all 50 states, and that a man the provider does not prescribe for is not charged for the medication."
+  },
+  {
+   "quote_id": "biltrx-compounded-testosterone-cypionate-injections-via-biltrx",
+   "clinic": "BiltRx",
+   "product": "Compounded testosterone cypionate injections via BiltRx",
+   "medicine": "Testosterone",
+   "form": "injection",
+   "compounded": "yes",
+   "fda_approved": "no",
+   "price_kind": "medicine; membership billed apart",
+   "membership_fee": "separate",
+   "advertised_price": "$65/mo + $80 consult and shipping an order",
+   "price_usd": 65,
+   "plan_months": 3,
+   "price_terms": "\"3 months | Testosterone cypionate 75 mg | $195\"; \"3 months | Testosterone cypionate 100 mg | $227\"; \"Plus a $50 consult fee and $30 shipping per order. Labs are billed separately.\"; \"Initial labs and consult (lab visit or at-home kit) | $130 / $145\"; \"Compounded, not FDA approved\"",
+   "checked_on": "2026-12-06",
+   "review_status": "current",
+   "source_url": "https://biltrx.com/all-medications/testosterone-injections/",
+   "referral_program": "yes",
+   "trtcompare_page": "https://trtcompare.co/providers/biltrx",
+   "notes": "Sold as a 3-month supply. Every order adds a $50 consult fee and $30 shipping, so a first 3-month order of injections at 75 mg is $275 before labs; labs and a consult to start are $130 at a lab or $145 with an at-home kit. Its pages say the medication is compounded and not FDA-approved, that it serves all 50 states, and that a man the provider does not prescribe for is not charged for the medication."
+  },
+  {
    "quote_id": "blokes-testosterone-cypionate-injections-via-blokes",
    "clinic": "Blokes",
    "product": "Testosterone cypionate injections via Blokes",
@@ -878,7 +962,7 @@
    "price_usd": 199,
    "plan_months": null,
    "price_terms": "\"Fountain costs as low as $199 per month\", \"All Inclusive\"; \"Transparent pricing. One flat monthly fee. All-inclusive membership.\"; includes medication, video visits and ongoing medical support",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://fountaintrt.com/",
    "referral_program": "no",
@@ -947,6 +1031,27 @@
    "referral_program": "yes",
    "trtcompare_page": "https://trtcompare.co/providers/gala",
    "notes": "The plan covers the medication, a lab panel ordered by your provider, a video visit with a licensed provider, a review before every refill and care-team messaging 7 days a week, with free discreet shipping at most 12 weeks at a time. The first payment adds the $50 lab panel, drawn at a lab, which is non-refundable once ordered; if a provider cannot prescribe, the medication is refunded in full. Cash-pay only. Its pages say compounded medications are prepared by a licensed compounding pharmacy and are not FDA-approved, without naming which of its TRT medicines are."
+  },
+  {
+   "quote_id": "gameday-mens-health-testosterone-therapy-injections-kyzatrex-clomiphene-or-enclomiphene-pellets-via-gameday-men-s-health",
+   "clinic": "Gameday Men's Health",
+   "product": "Testosterone therapy (injections, Kyzatrex, clomiphene or enclomiphene, pellets) via Gameday Men's Health",
+   "medicine": "Testosterone",
+   "form": null,
+   "compounded": "no",
+   "fda_approved": "not stated",
+   "price_kind": "not published",
+   "membership_fee": "not stated",
+   "advertised_price": "Product price not verified",
+   "price_usd": null,
+   "plan_months": null,
+   "price_terms": "\"Free Consultation\"; \"At Gameday, you can take a free testosterone test and meet with a licensed provider who builds a personalized health plan based on your goals.\"; \"If you qualify, you can begin treatment the same day.\" Its pages state no treatment price.",
+   "checked_on": "2026-12-06",
+   "review_status": "current",
+   "source_url": "https://gamedaymenshealth.com/",
+   "referral_program": "no",
+   "trtcompare_page": "https://trtcompare.co/providers/gameday-mens-health",
+   "notes": "Each of its 400+ clinics is independently owned and quotes its own plan after the free first visit; most first visits and labs are in person, and its telemedicine serves Florida only (its telehealth FAQ)."
   },
   {
    "quote_id": "gobymeds-testosterone-cream-via-gobymeds",
@@ -1193,7 +1298,7 @@
    "price_usd": 60,
    "plan_months": 1,
    "price_terms": "\"Testosterone Cream for Men ... $60 /mo + membership\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://honehealth.com/mens/testosterone-replacement-therapy/",
    "referral_program": "no",
@@ -1214,7 +1319,7 @@
    "price_usd": 28,
    "plan_months": 1,
    "price_terms": "\"Testosterone Cypionate Injections ... From $28 /mo + membership\"; its cost article: \"each 1mL vial (200mg/mL) costs $28\"; membership \"Basic - $25/month\" or \"Premium - $155/month\"; first biomarker test and consult \"$65\" (from $165); \"No commitments. Cancel anytime.\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://honehealth.com/mens/testosterone-replacement-therapy/",
    "referral_program": "no",
@@ -1243,6 +1348,27 @@
    "notes": "Pay-as-you-go 3-month protocol billed up front ($235 starting; typically $235-$300 depending on protocol) with no subscription or auto-billing. Free consultation and onboarding included; lab work is separate and you choose your own lab source."
   },
   {
+   "quote_id": "low-t-center-self-inject-testosterone-pre-filled-syringes-via-low-t-center",
+   "clinic": "Low T Center",
+   "product": "Self-inject testosterone (pre-filled syringes) via Low T Center",
+   "medicine": "Testosterone",
+   "form": "injection",
+   "compounded": "no",
+   "fda_approved": "not stated",
+   "price_kind": "medicine; membership billed apart",
+   "membership_fee": "separate",
+   "advertised_price": "$135/mo + $135 a follow-up visit",
+   "price_usd": 135,
+   "plan_months": null,
+   "price_terms": "\"write your first prescription for 4 pre-filled syringes that provide 1-month of treatment. The cost of monthly prescription is: $135\"; \"First Test: FREE\"; \"Second Test: $135\"; \"Each follow-up visit cost is: $135\"; \"Follow-up visits will occur every 5-weeks in your first few months of treatment. As you become stable in your treatment, these visits will be every 3-months.\"",
+   "checked_on": "2026-12-06",
+   "review_status": "current",
+   "source_url": "https://lowtcenter.com/self-testosterone-injections/",
+   "referral_program": "no",
+   "trtcompare_page": "https://trtcompare.co/providers/low-t-center",
+   "notes": "Self-pay prices on its self-inject page; it also accepts most insurance plans. Treatment starts with two qualifying morning blood tests at one of its centers (the first free), then a telehealth visit 3 days later writes the first prescription. Men in Texas can start online instead, with bloodwork at a Labcorp. Its page does not say whether the testosterone is compounded."
+  },
+  {
    "quote_id": "male-excel-compounded-testosterone-cream-or-gel-via-male-excel",
    "clinic": "Male Excel",
    "product": "Compounded testosterone cream or gel via Male Excel",
@@ -1256,7 +1382,7 @@
    "price_usd": 189,
    "plan_months": 1,
    "price_terms": "medication \"From $90 /month\"; membership \"$99/mo paid monthly\" (\"$79/mo on the annual plan, paid upfront\")",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://maleexcel.com/treatments/hrt-costs/",
    "referral_program": "no",
@@ -1277,7 +1403,7 @@
    "price_usd": 161.5,
    "plan_months": 1,
    "price_terms": "medication \"From $62.50 /month* (*Injection kit billed separately)\"; membership \"$79/mo on the annual plan, paid upfront, or $99/mo paid monthly\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://maleexcel.com/treatments/hrt-costs/",
    "referral_program": "no",
@@ -1550,7 +1676,7 @@
    "price_usd": 139,
    "plan_months": 1,
    "price_terms": "\"$139/Month 1-Month Plan\"; \"Monthly Plan Billed every month\"; \"$109/Month 6-Month Plan ... $654 total\"; \"$79/Month 12-Month Plan ... $948 total\"; \"Membership Included\"; \"Free Shipping\"",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-12-05",
    "review_status": "current",
    "source_url": "https://getpetermd.com/mens-trt/",
    "referral_program": "yes",
@@ -2043,7 +2169,7 @@
     "bbb_rating": "A+",
     "fda_warning_letters": 0,
     "clean_public_record": "yes",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-05",
     "source_url": "https://honehealth.com/mens/testosterone-replacement-therapy/",
     "referral_program": "no",
     "trtcompare_page": "https://trtcompare.co/providers/hone-health"
@@ -2077,6 +2203,33 @@
    },
    {
     "rank": 3,
+    "clinic": "BiltRx",
+    "first_year_cost_usd": 1230,
+    "starting_price": "no",
+    "testosterone_product": "Compounded testosterone cypionate injections via BiltRx",
+    "advertised_price": "$65/mo + $80 consult and shipping an order",
+    "plan": "12 months at $65 a month (a 3-month plan)",
+    "medicine_usd": 780,
+    "membership_usd": 0,
+    "labs_usd": 130,
+    "fees_usd": 320,
+    "made_up_of": "12 months at $65 a month (a 3-month plan); $130 for initial labs and a consult at a lab ($145 with an at-home kit); $200 for the $50 consult fee on each of four 3-month orders; $120 for $30 shipping on each of four 3-month orders",
+    "not_priced": null,
+    "prepaid_first_year_usd": null,
+    "prepaid_plan": null,
+    "states_served": "all 50 states",
+    "trustpilot_score": null,
+    "trustpilot_reviews": null,
+    "bbb_rating": null,
+    "fda_warning_letters": 0,
+    "clean_public_record": "no",
+    "checked_on": "2026-12-06",
+    "source_url": "https://biltrx.com/all-medications/testosterone-injections/",
+    "referral_program": "yes",
+    "trtcompare_page": "https://trtcompare.co/providers/biltrx"
+   },
+   {
+    "rank": 4,
     "clinic": "Vyta",
     "first_year_cost_usd": 1308,
     "starting_price": "no",
@@ -2103,7 +2256,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/vyta"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "clinic": "Yes Clinic",
     "first_year_cost_usd": 1320,
     "starting_price": "no",
@@ -2130,7 +2283,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/yes-clinic"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "clinic": "TRT Nation",
     "first_year_cost_usd": 1329,
     "starting_price": "no",
@@ -2157,7 +2310,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/trt-nation"
    },
    {
-    "rank": 6,
+    "rank": 7,
     "clinic": "Atlas HRT",
     "first_year_cost_usd": 1353,
     "starting_price": "yes",
@@ -2184,7 +2337,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/atlas-hrt"
    },
    {
-    "rank": 7,
+    "rank": 8,
     "clinic": "Matrix Reformed",
     "first_year_cost_usd": 1440,
     "starting_price": "no",
@@ -2211,7 +2364,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/matrix-reformed"
    },
    {
-    "rank": 8,
+    "rank": 9,
     "clinic": "TRT Kingdom",
     "first_year_cost_usd": 1486,
     "starting_price": "no",
@@ -2238,7 +2391,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/trt-kingdom"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "clinic": "DudeMeds",
     "first_year_cost_usd": 1499,
     "starting_price": "no",
@@ -2265,7 +2418,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/dudemeds"
    },
    {
-    "rank": 10,
+    "rank": 11,
     "clinic": "Hims",
     "first_year_cost_usd": 1536,
     "starting_price": "yes",
@@ -2292,7 +2445,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/hims"
    },
    {
-    "rank": 11,
+    "rank": 12,
     "clinic": "Fridays",
     "first_year_cost_usd": 1548,
     "starting_price": "yes",
@@ -2319,7 +2472,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/fridays"
    },
    {
-    "rank": 12,
+    "rank": 13,
     "clinic": "Tonik Wellness",
     "first_year_cost_usd": 1548,
     "starting_price": "no",
@@ -2346,7 +2499,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/tonik-wellness"
    },
    {
-    "rank": 13,
+    "rank": 14,
     "clinic": "Henry Meds",
     "first_year_cost_usd": 1578,
     "starting_price": "no",
@@ -2373,7 +2526,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/henry-meds"
    },
    {
-    "rank": 14,
+    "rank": 15,
     "clinic": "AlphaMD",
     "first_year_cost_usd": 1685,
     "starting_price": "no",
@@ -2400,7 +2553,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/alphamd"
    },
    {
-    "rank": 15,
+    "rank": 16,
     "clinic": "PeterMD",
     "first_year_cost_usd": 1763,
     "starting_price": "no",
@@ -2421,13 +2574,13 @@
     "bbb_rating": "A+",
     "fda_warning_letters": 0,
     "clean_public_record": "no",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-05",
     "source_url": "https://getpetermd.com/mens-trt/",
     "referral_program": "yes",
     "trtcompare_page": "https://trtcompare.co/providers/petermd"
    },
    {
-    "rank": 16,
+    "rank": 17,
     "clinic": "Heva Health",
     "first_year_cost_usd": 1788,
     "starting_price": "no",
@@ -2454,7 +2607,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/heva-health"
    },
    {
-    "rank": 17,
+    "rank": 18,
     "clinic": "MangoRx",
     "first_year_cost_usd": 1788,
     "starting_price": "no",
@@ -2481,7 +2634,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/mangorx"
    },
    {
-    "rank": 18,
+    "rank": 19,
     "clinic": "Taurus Meds",
     "first_year_cost_usd": 1837,
     "starting_price": "no",
@@ -2508,7 +2661,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/taurus-meds"
    },
    {
-    "rank": 19,
+    "rank": 20,
     "clinic": "Gala",
     "first_year_cost_usd": 1838,
     "starting_price": "no",
@@ -2525,7 +2678,7 @@
     "prepaid_plan": "$128.92 a month on its 12-month plan, $1,547 up front",
     "states_served": "all but 15 states",
     "trustpilot_score": 4.6,
-    "trustpilot_reviews": 4295,
+    "trustpilot_reviews": 4297,
     "bbb_rating": null,
     "fda_warning_letters": 0,
     "clean_public_record": "no",
@@ -2535,7 +2688,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/gala"
    },
    {
-    "rank": 20,
+    "rank": 21,
     "clinic": "Blokes",
     "first_year_cost_usd": 1840,
     "starting_price": "no",
@@ -2562,7 +2715,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/blokes"
    },
    {
-    "rank": 21,
+    "rank": 22,
     "clinic": "FEEL30",
     "first_year_cost_usd": 1887,
     "starting_price": "yes",
@@ -2589,7 +2742,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/feel30"
    },
    {
-    "rank": 22,
+    "rank": 23,
     "clinic": "VevaMD",
     "first_year_cost_usd": 1887,
     "starting_price": "no",
@@ -2616,7 +2769,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/vevamd"
    },
    {
-    "rank": 23,
+    "rank": 24,
     "clinic": "Verge",
     "first_year_cost_usd": 1920,
     "starting_price": "no",
@@ -2643,7 +2796,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/verge"
    },
    {
-    "rank": 24,
+    "rank": 25,
     "clinic": "TRTBOSS",
     "first_year_cost_usd": 1937,
     "starting_price": "yes",
@@ -2670,7 +2823,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/trtboss"
    },
    {
-    "rank": 25,
+    "rank": 26,
     "clinic": "ARSYNL Rx",
     "first_year_cost_usd": 2028,
     "starting_price": "no",
@@ -2697,7 +2850,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/arsynl-rx"
    },
    {
-    "rank": 26,
+    "rank": 27,
     "clinic": "Elevated Health",
     "first_year_cost_usd": 2028,
     "starting_price": "no",
@@ -2724,7 +2877,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/elevated-health"
    },
    {
-    "rank": 27,
+    "rank": 28,
     "clinic": "GobyMeds",
     "first_year_cost_usd": 2056,
     "starting_price": "yes",
@@ -2751,7 +2904,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/gobymeds"
    },
    {
-    "rank": 28,
+    "rank": 29,
     "clinic": "HealthRX",
     "first_year_cost_usd": 2148,
     "starting_price": "no",
@@ -2778,7 +2931,34 @@
     "trtcompare_page": "https://trtcompare.co/providers/healthrx"
    },
    {
-    "rank": 29,
+    "rank": 30,
+    "clinic": "Low T Center",
+    "first_year_cost_usd": 2160,
+    "starting_price": "no",
+    "testosterone_product": "Self-inject testosterone (pre-filled syringes) via Low T Center",
+    "advertised_price": "$135/mo + $135 a follow-up visit",
+    "plan": "12 months at $135 a month (month to month)",
+    "medicine_usd": 1620,
+    "membership_usd": 0,
+    "labs_usd": 540,
+    "fees_usd": 0,
+    "made_up_of": "12 months at $135 a month (month to month); $135 for a second, confirming test with the provider consultation and first injection (the first test is free); 3 later panels at $135 (every 3 months)",
+    "not_priced": null,
+    "prepaid_first_year_usd": null,
+    "prepaid_plan": null,
+    "states_served": null,
+    "trustpilot_score": null,
+    "trustpilot_reviews": null,
+    "bbb_rating": null,
+    "fda_warning_letters": 0,
+    "clean_public_record": "no",
+    "checked_on": "2026-12-06",
+    "source_url": "https://lowtcenter.com/self-testosterone-injections/",
+    "referral_program": "no",
+    "trtcompare_page": "https://trtcompare.co/providers/low-t-center"
+   },
+   {
+    "rank": 31,
     "clinic": "Maximus",
     "first_year_cost_usd": 2260,
     "starting_price": "no",
@@ -2805,7 +2985,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/maximus"
    },
    {
-    "rank": 30,
+    "rank": 32,
     "clinic": "Royal Medical Center",
     "first_year_cost_usd": 2340,
     "starting_price": "no",
@@ -2832,7 +3012,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/royal-medical-center"
    },
    {
-    "rank": 31,
+    "rank": 33,
     "clinic": "Fountain TRT",
     "first_year_cost_usd": 2388,
     "starting_price": "yes",
@@ -2853,13 +3033,13 @@
     "bbb_rating": null,
     "fda_warning_letters": 0,
     "clean_public_record": "no",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-05",
     "source_url": "https://fountaintrt.com/",
     "referral_program": "no",
     "trtcompare_page": "https://trtcompare.co/providers/fountain-trt"
    },
    {
-    "rank": 32,
+    "rank": 34,
     "clinic": "Nu Image Medical",
     "first_year_cost_usd": 2397,
     "starting_price": "no",
@@ -2886,7 +3066,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/nu-image-medical"
    },
    {
-    "rank": 33,
+    "rank": 35,
     "clinic": "Precision Telemed",
     "first_year_cost_usd": 2400,
     "starting_price": "no",
@@ -2913,7 +3093,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/precision-telemed"
    },
    {
-    "rank": 34,
+    "rank": 36,
     "clinic": "Tmates",
     "first_year_cost_usd": 2400,
     "starting_price": "no",
@@ -2940,7 +3120,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/tmates"
    },
    {
-    "rank": 35,
+    "rank": 37,
     "clinic": "Tuyo Health",
     "first_year_cost_usd": 2544,
     "starting_price": "no",
@@ -2967,7 +3147,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/tuyo-health"
    },
    {
-    "rank": 36,
+    "rank": 38,
     "clinic": "Rex MD",
     "first_year_cost_usd": 3099,
     "starting_price": "yes",
@@ -2994,7 +3174,7 @@
     "trtcompare_page": "https://trtcompare.co/providers/rex-md"
    },
    {
-    "rank": 37,
+    "rank": 39,
     "clinic": "Male Excel",
     "first_year_cost_usd": 3225,
     "starting_price": "yes",
@@ -3015,13 +3195,13 @@
     "bbb_rating": "A+",
     "fda_warning_letters": 0,
     "clean_public_record": "yes",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-05",
     "source_url": "https://maleexcel.com/treatments/hrt-costs/",
     "referral_program": "no",
     "trtcompare_page": "https://trtcompare.co/providers/male-excel"
    },
    {
-    "rank": 38,
+    "rank": 40,
     "clinic": "Hendrx Health",
     "first_year_cost_usd": 4740,
     "starting_price": "no",
