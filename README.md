@@ -236,8 +236,9 @@ The same data is served live, with no key:
 | `checked_on` | The day (UTC) this price was last read on its source page (YYYY-MM-DD). |
 | `review_status` | current within 21 days of checked_on; overdue after that, when the quote is kept only as a dated reference. |
 | `source_url` | The clinic's page the price was read on. |
-| `referral_program` | yes when TRTcompare.co may earn a referral fee from this clinic. It never changes a price order or a cheapest list. |
 | `trtcompare_page` | The clinic's page on TRTcompare.co, with every price in context. |
+| `reader_code` | A discount code the clinic gave TRTcompare.co readers, typed at the clinic's checkout, where it gave one (T·TIME: TRTCOMPARE). |
+| `reader_offer` | What that reader offer gives, in the clinic's terms (T·TIME: 13% off a first purchase). |
 | `notes` | Conditions, fees and caveats from the clinic's terms. |
 
 ## Columns: trt-first-year-cost.csv
@@ -267,8 +268,9 @@ The same data is served live, with no key:
 | `clean_public_record` | yes for 4.0+ Trustpilot stars over 100+ reviews, a BBB grade above D and no FDA warning letter. |
 | `checked_on` | The day (UTC) the testosterone price was last read. |
 | `source_url` | The clinic's page the testosterone price was read on. |
-| `referral_program` | yes when TRTcompare.co may earn a referral fee from this clinic. It never changes the rank. |
 | `trtcompare_page` | The clinic's page on TRTcompare.co. |
+| `reader_code` | A discount code the clinic gave TRTcompare.co readers, typed at the clinic's checkout, where it gave one. |
+| `reader_offer` | What that reader offer gives, in the clinic's terms. |
 
 ## Who writes the clinics' reviews
 
@@ -300,7 +302,7 @@ Of the 1,691 newest Trustpilot reviews of 20 online TRT clinics (read 2026-11-30
 
 ## How the prices are read
 
-Each price comes from the clinic's own price, plan or FAQ page, copied with the page's address and the day it was read. Nothing is taken from review sites, coupon sites or sales calls. A price older than 21 days stays in the file as a dated reference (`review_status` = overdue). Trustpilot, BBB and FDA records are read from those bodies' own pages. Clinics that may pay TRTcompare.co a referral fee are marked in `referral_program`; that never changes an order.
+Each price comes from the clinic's own price, plan or FAQ page, copied with the page's address and the day it was read. Nothing is taken from review sites, coupon sites or sales calls. A price older than 21 days stays in the file as a dated reference (`review_status` = overdue). Trustpilot, BBB and FDA records are read from those bodies' own pages.
 
 ## Limits
 
