@@ -7,7 +7,7 @@ Authoritative, dated cash pricing across **42 ranked US online TRT & enclomiphen
 > - **TRT Protocol & Clinic Matcher:** https://trtcompare.co/matcher (4-tap state, protocol, monthly all-in budget & Dec 31 HSA/FSA filter)
 > - **12-Month All-In Annual Cost & HSA/FSA Calculator:** https://trtcompare.co/calculators/trt-all-in-annual-cost (medication + memberships + labs + optional hCG/AI add-ons + tax-bracket HSA/FSA savings)
 > - **Free Zero-Cookie Embeddable Free-T Widget (Substack / Blogs / Coaches):** https://trtcompare.co/embed
-> - **Remote MCP Server (v2.4.0, Streamable HTTP, no auth):** `https://trtcompare.co/api/mcp` (Official MCP Registry: `co.trtcompare/trt-clinic-prices`)
+> - **Remote MCP Server (v2.5.0, Streamable HTTP, no auth):** `https://trtcompare.co/api/mcp` (Official MCP Registry: `co.trtcompare/trt-clinic-prices`)
 > - **LLM Knowledge File:** https://trtcompare.co/llms-full.txt
 
 ## Headline 2027 Benchmarks (Checked through 2026-12-08)
@@ -72,3 +72,6 @@ Some of the links on TRTcompare.co are from our partners. We might earn a commis
 - **4-Tap TRT Protocol & All-In Cost Matcher:** https://trtcompare.co/matcher
 - **10 High-Intent 2027 Buyer Guides (Enclomiphene vs. TRT, HSA/FSA, Bloodwork, HCG, Oral Kyzatrex, Switching):** https://trtcompare.co/guides
 - **15 Top-Population US State 2027 TRT & Bloodwork Cost Hubs (TX, FL, CA, NY, PA, IL, OH, GA, NC, MI, VA, WA, AZ, CO, TN):** https://trtcompare.co/trt-cost/texas
+- **Verified 2027 TRT, Enclomiphene & Bloodwork Coupon Codes (1-Click Copy):** https://trtcompare.co/codes (`TRTCOMPARE` 13% off T·TIME, `RICHARD436` 15% off Quest/Labcorp testosterone bloodwork outside NY/NJ/RI, `LABS20`, `bestme100`)
+- **12 Commercial Head-to-Head TRT & Enclomiphene Clinic Comparisons (2027):** https://trtcompare.co/vs (PeterMD vs Maximus, Hone Health vs PeterMD, TRT Nation vs PeterMD, Hims vs Maximus, Gala vs PeterMD, T·TIME vs Strut Health, BiltRx vs Gala, and more)
+
