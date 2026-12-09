@@ -1,0 +1,357 @@
+{
+  "dataset": "TRTcompare.co 2027 Head-to-Head US Online TRT & Enclomiphene Clinic Comparisons",
+  "license": "CC BY 4.0",
+  "source_url": "https://trtcompare.co/vs",
+  "generated_at": "2026-12-09T04:00:00.000Z",
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
+  "matchups": [
+    {
+      "slug": "petermd-vs-maximus",
+      "url": "https://trtcompare.co/vs/petermd-vs-maximus",
+      "category": "Injectable TRT",
+      "clinic_a": {
+        "name": "PeterMD",
+        "year_1_all_in_usd": 1763,
+        "monthly_all_in_usd": 147,
+        "meds_year_usd": 1668,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 95,
+        "hsa_fsa": "Eligible",
+        "states": "every state but Alabama and Idaho",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "Maximus",
+        "year_1_all_in_usd": 2500,
+        "monthly_all_in_usd": 208,
+        "meds_year_usd": 2400,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 100,
+        "hsa_fsa": "Eligible",
+        "states": "49 states with confirmed coverage",
+        "active_code": null
+      },
+      "cheaper_year_1": "PeterMD",
+      "year_1_savings_usd": 737
+    },
+    {
+      "slug": "hone-health-vs-petermd",
+      "url": "https://trtcompare.co/vs/hone-health-vs-petermd",
+      "category": "Injectable TRT",
+      "clinic_a": {
+        "name": "Hone Health",
+        "year_1_all_in_usd": 701,
+        "monthly_all_in_usd": 58,
+        "meds_year_usd": 336,
+        "membership_year_usd": 300,
+        "labs_fees_year_usd": 65,
+        "hsa_fsa": "Eligible",
+        "states": "states it does not list",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "PeterMD",
+        "year_1_all_in_usd": 1763,
+        "monthly_all_in_usd": 147,
+        "meds_year_usd": 1668,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 95,
+        "hsa_fsa": "Eligible",
+        "states": "every state but Alabama and Idaho",
+        "active_code": null
+      },
+      "cheaper_year_1": "Hone Health",
+      "year_1_savings_usd": 1062
+    },
+    {
+      "slug": "trt-nation-vs-petermd",
+      "url": "https://trtcompare.co/vs/trt-nation-vs-petermd",
+      "category": "Injectable TRT",
+      "clinic_a": {
+        "name": "TRT Nation",
+        "year_1_all_in_usd": 1329,
+        "monthly_all_in_usd": 111,
+        "meds_year_usd": 1200,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 129,
+        "hsa_fsa": "Unstated",
+        "states": "states it does not list",
+        "active_code": "GIFT20"
+      },
+      "clinic_b": {
+        "name": "PeterMD",
+        "year_1_all_in_usd": 1763,
+        "monthly_all_in_usd": 147,
+        "meds_year_usd": 1668,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 95,
+        "hsa_fsa": "Eligible",
+        "states": "every state but Alabama and Idaho",
+        "active_code": null
+      },
+      "cheaper_year_1": "TRT Nation",
+      "year_1_savings_usd": 434
+    },
+    {
+      "slug": "hims-vs-maximus",
+      "url": "https://trtcompare.co/vs/hims-vs-maximus",
+      "category": "Full-Protocol TRT",
+      "clinic_a": {
+        "name": "Hims",
+        "year_1_all_in_usd": 1176,
+        "monthly_all_in_usd": 98,
+        "meds_year_usd": 588,
+        "membership_year_usd": 588,
+        "labs_fees_year_usd": 0,
+        "hsa_fsa": "Not accepted",
+        "states": "states it does not list",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "Maximus",
+        "year_1_all_in_usd": 2260,
+        "monthly_all_in_usd": 188,
+        "meds_year_usd": 2160,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 100,
+        "hsa_fsa": "Eligible",
+        "states": "49 states with confirmed coverage",
+        "active_code": null
+      },
+      "cheaper_year_1": "Hims",
+      "year_1_savings_usd": 1084
+    },
+    {
+      "slug": "gala-vs-petermd",
+      "url": "https://trtcompare.co/vs/gala-vs-petermd",
+      "category": "Full-Protocol TRT",
+      "clinic_a": {
+        "name": "Gala",
+        "year_1_all_in_usd": 1838,
+        "monthly_all_in_usd": 153,
+        "meds_year_usd": 1788,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 50,
+        "hsa_fsa": "Unstated",
+        "states": "every state but Louisiana",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "PeterMD",
+        "year_1_all_in_usd": 1763,
+        "monthly_all_in_usd": 147,
+        "meds_year_usd": 1668,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 95,
+        "hsa_fsa": "Eligible",
+        "states": "every state but Alabama and Idaho",
+        "active_code": null
+      },
+      "cheaper_year_1": "PeterMD",
+      "year_1_savings_usd": 75
+    },
+    {
+      "slug": "bodybuilding-health-vs-trt-nation",
+      "url": "https://trtcompare.co/vs/bodybuilding-health-vs-trt-nation",
+      "category": "Full-Protocol TRT",
+      "clinic_a": {
+        "name": "Bodybuilding Health+",
+        "year_1_all_in_usd": 1768,
+        "monthly_all_in_usd": 147,
+        "meds_year_usd": 1668,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 100,
+        "hsa_fsa": "Unstated",
+        "states": "states it does not list",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "TRT Nation",
+        "year_1_all_in_usd": 1329,
+        "monthly_all_in_usd": 111,
+        "meds_year_usd": 1200,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 129,
+        "hsa_fsa": "Unstated",
+        "states": "states it does not list",
+        "active_code": "GIFT20"
+      },
+      "cheaper_year_1": "TRT Nation",
+      "year_1_savings_usd": 439
+    },
+    {
+      "slug": "dudemeds-vs-petermd",
+      "url": "https://trtcompare.co/vs/dudemeds-vs-petermd",
+      "category": "Injectable TRT",
+      "clinic_a": {
+        "name": "DudeMeds",
+        "year_1_all_in_usd": 1499,
+        "monthly_all_in_usd": 125,
+        "meds_year_usd": 1499,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 0,
+        "hsa_fsa": "Unstated",
+        "states": "all 50 states, District of Columbia",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "PeterMD",
+        "year_1_all_in_usd": 1763,
+        "monthly_all_in_usd": 147,
+        "meds_year_usd": 1668,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 95,
+        "hsa_fsa": "Eligible",
+        "states": "every state but Alabama and Idaho",
+        "active_code": null
+      },
+      "cheaper_year_1": "DudeMeds",
+      "year_1_savings_usd": 264
+    },
+    {
+      "slug": "t-time-vs-strut-health",
+      "url": "https://trtcompare.co/vs/t-time-vs-strut-health",
+      "category": "Enclomiphene & Fertility",
+      "clinic_a": {
+        "name": "T·TIME",
+        "year_1_all_in_usd": 889,
+        "monthly_all_in_usd": 74,
+        "meds_year_usd": 840,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 49,
+        "hsa_fsa": "Unstated",
+        "states": "all 50 states",
+        "active_code": "TRTCOMPARE"
+      },
+      "clinic_b": {
+        "name": "Strut Health",
+        "year_1_all_in_usd": 961,
+        "monthly_all_in_usd": 80,
+        "meds_year_usd": 961,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 0,
+        "hsa_fsa": "Unstated",
+        "states": "every state but Arkansas",
+        "active_code": null
+      },
+      "cheaper_year_1": "T·TIME",
+      "year_1_savings_usd": 72
+    },
+    {
+      "slug": "t-time-vs-maximus",
+      "url": "https://trtcompare.co/vs/t-time-vs-maximus",
+      "category": "Enclomiphene & Fertility",
+      "clinic_a": {
+        "name": "T·TIME",
+        "year_1_all_in_usd": 889,
+        "monthly_all_in_usd": 74,
+        "meds_year_usd": 840,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 49,
+        "hsa_fsa": "Unstated",
+        "states": "all 50 states",
+        "active_code": "TRTCOMPARE"
+      },
+      "clinic_b": {
+        "name": "Maximus",
+        "year_1_all_in_usd": 2260,
+        "monthly_all_in_usd": 188,
+        "meds_year_usd": 2160,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 100,
+        "hsa_fsa": "Eligible",
+        "states": "49 states with confirmed coverage",
+        "active_code": null
+      },
+      "cheaper_year_1": "T·TIME",
+      "year_1_savings_usd": 1371
+    },
+    {
+      "slug": "elevated-health-vs-hone-health",
+      "url": "https://trtcompare.co/vs/elevated-health-vs-hone-health",
+      "category": "Injectable TRT",
+      "clinic_a": {
+        "name": "Elevated Health",
+        "year_1_all_in_usd": 2028,
+        "monthly_all_in_usd": 169,
+        "meds_year_usd": 2028,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 0,
+        "hsa_fsa": "Unstated",
+        "states": "all but 8 states",
+        "active_code": "LABS20"
+      },
+      "clinic_b": {
+        "name": "Hone Health",
+        "year_1_all_in_usd": 701,
+        "monthly_all_in_usd": 58,
+        "meds_year_usd": 336,
+        "membership_year_usd": 300,
+        "labs_fees_year_usd": 65,
+        "hsa_fsa": "Eligible",
+        "states": "states it does not list",
+        "active_code": null
+      },
+      "cheaper_year_1": "Hone Health",
+      "year_1_savings_usd": 1327
+    },
+    {
+      "slug": "biltrx-vs-gala",
+      "url": "https://trtcompare.co/vs/biltrx-vs-gala",
+      "category": "Full-Protocol TRT",
+      "clinic_a": {
+        "name": "BiltRx",
+        "year_1_all_in_usd": 1230,
+        "monthly_all_in_usd": 103,
+        "meds_year_usd": 780,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 450,
+        "hsa_fsa": "Unstated",
+        "states": "all 50 states",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "Gala",
+        "year_1_all_in_usd": 1838,
+        "monthly_all_in_usd": 153,
+        "meds_year_usd": 1788,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 50,
+        "hsa_fsa": "Unstated",
+        "states": "every state but Louisiana",
+        "active_code": null
+      },
+      "cheaper_year_1": "BiltRx",
+      "year_1_savings_usd": 608
+    },
+    {
+      "slug": "fountain-trt-vs-hone-health",
+      "url": "https://trtcompare.co/vs/fountain-trt-vs-hone-health",
+      "category": "Full-Protocol TRT",
+      "clinic_a": {
+        "name": "Fountain TRT",
+        "year_1_all_in_usd": 2388,
+        "monthly_all_in_usd": 199,
+        "meds_year_usd": 2388,
+        "membership_year_usd": 0,
+        "labs_fees_year_usd": 0,
+        "hsa_fsa": "Unstated",
+        "states": "20 states",
+        "active_code": null
+      },
+      "clinic_b": {
+        "name": "Hone Health",
+        "year_1_all_in_usd": 1085,
+        "monthly_all_in_usd": 90,
+        "meds_year_usd": 720,
+        "membership_year_usd": 300,
+        "labs_fees_year_usd": 65,
+        "hsa_fsa": "Eligible",
+        "states": "states it does not list",
+        "active_code": null
+      },
+      "cheaper_year_1": "Hone Health",
+      "year_1_savings_usd": 1303
+    }
+  ]
+}
