@@ -1,0 +1,86 @@
+{
+  "dataset": "TRTcompare.co Verified 2027 US Online TRT, Enclomiphene & Bloodwork Discount Codes",
+  "license": "CC BY 4.0",
+  "source_url": "https://trtcompare.co/codes",
+  "generated_at": "2026-12-09T04:00:00.000Z",
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
+  "lab_codes": [
+    {
+      "provider": "Private MD Labs",
+      "code": "RICHARD436",
+      "discount": "15% off every Quest or Labcorp panel",
+      "product": "Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS)",
+      "regular_price_usd": 69,
+      "discounted_price_usd": 58.65,
+      "restricted_states": [
+        "NY",
+        "NJ",
+        "RI"
+      ],
+      "verified_on": "2026-12-04",
+      "page_url": "https://trtcompare.co/codes"
+    }
+  ],
+  "clinic_codes": [
+    {
+      "clinic": "T·TIME",
+      "slug": "t-time",
+      "code": "TRTCOMPARE",
+      "type": "Verified reader code",
+      "offer": "13% off a first order with code TRTCOMPARE",
+      "ends_on": null,
+      "verified_on": "2026-12-07",
+      "page_url": "https://trtcompare.co/providers/t-time/promo-code"
+    },
+    {
+      "clinic": "Elevated Health",
+      "slug": "elevated-health",
+      "code": "LABS20",
+      "type": "First-order code",
+      "offer": "20% off month 1 ($135.20) with code LABS20 if uploading recent labs",
+      "ends_on": null,
+      "verified_on": "2026-12-04",
+      "page_url": "https://trtcompare.co/providers/elevated-health/promo-code"
+    },
+    {
+      "clinic": "TRT Nation",
+      "slug": "trt-nation",
+      "code": "GIFT20",
+      "type": "Seasonal sale",
+      "offer": "20% off a first order with code GIFT20, to Dec 11",
+      "ends_on": "2026-12-11",
+      "verified_on": "2026-12-08",
+      "page_url": "https://trtcompare.co/providers/trt-nation/promo-code"
+    },
+    {
+      "clinic": "ARSYNL Rx",
+      "slug": "arsynl-rx",
+      "code": "bestme100",
+      "type": "First-order code",
+      "offer": "$100 off a first order with code bestme100",
+      "ends_on": null,
+      "verified_on": "2026-12-03",
+      "page_url": "https://trtcompare.co/providers/arsynl-rx/promo-code"
+    },
+    {
+      "clinic": "Blokes",
+      "slug": "blokes",
+      "code": "LABS65",
+      "type": "First-order code",
+      "offer": "65% off a first lab panel with code LABS65",
+      "ends_on": null,
+      "verified_on": "2026-12-03",
+      "page_url": "https://trtcompare.co/providers/blokes/promo-code"
+    },
+    {
+      "clinic": "Tuyo Health",
+      "slug": "tuyo-health",
+      "code": "TRT99",
+      "type": "First-order code",
+      "offer": "labs and first doctor visit $99 (from $170) with code TRT99",
+      "ends_on": null,
+      "verified_on": "2026-12-02",
+      "page_url": "https://trtcompare.co/providers/tuyo-health/promo-code"
+    }
+  ]
+}
