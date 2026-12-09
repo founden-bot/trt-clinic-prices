@@ -1,0 +1,545 @@
+{
+  "dataset": "TRTcompare.co 2027 US Online TRT Buyer Guides & Cost Benchmarks",
+  "license": "CC BY 4.0",
+  "source_url": "https://trtcompare.co/guides",
+  "protocol_calculator_url": "https://trtcompare.co/tools/trt-protocol-cost",
+  "generated_at": "2026-12-09T04:00:00.000Z",
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
+  "guides": [
+    {
+      "slug": "enclomiphene-vs-trt-cost-2027",
+      "url": "https://trtcompare.co/guides/enclomiphene-vs-trt-cost-2027",
+      "title": "Enclomiphene vs. TRT Cost (2027): 12-Month All-In Cash & Fertility Math",
+      "h1": "Enclomiphene vs. TRT cost in 2027",
+      "badge": "Fertility-preserving vs. exogenous TRT",
+      "summary": "Compounded enclomiphene starts at $69/month on 90-day plans ($207/quarter at T·TIME, 13% off first order with code TRTCOMPARE) or $79/month month-to-month (Strut Health), typically saving $400 to $1,200/year compared with injectable TRT plus HCG while preserving LH/FSH and fertility.",
+      "takeaways": [
+        "Enclomiphene is not a Schedule III controlled substance, placing it completely outside DEA controlled-substance telemedicine restrictions.",
+        "Men starting injectable testosterone who want to preserve sperm count typically add HCG (+$600 to $2,400/year), widening the 12-month cost gap.",
+        "Model exact 12-month enclomiphene vs. cypionate + HCG + labs totals side by side in our /tools/trt-protocol-cost calculator."
+      ],
+      "top_rows": [
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "from $42/mo + membership",
+          "col3": "1 mo",
+          "col4": "Separate",
+          "col5": "Compounded · Non-controlled"
+        },
+        {
+          "slug": "hims",
+          "label": "Hims",
+          "col2": "from $49/mo + Care+",
+          "col3": "1 mo",
+          "col4": "Separate",
+          "col5": "Compounded · Non-controlled"
+        },
+        {
+          "slug": "biltrx",
+          "label": "BiltRx",
+          "col2": "$65/mo + $80 consult and shipping an order",
+          "col3": "3 mo",
+          "col4": "Separate",
+          "col5": "Compounded · Non-controlled"
+        },
+        {
+          "slug": "strut-health",
+          "label": "Strut Health",
+          "col2": "$79 per 30 days",
+          "col3": "1 mo",
+          "col4": "$0",
+          "col5": "Compounded · Non-controlled"
+        },
+        {
+          "slug": "bodybuilding-health",
+          "label": "Bodybuilding Health+",
+          "col2": "$79/mo",
+          "col3": "1 mo",
+          "col4": "$0",
+          "col5": "Compounded · Non-controlled"
+        }
+      ]
+    },
+    {
+      "slug": "online-trt-clinics-accepting-hsa-fsa",
+      "url": "https://trtcompare.co/guides/online-trt-clinics-accepting-hsa-fsa",
+      "title": "Online TRT Clinics Accepting HSA & FSA (2027): Verified Pre-Tax Savings",
+      "h1": "Online TRT clinics accepting HSA & FSA in 2027",
+      "badge": "9 clinics verified HSA/FSA eligible",
+      "summary": "9 ranked US online TRT clinics explicitly state HSA/FSA card acceptance or itemized reimbursement eligibility for treatment. In a 24% federal tax bracket, paying a $1,600 first year with pre-tax HSA/FSA dollars saves ~$384/year (up to $560/year in the 35% bracket).",
+      "takeaways": [
+        "Confirm whether HSA/FSA applies to both medication and required clinical memberships (some clinics cover prescriptions and labs only).",
+        "Self-ordered Quest/Labcorp testosterone blood panels through Private MD Labs (code RICHARD436, 15% off, excludes NY/NJ/RI) are also HSA/FSA eligible.",
+        "Use our /tools/trt-protocol-cost calculator to adjust pre-tax savings across 22%, 24%, 32%, and 35% federal brackets."
+      ],
+      "top_rows": [
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "$701",
+          "col3": "-$168",
+          "col4": "$533 ($44/mo)",
+          "col5": "—"
+        },
+        {
+          "slug": "vyta",
+          "label": "Vyta",
+          "col2": "$1,308",
+          "col3": "-$314",
+          "col4": "$994 ($83/mo)",
+          "col5": "—"
+        },
+        {
+          "slug": "petermd",
+          "label": "PeterMD",
+          "col2": "$1,763",
+          "col3": "-$423",
+          "col4": "$1,340 ($112/mo)",
+          "col5": "$1,043"
+        },
+        {
+          "slug": "blokes",
+          "label": "Blokes",
+          "col2": "$1,840",
+          "col3": "-$442",
+          "col4": "$1,398 ($117/mo)",
+          "col5": "$1,240"
+        },
+        {
+          "slug": "trtboss",
+          "label": "TRTBOSS",
+          "col2": "$1,937",
+          "col3": "-$465",
+          "col4": "$1,472 ($123/mo)",
+          "col5": "—"
+        }
+      ]
+    },
+    {
+      "slug": "trt-bloodwork-costs-and-panels",
+      "url": "https://trtcompare.co/guides/trt-bloodwork-costs-and-panels",
+      "title": "TRT Bloodwork Costs & Hormone Panels (2027): Self-Ordered vs. Clinic Labs",
+      "h1": "2027 TRT bloodwork costs & hormone panels",
+      "badge": "Quest & Labcorp from $58.65 w/ code",
+      "summary": "Clinic-billed TRT lab fees range from $0 (bundled into monthly plans) to $540/year. In 47 US states (excluding NY, NJ, and RI), ordering your own morning Total T, Free T, SHBG, and Estradiol panel via Private MD Labs costs $58.65 with code RICHARD436 (15% off, HSA/FSA accepted)—and many clinics accept outside labs drawn within 90 days.",
+      "takeaways": [
+        "Always draw baseline testosterone fasted between 7:00 AM and 10:00 AM—afternoon draws can read 20% to 35% lower.",
+        "Residents of New York, New Jersey, and Rhode Island cannot buy direct-to-consumer Quest/Labcorp panels; pick a clinic that issues a clinician-ordered requisition.",
+        "Include SHBG and Albumin on your panel so you can compute accurate Vermeulen Free Testosterone in /calculators/free-testosterone-calculator."
+      ],
+      "top_rows": [
+        {
+          "label": "Private MD Labs (Code RICHARD436)",
+          "col2": "Self-ordered (15% off)",
+          "col3": "From $58.65/panel",
+          "col4": "Quest / Labcorp venous",
+          "col5": "47 states (no NY/NJ/RI)"
+        },
+        {
+          "label": "Walk-In Lab",
+          "col2": "Self-ordered",
+          "col3": "From $59/panel",
+          "col4": "Quest / Labcorp venous",
+          "col5": "47 states (no NY/NJ/RI)"
+        },
+        {
+          "label": "Everlywell",
+          "col2": "At-home kit",
+          "col3": "$69/kit",
+          "col4": "Finger-prick",
+          "col5": "49 states (no NY)"
+        },
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "Clinic-ordered",
+          "col3": "$65/yr priced",
+          "col4": "Clinic requisition / kit",
+          "col5": "Verify state list"
+        },
+        {
+          "slug": "biltrx",
+          "label": "BiltRx",
+          "col2": "Clinic-ordered",
+          "col3": "$130/yr priced",
+          "col4": "Clinic requisition / kit",
+          "col5": "Verify state list"
+        }
+      ]
+    },
+    {
+      "slug": "testosterone-cypionate-vs-cream-pricing",
+      "url": "https://trtcompare.co/guides/testosterone-cypionate-vs-cream-pricing",
+      "title": "Testosterone Cypionate Injections vs. Cream Pricing (2027): Annual All-In Comparison",
+      "h1": "Testosterone cypionate vs. cream pricing in 2027",
+      "badge": "Injections vs. compounded cream",
+      "summary": "Injectable testosterone cypionate generally delivers the lowest 12-month all-in cash cost ($1,043 to $1,599/year on prepaid plans; ~$1,230 to $1,840/year monthly), while compounded testosterone cream starts around $120 to $189/month with no needles and steady daily absorption.",
+      "takeaways": [
+        "Injectable cypionate (1x to 2x/week) typically saves $200 to $500/year vs. daily topical cream and eliminates skin-to-skin transfer risk to partners or children.",
+        "Topical cream avoids needles and produces steady daily testosterone levels with lower peak-to-trough swings.",
+        "Switch seamlessly between Injectable Cypionate and Cream/Gel in /tools/trt-protocol-cost to compare exact state-level annual totals."
+      ],
+      "top_rows": [
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "$60/mo + membership",
+          "col3": "1 mo",
+          "col4": "Separate",
+          "col5": "Compounded cream/gel"
+        },
+        {
+          "slug": "biltrx",
+          "label": "BiltRx",
+          "col2": "$97.33/mo + $80 consult and shipping an order",
+          "col3": "3 mo",
+          "col4": "Separate",
+          "col5": "Compounded cream/gel"
+        },
+        {
+          "slug": "bodybuilding-health",
+          "label": "Bodybuilding Health+",
+          "col2": "$120/mo",
+          "col3": "1 mo",
+          "col4": "$0",
+          "col5": "Commercial gel"
+        },
+        {
+          "slug": "gala",
+          "label": "Gala",
+          "col2": "$149/mo",
+          "col3": "3 mo",
+          "col4": "$0",
+          "col5": "Commercial gel"
+        },
+        {
+          "slug": "gobymeds",
+          "label": "GobyMeds",
+          "col2": "from $149/mo",
+          "col3": "3 mo",
+          "col4": "Separate",
+          "col5": "Commercial gel"
+        }
+      ]
+    },
+    {
+      "slug": "hcg-add-on-trt-clinic-costs",
+      "url": "https://trtcompare.co/guides/hcg-add-on-trt-clinic-costs",
+      "title": "HCG Add-On TRT Clinic Costs (2027): Preserving Fertility on Injectable TRT",
+      "h1": "HCG add-on TRT clinic costs in 2027",
+      "badge": "TRT + HCG annual add-on pricing",
+      "summary": "Adding HCG to injectable testosterone typically adds $50 to $200/month ($600 to $2,400/year) on top of base TRT pricing—putting total Year-1 TRT + HCG outlay around $1,830 to $3,600/year. Men prioritizing budget and fertility often compare TRT + HCG directly against enclomiphene ($889 to $961/year).",
+      "takeaways": [
+        "FDA testosterone labels warn exogenous testosterone suppresses spermatogenesis; clinicians frequently co-prescribe HCG to maintain intratesticular testosterone.",
+        "Toggle the HCG fertility add-on inside /tools/trt-protocol-cost to see full Year-1 TRT + HCG vs. enclomiphene totals.",
+        "Verify state shipping eligibility—HCG availability depends on biologic pharmacy licensing and varies by state."
+      ],
+      "top_rows": [
+        {
+          "slug": "trtboss",
+          "label": "TRTBOSS",
+          "col2": "from $159/mo",
+          "col3": "1 mo",
+          "col4": "Included / N/A",
+          "col5": "Published HCG RX"
+        },
+        {
+          "slug": "dudemeds",
+          "label": "DudeMeds",
+          "col2": "$300 per 60 days",
+          "col3": "1 mo",
+          "col4": "Included / N/A",
+          "col5": "Published HCG RX"
+        },
+        {
+          "slug": "bodybuilding-health",
+          "label": "Bodybuilding Health+",
+          "col2": "$399/mo",
+          "col3": "1 mo",
+          "col4": "$0",
+          "col5": "Published HCG RX"
+        },
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "$701/yr base TRT",
+          "col3": "+$600/yr est. HCG",
+          "col4": "$1,301/yr est.",
+          "col5": "Base TRT + est. HCG"
+        },
+        {
+          "slug": "hormones-for-me",
+          "label": "HormonesForMe",
+          "col2": "$940/yr base TRT",
+          "col3": "+$600/yr est. HCG",
+          "col4": "$1,540/yr est.",
+          "col5": "Base TRT + est. HCG"
+        }
+      ]
+    },
+    {
+      "slug": "cheapest-all-inclusive-monthly-trt-2027",
+      "url": "https://trtcompare.co/guides/cheapest-all-inclusive-monthly-trt-2027",
+      "title": "Cheapest All-Inclusive Monthly TRT Clinics (2027): Zero Separate Membership Fee",
+      "h1": "Cheapest all-inclusive monthly TRT clinics in 2027",
+      "badge": "38 clinics with $0 separate membership",
+      "summary": "Eliminating clinics that charge $25 to $99/month in separate membership dues makes comparing true costs far simpler. All-inclusive and no-membership clinics start at $940 to $1,540/year on shortest plans and drop as low as $1,043/year on 12-month prepaid terms.",
+      "takeaways": [
+        "Separate memberships add $300 to $1,188/year even before you pay for medication or blood draws.",
+        "Always verify whether follow-up labs and shipping are bundled into the flat rate or billed separately at each refill.",
+        "Check state availability and active reader promo codes in /tools/trt-protocol-cost before locking in a multi-month term."
+      ],
+      "top_rows": [
+        {
+          "slug": "hormones-for-me",
+          "label": "HormonesForMe",
+          "col2": "$940",
+          "col3": "$78/mo",
+          "col4": "$0",
+          "col5": "—"
+        },
+        {
+          "slug": "biltrx",
+          "label": "BiltRx",
+          "col2": "$1,230",
+          "col3": "$103/mo",
+          "col4": "$450",
+          "col5": "—"
+        },
+        {
+          "slug": "vyta",
+          "label": "Vyta",
+          "col2": "$1,308",
+          "col3": "$109/mo",
+          "col4": "$0",
+          "col5": "—"
+        },
+        {
+          "slug": "yes-clinic",
+          "label": "Yes Clinic",
+          "col2": "$1,320",
+          "col3": "$110/mo",
+          "col4": "$0",
+          "col5": "—"
+        },
+        {
+          "slug": "trt-nation",
+          "label": "TRT Nation",
+          "col2": "$1,329",
+          "col3": "$111/mo",
+          "col4": "$129",
+          "col5": "—"
+        }
+      ]
+    },
+    {
+      "slug": "oral-trt-kyzatrex-vs-injections-cost-2027",
+      "url": "https://trtcompare.co/guides/oral-trt-kyzatrex-vs-injections-cost-2027",
+      "title": "Oral TRT (Kyzatrex / Jatenzo / Tlando) vs. Testosterone Injections Cost (2027)",
+      "h1": "Oral TRT (Kyzatrex) vs. injections cost in 2027",
+      "badge": "FDA-approved oral testosterone undecanoate",
+      "summary": "FDA-approved oral testosterone undecanoate (most commonly Kyzatrex at online cash clinics) starts around $169 to $229/month ($2,028 to $2,748/year)—roughly $600 to $1,200/year more than injectable testosterone cypionate, trading higher cash cost for needle-free twice-daily dosing with zero skin transfer risk.",
+      "takeaways": [
+        "Modern oral testosterone undecanoate (Kyzatrex, Jatenzo, Tlando) is absorbed via the lymphatic system, avoiding the liver toxicity of older methylated oral steroids.",
+        "Must be taken twice daily with food containing fat for consistent absorption; FDA labels include a boxed warning for blood pressure increases.",
+        "Compare oral TRT vs. injections and enclomiphene in /tools/trt-protocol-cost with HSA/FSA tax savings applied."
+      ],
+      "top_rows": [
+        {
+          "slug": "matrix-reformed",
+          "label": "Matrix Reformed",
+          "col2": "from $169/mo",
+          "col3": "1 mo",
+          "col4": "Included / N/A",
+          "col5": "FDA-approved oral"
+        },
+        {
+          "slug": "henry-meds",
+          "label": "Henry Meds",
+          "col2": "$179/mo",
+          "col3": "1 mo",
+          "col4": "Separate",
+          "col5": "FDA-approved oral"
+        },
+        {
+          "slug": "hims",
+          "label": "Hims",
+          "col2": "from $179/mo + Care+",
+          "col3": "1 mo",
+          "col4": "Separate",
+          "col5": "FDA-approved oral"
+        },
+        {
+          "slug": "maximus",
+          "label": "Maximus",
+          "col2": "$249.99/mo",
+          "col3": "1 mo",
+          "col4": "$0",
+          "col5": "Compounded oral"
+        },
+        {
+          "slug": "bodybuilding-health",
+          "label": "Bodybuilding Health+",
+          "col2": "$259.99/mo",
+          "col3": "1 mo",
+          "col4": "$0",
+          "col5": "FDA-approved oral"
+        }
+      ]
+    },
+    {
+      "slug": "trt-without-insurance-cash-pay-guide-2027",
+      "url": "https://trtcompare.co/guides/trt-without-insurance-cash-pay-guide-2027",
+      "title": "Online TRT Without Insurance (2027): Self-Pay Cash Costs vs. Health Plans",
+      "h1": "Online TRT without insurance: 2027 cash-pay guide",
+      "badge": "No prior authorization required",
+      "summary": "Paying cash at an online US TRT clinic avoids insurance prior-authorization denials (often requiring two draws below 250–300 ng/dL) and costs $1,043 to $1,840/year all in at competitive clinics—often less than specialist copays, lab deductibles, and pharmacy cash fills on a high-deductible health plan.",
+      "takeaways": [
+        "Commercial insurers routinely deny TRT unless two morning labs fall strictly below 264–300 ng/dL and require annual re-authorization.",
+        "Even without insurance, you can pay cash-pay clinics with pre-tax HSA/FSA cards where eligible to save 22% to 35%.",
+        "Run your exact plan deductible, copays, and premiums against cash clinics in our /insurance/trt-cost-with-vs-without-insurance worksheet."
+      ],
+      "top_rows": [
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "$701",
+          "col3": "$58/mo",
+          "col4": "$365",
+          "col5": "Eligible"
+        },
+        {
+          "slug": "hormones-for-me",
+          "label": "HormonesForMe",
+          "col2": "$940",
+          "col3": "$78/mo",
+          "col4": "$0",
+          "col5": "Unstated"
+        },
+        {
+          "slug": "biltrx",
+          "label": "BiltRx",
+          "col2": "$1,230",
+          "col3": "$103/mo",
+          "col4": "$450",
+          "col5": "Unstated"
+        },
+        {
+          "slug": "vyta",
+          "label": "Vyta",
+          "col2": "$1,308",
+          "col3": "$109/mo",
+          "col4": "$0",
+          "col5": "Eligible"
+        },
+        {
+          "slug": "yes-clinic",
+          "label": "Yes Clinic",
+          "col2": "$1,320",
+          "col3": "$110/mo",
+          "col4": "$0",
+          "col5": "Unstated"
+        }
+      ]
+    },
+    {
+      "slug": "high-shbg-low-free-testosterone-trt-guide",
+      "url": "https://trtcompare.co/guides/high-shbg-low-free-testosterone-trt-guide",
+      "title": "High SHBG & Low Free Testosterone (2027): Vermeulen Cutoffs, Labs & Clinic Qualification",
+      "h1": "High SHBG & low Free Testosterone: 2027 TRT guide",
+      "badge": "Vermeulen Free T < 64 pg/mL cutoff",
+      "summary": "Sex Hormone-Binding Globulin (SHBG) binds tightly to circulating testosterone. A man at 520 ng/dL Total T with 68 nmol/L SHBG has just 66.7 pg/mL calculated Free T (1.28% free)—hovering right on the EMAS 63.4 pg/mL clinical hypogonadism threshold even though his Total T looks normal.",
+      "takeaways": [
+        "The Endocrine Society explicitly recommends measuring or calculating Free Testosterone whenever Total T is borderline or SHBG may be elevated (aging, hyperthyroidism, low-carb dieting, liver changes).",
+        "Direct analog Free-T immunoassays frequently misread Free T—prefer Vermeulen calculation from Total T, SHBG, and Albumin or equilibrium dialysis LC/MS-MS.",
+        "Check your exact Vermeulen reading now at /calculators/free-testosterone-calculator."
+      ],
+      "top_rows": [
+        {
+          "label": "Low T baseline",
+          "col2": "245 ng/dL",
+          "col3": "34 nmol/L",
+          "col4": "48.6 pg/mL (1.98%)",
+          "col5": "114 ng/dL (46.5%)"
+        },
+        {
+          "label": "Gray-zone Total T",
+          "col2": "310 ng/dL",
+          "col3": "42 nmol/L",
+          "col4": "54.5 pg/mL (1.76%)",
+          "col5": "128 ng/dL (41.2%)"
+        },
+        {
+          "label": "High-SHBG trap",
+          "col2": "520 ng/dL",
+          "col3": "68 nmol/L",
+          "col4": "66.7 pg/mL (1.28%)",
+          "col5": "156 ng/dL (30.1%)"
+        },
+        {
+          "label": "Healthy mid-range",
+          "col2": "620 ng/dL",
+          "col3": "32 nmol/L",
+          "col4": "135.4 pg/mL (2.18%)",
+          "col5": "317 ng/dL (51.2%)"
+        }
+      ]
+    },
+    {
+      "slug": "switching-online-trt-clinics-2027",
+      "url": "https://trtcompare.co/guides/switching-online-trt-clinics-2027",
+      "title": "Switching Online TRT Clinics in 2027: Transferring Prescriptions & Avoiding Lock-In",
+      "h1": "Switching online TRT clinics in 2027",
+      "badge": "Avoid interruption & lock-in",
+      "summary": "Men paying $200 to $260/month at high-markup or membership-heavy clinics can often cut annual TRT spend by $600 to $1,500/year by transferring to a transparent clinic that accepts recent 60–90 day bloodwork and your current prescription bottle/label—without stopping testosterone.",
+      "takeaways": [
+        "Never cancel your old clinic before your new clinic completes its clinician review and ships your first refill—allow a 10- to 14-day overlap.",
+        "Download your last 6 months of bloodwork (Total T, Free T, Estradiol, Hematocrit/CBC, PSA) and photograph your active prescription vial label before cancelling.",
+        "Check cancellation notice windows (some clinics require 7 to 30 days' written notice prior to the next billing date)."
+      ],
+      "top_rows": [
+        {
+          "slug": "hormones-for-me",
+          "label": "HormonesForMe",
+          "col2": "$940",
+          "col3": "—",
+          "col4": "$0",
+          "col5": "Unstated"
+        },
+        {
+          "slug": "biltrx",
+          "label": "BiltRx",
+          "col2": "$1,230",
+          "col3": "—",
+          "col4": "$0",
+          "col5": "Unstated"
+        },
+        {
+          "slug": "vyta",
+          "label": "Vyta",
+          "col2": "$1,308",
+          "col3": "—",
+          "col4": "$0",
+          "col5": "Eligible"
+        },
+        {
+          "slug": "yes-clinic",
+          "label": "Yes Clinic",
+          "col2": "$1,320",
+          "col3": "—",
+          "col4": "$0",
+          "col5": "Unstated"
+        },
+        {
+          "slug": "trt-nation",
+          "label": "TRT Nation",
+          "col2": "$1,329",
+          "col3": "—",
+          "col4": "$0",
+          "col5": "Unstated"
+        }
+      ]
+    }
+  ]
+}
