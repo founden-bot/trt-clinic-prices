@@ -64,3 +64,11 @@ Some of the links on TRTcompare.co are from our partners. We might earn a commis
 - [2027 US Online TRT All-In Annual Cost Benchmark](guides/2027-us-online-trt-all-in-annual-cost-benchmark.md) ([live interactive edition](https://trtcompare.co/blog/2027-us-online-trt-all-in-annual-cost-benchmark))
 - [Vermeulen Free & Bioavailable Testosterone Reference Guide (2027)](guides/vermeulen-free-testosterone-reference-guide-2027.md) ([live calculator edition](https://trtcompare.co/blog/vermeulen-free-testosterone-reference-guide-2027))
 - [2027 DEA Telemedicine Rule for Online TRT & Enclomiphene](guides/2027-dea-telemedicine-rule-trt-enclomiphene-open-data.md) ([live regulatory tracker edition](https://trtcompare.co/blog/2027-dea-telemedicine-rule-trt-enclomiphene-open-data))
+
+## Interactive 2027 Calculators, State Hubs & Buyer Guides
+
+- **12-Month TRT, Enclomiphene, HCG & Lab Cadence Protocol Cost Calculator:** https://trtcompare.co/tools/trt-protocol-cost
+- **Vermeulen Free & Bioavailable Testosterone Calculator:** https://trtcompare.co/calculators/free-testosterone-calculator (free embed widget: https://trtcompare.co/embed)
+- **4-Tap TRT Protocol & All-In Cost Matcher:** https://trtcompare.co/matcher
+- **10 High-Intent 2027 Buyer Guides (Enclomiphene vs. TRT, HSA/FSA, Bloodwork, HCG, Oral Kyzatrex, Switching):** https://trtcompare.co/guides
+- **15 Top-Population US State 2027 TRT & Bloodwork Cost Hubs (TX, FL, CA, NY, PA, IL, OH, GA, NC, MI, VA, WA, AZ, CO, TN):** https://trtcompare.co/trt-cost/texas
