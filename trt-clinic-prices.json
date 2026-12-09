@@ -8,6 +8,15 @@
   },
   "attribution": "TRTcompare.co, US online TRT clinic prices, https://trtcompare.co/data",
   "date_modified": "2026-12-08",
+  "interactive_tools": {
+    "free_testosterone_calculator": "https://trtcompare.co/calculators/free-testosterone-calculator",
+    "annual_all_in_cost_calculator": "https://trtcompare.co/calculators/trt-all-in-annual-cost",
+    "protocol_clinic_matcher": "https://trtcompare.co/matcher",
+    "embeddable_free_t_widget_hub": "https://trtcompare.co/embed",
+    "embeddable_free_t_widget_iframe": "https://trtcompare.co/embed/free-testosterone",
+    "mcp_endpoint": "https://trtcompare.co/api/mcp",
+    "llms_full_txt": "https://trtcompare.co/llms-full.txt"
+  },
   "columns": [
     {
       "name": "quote_id",
@@ -3668,17 +3677,6 @@
       }
     ]
   },
-  "version": "2027.1",
-  "generated_at": "2026-12-09T00:40:00.000Z",
-  "interactive_tools": {
-    "free_testosterone_calculator": "https://trtcompare.co/calculators/free-testosterone-calculator",
-    "annual_all_in_cost_calculator": "https://trtcompare.co/calculators/trt-all-in-annual-cost",
-    "protocol_clinic_matcher": "https://trtcompare.co/matcher",
-    "embeddable_free_t_widget_hub": "https://trtcompare.co/embed",
-    "embeddable_free_t_widget_iframe": "https://trtcompare.co/embed/free-testosterone",
-    "mcp_endpoint": "https://trtcompare.co/api/mcp",
-    "llms_full_txt": "https://trtcompare.co/llms-full.txt"
-  },
   "blood_panels": {
     "name": "Self-ordered US testosterone & hormone blood panels (2027)",
     "columns": [
@@ -3733,6 +3731,7 @@
         "reader_code": null,
         "reader_discount": null,
         "checked_on": "2026-11-24",
+        "source_url": "https://www.everlywell.com/products/testosterone-test",
         "trtcompare_page": "https://trtcompare.co/calculators/free-testosterone-calculator"
       },
       {
@@ -3744,6 +3743,7 @@
         "reader_code": "RICHARD436",
         "reader_discount": "15% off every Quest or Labcorp panel",
         "checked_on": "2026-12-04",
+        "source_url": "https://www.privatemdlabs.com/lp/testosterone-testing.php",
         "trtcompare_page": "https://trtcompare.co/calculators/free-testosterone-calculator"
       },
       {
@@ -3755,8 +3755,11 @@
         "reader_code": null,
         "reader_discount": null,
         "checked_on": "2026-12-08",
+        "source_url": "https://www.walkinlab.com/products/view/testosterone-total-serum-test",
         "trtcompare_page": "https://trtcompare.co/calculators/free-testosterone-calculator"
       }
     ]
-  }
+  },
+  "version": "2027.1",
+  "generated_at": "2026-12-09T00:40:00.000Z"
 }
