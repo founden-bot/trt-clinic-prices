@@ -1,4 +1,4 @@
 provider,panel_name,price_usd,draw_method,excluded_states,reader_code,reader_discount,checked_on,source_url,trtcompare_page
-Everlywell,Testosterone Test,69,at-home finger-prick kit,NY,,,2026-11-24,,https://trtcompare.co/calculators/free-testosterone-calculator
-Private MD Labs,"Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS)",69,Quest or Labcorp venous blood draw,NY; NJ; RI,RICHARD436,15% off every Quest or Labcorp panel,2026-12-04,,https://trtcompare.co/calculators/free-testosterone-calculator
-Walk-In Lab,Testosterone Total Serum Test,59,walk-in venous blood draw,NY; NJ; RI,,,2026-12-08,,https://trtcompare.co/calculators/free-testosterone-calculator
+Everlywell,Testosterone Test,69,at-home finger-prick kit,NY,,,2026-11-24,https://www.everlywell.com/products/testosterone-test,https://trtcompare.co/calculators/free-testosterone-calculator
+Private MD Labs,"Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS)",69,Quest or Labcorp venous blood draw,NY; NJ; RI,RICHARD436,15% off every Quest or Labcorp panel,2026-12-04,https://www.privatemdlabs.com/lp/testosterone-testing.php,https://trtcompare.co/calculators/free-testosterone-calculator
+Walk-In Lab,Testosterone Total Serum Test,59,walk-in venous blood draw,NY; NJ; RI,,,2026-12-08,https://www.walkinlab.com/products/view/testosterone-total-serum-test,https://trtcompare.co/calculators/free-testosterone-calculator
