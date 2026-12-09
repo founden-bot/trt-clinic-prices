@@ -58,3 +58,9 @@ Published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](htt
 > TRTcompare.co (2026). *2027 US TRT Clinic & Blood-Panel All-In Annual Cost Dataset*. Available at https://trtcompare.co/data (interactive calculators: https://trtcompare.co/calculators/free-testosterone-calculator and https://trtcompare.co/matcher).
 
 Some of the links on TRTcompare.co are from our partners. We might earn a commission if you click one. Educational only, not medical or tax advice.
+
+## 2027 Data-Backed Benchmark Guides
+
+- [2027 US Online TRT All-In Annual Cost Benchmark](guides/2027-us-online-trt-all-in-annual-cost-benchmark.md) ([live interactive edition](https://trtcompare.co/blog/2027-us-online-trt-all-in-annual-cost-benchmark))
+- [Vermeulen Free & Bioavailable Testosterone Reference Guide (2027)](guides/vermeulen-free-testosterone-reference-guide-2027.md) ([live calculator edition](https://trtcompare.co/blog/vermeulen-free-testosterone-reference-guide-2027))
+- [2027 DEA Telemedicine Rule for Online TRT & Enclomiphene](guides/2027-dea-telemedicine-rule-trt-enclomiphene-open-data.md) ([live regulatory tracker edition](https://trtcompare.co/blog/2027-dea-telemedicine-rule-trt-enclomiphene-open-data))
