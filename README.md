@@ -15,6 +15,7 @@ Every figure is quoted from the clinic's own public website with its source URL 
 - **US State Telehealth TRT Laws & Prices (50 States + DC):** https://trtcompare.co/prices/states
 - **Head-to-Head Clinic Comparisons:** https://trtcompare.co/providers/compare
 - **Self-Ordered Testosterone Blood Panels:** https://trtcompare.co/testosterone-test-online
+- **Glama MCP Directory:** https://glama.ai/mcp/connectors/co.trtcompare/trt-clinic-prices
 - **Remote MCP Server (v2.11.0, Streamable HTTP, no auth):** `https://trtcompare.co/api/mcp` (Official MCP Registry: `co.trtcompare/trt-clinic-prices`)
 - **OpenAPI 3.1 Spec & Open Data Hub:** https://trtcompare.co/openapi.json · https://trtcompare.co/data
 - **LLM Reference Files:** https://trtcompare.co/llms.txt · https://trtcompare.co/llms-full.txt
