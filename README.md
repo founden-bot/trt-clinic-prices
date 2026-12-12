@@ -73,10 +73,10 @@ A first year is twelve months of the clinic's cheapest month-to-month testostero
 
 | Clinic | Advertised Price | Est. Monthly | Plan | Fees / Reader Offer | Page |
 | --- | --- | ---: | --- | --- | --- |
-| GoProLean | $199 per 3 months | ~$22.11/mo | 3 mo | none | [GoProLean](https://trtcompare.co/providers/goprolean) |
 | Hone Health | from $42/mo + membership | ~$42.00/mo | 1 mo | separate | [Hone Health](https://trtcompare.co/providers/hone-health) |
 | Hims | from $49/mo + Care+ | ~$49.00/mo | see page | separate | [Hims](https://trtcompare.co/providers/hims) |
 | BiltRx | $65/mo + $80 consult and shipping an order | ~$65.00/mo | 3 mo | separate | [BiltRx](https://trtcompare.co/providers/biltrx) |
+| GoProLean | $199 per 3 months | ~$66.33/mo | 3 mo | none | [GoProLean](https://trtcompare.co/providers/goprolean) |
 | T·TIME | $207 per 90 days | ~$69.00/mo | 3 mo | Code `TRTCOMPARE`: 13% off first order | [T·TIME](https://trtcompare.co/providers/t-time) |
 | Bodybuilding Health+ | $79/mo | ~$79.00/mo | 1 mo | none | [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) |
 | Strut Health | $79 per 30 days | ~$79.00/mo | 1 mo | none | [Strut Health](https://trtcompare.co/providers/strut-health) |
