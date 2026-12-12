@@ -37,6 +37,24 @@ Every figure is quoted from the clinic's own public website with its source URL 
 
 **Can I still get TRT online after 2026?** Yes. Testosterone is Schedule III (21 CFR 1308.13(f)), and the DEA's final telemedicine rule, read Dec 1, 2026 (DEA, federalregister.gov/d/2026-24421), says: "This Final Rule is effective January 1, 2027. Temporary Authority to Prescribe Pursuant to Practitioner-Patient Communications via Interactive Telecommunications System, 21 CFR 1307.42, will remain in effect until the end of the day August 15, 2027." Through that date clinicians prescribe by video as they do now; after it, a clinician with the rule's Telemedicine Prescribing Registration, or who applied by Aug 15, 2027, keeps prescribing testosterone by video, and one without it needs a prescriber who has "a practitioner who has conducted at least 1 in-person medical evaluation of the patient" (21 U.S.C. 829(e)). Ask your clinic whether it will apply.
 
+## Which Online TRT Clinics Have Said They Will Keep Prescribing in 2027?
+
+What each clinic itself says, from its own site, searched Dec 12, 2026 (52 clinics): 2 have written about it since the final rule, 7 carry older words, and none says yet whether its clinicians will apply for the registration.
+
+- **VevaMD** (vevamd.com, Dec 7, 2026): "Do I need an in-person visit to get testosterone online in 2027? No. Under the DEA's final rule, a physician can prescribe testosterone after a live video visit, with no in-person visit required, before or after January 1, 2027."
+- **Hims** (news.hims.com, Dec 1, 2026): "Thanks to this new rule, qualified clinicians can now prescribe testosterone through telehealth consultations, with clear and permanent direction about registration, recordkeeping, and compliance requirements. ... We will continue working to ensure our platform delivers clinically excellent care that is aligned with updated guidance."
+- **TRT Kingdom** (trtkingdom.com, Nov 23, 2026, before the final rule): "As of September 2026, DEA and HHS have extended certain telemedicine flexibilities through December 31, 2026. These flexibilities allow DEA-registered practitioners, when applicable requirements are met, to prescribe Schedule II through V controlled medications through telemedicine without first conducting an in-person medical evaluation."
+- **Nu Image Medical** (nuimage.com, Oct 27, 2026, before the final rule): "If you use telehealth for any care that involves a controlled medication, ask your provider how these rules apply to your situation and what the plan is if the rules change."
+- **AlphaMD** (alphamd.net, Oct 8, 2026, before the final rule): "No final federal rule currently says that every telehealth testosterone patient must complete an in-person visit in 2027. ... AlphaMD can communicate operational changes when the governing requirements are clear. It cannot guarantee that the current telemedicine rules will remain unchanged after December 31, 2026."
+- **DudeMeds** (dudemeds.com, Aug 8, 2026, before the final rule): "the availability of controlled substance prescribing via telehealth is subject to federal and state law, including federal telehealth prescribing rules that are subject to change. If changes in law require an in-person evaluation or other steps to continue your therapy, the Medical Group will notify you of the requirements, and continued treatment will be conditioned on satisfying them."
+- **Defy Medical** (defymedical.com, Mar 22, 2023, before the final rule): "The DEA has proposed new rules to update the Ryan Haight Act, which could negatively affect telemedicine prescribing of non-narcotic medications in Schedules III, IV, and V."
+- **Male Excel** (maleexcel.com, undated): "Based on DEA and state laws, your testosterone treatment plan may require an in-person medical exam."
+- **TRTBOSS** (trtboss.com, undated): "Telehealth Disclaimer: In-person physical exams may be required depending on state regulations and the Ryan Haight Act."
+
+Nothing found about 2027 on their own sites: ARSYNL Rx, Ascend Vitality, Atlas HRT, BiltRx, Blokes, Bodybuilding Health+, Elevated Health, Enhanced, Evolve Telemed, FEEL30, Fountain TRT, Fridays, Gala, Gameday Men's Health, GobyMeds, GoodLife Health, GoProLean, HealthRX, Healthspan, Hendrx Health, Henry Meds, Heva Health, Hone Health, HormonesForMe, Keeps, Low T Center, MangoRx, Matrix Reformed, Maximus, PeterMD, Precision Telemed, Rex MD, Strut Health, T·TIME, Talon Wellness, Taurus Meds, Tonik Wellness, TRT Nation, Tuyo Health, Verge, Vyta, Ways2Well, Yes Clinic.
+
+Kept current on [the rule page's clinic list](https://trtcompare.co/trt-telehealth-rule#clinics-2027), re-read weekly through February 2027.
+
 ## Files in This Release (CC BY 4.0)
 
 | File | Rows | What It Contains |
