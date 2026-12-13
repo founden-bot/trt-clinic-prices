@@ -1,0 +1,58 @@
+{
+  "title": "2027 Online TRT vs. In-Person Clinic & Insurance Cost Analysis",
+  "publisher": "TRTcompare.co",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "canonical_url": "https://trtcompare.co/compare/online-trt-vs-in-person-clinic",
+  "generated_on": "2026-12-13",
+  "row_count": 6,
+  "rows": [
+    {
+      "channel": "Online TRT (Lowest Year 1)",
+      "provider": "Hone Health",
+      "monthly_equiv": 58,
+      "year_1_usd": 701,
+      "labs_included": "See terms",
+      "visit_model": "Live video / async telehealth"
+    },
+    {
+      "channel": "Online TRT (25th Percentile)",
+      "provider": "Hims",
+      "monthly_equiv": 128,
+      "year_1_usd": 1536,
+      "labs_included": "Varies by plan",
+      "visit_model": "Online telehealth"
+    },
+    {
+      "channel": "Online TRT (Median of 44)",
+      "provider": "Gala",
+      "monthly_equiv": 153,
+      "year_1_usd": 1838,
+      "labs_included": "Varies by plan",
+      "visit_model": "Online telehealth"
+    },
+    {
+      "channel": "Online TRT (75th Percentile)",
+      "provider": "Low T Center",
+      "monthly_equiv": 180,
+      "year_1_usd": 2160,
+      "labs_included": "Often bundled",
+      "visit_model": "Online telehealth"
+    },
+    {
+      "channel": "In-Person Men's Clinic (Tracked)",
+      "provider": "Low T Center",
+      "monthly_equiv": 180,
+      "year_1_usd": 2160,
+      "labs_included": "In-clinic / insurance varies",
+      "visit_model": "In-person clinic visits"
+    },
+    {
+      "channel": "In-Person Men's Clinic (Tracked)",
+      "provider": "Gameday Men's Health",
+      "monthly_equiv": 200,
+      "year_1_usd": 2400,
+      "labs_included": "In-clinic",
+      "visit_model": "In-person clinic visits"
+    }
+  ]
+}

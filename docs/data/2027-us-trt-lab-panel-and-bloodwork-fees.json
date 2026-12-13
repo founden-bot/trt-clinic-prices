@@ -1,0 +1,386 @@
+{
+  "title": "2027 US TRT Lab-Panel & Bloodwork Fee Comparison",
+  "publisher": "TRTcompare.co",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "canonical_url": "https://trtcompare.co/trt-labs",
+  "generated_on": "2026-12-13",
+  "row_count": 47,
+  "rows": [
+    {
+      "type": "direct_lab",
+      "name": "Everlywell",
+      "price_usd": 69,
+      "details": "Testosterone Test",
+      "notes": "NY",
+      "checked_on": "2026-11-24"
+    },
+    {
+      "type": "direct_lab",
+      "name": "Private MD Labs",
+      "price_usd": 69,
+      "details": "Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS)",
+      "notes": "NY; NJ; RI",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "type": "direct_lab",
+      "name": "Walk-In Lab",
+      "price_usd": 59,
+      "details": "Testosterone Total Serum Test",
+      "notes": "NY; NJ; RI",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Hone Health",
+      "price_usd": 65,
+      "details": "12 months at $28 a month (month to month); $300 for a membership its TRT page prices at $25 a month (Basic) or $155 a month (Premium) (12 x $25); $65 for a biomarker test and a video consult",
+      "notes": "later labs; extra vials for higher doses",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "HormonesForMe",
+      "price_usd": 0,
+      "details": "12 months at $78.33 a month (a 3-month plan)",
+      "notes": "labs (self-pay)",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Enhanced",
+      "price_usd": 0,
+      "details": "12 months at $99 a month (its page names no plan length); labs in the price",
+      "notes": "the lab and consultation fee its FAQ names",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "BiltRx",
+      "price_usd": 130,
+      "details": "12 months at $65 a month (a 3-month plan); $130 for initial labs and a consult at a lab ($145 with an at-home kit); $200 for the $50 consult fee on each of four 3-month orders; $120 for $30 shipping on each of four 3-month orders",
+      "notes": null,
+      "checked_on": "2026-12-06"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Vyta",
+      "price_usd": 0,
+      "details": "12 months at $109 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Yes Clinic",
+      "price_usd": 0,
+      "details": "12 months at $110 a month (a 3-month plan)",
+      "notes": "labs",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Atlas HRT",
+      "price_usd": 199,
+      "details": "12 months at $92 a month (its page names no plan length); $199 for labs; $50 for a yearly physician visit",
+      "notes": "later labs",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Heva Health",
+      "price_usd": 0,
+      "details": "12 months at $119 a month (a 3-month plan); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-12"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Matrix Reformed",
+      "price_usd": 0,
+      "details": "12 months at $120 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "TRT Nation",
+      "price_usd": 258,
+      "details": "12 months at $99.99 a month (a 2.5-month plan); $129 for its TRT bloodwork panel (Total Testosterone, CBC, CMP, Estradiol E2, and PSA if 40+); 1 later panel at $129 (every 6 months)",
+      "notes": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "DudeMeds",
+      "price_usd": 0,
+      "details": "84-day supplies at $345 each; labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-02"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Hims",
+      "price_usd": 0,
+      "details": "12 months at $79 a month (its page names no plan length); $588 for a Care+ plan, required to receive medication, auto-renewing at $49 a month (12 x $49); labs in the price",
+      "notes": "the first at-home test",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "TRT Kingdom",
+      "price_usd": 249,
+      "details": "12 months at $99 a month (a 2.5-month plan); $100 for its new-patient start lab panel (CBC, CMP, total and free testosterone, SHBG, estradiol and PSA); 1 later panel at $149 (every 6 months); $99 for a one-time first provider appointment (provider appointments are included once on a treatment term)",
+      "notes": null,
+      "checked_on": "2026-12-11"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Bodybuilding Health+",
+      "price_usd": 100,
+      "details": "12 months at $120 a month (month to month); $100 for an 11-test men's hormone panel at a partner lab ($179 drawn at home)",
+      "notes": null,
+      "checked_on": "2026-12-08"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Fridays",
+      "price_usd": 0,
+      "details": "12 months at $129 a month (its page names no plan length); labs in the price",
+      "notes": "later labs",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "GoProLean",
+      "price_usd": 0,
+      "details": "12 months at $129 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-12"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Tonik Wellness",
+      "price_usd": 0,
+      "details": "12 months at $129 a month (month to month)",
+      "notes": "labs",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Henry Meds",
+      "price_usd": 0,
+      "details": "12 months at $129 a month (month to month); labs in the price; $30 for a consultation fee for each provider evaluation that results in a prescription",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "AlphaMD",
+      "price_usd": 88,
+      "details": "12 months at $129 a month (a 3-month plan); 1 later panel at $88 (every 6 months); $49 for a mandatory initial consultation",
+      "notes": null,
+      "checked_on": "2026-12-12"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "PeterMD",
+      "price_usd": 95,
+      "details": "12 months at $139 a month (month to month); $95 for a Base Health Panel (listed at $190)",
+      "notes": "later labs",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "MangoRx",
+      "price_usd": 0,
+      "details": "12 months at $149 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Taurus Meds",
+      "price_usd": 49,
+      "details": "12 months at $149 a month (month to month); $49 for the testosterone test and the physician's review",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Gala",
+      "price_usd": 50,
+      "details": "12 months at $149 a month (a 3-month plan); $50 for the first lab panel, drawn at a lab",
+      "notes": null,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Blokes",
+      "price_usd": 52,
+      "details": "12 months at $149 a month (a 3-month plan); $52 for initial lab testing",
+      "notes": null,
+      "checked_on": "2026-12-03"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "FEEL30",
+      "price_usd": 99,
+      "details": "12 months at $149 a month (a 12-month plan); $99 for first labs (at-home kit or a nurse visit)",
+      "notes": null,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "VevaMD",
+      "price_usd": 0,
+      "details": "12 months at $149 a month (month to month); labs in the price; $99 for a one-time setup fee for labs and the first doctor visit on the monthly plan",
+      "notes": null,
+      "checked_on": "2026-12-12"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Verge",
+      "price_usd": 0,
+      "details": "12 months at $160 a month (a 3-month plan); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-12"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "TRTBOSS",
+      "price_usd": 149,
+      "details": "12 months at $149 a month (its page names no plan length); $149 for initial lab work and a consult",
+      "notes": null,
+      "checked_on": "2026-12-10"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "ARSYNL Rx",
+      "price_usd": 0,
+      "details": "12 months at $169 a month (month to month); labs in the price",
+      "notes": "the first lab panel",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Elevated Health",
+      "price_usd": 0,
+      "details": "12 months at $169 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-04"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Male Excel",
+      "price_usd": 99,
+      "details": "12 months of the medicine at $62.50 a month (month to month); $1,188 for a required Proactive Healthcare Membership, $99 a month paid monthly or $79 a month on the annual plan paid up front (12 x $99); $99 for an at-home hormone test kit, lab analysis and an online consultation",
+      "notes": "later labs; the injection kit",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "GobyMeds",
+      "price_usd": 460,
+      "details": "12 months at $133 a month (a 3-month plan); $115 for a lab panel; 3 later panels at $115 (every 3 months)",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "HealthRX",
+      "price_usd": 0,
+      "details": "12 months at $179 a month (month to month)",
+      "notes": "labs",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Low T Center",
+      "price_usd": 540,
+      "details": "12 months at $135 a month (its page names no plan length); $135 for a second, confirming test with the provider consultation and first injection (the first test is free); 3 later panels at $135 (every 3 months)",
+      "notes": null,
+      "checked_on": "2026-12-06"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Healthspan",
+      "price_usd": 0,
+      "details": "12 months of the medicine at $85.07 a month (a 3-month plan); $1,188 for a required Men's Hormone Care Membership, $297 every 3 months or $950 a year (12 x $99); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Maximus",
+      "price_usd": 100,
+      "details": "12 months at $179.99 a month (month to month); $99.99 for its at-home testosterone test",
+      "notes": "later labs",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Royal Medical Center",
+      "price_usd": 0,
+      "details": "12 months at $195 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-04"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Nu Image Medical",
+      "price_usd": 129,
+      "details": "12 months at $189 a month (a 3-month plan); $129 for an at-home Tasso+ lab kit (shipping included)",
+      "notes": "later labs",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Precision Telemed",
+      "price_usd": 0,
+      "details": "12 months at $199.99 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-12"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Tmates",
+      "price_usd": 0,
+      "details": "12 months at $200 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-01"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Tuyo Health",
+      "price_usd": 396,
+      "details": "12 months at $179 a month (month to month); $99 for first labs and a doctor visit (listed at $170); 3 later panels at $99 (every 3 months)",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Fountain TRT",
+      "price_usd": 0,
+      "details": "28-day supplies at $199 each; labs in the price",
+      "notes": "the initial evaluation fee",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Rex MD",
+      "price_usd": 99,
+      "details": "12 months at $250 a month (its page names no plan length); $99 for the first lab panel and consult",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    },
+    {
+      "type": "trt_clinic",
+      "name": "Hendrx Health",
+      "price_usd": 0,
+      "details": "12 months at $395 a month (month to month); labs in the price",
+      "notes": null,
+      "checked_on": "2026-12-07"
+    }
+  ]
+}

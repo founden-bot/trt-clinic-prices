@@ -1,0 +1,260 @@
+{
+  "title": "2027 TRT HSA/FSA Eligibility, Prepaid Discounts & New Year Savings",
+  "publisher": "TRTcompare.co",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "canonical_url": "https://trtcompare.co/prices/hsa-fsa",
+  "generated_on": "2026-12-13",
+  "row_count": 25,
+  "rows": [
+    {
+      "clinic": "Tmates",
+      "monthly_year1_usd": 2400,
+      "prepaid_year1_usd": 1000,
+      "annual_savings_usd": 1400,
+      "prepaid_plan": "$83 a month on its 12-month plan, $1,000 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-01"
+    },
+    {
+      "clinic": "Precision Telemed",
+      "monthly_year1_usd": 2400,
+      "prepaid_year1_usd": 1400,
+      "annual_savings_usd": 1000,
+      "prepaid_plan": "$116.66 a month on its 3-month plan, $349.99 up front",
+      "hsa_fsa": "accepts",
+      "reader_code": "None",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "clinic": "Maximus",
+      "monthly_year1_usd": 2260,
+      "prepaid_year1_usd": 1300,
+      "annual_savings_usd": 960,
+      "prepaid_plan": "$99.99 a month on its 9-month plan, $899.91 up front",
+      "hsa_fsa": "eligible",
+      "reader_code": "None",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "clinic": "Tuyo Health",
+      "monthly_year1_usd": 2544,
+      "prepaid_year1_usd": 1584,
+      "annual_savings_usd": 960,
+      "prepaid_plan": "$99 a month on its 12-month plan, $1,188 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "clinic": "Fountain TRT",
+      "monthly_year1_usd": 2594,
+      "prepaid_year1_usd": 1799,
+      "annual_savings_usd": 795,
+      "prepaid_plan": "$150 a month on its 12-month plan, $1,799 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "clinic": "PeterMD",
+      "monthly_year1_usd": 1763,
+      "prepaid_year1_usd": 1043,
+      "annual_savings_usd": 720,
+      "prepaid_plan": "$79 a month on its 12-month plan, $948 up front",
+      "hsa_fsa": "eligible",
+      "reader_code": "None",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "clinic": "Blokes",
+      "monthly_year1_usd": 1840,
+      "prepaid_year1_usd": 1240,
+      "annual_savings_usd": 600,
+      "prepaid_plan": "$99 a month on its 12-month plan, $1,188 up front",
+      "hsa_fsa": "eligible",
+      "reader_code": "None",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "clinic": "Nu Image Medical",
+      "monthly_year1_usd": 2397,
+      "prepaid_year1_usd": 1797,
+      "annual_savings_usd": 600,
+      "prepaid_plan": "$139 a month on its 12-month plan, $1,668 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "clinic": "Tonik Wellness",
+      "monthly_year1_usd": 1548,
+      "prepaid_year1_usd": 1020,
+      "annual_savings_usd": 528,
+      "prepaid_plan": "$85 a month on its 12-month plan, $1,020 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "clinic": "HealthRX",
+      "monthly_year1_usd": 2148,
+      "prepaid_year1_usd": 1716,
+      "annual_savings_usd": 432,
+      "prepaid_plan": "$143 a month on its 12-month plan",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "clinic": "ARSYNL Rx",
+      "monthly_year1_usd": 2028,
+      "prepaid_year1_usd": 1599,
+      "annual_savings_usd": 429,
+      "prepaid_plan": "$133 a month on its 12-month plan, $1,599 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "clinic": "AlphaMD",
+      "monthly_year1_usd": 1685,
+      "prepaid_year1_usd": 1313,
+      "annual_savings_usd": 372,
+      "prepaid_plan": "$98 a month on its 12-month plan",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "clinic": "VevaMD",
+      "monthly_year1_usd": 1887,
+      "prepaid_year1_usd": 1548,
+      "annual_savings_usd": 339,
+      "prepaid_plan": "$129 a month on its 3-month plan, $387 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "clinic": "Matrix Reformed",
+      "monthly_year1_usd": 1440,
+      "prepaid_year1_usd": 1188,
+      "annual_savings_usd": 252,
+      "prepaid_plan": "$99 a month on its 12-month plan",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "clinic": "Gala",
+      "monthly_year1_usd": 1838,
+      "prepaid_year1_usd": 1597,
+      "annual_savings_usd": 241,
+      "prepaid_plan": "$128.92 a month on its 12-month plan, $1,547 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "clinic": "TRT Kingdom",
+      "monthly_year1_usd": 1536,
+      "prepaid_year1_usd": 1296,
+      "annual_savings_usd": 240,
+      "prepaid_plan": "$79 a month on its 12-month plan, $948 up front",
+      "hsa_fsa": "accepts",
+      "reader_code": "None",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "clinic": "Bodybuilding Health+",
+      "monthly_year1_usd": 1540,
+      "prepaid_year1_usd": 1376,
+      "annual_savings_usd": 164,
+      "prepaid_plan": "$106.33 a month on its 3-month plan, $319 up front",
+      "hsa_fsa": "Not stated",
+      "reader_code": "None",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "clinic": "Hone Health",
+      "monthly_year1_usd": 701,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "accepts",
+      "reader_code": "None",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "clinic": "Vyta",
+      "monthly_year1_usd": 1308,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "eligible",
+      "reader_code": "None",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "clinic": "Heva Health",
+      "monthly_year1_usd": 1428,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "eligible",
+      "reader_code": "None",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "clinic": "Hims",
+      "monthly_year1_usd": 1536,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "not-accepted",
+      "reader_code": "None",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "clinic": "GoProLean",
+      "monthly_year1_usd": 1548,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "eligible",
+      "reader_code": "None",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "clinic": "TRTBOSS",
+      "monthly_year1_usd": 1937,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "eligible",
+      "reader_code": "None",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "clinic": "Male Excel",
+      "monthly_year1_usd": 2037,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "reimbursement",
+      "reader_code": "None",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "clinic": "Healthspan",
+      "monthly_year1_usd": 2209,
+      "prepaid_year1_usd": "",
+      "annual_savings_usd": 0,
+      "prepaid_plan": "Month-to-month only",
+      "hsa_fsa": "accepts",
+      "reader_code": "None",
+      "checked_on": "2026-12-07"
+    }
+  ]
+}

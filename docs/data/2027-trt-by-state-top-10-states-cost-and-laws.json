@@ -1,0 +1,127 @@
+{
+  "title": "2027 Online TRT Laws & Cost Guide: Top 10 US States + Restricted States",
+  "publisher": "TRTcompare.co",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "canonical_url": "https://trtcompare.co/prices/states",
+  "generated_on": "2026-12-13",
+  "row_count": 13,
+  "rows": [
+    {
+      "state_code": "TX",
+      "state": "Texas",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "TX Occupations Code 111.005-.009",
+      "rule_summary": "No separate state controlled-substance bar quoted in CCHP compilation.",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/texas"
+    },
+    {
+      "state_code": "CA",
+      "state": "California",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "CA Business & Professions Code Sec. 2242 (a)",
+      "rule_summary": "No separate state controlled-substance bar quoted in CCHP compilation.",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/california"
+    },
+    {
+      "state_code": "FL",
+      "state": "Florida",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "FL Statute 456.47",
+      "rule_summary": "No separate state controlled-substance bar quoted in CCHP compilation.",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/florida"
+    },
+    {
+      "state_code": "NY",
+      "state": "New York",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Physician order required (NY direct-lab limit)",
+      "statute_source": "10 CRR-NY 80.63 as amended by Final Rule",
+      "rule_summary": "No controlled substance shall be prescribed prior to an in-person medical evaluation of the patient by the prescribing practitione",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/new-york"
+    },
+    {
+      "state_code": "PA",
+      "state": "Pennsylvania",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "CCHP Online Prescribing Compilation",
+      "rule_summary": "No separate state controlled-substance bar quoted in CCHP compilation.",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/pennsylvania"
+    },
+    {
+      "state_code": "IL",
+      "state": "Illinois",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "CCHP Online Prescribing Compilation",
+      "rule_summary": "No separate state controlled-substance bar quoted in CCHP compilation.",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/illinois"
+    },
+    {
+      "state_code": "OH",
+      "state": "Ohio",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "OH Administrative Code 4731-11-09",
+      "rule_summary": "When the physician, or physician assistant who holds a valid prescriber number issued by the state medical board and who has been ",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/ohio"
+    },
+    {
+      "state_code": "GA",
+      "state": "Georgia",
+      "in_person_controlled": "required",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "GA Rules & Regulations revised 360-3-.02",
+      "rule_summary": "Unprofessional conduct shall include but not be limited to prescribing controlled substances and/or dangerous drugs for a patient ",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/georgia"
+    },
+    {
+      "state_code": "NC",
+      "state": "North Carolina",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "CCHP Online Prescribing Compilation",
+      "rule_summary": "No separate state controlled-substance bar quoted in CCHP compilation.",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/north-carolina"
+    },
+    {
+      "state_code": "MI",
+      "state": "Michigan",
+      "in_person_controlled": "not stated",
+      "direct_lab_note": "Direct Quest/Labcorp cash ordering available",
+      "statute_source": "MI Compiled Laws Sec. 333.7303a",
+      "rule_summary": "A licensed prescriber shall not prescribe a controlled substance listed in schedules 2 to 5 unless the prescriber is in a bona fid",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/michigan"
+    },
+    {
+      "state_code": "AL",
+      "state": "Alabama",
+      "in_person_controlled": "required",
+      "direct_lab_note": "Strict Sched. III telehealth rule",
+      "statute_source": "Alabama Board of Medical Examiners & Medical Licensure Com",
+      "rule_summary": "A prescription for a controlled substance may only be issued via telehealth if: The telehealth visit includes synchronous audio or",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/alabama"
+    },
+    {
+      "state_code": "AR",
+      "state": "Arkansas",
+      "in_person_controlled": "required",
+      "direct_lab_note": "Strict Sched. III telehealth rule",
+      "statute_source": "AR Rules and Regulation. Sec. 060.00.16-005 (060 01 CARR 0",
+      "rule_summary": "A physician using telemedicine may NOT issue a prescription for any controlled substances defined as any scheduled medication unde",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/arkansas"
+    },
+    {
+      "state_code": "CT",
+      "state": "Connecticut",
+      "in_person_controlled": "prohibited",
+      "direct_lab_note": "Strict Sched. III telehealth rule",
+      "statute_source": "CT General Statute 19a, Sec. 906(c) as amended by HB 7287,",
+      "rule_summary": "No telehealth provider shall prescribe any schedule I, II or III controlled substance through the use of telehealth, except a sche",
+      "trtcompare_state_page": "https://trtcompare.co/prices/states/connecticut"
+    }
+  ]
+}
