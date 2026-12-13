@@ -1,0 +1,130 @@
+{
+  "title": "2027 US Sermorelin Peptide Pricing Alongside TRT (12 Telehealth Clinics)",
+  "publisher": "TRTcompare.co",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "canonical_url": "https://trtcompare.co/trt-and-sermorelin",
+  "generated_on": "2026-12-13",
+  "row_count": 12,
+  "rows": [
+    {
+      "provider": "bmiMD",
+      "product": "Sermorelin injections (10 mg / 5 mL)",
+      "price_usd_mo": 89,
+      "price_text": "$89/mo (12-mo) / $139/mo monthly",
+      "form": "Injection",
+      "states": "All 50 states",
+      "terms": "Provider visit & messaging included; 100% refundable if ineligible",
+      "source": "https://www.bmimd.com/sermorelin/"
+    },
+    {
+      "provider": "Strut Health",
+      "product": "Oral sermorelin lozenges",
+      "price_usd_mo": 99,
+      "price_text": "$99/mo",
+      "form": "Sublingual lozenge",
+      "states": "US telehealth",
+      "terms": "30 compounded under-the-tongue lozenges/month on auto-refill",
+      "source": "https://www.struthealth.com/mens-weight-loss/oral-sermorelin"
+    },
+    {
+      "provider": "CoreAge Rx",
+      "product": "Sermorelin injections (503A)",
+      "price_usd_mo": 99,
+      "price_text": "$99/mo flat",
+      "form": "Injection",
+      "states": "US telehealth",
+      "terms": "Mon-Fri bedtime dosing with syringes at one flat monthly price",
+      "source": "https://try.coreagerx.com/sermorelin-sp-k"
+    },
+    {
+      "provider": "Embody",
+      "product": "Sermorelin injections",
+      "price_usd_mo": 99,
+      "price_text": "$49 first mo, then $99/mo",
+      "form": "Injection",
+      "states": "US telehealth",
+      "terms": "Online medical visit and unlimited physician messaging included",
+      "source": "https://sermorelin.joinem.co/"
+    },
+    {
+      "provider": "Lttl",
+      "product": "Sermorelin micro-dose injections",
+      "price_usd_mo": 99,
+      "price_text": "from $99/mo",
+      "form": "Injection",
+      "states": "US telehealth",
+      "terms": "Same price every dose; prescription, visit, and 1-2 day shipping included",
+      "source": "https://lttl.com/lp-serm1"
+    },
+    {
+      "provider": "AgelessRx",
+      "product": "Sermorelin therapy",
+      "price_usd_mo": 99,
+      "price_text": "$99 for 1-month supply",
+      "form": "Injection",
+      "states": "US telehealth",
+      "terms": "Prescribed after online clinician evaluation",
+      "source": "https://get.agelessrx.com/sermorelin/"
+    },
+    {
+      "provider": "PlexusDx",
+      "product": "Sermorelin injections (503A)",
+      "price_usd_mo": 119,
+      "price_text": "from $119/mo",
+      "form": "Injection",
+      "states": "All 50 states",
+      "terms": "LegitScript-certified physician network; free 2-day shipping; 1-click cancel",
+      "source": "https://plexusdx.com/pages/sermorelin"
+    },
+    {
+      "provider": "Eden",
+      "product": "Sermorelin injections",
+      "price_usd_mo": 126,
+      "price_text": "from $126 first month",
+      "form": "Injection",
+      "states": "US telehealth",
+      "terms": "Starting price for month 1; compounded via US pharmacy",
+      "source": "https://www.eden.health/treatment/sermorelin"
+    },
+    {
+      "provider": "Bodybuilding Health+",
+      "product": "Sermorelin injection or ODT",
+      "price_usd_mo": 129,
+      "price_text": "$129 first mo ($497 / 3 mo)",
+      "form": "Injection or ODT",
+      "states": "US telehealth",
+      "terms": "Choice of injection or oral disintegrating tablet via US pharmacy",
+      "source": "https://bbhealthplus.com/sermorelin"
+    },
+    {
+      "provider": "HealthRX",
+      "product": "Sermorelin injections",
+      "price_usd_mo": 143,
+      "price_text": "$143/mo (12-mo) / $179/mo monthly",
+      "form": "Injection",
+      "states": "US telehealth",
+      "terms": "Membership included; cancel anytime ($161/mo 3-mo, $152/mo 6-mo)",
+      "source": "https://healthrx.com/products/sermorelin-rx"
+    },
+    {
+      "provider": "System Labs",
+      "product": "Sermorelin 9 mg injection or tablet",
+      "price_usd_mo": 149,
+      "price_text": "$149/mo ($74 1st mo on 6-mo)",
+      "form": "Injection or tablet",
+      "states": "US telehealth",
+      "terms": "Free 2-day cold shipping; no bloodwork required ($819 / 6 mo upfront)",
+      "source": "https://www.systemlabs.com/lander/sermorelin"
+    },
+    {
+      "provider": "Maximus",
+      "product": "Sermorelin injections",
+      "price_usd_mo": 199.99,
+      "price_text": "from $199.99/mo",
+      "form": "Injection",
+      "states": "US telehealth",
+      "terms": "Daily injections with dosing kit and free priority shipping",
+      "source": "https://www.maximustribe.com/growth-hormone-peptides/sermorelin-growth-hormone-therapy"
+    }
+  ]
+}

@@ -1,181 +1,484 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>2027 US Online TRT Clinic Price &amp; Lab-Fee Benchmarks | TRTcompare.co Open Data</title>
-<meta name="description" content="12 open-access 2027 US online TRT clinic monthly cost, first-year all-in price, blood-panel fee, DEA telemedicine rule, and clinic review benchmark PDFs and CSV/JSON datasets by TRTcompare.co (CC BY 4.0)." />
-<link rel="canonical" href="https://trtcompare.co/data" />
-<style>
-  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #F6F6F3; color: #0F172A; margin: 0; line-height: 1.55; }
-  .wrap { max-width: 1020px; margin: 0 auto; padding: 32px 20px 56px; }
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 2px solid #0E6B73; padding-bottom: 16px; margin-bottom: 24px; }
-  .brand { display: flex; align-items: center; gap: 10px; }
-  h1 { font-size: 26px; margin: 0 0 8px; letter-spacing: -0.02em; }
-  .lead { color: #475569; max-width: 780px; margin: 0 0 24px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; }
-  .card { background: #FFFFFF; border: 1px solid #DDE2E0; border-radius: 8px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
-  .card h3 { font-size: 16px; margin: 4px 0 0; color: #0F172A; }
-  .card p { font-size: 13.5px; color: #475569; margin: 0; flex: 1; }
-  .badge { display: inline-block; width: fit-content; background: rgba(14,107,115,0.1); color: #0E6B73; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; padding: 2px 8px; border-radius: 4px; }
-  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-  .btn { background: #0E6B73; color: #FFF; padding: 7px 12px; border-radius: 5px; font-size: 12.5px; font-weight: 600; text-decoration: none; }
-  .btn-sec { background: #F6F6F3; color: #0E6B73; border: 1px solid #CBD5E1; padding: 6px 10px; border-radius: 5px; font-size: 12.5px; font-weight: 500; text-decoration: none; }
-  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #DDE2E0; font-size: 12.5px; color: #64748B; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 US Online TRT Clinic Price, State Law &amp; Lab-Fee Benchmark Library (38 Reports) | TRTcompare.co</title>
+  <meta name="description" content="38 open-access 2027 US online TRT clinic monthly cost, state telehealth law, head-to-head clinic comparison, sermorelin add-on, and bloodwork benchmark PDFs, CSVs, and JSON datasets by TRTcompare.co (CC BY 4.0).">
+  <link rel="canonical" href="https://trtcompare.co/data">
+  <style>
+    :root { --primary:#0E6B73; --primary-soft:#E7F0F1; --accent:#C8641E; --surface:#F6F6F3; --ink:#0F172A; --muted:#475569; --border:#DDE2E0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:var(--surface); color:var(--ink); line-height:1.5; }
+    .wrap { max-width:1120px; margin:0 auto; padding:28px 20px 60px; }
+    header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; padding-bottom:18px; border-bottom:2px solid var(--primary); margin-bottom:22px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
+    .badge { font-size:12px; font-weight:700; color:var(--accent); background:#F9EFE8; border:1px solid #EBD3C2; padding:4px 10px; border-radius:999px; }
+    h1 { font-size:28px; line-height:1.2; margin:0 0 10px; letter-spacing:-0.02em; }
+    .lead { color:var(--muted); max-width:860px; margin:0 0 22px; font-size:15px; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:24px; }
+    .stat { background:#fff; border:1px solid var(--border); border-radius:10px; padding:14px 16px; }
+    .stat b { display:block; font-size:22px; color:var(--primary); font-variant-numeric:tabular-nums; }
+    .stat span { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; font-weight:600; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:16px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+    .meta { display:flex; justify-content:space-between; align-items:center; font-size:12px; }
+    .tag { background:var(--primary-soft); color:var(--primary); font-weight:700; padding:3px 9px; border-radius:999px; }
+    .rows { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--muted); }
+    .card h3 { margin:0; font-size:16px; line-height:1.3; }
+    .card p { margin:0; font-size:13.5px; color:var(--muted); flex:1; }
+    .links { display:flex; flex-wrap:wrap; gap:8px; padding-top:4px; }
+    .btn { font-size:12.5px; font-weight:600; text-decoration:none; color:var(--ink); background:var(--surface); border:1px solid var(--border); padding:6px 11px; border-radius:7px; }
+    .btn.primary { background:var(--primary); color:#fff; border-color:var(--primary); }
+    footer { margin-top:34px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+    footer a { color:var(--primary); }
+  </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="brand"><svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="TRTcompare.co">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://trtcompare.co"><svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="TRTcompare.co">
   <rect width="64" height="64" rx="15" fill="#0E6B73" fill-opacity="0.1"/>
   <path fill="#0E6B73" fill-rule="evenodd" d="M32 13A19 19 0 1 1 32 51A19 19 0 1 1 32 13ZM38.01 30.23L43.67 24.58A3 3 0 0 0 39.42 20.33L33.77 25.99A3 3 0 0 0 38.01 30.23Z"/>
 </svg><svg width="154" height="30" viewBox="0 0 206 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="TRTcompare.co">
   <text x="2" y="29" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.7">
     <tspan fill="#0E6B73">TRT</tspan><tspan fill="#0F172A">compare.co</tspan>
   </text>
-</svg></div>
-    <a class="btn" href="https://trtcompare.co/prices">Compare Live Prices on TRTcompare.co</a>
-  </header>
-  <h1>2027 US Online TRT Clinic Price &amp; Lab-Fee Benchmark Library</h1>
-  <p class="lead">Twelve open-access 2027 PDF reports and machine-readable CSV/JSON datasets covering 56 US online testosterone replacement therapy (TRT) clinics, 120 verified cash prices, 44 all-in first-year cost breakdowns, direct blood-panel fees, 2027 DEA telemedicine registration status, state prescribing laws, and Trustpilot/BBB patient review audits. Published 2026-12-13 under CC BY 4.0.</p>
-  <div class="grid">
+</svg></a>
+      <span class="badge">2027 OPEN-DATA BENCHMARK LIBRARY &middot; 38 REPORTS &middot; 2026-12-13</span>
+    </header>
+    <h1>2027 US Online TRT Clinic Monthly Cost, State Law &amp; Bloodwork Benchmarks</h1>
+    <p class="lead">38 house-styled open-access PDF reports and machine-readable CSV/JSON datasets published by <a href="https://trtcompare.co">TRTcompare.co</a> under CC BY 4.0: 12 national benchmarks, 16 state-specific 2027 cost and telehealth law guides, 7 head-to-head clinic comparisons, and 3 clinical bloodwork, sermorelin, and hidden-fee audits.</p>
+    <div class="stats">
+      <div class="stat"><span>Benchmark Reports</span><b>38 PDFs</b></div>
+      <div class="stat"><span>Clinics Tracked</span><b>56 US</b></div>
+      <div class="stat"><span>Verified Quotes</span><b>120</b></div>
+      <div class="stat"><span>Open License</span><b>CC BY 4.0</b></div>
+    </div>
+    <section class="grid">
     <article class="card">
-      <span class="badge">Annual Cost Index</span>
+      <div class="meta"><span class="tag">Annual Cost Index</span><span class="rows">44 rows</span></div>
       <h3>2027 US Online TRT Clinic Monthly Price &amp; First-Year Cost Index</h3>
       <p>All-in first-year cash costs across 44 priced US online TRT clinics (56 clinics tracked, 120 verified quotes), separating medication, memberships, blood panels, and fixed fees.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-us-trt-clinic-monthly-cost-index.pdf">Download 2027 PDF (11 KB)</a>
-        <a class="btn-sec" href="data/2027-us-trt-clinic-monthly-cost-index.csv">CSV (44 rows)</a>
-        <a class="btn-sec" href="data/2027-us-trt-clinic-monthly-cost-index.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/trt-cost">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-us-trt-clinic-monthly-cost-index.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-us-trt-clinic-monthly-cost-index.csv">CSV</a>
+        <a class="btn" href="data/2027-us-trt-clinic-monthly-cost-index.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-cost">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Lab &amp; Bloodwork Benchmark</span>
+      <div class="meta"><span class="tag">Lab &amp; Bloodwork Benchmark</span><span class="rows">47 rows</span></div>
       <h3>2027 US TRT Lab-Panel &amp; Bloodwork Fee Comparison</h3>
       <p>Comparing included vs. separate clinic bloodwork charges alongside direct self-ordered Quest Diagnostics and Labcorp testosterone panels.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-us-trt-lab-panel-and-bloodwork-fees.pdf">Download 2027 PDF (9 KB)</a>
-        <a class="btn-sec" href="data/2027-us-trt-lab-panel-and-bloodwork-fees.csv">CSV (47 rows)</a>
-        <a class="btn-sec" href="data/2027-us-trt-lab-panel-and-bloodwork-fees.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/trt-labs">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-us-trt-lab-panel-and-bloodwork-fees.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-us-trt-lab-panel-and-bloodwork-fees.csv">CSV</a>
+        <a class="btn" href="data/2027-us-trt-lab-panel-and-bloodwork-fees.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-labs">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Medication Price Benchmark</span>
+      <div class="meta"><span class="tag">Medication Price Benchmark</span><span class="rows">48 rows</span></div>
       <h3>2027 Testosterone Cypionate Injection Monthly Cash Prices</h3>
       <p>Verified cash prices, plan lengths, compounding vs. commercial FDA-approved status, and membership requirements for injectable TRT across US online clinics.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-testosterone-cypionate-injection-prices.pdf">Download 2027 PDF (11 KB)</a>
-        <a class="btn-sec" href="data/2027-testosterone-cypionate-injection-prices.csv">CSV (48 rows)</a>
-        <a class="btn-sec" href="data/2027-testosterone-cypionate-injection-prices.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/prices/testosterone-cypionate">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-testosterone-cypionate-injection-prices.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-testosterone-cypionate-injection-prices.csv">CSV</a>
+        <a class="btn" href="data/2027-testosterone-cypionate-injection-prices.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/prices/testosterone-cypionate">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Fertility-Preserving Benchmark</span>
+      <div class="meta"><span class="tag">Fertility-Preserving Benchmark</span><span class="rows">32 rows</span></div>
       <h3>2027 Enclomiphene Online Prescription Price Comparison</h3>
       <p>Monthly, 90-day, and annual cash pricing for compounded enclomiphene citrate across US telehealth clinics, including verified reader discount codes.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-enclomiphene-fertility-preserving-trt-prices.pdf">Download 2027 PDF (8 KB)</a>
-        <a class="btn-sec" href="data/2027-enclomiphene-fertility-preserving-trt-prices.csv">CSV (32 rows)</a>
-        <a class="btn-sec" href="data/2027-enclomiphene-fertility-preserving-trt-prices.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/prices/enclomiphene">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-enclomiphene-fertility-preserving-trt-prices.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-enclomiphene-fertility-preserving-trt-prices.csv">CSV</a>
+        <a class="btn" href="data/2027-enclomiphene-fertility-preserving-trt-prices.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/prices/enclomiphene">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Needle-Free TRT Benchmark</span>
+      <div class="meta"><span class="tag">Needle-Free TRT Benchmark</span><span class="rows">20 rows</span></div>
       <h3>2027 Needle-Free TRT Pricing: Cream, Gel &amp; Oral Capsules</h3>
       <p>Comparing compounded topical testosterone creams, gels, and FDA-approved oral testosterone undecanoate capsules (Kyzatrex, Jatenzo, Tlando) online.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-testosterone-cream-gel-and-oral-prices.pdf">Download 2027 PDF (7 KB)</a>
-        <a class="btn-sec" href="data/2027-testosterone-cream-gel-and-oral-prices.csv">CSV (20 rows)</a>
-        <a class="btn-sec" href="data/2027-testosterone-cream-gel-and-oral-prices.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/prices/testosterone-cream">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-testosterone-cream-gel-and-oral-prices.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-testosterone-cream-gel-and-oral-prices.csv">CSV</a>
+        <a class="btn" href="data/2027-testosterone-cream-gel-and-oral-prices.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/prices/testosterone-cream">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Adjunct &amp; Fertility Costs</span>
+      <div class="meta"><span class="tag">Adjunct &amp; Fertility Costs</span><span class="rows">12 rows</span></div>
       <h3>2027 TRT with hCG, Clomiphene &amp; Anastrozole Add-On Pricing</h3>
       <p>What US online TRT clinics charge for fertility-preserving hCG add-ons, clomiphene citrate, and aromatase inhibitor (anastrozole) support.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-trt-with-hcg-and-adjunct-medication-costs.pdf">Download 2027 PDF (7 KB)</a>
-        <a class="btn-sec" href="data/2027-trt-with-hcg-and-adjunct-medication-costs.csv">CSV (12 rows)</a>
-        <a class="btn-sec" href="data/2027-trt-with-hcg-and-adjunct-medication-costs.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/prices/trt-with-hcg">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-trt-with-hcg-and-adjunct-medication-costs.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-trt-with-hcg-and-adjunct-medication-costs.csv">CSV</a>
+        <a class="btn" href="data/2027-trt-with-hcg-and-adjunct-medication-costs.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/prices/trt-with-hcg">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Billing &amp; Cancellation Audit</span>
+      <div class="meta"><span class="tag">Billing &amp; Cancellation Audit</span><span class="rows">44 rows</span></div>
       <h3>2027 No-Membership &amp; Cancel-Anytime Online TRT Clinics</h3>
       <p>Auditing separate membership fees, cancellation channels (portal, email, phone), advance notice windows, and refund terms across US TRT clinics.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-no-membership-and-cancel-anytime-trt-clinics.pdf">Download 2027 PDF (10 KB)</a>
-        <a class="btn-sec" href="data/2027-no-membership-and-cancel-anytime-trt-clinics.csv">CSV (44 rows)</a>
-        <a class="btn-sec" href="data/2027-no-membership-and-cancel-anytime-trt-clinics.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/prices/cancel-anytime">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-no-membership-and-cancel-anytime-trt-clinics.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-no-membership-and-cancel-anytime-trt-clinics.csv">CSV</a>
+        <a class="btn" href="data/2027-no-membership-and-cancel-anytime-trt-clinics.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/prices/cancel-anytime">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">2027 Regulatory Tracker</span>
+      <div class="meta"><span class="tag">2027 Regulatory Tracker</span><span class="rows">52 rows</span></div>
       <h3>2027 DEA Telemedicine Final Rule: Clinic-by-Clinic TRT Status</h3>
       <p>Federal Register RIN 1117-AB40 (FR Doc. 2026-24421) transition dates through August 15, 2027, plus what all 56 online TRT clinics state on their own domains.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-dea-telemedicine-rule-trt-clinic-status.pdf">Download 2027 PDF (10 KB)</a>
-        <a class="btn-sec" href="data/2027-dea-telemedicine-rule-trt-clinic-status.csv">CSV (52 rows)</a>
-        <a class="btn-sec" href="data/2027-dea-telemedicine-rule-trt-clinic-status.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/trt-telehealth-rule">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-dea-telemedicine-rule-trt-clinic-status.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-dea-telemedicine-rule-trt-clinic-status.csv">CSV</a>
+        <a class="btn" href="data/2027-dea-telemedicine-rule-trt-clinic-status.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-telehealth-rule">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Channel &amp; Insurance Analysis</span>
+      <div class="meta"><span class="tag">Channel &amp; Insurance Analysis</span><span class="rows">6 rows</span></div>
       <h3>2027 Online TRT vs. In-Person Clinic &amp; Insurance Cost Analysis</h3>
       <p>Comparing cash-pay online telehealth TRT first-year totals against brick-and-mortar men&#x27;s health clinics and commercial insurance prior-authorization hurdles.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-online-trt-vs-in-person-clinic-and-insurance-cost.pdf">Download 2027 PDF (7 KB)</a>
-        <a class="btn-sec" href="data/2027-online-trt-vs-in-person-clinic-and-insurance-cost.csv">CSV (6 rows)</a>
-        <a class="btn-sec" href="data/2027-online-trt-vs-in-person-clinic-and-insurance-cost.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/compare/online-trt-vs-in-person-clinic">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-online-trt-vs-in-person-clinic-and-insurance-cost.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-vs-in-person-clinic-and-insurance-cost.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-vs-in-person-clinic-and-insurance-cost.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/online-trt-vs-in-person-clinic">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">State Law &amp; Access Guide</span>
+      <div class="meta"><span class="tag">State Law &amp; Access Guide</span><span class="rows">13 rows</span></div>
       <h3>2027 Online TRT Laws &amp; Cost Guide: Top 10 US States + Restricted States</h3>
       <p>State-by-state Schedule III telehealth prescribing rules (CCHP verified), direct blood-panel restrictions (NY/NJ/RI), and online clinic availability.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-trt-by-state-top-10-states-cost-and-laws.pdf">Download 2027 PDF (7 KB)</a>
-        <a class="btn-sec" href="data/2027-trt-by-state-top-10-states-cost-and-laws.csv">CSV (13 rows)</a>
-        <a class="btn-sec" href="data/2027-trt-by-state-top-10-states-cost-and-laws.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/prices/states">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-trt-by-state-top-10-states-cost-and-laws.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-trt-by-state-top-10-states-cost-and-laws.csv">CSV</a>
+        <a class="btn" href="data/2027-trt-by-state-top-10-states-cost-and-laws.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/prices/states">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">Patient Review &amp; Complaint Audit</span>
+      <div class="meta"><span class="tag">Patient Review &amp; Complaint Audit</span><span class="rows">22 rows</span></div>
       <h3>2027 US Online TRT Clinic Trustpilot &amp; BBB Review Audit</h3>
       <p>Separating invited vs. unprompted Trustpilot ratings across 20 US online TRT clinics plus BBB complaint records where Trustpilot profiles were removed.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-us-trt-clinic-trustpilot-and-bbb-review-audit.pdf">Download 2027 PDF (7 KB)</a>
-        <a class="btn-sec" href="data/2027-us-trt-clinic-trustpilot-and-bbb-review-audit.csv">CSV (22 rows)</a>
-        <a class="btn-sec" href="data/2027-us-trt-clinic-trustpilot-and-bbb-review-audit.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/providers/ratings">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-us-trt-clinic-trustpilot-and-bbb-review-audit.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-us-trt-clinic-trustpilot-and-bbb-review-audit.csv">CSV</a>
+        <a class="btn" href="data/2027-us-trt-clinic-trustpilot-and-bbb-review-audit.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/providers/ratings">Live Table</a>
       </div>
     </article>
     <article class="card">
-      <span class="badge">2027 Savings &amp; Tax Guide</span>
+      <div class="meta"><span class="tag">2027 Savings &amp; Tax Guide</span><span class="rows">25 rows</span></div>
       <h3>2027 TRT HSA/FSA Eligibility, Prepaid Discounts &amp; New Year Savings</h3>
       <p>How pre-tax HSA/FSA payment (IRS Pub. 502/969), multi-month plan prepayment, and verified reader codes lower first-year online TRT costs in 2027.</p>
       <div class="links">
-        <a class="btn" href="reports/2027-trt-hsa-fsa-and-new-year-plan-savings.pdf">Download 2027 PDF (8 KB)</a>
-        <a class="btn-sec" href="data/2027-trt-hsa-fsa-and-new-year-plan-savings.csv">CSV (25 rows)</a>
-        <a class="btn-sec" href="data/2027-trt-hsa-fsa-and-new-year-plan-savings.json">JSON</a>
-        <a class="btn-sec" href="https://trtcompare.co/prices/hsa-fsa">Live Interactive Table</a>
+        <a class="btn primary" href="reports/2027-trt-hsa-fsa-and-new-year-plan-savings.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-trt-hsa-fsa-and-new-year-plan-savings.csv">CSV</a>
+        <a class="btn" href="data/2027-trt-hsa-fsa-and-new-year-plan-savings.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/prices/hsa-fsa">Live Table</a>
       </div>
-    </article></div>
-  <footer>
-    <p>Some of the links are from our partners. We might earn a commission if you click one.</p>
-    <p>Canonical interactive database &amp; API: <a href="https://trtcompare.co/data">https://trtcompare.co/data</a> · LLM index: <a href="https://trtcompare.co/llms.txt">https://trtcompare.co/llms.txt</a> · License: CC BY 4.0.</p>
-  </footer>
-</div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Texas State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Texas (TX)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Texas, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-texas.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-texas.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-texas.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/texas">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">California State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in California (CA)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in California, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-california.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-california.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-california.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/california">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Florida State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Florida (FL)</h3>
+      <p>All-in first-year cash costs across 44 online TRT clinics available or intake-verifiable in Florida, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-florida.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-florida.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-florida.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/florida">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">New York State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in New York (NY)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in New York, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-new-york.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-new-york.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-new-york.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/new-york">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Pennsylvania State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Pennsylvania (PA)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Pennsylvania, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-pennsylvania.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-pennsylvania.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-pennsylvania.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/pennsylvania">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Illinois State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Illinois (IL)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Illinois, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-illinois.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-illinois.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-illinois.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/illinois">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Ohio State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Ohio (OH)</h3>
+      <p>All-in first-year cash costs across 43 online TRT clinics available or intake-verifiable in Ohio, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-ohio.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-ohio.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-ohio.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/ohio">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Georgia State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Georgia (GA)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Georgia, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-georgia.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-georgia.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-georgia.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/georgia">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">North Carolina State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in North Carolina (NC)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in North Carolina, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-north-carolina.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-north-carolina.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-north-carolina.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/north-carolina">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Michigan State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Michigan (MI)</h3>
+      <p>All-in first-year cash costs across 43 online TRT clinics available or intake-verifiable in Michigan, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-michigan.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-michigan.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-michigan.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/michigan">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">New Jersey State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in New Jersey (NJ)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in New Jersey, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-new-jersey.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-new-jersey.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-new-jersey.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/new-jersey">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Virginia State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Virginia (VA)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Virginia, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-virginia.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-virginia.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-virginia.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/virginia">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Washington State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Washington (WA)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Washington, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-washington.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-washington.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-washington.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/washington">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Arizona State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Arizona (AZ)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Arizona, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-arizona.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-arizona.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-arizona.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/arizona">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Colorado State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Colorado (CO)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Colorado, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-colorado.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-colorado.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-colorado.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/colorado">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Massachusetts State Guide</span><span class="rows">24 rows</span></div>
+      <h3>2027 Online TRT Cost &amp; Telehealth Laws in Massachusetts (MA)</h3>
+      <p>All-in first-year cash costs across 42 online TRT clinics available or intake-verifiable in Massachusetts, paired with CCHP state telehealth statute quotes and 2027 DEA rules.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-online-trt-cost-and-laws-massachusetts.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-massachusetts.csv">CSV</a>
+        <a class="btn" href="data/2027-online-trt-cost-and-laws-massachusetts.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-online/massachusetts">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Head-to-Head Comparison</span><span class="rows">17 rows</span></div>
+      <h3>2027 Hone Health vs. Hims: TRT Cost, Labs &amp; Terms Benchmark</h3>
+      <p>Side-by-side 2027 cash pricing, hidden lab/membership fees, state coverage, Trustpilot review audits, and cancellation policies for Hone Health vs. Hims.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-hone-health-vs-hims-trt-cost-and-labs-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-hone-health-vs-hims-trt-cost-and-labs-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-hone-health-vs-hims-trt-cost-and-labs-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/hone-health-vs-hims">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Head-to-Head Comparison</span><span class="rows">15 rows</span></div>
+      <h3>2027 PeterMD vs. TRT Nation: TRT Cost, Labs &amp; Terms Benchmark</h3>
+      <p>Side-by-side 2027 cash pricing, hidden lab/membership fees, state coverage, Trustpilot review audits, and cancellation policies for PeterMD vs. TRT Nation.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-petermd-vs-trt-nation-trt-cost-and-labs-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-petermd-vs-trt-nation-trt-cost-and-labs-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-petermd-vs-trt-nation-trt-cost-and-labs-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/petermd-vs-trt-nation">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Head-to-Head Comparison</span><span class="rows">15 rows</span></div>
+      <h3>2027 Maximus vs. Strut Health: TRT Cost, Labs &amp; Terms Benchmark</h3>
+      <p>Side-by-side 2027 cash pricing, hidden lab/membership fees, state coverage, Trustpilot review audits, and cancellation policies for Maximus vs. Strut Health.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-maximus-vs-strut-health-enclomiphene-and-trt-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-maximus-vs-strut-health-enclomiphene-and-trt-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-maximus-vs-strut-health-enclomiphene-and-trt-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/maximus-vs-strut-health">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Head-to-Head Comparison</span><span class="rows">17 rows</span></div>
+      <h3>2027 Gala vs. BiltRx: TRT Cost, Labs &amp; Terms Benchmark</h3>
+      <p>Side-by-side 2027 cash pricing, hidden lab/membership fees, state coverage, Trustpilot review audits, and cancellation policies for Gala vs. BiltRx.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-gala-vs-biltrx-trt-cost-and-labs-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-gala-vs-biltrx-trt-cost-and-labs-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-gala-vs-biltrx-trt-cost-and-labs-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/gala-vs-biltrx">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Head-to-Head Comparison</span><span class="rows">15 rows</span></div>
+      <h3>2027 Elevated Health vs. Bodybuilding Health+: TRT Cost, Labs &amp; Terms Benchmark</h3>
+      <p>Side-by-side 2027 cash pricing, hidden lab/membership fees, state coverage, Trustpilot review audits, and cancellation policies for Elevated Health vs. Bodybuilding Health+.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-elevated-health-vs-bodybuilding-health-trt-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-elevated-health-vs-bodybuilding-health-trt-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-elevated-health-vs-bodybuilding-health-trt-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/elevated-health-vs-bodybuilding-health">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Head-to-Head Comparison</span><span class="rows">16 rows</span></div>
+      <h3>2027 DudeMeds vs. FEEL30: TRT Cost, Labs &amp; Terms Benchmark</h3>
+      <p>Side-by-side 2027 cash pricing, hidden lab/membership fees, state coverage, Trustpilot review audits, and cancellation policies for DudeMeds vs. FEEL30.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-dudemeds-vs-feel30-trt-cost-and-labs-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-dudemeds-vs-feel30-trt-cost-and-labs-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-dudemeds-vs-feel30-trt-cost-and-labs-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/dudemeds-vs-feel30">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Head-to-Head Comparison</span><span class="rows">16 rows</span></div>
+      <h3>2027 Fountain TRT vs. AlphaMD: TRT Cost, Labs &amp; Terms Benchmark</h3>
+      <p>Side-by-side 2027 cash pricing, hidden lab/membership fees, state coverage, Trustpilot review audits, and cancellation policies for Fountain TRT vs. AlphaMD.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-fountain-trt-vs-alphamd-trt-cost-and-labs-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-fountain-trt-vs-alphamd-trt-cost-and-labs-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-fountain-trt-vs-alphamd-trt-cost-and-labs-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/compare/fountain-trt-vs-alphamd">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Bloodwork &amp; Labs</span><span class="rows">6 rows</span></div>
+      <h3>2027 Direct Self-Order Testosterone Blood Panels &amp; At-Home Kits</h3>
+      <p>Verified cash prices, venous vs. finger-prick accuracy, LC/MS-MS free testosterone options, turnaround times, and NY/NJ/RI legal restrictions across 4 US testing providers.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-direct-self-order-testosterone-blood-panels-comparison.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-direct-self-order-testosterone-blood-panels-comparison.csv">CSV</a>
+        <a class="btn" href="data/2027-direct-self-order-testosterone-blood-panels-comparison.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/testosterone-test-online">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">TRT + Peptides</span><span class="rows">12 rows</span></div>
+      <h3>2027 US Sermorelin Peptide Pricing Alongside TRT (12 Telehealth Clinics)</h3>
+      <p>Monthly cash pricing across 12 US telehealth clinics selling compounded sermorelin injections, sublingual lozenges, and oral tablets alongside testosterone therapy.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-trt-sermorelin-peptide-add-on-cost-benchmark.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-trt-sermorelin-peptide-add-on-cost-benchmark.csv">CSV</a>
+        <a class="btn" href="data/2027-trt-sermorelin-peptide-add-on-cost-benchmark.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/trt-and-sermorelin">Live Table</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="meta"><span class="tag">Fee Transparency Audit</span><span class="rows">44 rows</span></div>
+      <h3>2027 US TRT Clinic Starter Fees, Memberships &amp; Hidden Lab Overhead Index</h3>
+      <p>Auditing all 44 Year-1 priced US online TRT clinics by non-medication overhead (memberships + lab panels + consult/shipping fees) as a share of Year-1 cash cost.</p>
+      <div class="links">
+        <a class="btn primary" href="reports/2027-us-trt-clinic-starter-fees-and-hidden-lab-costs-index.pdf">Download PDF</a>
+        <a class="btn" href="data/2027-us-trt-clinic-starter-fees-and-hidden-lab-costs-index.csv">CSV</a>
+        <a class="btn" href="data/2027-us-trt-clinic-starter-fees-and-hidden-lab-costs-index.json">JSON</a>
+        <a class="btn" href="https://trtcompare.co/cheapest/online-trt-clinics">Live Table</a>
+      </div>
+    </article>
+    </section>
+    <footer>
+      <p>Some of the links are from our partners. We might earn a commission if you click one.</p>
+      <p>Canonical live comparison: <a href="https://trtcompare.co/prices">https://trtcompare.co/prices</a> &middot; Open data hub: <a href="https://trtcompare.co/data">https://trtcompare.co/data</a> &middot; GitHub source: <a href="https://github.com/founden-bot/trt-clinic-prices">founden-bot/trt-clinic-prices</a></p>
+    </footer>
+  </div>
 </body>
 </html>

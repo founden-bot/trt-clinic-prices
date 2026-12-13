@@ -1,0 +1,76 @@
+{
+  "title": "2027 Direct Self-Order Testosterone Blood Panels & At-Home Kits",
+  "publisher": "TRTcompare.co",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "canonical_url": "https://trtcompare.co/testosterone-test-online",
+  "generated_on": "2026-12-13",
+  "row_count": 6,
+  "rows": [
+    {
+      "provider": "Walk-In Lab",
+      "panel": "Testosterone Total Serum Test",
+      "price_usd": 59,
+      "extra_fee": "$6 physician fee",
+      "method": "Walk-in venous blood draw (4,500+ US labs)",
+      "turnaround": "1 to 2 business days",
+      "excluded_states": "NY, NJ, RI",
+      "code": "None",
+      "source": "https://www.walkinlab.com/products/view/testosterone-total-serum-test"
+    },
+    {
+      "provider": "Private MD Labs",
+      "panel": "Testosterone, Total, Male, IA (Quest/Labcorp)",
+      "price_usd": 69,
+      "extra_fee": "$0 (15% off with code RICHARD436)",
+      "method": "Quest or Labcorp venous blood draw",
+      "turnaround": "2 to 3 business days",
+      "excluded_states": "NY, NJ, RI",
+      "code": "RICHARD436 (15% off)",
+      "source": "https://www.privatemdlabs.com/lp/testosterone-testing.php"
+    },
+    {
+      "provider": "Private MD Labs",
+      "panel": "Testosterone, Free, Bioavailable & Total LC/MS-MS",
+      "price_usd": 100,
+      "extra_fee": "Includes SHBG & albumin (15% off code RICHARD436)",
+      "method": "Quest or Labcorp venous blood draw (LC/MS-MS)",
+      "turnaround": "2 to 3 business days",
+      "excluded_states": "NY, NJ, RI",
+      "code": "RICHARD436 (15% off)",
+      "source": "https://www.privatemdlabs.com/lp/testosterone-testing.php"
+    },
+    {
+      "provider": "Everlywell",
+      "panel": "Testosterone Test (At-Home)",
+      "price_usd": 69,
+      "extra_fee": "Free 2-way shipping; HSA/FSA accepted",
+      "method": "At-home morning finger-prick kit",
+      "turnaround": "10 to 14 days from order",
+      "excluded_states": "NY",
+      "code": "None",
+      "source": "https://www.everlywell.com/products/testosterone-test"
+    },
+    {
+      "provider": "myLAB Box",
+      "panel": "At-Home Testosterone Test Kit",
+      "price_usd": 79,
+      "extra_fee": "Free shipping on orders $150+",
+      "method": "At-home mail-in hormone kit",
+      "turnaround": "2 to 5 business days at lab",
+      "excluded_states": "NY",
+      "code": "None",
+      "source": "https://www.mylabbox.com/product-category/wellness/"
+    },
+    {
+      "provider": "myLAB Box",
+      "panel": "At-Home Men's Health 4-Marker Panel",
+      "price_usd": 259,
+      "extra_fee": "Free shipping (Testosterone, Cortisol, DHEA, Estradiol)",
+      "method": "At-home mail-in hormone kit",
+      "turnaround": "2 to 5 business days at lab",
+      "excluded_states": "NY",
+      "code": "None",
+      "source": "https://www.mylabbox.com/product-category/wellness/"
+    }
+  ]
+}

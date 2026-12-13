@@ -1,0 +1,25 @@
+state,state_name,rank_in_state,clinic,first_year_cost_usd,medicine_usd,membership_usd,labs_usd,fees_usd,prepaid_first_year_usd,advertised_price,state_coverage,checked_on,trtcompare_page
+OH,Ohio,1,Hone Health,701,336,300,65,0,,from $28/mo + membership,Check at intake,2026-12-05,undefined/providers/hone-health
+OH,Ohio,2,HormonesForMe,940,940,0,0,0,,$78/mo,Check at intake,2026-12-04,undefined/providers/hormones-for-me
+OH,Ohio,3,Enhanced,1188,1188,0,0,0,,from $99/mo,Check at intake,2026-12-11,undefined/providers/enhanced
+OH,Ohio,4,BiltRx,1230,780,0,130,320,,$65/mo + $80 consult and shipping an order,Confirmed (all 50),2026-12-06,undefined/providers/biltrx
+OH,Ohio,5,Vyta,1308,1308,0,0,0,,$109/mo,"Confirmed (Florida, Michigan and Ohio...)",2026-12-10,undefined/providers/vyta
+OH,Ohio,6,Yes Clinic,1320,1320,0,0,0,,$110/mo,Check at intake,2026-12-07,undefined/providers/yes-clinic
+OH,Ohio,7,Heva Health,1428,1428,0,0,0,,$119/mo,every state but Alaska...,2026-12-12,undefined/providers/heva-health
+OH,Ohio,8,Matrix Reformed,1440,1440,0,0,0,1188,$120/mo,all but 12 states,2026-12-07,undefined/providers/matrix-reformed
+OH,Ohio,9,TRT Nation,1458,1200,0,258,0,,$99.99/mo,Check at intake,2026-12-11,undefined/providers/trt-nation
+OH,Ohio,10,DudeMeds,1499,1499,0,0,0,,$345 per 84 days,Confirmed (all 50),2026-12-02,undefined/providers/dudemeds
+OH,Ohio,11,Hims,1536,948,588,0,0,,from $79/mo + Care+,Check at intake,2026-12-10,undefined/providers/hims
+OH,Ohio,12,TRT Kingdom,1536,1188,0,249,99,1296,$99/mo,Confirmed (all 50),2026-12-11,undefined/providers/trt-kingdom
+OH,Ohio,13,Bodybuilding Health+,1540,1440,0,100,0,1376,$120/mo,Check at intake,2026-12-08,undefined/providers/bodybuilding-health
+OH,Ohio,14,Fridays,1548,1548,0,0,0,,from $129/mo,Check at intake,2026-12-07,undefined/providers/fridays
+OH,Ohio,15,GoProLean,1548,1548,0,0,0,,$129/mo,every state but Alaska...,2026-12-12,undefined/providers/goprolean
+OH,Ohio,16,Tonik Wellness,1548,1548,0,0,0,1020,$129/mo,Check at intake,2026-12-07,undefined/providers/tonik-wellness
+OH,Ohio,17,Henry Meds,1578,1548,0,0,30,,$129/mo,Check at intake,2026-12-07,undefined/providers/henry-meds
+OH,Ohio,18,AlphaMD,1685,1548,0,88,49,1313,$129/mo,Confirmed (all 50),2026-12-12,undefined/providers/alphamd
+OH,Ohio,19,PeterMD,1763,1668,0,95,0,1043,$139/mo,every state but Alabama and...,2026-12-05,undefined/providers/petermd
+OH,Ohio,20,MangoRx,1788,1788,0,0,0,,$149/mo,every state but Alabama...,2026-12-07,undefined/providers/mangorx
+OH,Ohio,21,Taurus Meds,1837,1788,0,49,0,,$149/mo,Confirmed (all 50),2026-12-07,undefined/providers/taurus-meds
+OH,Ohio,22,Gala,1838,1788,0,50,0,1597,$149/mo,all but 15 states,2026-12-10,undefined/providers/gala
+OH,Ohio,23,Blokes,1840,1788,0,52,0,1240,$149/mo,all but 16 states,2026-12-03,undefined/providers/blokes
+OH,Ohio,24,FEEL30,1887,1788,0,99,0,,from $149/mo,Check at intake,2026-12-10,undefined/providers/feel30
