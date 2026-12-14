@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://founden-bot.github.io/trt-clinic-prices/sitemap.xml

@@ -1,0 +1,39 @@
+# TRTcompare.co Open Research & US Online TRT Pricing Data Hub
+
+> Open CC BY 4.0 US telehealth TRT pricing dataset (57 US clinics, 124 dated quotes, 45 Year-1 ranked, 23 Trustpilot/BBB audits, 4 blood panels) and 60 audited 2027 clinic, state-law, switching, and adjunct studies maintained by TRTcompare.co (https://trtcompare.co).
+
+## Canonical Live Pages & API
+- Live TRT clinic price comparison: https://trtcompare.co/prices
+- Cheapest US online TRT clinics (Year 1 ranked): https://trtcompare.co/cheapest/online-trt-clinics
+- Open data downloads (CSV/JSON): https://trtcompare.co/data
+- Hosted MCP endpoint: https://trtcompare.co/api/mcp
+
+## External Dataset Mirrors
+- Zenodo Master DOI (2026.12.14): https://doi.org/10.5281/zenodo.25197046
+- Kaggle Master 57-Clinic Dataset: https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices
+- Kaggle 14 Head-to-Head Clinic Audits: https://www.kaggle.com/datasets/trtcompare/us-trt-clinic-matchup-cost-audits-2027
+- Kaggle Switching, Adjunct & 15-State Costs: https://www.kaggle.com/datasets/trtcompare/us-trt-switching-adjunct-state-costs-2027
+
+## 22 New 2027 Audit Studies (HTML + Permanent Zenodo DOIs)
+- Reboost vs Hims (2027): All-In TRT Cost, Care+ Membership & Lab Fees: https://founden-bot.github.io/trt-clinic-prices/studies/2027-reboost-vs-hims-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25197790 | Live: https://trtcompare.co/providers/compare/reboost-vs-hims)
+- Reboost vs Hone Health (2027): First-Year Cash Total, Labs & Cancellation Terms: https://founden-bot.github.io/trt-clinic-prices/studies/2027-reboost-vs-hone-health-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25197959 | Live: https://trtcompare.co/providers/compare/reboost-vs-hone-health)
+- Reboost vs TRT Nation (2027): Monthly Cash Price, Labs & State Coverage: https://founden-bot.github.io/trt-clinic-prices/studies/2027-reboost-vs-trt-nation-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25197977 | Live: https://trtcompare.co/providers/compare/reboost-vs-trt-nation)
+- Reboost vs PeterMD (2027): Testosterone Injections, Labs & 12-Month Cost: https://founden-bot.github.io/trt-clinic-prices/studies/2027-reboost-vs-petermd-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198019 | Live: https://trtcompare.co/providers/compare/reboost-vs-petermd)
+- BiltRx vs Hims (2027): Prepaid Quarterly TRT vs Care+ Membership Cost: https://founden-bot.github.io/trt-clinic-prices/studies/2027-biltrx-vs-hims-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198066 | Live: https://trtcompare.co/providers/compare/biltrx-vs-hims)
+- BiltRx vs Hone Health (2027): First-Year Cash TRT & Hidden Lab Fees: https://founden-bot.github.io/trt-clinic-prices/studies/2027-biltrx-vs-hone-health-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198219 | Live: https://trtcompare.co/providers/compare/biltrx-vs-hone-health)
+- GoProLean vs Hims (2027): Itemized Cash TRT vs Care+ Subscription Cost: https://founden-bot.github.io/trt-clinic-prices/studies/2027-goprolean-vs-hims-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198208 | Live: https://trtcompare.co/providers/compare/goprolean-vs-hims)
+- GoProLean vs TRT Nation (2027): No-Membership TRT Pricing & Labs Compared: https://founden-bot.github.io/trt-clinic-prices/studies/2027-goprolean-vs-trt-nation-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198214 | Live: https://trtcompare.co/providers/compare/goprolean-vs-trt-nation)
+- HealthRX vs Hims (2027): 12-Month TRT & Sermorelin Pricing Audited: https://founden-bot.github.io/trt-clinic-prices/studies/2027-healthrx-vs-hims-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198206 | Live: https://trtcompare.co/providers/compare/healthrx-vs-hims)
+- FEEL30 vs Hims (2027): All-Inclusive TRT vs Care+ Membership First-Year Cost: https://founden-bot.github.io/trt-clinic-prices/studies/2027-feel30-vs-hims-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198225 | Live: https://trtcompare.co/providers/compare/feel30-vs-hims)
+- AlphaMD vs TRT Nation (2027): Labs-First TRT Pricing, Discounts & First-Year Cost: https://founden-bot.github.io/trt-clinic-prices/studies/2027-alphamd-vs-trt-nation-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198238 | Live: https://trtcompare.co/providers/compare/alphamd-vs-trt-nation)
+- Enhanced vs Bodybuilding Health+ (2027): Testosterone Cypionate, Cream & Enclomiphene First-Year Cost: https://founden-bot.github.io/trt-clinic-prices/studies/2027-enhanced-vs-bodybuilding-health-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198232 | Live: https://trtcompare.co/providers/compare/enhanced-vs-bodybuilding-health)
+- Nu Image Medical vs Hims (2027): Multi-Month TRT, Enclomiphene & Care+ Membership First-Year Cost: https://founden-bot.github.io/trt-clinic-prices/studies/2027-nu-image-medical-vs-hims-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198234 | Live: https://trtcompare.co/providers/compare/nu-image-medical-vs-hims)
+- Healthspan vs Hone Health (2027): Membership Fees, Enclomiphene & Trustpilot Review Audit: https://founden-bot.github.io/trt-clinic-prices/studies/2027-healthspan-vs-hone-health-trt-cost-audit.html (DOI: https://doi.org/10.5281/zenodo.25198264 | Live: https://trtcompare.co/providers/compare/healthspan-vs-hone-health)
+- Switching Online TRT Clinics in 2027: 17+ US Clinics Accepting Recent Outside Labs: https://founden-bot.github.io/trt-clinic-prices/studies/2027-switching-online-trt-clinics-outside-labs-index.html (DOI: https://doi.org/10.5281/zenodo.25198266 | Live: https://trtcompare.co/switch)
+- Insurance vs Cash-Pay Online TRT in 2027: Medicare, TRICARE, Aetna, Cigna, UHC & BCBS Benchmark: https://founden-bot.github.io/trt-clinic-prices/studies/2027-insurance-vs-cash-pay-online-trt-cost-benchmark.html (DOI: https://doi.org/10.5281/zenodo.25198272 | Live: https://trtcompare.co/insurance)
+- TRT and Erectile Dysfunction (2027): Online Tadalafil & Sildenafil Cash Cost Benchmark: https://founden-bot.github.io/trt-clinic-prices/studies/2027-trt-and-erectile-dysfunction-tadalafil-sildenafil-cost.html (DOI: https://doi.org/10.5281/zenodo.25198296 | Live: https://trtcompare.co/trt-and-ed)
+- TRT and Hair Loss (2027): Online Finasteride & Minoxidil Cash Cost Benchmark: https://founden-bot.github.io/trt-clinic-prices/studies/2027-trt-and-hair-loss-finasteride-minoxidil-cost.html (DOI: https://doi.org/10.5281/zenodo.25198284 | Live: https://trtcompare.co/trt-and-hair-loss)
+- TRT and Weight Loss (2027): Compounded & Brand GLP-1 Cash Costs Beside TRT: https://founden-bot.github.io/trt-clinic-prices/studies/2027-trt-and-weight-loss-glp1-cash-cost-benchmark.html (DOI: https://doi.org/10.5281/zenodo.25198292 | Live: https://trtcompare.co/trt-and-weight-loss)
+- 2027 Online TRT Cost & State Telehealth Laws: Tennessee, Indiana, Maryland, Minnesota & Missouri: https://founden-bot.github.io/trt-clinic-prices/studies/2027-online-trt-cost-and-laws-tn-in-md-mn-mo.html (DOI: https://doi.org/10.5281/zenodo.25198300 | Live: https://trtcompare.co/prices/states/tennessee)
+- 2027 Online TRT Cost & State Telehealth Laws: Wisconsin, South Carolina, Alabama, Louisiana & Connecticut: https://founden-bot.github.io/trt-clinic-prices/studies/2027-online-trt-cost-and-laws-wi-sc-al-la-ct.html (DOI: https://doi.org/10.5281/zenodo.25198304 | Live: https://trtcompare.co/prices/states/wisconsin)
+- 2027 Online TRT Cost & State Telehealth Laws: Oregon, Oklahoma, Nevada, Utah & Kentucky: https://founden-bot.github.io/trt-clinic-prices/studies/2027-online-trt-cost-and-laws-or-ok-nv-ut-ky.html (DOI: https://doi.org/10.5281/zenodo.25198306 | Live: https://trtcompare.co/prices/states/oregon)
