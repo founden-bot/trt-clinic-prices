@@ -179,7 +179,7 @@ A first year is twelve months of the clinic's cheapest month-to-month testostero
 
 ## 2027 US Online TRT Benchmark Series (2026-12-14)
 
-Seventeen benchmarks computed from current quotes only, each with its HTML page, CSV and JSON (folder `benchmarks/`, pages under GitHub Pages `benchmarks/`).
+Seventeen benchmarks computed from current quotes only, each with its HTML page, CSV and JSON (folder `benchmarks/`, pages under GitHub Pages `benchmarks/`). A quote is ranked only where its month is all-in: a price that leaves out labs, visits, consults or shipping billed beside it is listed after the ranked rows, as on trtcompare.co's own price lists. Archived on Zenodo: DOI [10.5281/zenodo.25199926](https://doi.org/10.5281/zenodo.25199926); Kaggle: [trtcompare/us-online-trt-cost-benchmarks-2027](https://www.kaggle.com/datasets/trtcompare/us-online-trt-cost-benchmarks-2027).
 
 | Benchmark | Rows | Live comparison |
 | --- | --- | --- |

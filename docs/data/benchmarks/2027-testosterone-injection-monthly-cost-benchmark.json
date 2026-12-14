@@ -1,7 +1,7 @@
 {
   "title": "2027 benchmark: what a month of testosterone injections costs at US online clinics",
   "question": "How much do testosterone injections (cypionate or enanthate) cost per month from US online TRT clinics, before insurance?",
-  "summary": "Testosterone injections, a month with any membership the clinic requires: 49 quotes, lowest $53, 25th percentile $129, median $149, 75th percentile $189, highest $395. 44 clinics quote it. The lowest is Hone Health at $53 a month (month to month: $28 of medicine and its $25 membership). The medicine alone has a median of $149 a month. Compounded quotes have a median of $165 a month against $159 for FDA-approved or brand products.",
+  "summary": "Testosterone injections, a month with any membership the clinic requires: 42 quotes, lowest $53, 25th percentile $129, median $149, 75th percentile $198, highest $395. 44 clinics quote it. The lowest is Hone Health at $53 a month (month to month: $28 of medicine and its $25 membership). 7 more quotes (BiltRx, Atlas HRT, TRT Kingdom, AlphaMD, GobyMeds, Low T Center, Tuyo Health) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month. Compounded quotes have a median of $165 a month against $159 for FDA-approved or brand products.",
   "published": "2026-12-14",
   "license": "CC-BY-4.0",
   "source": "TRTcompare.co",
@@ -21,14 +21,16 @@
       "max": 395
     },
     "with_required_membership": {
-      "n": 49,
+      "n": 42,
       "min": 53,
       "p25": 129,
       "median": 149,
-      "p75": 189,
+      "p75": 198,
       "max": 395
     },
     "clinics": 44,
+    "ranked_quotes": 42,
+    "unranked_quotes": 7,
     "compounded_median": 164.5,
     "fda_or_brand_median": 159
   },
@@ -57,17 +59,6 @@
     ],
     [
       2,
-      "BiltRx",
-      "Compounded testosterone cypionate injections via BiltRx",
-      "$65/mo + $80 consult and shipping an order",
-      "$65",
-      "$65",
-      "3-month plan",
-      "yes",
-      "2026-12-06"
-    ],
-    [
-      3,
       "HormonesForMe",
       "Testosterone protocol (H4M Custom) via HormonesForMe",
       "$78/mo",
@@ -78,29 +69,7 @@
       "2026-12-04"
     ],
     [
-      4,
-      "Atlas HRT",
-      "Testosterone cypionate injections via Atlas HRT",
-      "from $92/mo",
-      "$92",
-      "$92",
-      "plan length not stated",
-      "no",
-      "2026-12-07"
-    ],
-    [
-      5,
-      "TRT Kingdom",
-      "Testosterone cypionate injections via TRT Kingdom",
-      "$99/mo",
-      "$99",
-      "$99",
-      "2.5-month plan",
-      "no",
-      "2026-12-11"
-    ],
-    [
-      6,
+      3,
       "TRT Nation",
       "Compounded testosterone injections via TRT Nation",
       "$99.99/mo",
@@ -111,7 +80,7 @@
       "2026-12-11"
     ],
     [
-      7,
+      4,
       "Vyta",
       "Compounded testosterone cypionate injections (home delivery) via Vyta",
       "$109/mo",
@@ -122,7 +91,7 @@
       "2026-12-10"
     ],
     [
-      8,
+      5,
       "Yes Clinic",
       "Compounded testosterone cypionate (3-month supply) via Yes Clinic",
       "$110/mo",
@@ -133,7 +102,7 @@
       "2026-12-07"
     ],
     [
-      9,
+      6,
       "Heva Health",
       "Testosterone (TRT program) via Heva Health",
       "$119/mo",
@@ -144,7 +113,7 @@
       "2026-12-12"
     ],
     [
-      10,
+      7,
       "Matrix Reformed",
       "Compounded testosterone cypionate injections via Matrix Reformed",
       "$120/mo",
@@ -155,7 +124,7 @@
       "2026-12-07"
     ],
     [
-      11,
+      8,
       "DudeMeds",
       "Testosterone cypionate injections (commercially made) via DudeMeds",
       "$345 per 84 days",
@@ -166,7 +135,7 @@
       "2026-12-02"
     ],
     [
-      12,
+      9,
       "Hims",
       "Compounded testosterone cypionate injections via Hims",
       "from $79/mo + Care+",
@@ -177,7 +146,7 @@
       "2026-12-10"
     ],
     [
-      13,
+      10,
       "GoProLean",
       "Testosterone cypionate injections via GoProLean",
       "$129/mo",
@@ -188,7 +157,7 @@
       "2026-12-12"
     ],
     [
-      14,
+      11,
       "Henry Meds",
       "Testosterone cypionate injections, cream or enclomiphene via Henry Meds",
       "$129/mo",
@@ -199,7 +168,7 @@
       "2026-12-07"
     ],
     [
-      15,
+      12,
       "Tonik Wellness",
       "Testosterone cypionate injections via Tonik Wellness",
       "$129/mo",
@@ -210,18 +179,7 @@
       "2026-12-07"
     ],
     [
-      16,
-      "AlphaMD",
-      "Testosterone injections via AlphaMD",
-      "$129/mo",
-      "$129",
-      "$129",
-      "3-month plan",
-      "no",
-      "2026-12-12"
-    ],
-    [
-      17,
+      13,
       "Fridays",
       "Testosterone cypionate injections via Fridays",
       "from $129/mo",
@@ -232,29 +190,7 @@
       "2026-12-07"
     ],
     [
-      18,
-      "GobyMeds",
-      "Testosterone cypionate injections via GobyMeds",
-      "from $133/mo",
-      "$133",
-      "$133",
-      "3-month plan",
-      "no",
-      "2026-12-07"
-    ],
-    [
-      19,
-      "Low T Center",
-      "Self-inject testosterone (pre-filled syringes) via Low T Center",
-      "$135/mo + $135 a follow-up visit",
-      "$135",
-      "$135",
-      "plan length not stated",
-      "no",
-      "2026-12-06"
-    ],
-    [
-      20,
+      14,
       "Bodybuilding Health+",
       "Testosterone cypionate 200 mg/mL injections via Bodybuilding Health+",
       "$139/mo",
@@ -265,7 +201,7 @@
       "2026-12-08"
     ],
     [
-      21,
+      15,
       "PeterMD",
       "Testosterone cypionate injections via PeterMD",
       "$139/mo",
@@ -276,7 +212,7 @@
       "2026-12-05"
     ],
     [
-      22,
+      16,
       "Bodybuilding Health+",
       "Testosterone enanthate 200 mg/mL injections via Bodybuilding Health+",
       "$139.99/mo",
@@ -287,7 +223,7 @@
       "2026-12-08"
     ],
     [
-      23,
+      17,
       "Blokes",
       "Testosterone cypionate injections via Blokes",
       "$149/mo",
@@ -298,7 +234,7 @@
       "2026-12-03"
     ],
     [
-      24,
+      18,
       "FEEL30",
       "Testosterone cypionate injections via FEEL30",
       "from $149/mo",
@@ -309,7 +245,7 @@
       "2026-12-10"
     ],
     [
-      25,
+      19,
       "Gala",
       "Testosterone cypionate injections via Gala",
       "$149/mo",
@@ -320,7 +256,7 @@
       "2026-12-10"
     ],
     [
-      26,
+      20,
       "Taurus Meds",
       "Testosterone cypionate injections via Taurus Meds",
       "$149/mo",
@@ -331,7 +267,7 @@
       "2026-12-07"
     ],
     [
-      27,
+      21,
       "TRTBOSS",
       "Testosterone injections via TRTBOSS",
       "from $149/mo",
@@ -342,7 +278,7 @@
       "2026-12-10"
     ],
     [
-      28,
+      22,
       "VevaMD",
       "Testosterone cypionate injections via VevaMD",
       "$149/mo + $99 setup",
@@ -353,7 +289,7 @@
       "2026-12-12"
     ],
     [
-      29,
+      23,
       "Verge",
       "Compounded testosterone cypionate injections via Verge",
       "$160/mo",
@@ -364,7 +300,7 @@
       "2026-12-12"
     ],
     [
-      30,
+      24,
       "Male Excel",
       "Testosterone cypionate injections via Male Excel",
       "from $161.50/mo",
@@ -375,7 +311,7 @@
       "2026-12-05"
     ],
     [
-      31,
+      25,
       "ARSYNL Rx",
       "Testosterone cypionate injections via ARSYNL Rx",
       "$169/mo",
@@ -386,7 +322,7 @@
       "2026-12-02"
     ],
     [
-      32,
+      26,
       "Elevated Health",
       "Compounded testosterone injections via Elevated Health",
       "$169/mo",
@@ -397,7 +333,7 @@
       "2026-12-04"
     ],
     [
-      33,
+      27,
       "HealthRX",
       "Testosterone cypionate injections via HealthRX",
       "$179/mo",
@@ -408,7 +344,7 @@
       "2026-12-12"
     ],
     [
-      34,
+      28,
       "Reboost",
       "Compounded testosterone cypionate injections via Reboost",
       "from $179/mo",
@@ -419,18 +355,7 @@
       "2026-12-13"
     ],
     [
-      35,
-      "Tuyo Health",
-      "Testosterone injections via Tuyo Health",
-      "$179/mo",
-      "$179",
-      "$179",
-      "month to month",
-      "no",
-      "2026-12-07"
-    ],
-    [
-      36,
+      29,
       "Healthspan",
       "Compounded testosterone cypionate injections via Healthspan",
       "$184.07/mo",
@@ -441,7 +366,7 @@
       "2026-12-07"
     ],
     [
-      37,
+      30,
       "Nu Image Medical",
       "Testosterone cypionate injections via Nu Image Medical",
       "$189/mo",
@@ -452,7 +377,7 @@
       "2026-12-03"
     ],
     [
-      38,
+      31,
       "Royal Medical Center",
       "All-Inclusive TRT (testosterone injections) via Royal Medical Center",
       "$195/mo",
@@ -463,7 +388,7 @@
       "2026-12-04"
     ],
     [
-      39,
+      32,
       "Enhanced",
       "Compounded testosterone cypionate injections via Enhanced",
       "$199/mo",
@@ -474,7 +399,7 @@
       "2026-12-11"
     ],
     [
-      40,
+      33,
       "Maximus",
       "Compounded testosterone injections via Maximus",
       "$199.99/mo",
@@ -485,7 +410,7 @@
       "2026-12-02"
     ],
     [
-      41,
+      34,
       "Precision Telemed",
       "Compounded testosterone injections with anastrozole via Precision Telemed",
       "$199.99/mo",
@@ -496,7 +421,7 @@
       "2026-12-12"
     ],
     [
-      42,
+      35,
       "Tmates",
       "Compounded testosterone cypionate injections via Tmates",
       "$200/mo",
@@ -507,7 +432,7 @@
       "2026-12-01"
     ],
     [
-      43,
+      36,
       "Hims",
       "Generic testosterone cypionate injections via Hims",
       "from $159/mo + Care+",
@@ -518,7 +443,7 @@
       "2026-12-10"
     ],
     [
-      44,
+      37,
       "Fountain TRT",
       "Testosterone cypionate injections via Fountain TRT",
       "$199/28 days",
@@ -529,7 +454,7 @@
       "2026-12-11"
     ],
     [
-      45,
+      38,
       "Rex MD",
       "Testosterone cypionate, testosterone gel or clomiphene via Rex MD",
       "from $250/mo",
@@ -540,7 +465,7 @@
       "2026-12-07"
     ],
     [
-      46,
+      39,
       "Matrix Reformed",
       "Compounded testosterone injections with Pregnyl (hCG) via Matrix Reformed",
       "$255/mo",
@@ -551,7 +476,7 @@
       "2026-12-07"
     ],
     [
-      47,
+      40,
       "TRTBOSS",
       "Testosterone injections with hCG via TRTBOSS",
       "$299/mo",
@@ -562,7 +487,7 @@
       "2026-12-10"
     ],
     [
-      48,
+      41,
       "Maximus",
       "Compounded testosterone injections with hCG via Maximus",
       "$299.99/mo on its 10-month plan",
@@ -573,7 +498,7 @@
       "2026-12-02"
     ],
     [
-      49,
+      42,
       "Hendrx Health",
       "Testosterone cypionate (all-inclusive membership) via Hendrx Health",
       "$395/mo",
@@ -582,11 +507,96 @@
       "month to month",
       "no",
       "2026-12-07"
+    ],
+    [
+      "not ranked",
+      "BiltRx",
+      "Compounded testosterone cypionate injections via BiltRx",
+      "$65/mo + $80 consult and shipping an order",
+      "not known: fees billed beside it",
+      "$65",
+      "3-month plan",
+      "yes",
+      "2026-12-06"
+    ],
+    [
+      "not ranked",
+      "Atlas HRT",
+      "Testosterone cypionate injections via Atlas HRT",
+      "from $92/mo",
+      "not known: fees billed beside it",
+      "$92",
+      "plan length not stated",
+      "no",
+      "2026-12-07"
+    ],
+    [
+      "not ranked",
+      "TRT Kingdom",
+      "Testosterone cypionate injections via TRT Kingdom",
+      "$99/mo",
+      "not known: fees billed beside it",
+      "$99",
+      "2.5-month plan",
+      "no",
+      "2026-12-11"
+    ],
+    [
+      "not ranked",
+      "AlphaMD",
+      "Testosterone injections via AlphaMD",
+      "$129/mo",
+      "not known: fees billed beside it",
+      "$129",
+      "3-month plan",
+      "no",
+      "2026-12-12"
+    ],
+    [
+      "not ranked",
+      "GobyMeds",
+      "Testosterone cypionate injections via GobyMeds",
+      "from $133/mo",
+      "not known: fees billed beside it",
+      "$133",
+      "3-month plan",
+      "no",
+      "2026-12-07"
+    ],
+    [
+      "not ranked",
+      "Low T Center",
+      "Self-inject testosterone (pre-filled syringes) via Low T Center",
+      "$135/mo + $135 a follow-up visit",
+      "not known: fees billed beside it",
+      "$135",
+      "plan length not stated",
+      "no",
+      "2026-12-06"
+    ],
+    [
+      "not ranked",
+      "Tuyo Health",
+      "Testosterone injections via Tuyo Health",
+      "$179/mo",
+      "not known: fees billed beside it",
+      "$179",
+      "month to month",
+      "no",
+      "2026-12-07"
     ]
   ],
   "notes": [
     "Every figure is computed from 112 current price quotes in TRTcompare.co's catalog of 57 US online TRT clinics, each read on the clinic's own web page between 2026-12-01 to 2026-12-13 (12 older or unpriced quotes left out).",
     "A month is the price for 30 days: a price per supply of days (a 90-day supply) is divided by the days. The medicine alone leaves out a clinic's care fee held inside its price; a month with required membership adds back the membership the clinic says the medicine cannot be had without. Labs and one-time fees are in the first-year benchmark.",
-    "Prices are cash prices before insurance, HSA/FSA or any discount code."
+    "Prices are cash prices before insurance, HSA/FSA or any discount code.",
+    "A quote is ranked only where its month is all-in: a price that leaves out labs, visits, consults or shipping billed beside it is listed after the ranked rows, as on trtcompare.co's own price lists.",
+    "Not ranked: BiltRx's price leaves out a $50 consult fee and $30 shipping on every order, the consult billed once every 12 weeks; labs are billed apart, $130 at a lab or $145 with a home kit to start and $110 or $133 at renewal (the clinic's own words).",
+    "Not ranked: Atlas HRT's price leaves out labs at $199 (or your own recent labs) and a $50 yearly physician visit (the clinic's own words).",
+    "Not ranked: TRT Kingdom's price leaves out a $100 new-patient start lab panel (or upload qualifying labs from the last 6 to 9 months free), a one-time $99 first provider appointment, and $149 follow-up lab panels (6 to 8 weeks after starting or changing dose; every 6 months once stable) (the clinic's own words).",
+    "Not ranked: AlphaMD's price leaves out a mandatory $49 consultation and an $88 follow-up lab panel (required baseline labs covered) (the clinic's own words).",
+    "Not ranked: GobyMeds's price leaves out lab work at $115 a panel, at the start and every 90 days (the clinic's own words).",
+    "Not ranked: Low T Center's price leaves out a $135 follow-up visit with labs every 5 weeks at first and every 3 months once stable, and a $135 confirmation test to start (the clinic's own words).",
+    "Not ranked: Tuyo Health's price leaves out lab testing at $99 every 3 months once on the protocol, after first labs and a doctor visit at $99 (listed at $170) (the clinic's own words)."
   ]
 }
