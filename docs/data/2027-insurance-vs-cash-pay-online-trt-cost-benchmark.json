@@ -1,0 +1,74 @@
+{
+  "title": "Insurance vs Cash-Pay Online TRT in 2027: Medicare, TRICARE, Aetna, Cigna, UHC & BCBS Benchmark",
+  "subtitle": "Real 2027 first-year cost comparison between commercial insurance prior-authorization TRT, in-person clinics, and cash-pay US telehealth TRT clinics.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/insurance",
+  "summary": "Most US commercial insurers (Aetna, Cigna, UnitedHealthcare, BCBS) and Medicare/TRICARE require two separate morning total testosterone labs below 264 to 300 ng/dL plus prior authorization, whereas cash-pay online TRT clinics run $701 to $4,740 in Year 1 (median $1,837) across 45 ranked clinics.",
+  "headers": [
+    "Payer / Path",
+    "Typical Qualifying Threshold",
+    "Prior Auth / Visits",
+    "Estimated Year 1 Out-of-Pocket",
+    "Live Guide"
+  ],
+  "rows": [
+    [
+      "Cash-Pay Online TRT (Lowest Ranked)",
+      "Clinician review + baseline panel",
+      "Telehealth video, no insurer PA",
+      "$701/yr (Hone Health)",
+      "https://trtcompare.co/cheapest/online-trt-clinics"
+    ],
+    [
+      "Cash-Pay Online TRT (Market Median)",
+      "Clinician review + baseline panel",
+      "Telehealth video, 45 clinics ranked",
+      "$1,837/yr median",
+      "https://trtcompare.co/trt-cost"
+    ],
+    [
+      "Medicare Part B / Part D",
+      "2 morning labs below normal range + symptoms",
+      "In-person/enrolled clinician + PA",
+      "Part D copay + 20% Part B visits/labs",
+      "https://trtcompare.co/insurance/medicare"
+    ],
+    [
+      "TRICARE",
+      "2 morning total T labs <300 ng/dL (typical)",
+      "Prior authorization required",
+      "TRICARE pharmacy copay + MTF/network visits",
+      "https://trtcompare.co/insurance/tricare"
+    ],
+    [
+      "Aetna / Cigna / UHC / BCBS",
+      "2 separate AM labs below lab cutoff (~264-300 ng/dL)",
+      "Prior auth + specialist/PCP copays",
+      "Deductible + copays ($300-$1,800+/yr typical)",
+      "https://trtcompare.co/insurance"
+    ]
+  ],
+  "notes": [
+    "14 online TRT clinics listed on TRTcompare.co explicitly state HSA/FSA card acceptance for cash plans.",
+    "Under the DEA final rule (21 CFR 1307.42), video prescribing of Schedule III testosterone continues unchanged through Aug 15, 2027, then under the new Telemedicine Prescribing Registration."
+  ],
+  "relatedUrls": [
+    {
+      "label": "Does insurance cover online TRT? Full insurer breakdown",
+      "url": "https://trtcompare.co/insurance"
+    },
+    {
+      "label": "TRT cost with vs without insurance (2027)",
+      "url": "https://trtcompare.co/insurance/trt-cost-with-vs-without-insurance"
+    },
+    {
+      "label": "Medicare TRT coverage rules",
+      "url": "https://trtcompare.co/insurance/medicare"
+    },
+    {
+      "label": "HSA & FSA eligible online TRT clinics",
+      "url": "https://trtcompare.co/prices/hsa-fsa"
+    }
+  ]
+}

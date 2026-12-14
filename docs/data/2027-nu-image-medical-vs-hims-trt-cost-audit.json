@@ -1,0 +1,65 @@
+{
+  "title": "Nu Image Medical vs Hims (2027): Multi-Month TRT, Enclomiphene & Care+ Membership First-Year Cost",
+  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of Nu Image Medical and Hims from live US clinic pages.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/providers/compare/nu-image-medical-vs-hims",
+  "summary": "Hims costs less in Year 1 ($1,536 vs $2,397, a $861 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "headers": [
+    "Clinic",
+    "Starting Monthly Quote",
+    "Membership Fee",
+    "Lab Work",
+    "Year 1 All-In Total",
+    "Trustpilot",
+    "Cancel Terms"
+  ],
+  "rows": [
+    [
+      "Nu Image Medical",
+      "$149/mo (enclomiphene)",
+      "Included / $0",
+      "Extra ($129 initial)",
+      "$2,397/yr ($199.75/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ],
+    [
+      "Hims",
+      "$49/mo (enclomiphene)",
+      "$49/mo separate",
+      "Included",
+      "$1,536/yr ($128/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ]
+  ],
+  "notes": [
+    "Nu Image Medical lab model: \"No. The at-home kit is $129 with shipping included and is billed separately.\"; \"Upload a lab report from the last 90 days that includes Total Testosterone and Free Testosterone.\"",
+    "Hims lab model: \"An active Care+ plan (auto-renews at $49/month) is required to receive medication\"; Care+ includes two lab tests a year, provider review of results and dose adjustments. Its page does not price the first at-home test.",
+    "2027 DEA telemedicine status: Nu Image Medical (If you use telehealth for any care that involves a controlled medication, ask your provider how these rules apply to your...); Hims (Thanks to this new rule, qualified clinicians can now prescribe testosterone through telehealth consultations, with clear and...).",
+    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
+  ],
+  "relatedUrls": [
+    {
+      "label": "Nu Image Medical vs Hims live interactive comparison",
+      "url": "https://trtcompare.co/providers/compare/nu-image-medical-vs-hims"
+    },
+    {
+      "label": "Nu Image Medical 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/nu-image-medical"
+    },
+    {
+      "label": "Hims 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/hims"
+    },
+    {
+      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
+      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
+    },
+    {
+      "label": "2027 Online TRT Hidden Fees Audit",
+      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
+    }
+  ]
+}

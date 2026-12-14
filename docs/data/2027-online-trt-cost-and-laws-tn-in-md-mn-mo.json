@@ -1,0 +1,86 @@
+{
+  "title": "2027 Online TRT Cost & State Telehealth Laws: Tennessee, Indiana, Maryland, Minnesota & Missouri",
+  "subtitle": "State-by-state 2027 online TRT clinic availability, lowest cash monthly prices, and CCHP-cited telehealth prescribing rules across TN, IN, MD, MN, and MO.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/prices/states/tennessee",
+  "summary": "State-specific 2027 cash cost and telehealth prescribing audit covering Tennessee, Indiana, Maryland, Minnesota, Missouri. Documented clinic counts, lowest Year-1 all-in totals, and state controlled-substance telehealth rules cited from CCHP and state medical boards.",
+  "headers": [
+    "State",
+    "Documented Clinics",
+    "Lowest Year 1 All-In",
+    "State Telehealth Rule Summary",
+    "Live State Page"
+  ],
+  "rows": [
+    [
+      "Tennessee",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/tennessee"
+    ],
+    [
+      "Indiana",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/indiana"
+    ],
+    [
+      "Maryland",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/maryland"
+    ],
+    [
+      "Minnesota",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/minnesota"
+    ],
+    [
+      "Missouri",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/missouri"
+    ]
+  ],
+  "notes": [
+    "Enclomiphene and clomiphene are not Schedule III controlled substances and are not subject to DEA controlled-substance in-person prescribing restrictions.",
+    "Always confirm live clinician licensure in your state at intake before paying for labs."
+  ],
+  "relatedUrls": [
+    {
+      "label": "2027 Online TRT in Tennessee",
+      "url": "https://trtcompare.co/prices/states/tennessee"
+    },
+    {
+      "label": "2027 Online TRT in Indiana",
+      "url": "https://trtcompare.co/prices/states/indiana"
+    },
+    {
+      "label": "2027 Online TRT in Maryland",
+      "url": "https://trtcompare.co/prices/states/maryland"
+    },
+    {
+      "label": "2027 Online TRT in Minnesota",
+      "url": "https://trtcompare.co/prices/states/minnesota"
+    },
+    {
+      "label": "2027 Online TRT in Missouri",
+      "url": "https://trtcompare.co/prices/states/missouri"
+    },
+    {
+      "label": "All 50 US states + DC TRT price & law directory",
+      "url": "https://trtcompare.co/prices/states"
+    },
+    {
+      "label": "2027 DEA Telemedicine Final Rule explainer",
+      "url": "https://trtcompare.co/trt-telehealth-rule"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Healthspan vs Hone Health (2027): Membership Fees, Enclomiphene & Trustpilot Review Audit",
+  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of Healthspan and Hone Health from live US clinic pages.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/providers/compare/healthspan-vs-hone-health",
+  "summary": "Hone Health costs less in Year 1 ($701 vs $2,209, a $1,508 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "headers": [
+    "Clinic",
+    "Starting Monthly Quote",
+    "Membership Fee",
+    "Lab Work",
+    "Year 1 All-In Total",
+    "Trustpilot",
+    "Cancel Terms"
+  ],
+  "rows": [
+    [
+      "Healthspan",
+      "$159/mo (enclomiphene)",
+      "$99/mo separate",
+      "Included",
+      "$2,209/yr ($184.07/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ],
+    [
+      "Hone Health",
+      "$22/mo (anastrozole)",
+      "$25/mo separate",
+      "Extra ($65 initial)",
+      "$701/yr ($58.42/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ]
+  ],
+  "notes": [
+    "Healthspan lab model: \"Membership covers baseline hormone testing, regular follow-up labs, and clinician-guided dose management\"; \"Complete your baseline hormone panel at one of 2,000+ partner labs to ensure safe, precise prescribing.\"; \"We primarily partner with Quest Diagnostics.\" Its checkout bills the membership at $297 every 3 months or $950 a year.",
+    "Hone Health lab model: First biomarker test and consult \"$65\" (from $165); medication \"+ membership\", \"Basic - $25/month\" or \"Premium - $155/month\". Its TRT page does not price later lab tests.",
+    "2027 DEA telemedicine status: Healthspan (no post-rule statement found on site as of 2026-12-12); Hone Health (no post-rule statement found on site as of 2026-12-12).",
+    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
+  ],
+  "relatedUrls": [
+    {
+      "label": "Healthspan vs Hone Health live interactive comparison",
+      "url": "https://trtcompare.co/providers/compare/healthspan-vs-hone-health"
+    },
+    {
+      "label": "Healthspan 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/healthspan"
+    },
+    {
+      "label": "Hone Health 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/hone-health"
+    },
+    {
+      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
+      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
+    },
+    {
+      "label": "2027 Online TRT Hidden Fees Audit",
+      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
+    }
+  ]
+}

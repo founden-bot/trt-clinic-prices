@@ -1,0 +1,86 @@
+{
+  "title": "2027 Online TRT Cost & State Telehealth Laws: Oregon, Oklahoma, Nevada, Utah & Kentucky",
+  "subtitle": "State-by-state 2027 online TRT clinic availability, lowest cash monthly prices, and CCHP-cited telehealth prescribing rules across OR, OK, NV, UT, and KY.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/prices/states/oregon",
+  "summary": "State-specific 2027 cash cost and telehealth prescribing audit covering Oregon, Oklahoma, Nevada, Utah, Kentucky. Documented clinic counts, lowest Year-1 all-in totals, and state controlled-substance telehealth rules cited from CCHP and state medical boards.",
+  "headers": [
+    "State",
+    "Documented Clinics",
+    "Lowest Year 1 All-In",
+    "State Telehealth Rule Summary",
+    "Live State Page"
+  ],
+  "rows": [
+    [
+      "Oregon",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/oregon"
+    ],
+    [
+      "Oklahoma",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/oklahoma"
+    ],
+    [
+      "Nevada",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/nevada"
+    ],
+    [
+      "Utah",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/utah"
+    ],
+    [
+      "Kentucky",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/kentucky"
+    ]
+  ],
+  "notes": [
+    "Enclomiphene and clomiphene are not Schedule III controlled substances and are not subject to DEA controlled-substance in-person prescribing restrictions.",
+    "Always confirm live clinician licensure in your state at intake before paying for labs."
+  ],
+  "relatedUrls": [
+    {
+      "label": "2027 Online TRT in Oregon",
+      "url": "https://trtcompare.co/prices/states/oregon"
+    },
+    {
+      "label": "2027 Online TRT in Oklahoma",
+      "url": "https://trtcompare.co/prices/states/oklahoma"
+    },
+    {
+      "label": "2027 Online TRT in Nevada",
+      "url": "https://trtcompare.co/prices/states/nevada"
+    },
+    {
+      "label": "2027 Online TRT in Utah",
+      "url": "https://trtcompare.co/prices/states/utah"
+    },
+    {
+      "label": "2027 Online TRT in Kentucky",
+      "url": "https://trtcompare.co/prices/states/kentucky"
+    },
+    {
+      "label": "All 50 US states + DC TRT price & law directory",
+      "url": "https://trtcompare.co/prices/states"
+    },
+    {
+      "label": "2027 DEA Telemedicine Final Rule explainer",
+      "url": "https://trtcompare.co/trt-telehealth-rule"
+    }
+  ]
+}

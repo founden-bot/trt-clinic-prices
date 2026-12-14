@@ -1,0 +1,65 @@
+{
+  "title": "FEEL30 vs Hims (2027): All-Inclusive TRT vs Care+ Membership First-Year Cost",
+  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of FEEL30 and Hims from live US clinic pages.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/providers/compare/feel30-vs-hims",
+  "summary": "Hims costs less in Year 1 ($1,536 vs $1,887, a $351 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "headers": [
+    "Clinic",
+    "Starting Monthly Quote",
+    "Membership Fee",
+    "Lab Work",
+    "Year 1 All-In Total",
+    "Trustpilot",
+    "Cancel Terms"
+  ],
+  "rows": [
+    [
+      "FEEL30",
+      "$149/mo (testosterone)",
+      "Included / $0",
+      "Included after $99 start",
+      "$1,887/yr ($157.25/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ],
+    [
+      "Hims",
+      "$49/mo (enclomiphene)",
+      "$49/mo separate",
+      "Included",
+      "$1,536/yr ($128/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ]
+  ],
+  "notes": [
+    "FEEL30 lab model: \"initial labs (at-home test kit or concierge nurse visit) are $99, or $49 if you already have labs. After that, medication, doctor visits, ongoing labs and shipping are all included from $149/mo.\"",
+    "Hims lab model: \"An active Care+ plan (auto-renews at $49/month) is required to receive medication\"; Care+ includes two lab tests a year, provider review of results and dose adjustments. Its page does not price the first at-home test.",
+    "2027 DEA telemedicine status: FEEL30 (no post-rule statement found on site as of 2026-12-12); Hims (Thanks to this new rule, qualified clinicians can now prescribe testosterone through telehealth consultations, with clear and...).",
+    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
+  ],
+  "relatedUrls": [
+    {
+      "label": "FEEL30 vs Hims live interactive comparison",
+      "url": "https://trtcompare.co/providers/compare/feel30-vs-hims"
+    },
+    {
+      "label": "FEEL30 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/feel30"
+    },
+    {
+      "label": "Hims 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/hims"
+    },
+    {
+      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
+      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
+    },
+    {
+      "label": "2027 Online TRT Hidden Fees Audit",
+      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
+    }
+  ]
+}

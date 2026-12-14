@@ -1,0 +1,65 @@
+{
+  "title": "AlphaMD vs TRT Nation (2027): Labs-First TRT Pricing, Discounts & First-Year Cost",
+  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of AlphaMD and TRT Nation from live US clinic pages.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/providers/compare/alphamd-vs-trt-nation",
+  "summary": "TRT Nation costs less in Year 1 ($1,458 vs $1,685, a $227.12 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "headers": [
+    "Clinic",
+    "Starting Monthly Quote",
+    "Membership Fee",
+    "Lab Work",
+    "Year 1 All-In Total",
+    "Trustpilot",
+    "Cancel Terms"
+  ],
+  "rows": [
+    [
+      "AlphaMD",
+      "$129/mo (testosterone)",
+      "Included / $0",
+      "Extra / unstated",
+      "$1,685/yr ($140.42/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ],
+    [
+      "TRT Nation",
+      "$99.99/mo (enclomiphene)",
+      "Included / $0",
+      "Extra ($129 initial)",
+      "$1,458/yr ($121.49/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ]
+  ],
+  "notes": [
+    "AlphaMD lab model: \"AlphaMD covers required baseline testing ordered through its process. Every TRT patient pays $88 for the mandatory follow-up panel unless a current promotion explicitly discounts it.\" Its comparison page also lists a mandatory $49 consultation ($1,313 first-year annual-plan example on its $1,176 annual plan).",
+    "TRT Nation lab model: trtnation.com/lab-orders/ and /faqs/: \"TRT Bloodwork - $129 (includes TT, CBC, CMP, E2, *PSA)\"; \"TRT and Weight Loss Bloodwork - $179 (includes TT, CBC, CMP, E2, TSH, *PSA)\"; \"We require blood work after the first 10 weeks of treatment, 6 months after the first lab appointment, and then once yearly thereafter.\"; /pay/new-patient/: \"I'll upload my own labs later: Free Today (Labs must be no older than 6 months ... No at-home saliva or finger-prick kits).\"",
+    "2027 DEA telemedicine status: AlphaMD (No final federal rule currently says that every telehealth testosterone patient must complete an in-person visit in 2027. ......); TRT Nation (no post-rule statement found on site as of 2026-12-12).",
+    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
+  ],
+  "relatedUrls": [
+    {
+      "label": "AlphaMD vs TRT Nation live interactive comparison",
+      "url": "https://trtcompare.co/providers/compare/alphamd-vs-trt-nation"
+    },
+    {
+      "label": "AlphaMD 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/alphamd"
+    },
+    {
+      "label": "TRT Nation 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/trt-nation"
+    },
+    {
+      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
+      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
+    },
+    {
+      "label": "2027 Online TRT Hidden Fees Audit",
+      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
+    }
+  ]
+}

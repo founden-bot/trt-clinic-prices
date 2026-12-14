@@ -1,0 +1,65 @@
+{
+  "title": "GoProLean vs Hims (2027): Itemized Cash TRT vs Care+ Subscription Cost",
+  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of GoProLean and Hims from live US clinic pages.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/providers/compare/goprolean-vs-hims",
+  "summary": "Hims costs less in Year 1 ($1,536 vs $1,548, a $12 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "headers": [
+    "Clinic",
+    "Starting Monthly Quote",
+    "Membership Fee",
+    "Lab Work",
+    "Year 1 All-In Total",
+    "Trustpilot",
+    "Cancel Terms"
+  ],
+  "rows": [
+    [
+      "GoProLean",
+      "$66.33/mo (enclomiphene)",
+      "Included / $0",
+      "Included",
+      "$1,548/yr ($129/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ],
+    [
+      "Hims",
+      "$49/mo (enclomiphene)",
+      "$49/mo separate",
+      "Included",
+      "$1,536/yr ($128/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ]
+  ],
+  "notes": [
+    "GoProLean lab model: \"Bloodwork is required before treatment and is included in the price.\"; \"Baseline bloodwork typically covers total and free testosterone, estradiol, and a CBC, with PSA depending on your age. Follow-ups continue through treatment.\"",
+    "Hims lab model: \"An active Care+ plan (auto-renews at $49/month) is required to receive medication\"; Care+ includes two lab tests a year, provider review of results and dose adjustments. Its page does not price the first at-home test.",
+    "2027 DEA telemedicine status: GoProLean (no post-rule statement found on site as of 2026-12-12); Hims (Thanks to this new rule, qualified clinicians can now prescribe testosterone through telehealth consultations, with clear and...).",
+    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
+  ],
+  "relatedUrls": [
+    {
+      "label": "GoProLean vs Hims live interactive comparison",
+      "url": "https://trtcompare.co/providers/compare/goprolean-vs-hims"
+    },
+    {
+      "label": "GoProLean 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/goprolean"
+    },
+    {
+      "label": "Hims 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/hims"
+    },
+    {
+      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
+      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
+    },
+    {
+      "label": "2027 Online TRT Hidden Fees Audit",
+      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
+    }
+  ]
+}

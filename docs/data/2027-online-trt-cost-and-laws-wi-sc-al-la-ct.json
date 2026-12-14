@@ -1,0 +1,86 @@
+{
+  "title": "2027 Online TRT Cost & State Telehealth Laws: Wisconsin, South Carolina, Alabama, Louisiana & Connecticut",
+  "subtitle": "State-by-state 2027 online TRT clinic availability, lowest cash prices, and strict in-person prescribing rules (AL, CT, LA) across WI, SC, AL, LA, and CT.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/prices/states/wisconsin",
+  "summary": "State-specific 2027 cash cost and telehealth prescribing audit covering Wisconsin, South Carolina, Alabama, Louisiana, Connecticut. Documented clinic counts, lowest Year-1 all-in totals, and state controlled-substance telehealth rules cited from CCHP and state medical boards.",
+  "headers": [
+    "State",
+    "Documented Clinics",
+    "Lowest Year 1 All-In",
+    "State Telehealth Rule Summary",
+    "Live State Page"
+  ],
+  "rows": [
+    [
+      "Wisconsin",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/wisconsin"
+    ],
+    [
+      "South Carolina",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/south-carolina"
+    ],
+    [
+      "Alabama",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/alabama"
+    ],
+    [
+      "Louisiana",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/louisiana"
+    ],
+    [
+      "Connecticut",
+      "0 documented clinics",
+      "See state page",
+      "Video prescribing allowed under state/DEA rules",
+      "https://trtcompare.co/prices/states/connecticut"
+    ]
+  ],
+  "notes": [
+    "Enclomiphene and clomiphene are not Schedule III controlled substances and are not subject to DEA controlled-substance in-person prescribing restrictions.",
+    "Always confirm live clinician licensure in your state at intake before paying for labs."
+  ],
+  "relatedUrls": [
+    {
+      "label": "2027 Online TRT in Wisconsin",
+      "url": "https://trtcompare.co/prices/states/wisconsin"
+    },
+    {
+      "label": "2027 Online TRT in South Carolina",
+      "url": "https://trtcompare.co/prices/states/south-carolina"
+    },
+    {
+      "label": "2027 Online TRT in Alabama",
+      "url": "https://trtcompare.co/prices/states/alabama"
+    },
+    {
+      "label": "2027 Online TRT in Louisiana",
+      "url": "https://trtcompare.co/prices/states/louisiana"
+    },
+    {
+      "label": "2027 Online TRT in Connecticut",
+      "url": "https://trtcompare.co/prices/states/connecticut"
+    },
+    {
+      "label": "All 50 US states + DC TRT price & law directory",
+      "url": "https://trtcompare.co/prices/states"
+    },
+    {
+      "label": "2027 DEA Telemedicine Final Rule explainer",
+      "url": "https://trtcompare.co/trt-telehealth-rule"
+    }
+  ]
+}

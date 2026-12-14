@@ -1,0 +1,65 @@
+{
+  "title": "GoProLean vs TRT Nation (2027): No-Membership TRT Pricing & Labs Compared",
+  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of GoProLean and TRT Nation from live US clinic pages.",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "canonicalUrl": "https://trtcompare.co/providers/compare/goprolean-vs-trt-nation",
+  "summary": "TRT Nation costs less in Year 1 ($1,458 vs $1,548, a $90.12 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "headers": [
+    "Clinic",
+    "Starting Monthly Quote",
+    "Membership Fee",
+    "Lab Work",
+    "Year 1 All-In Total",
+    "Trustpilot",
+    "Cancel Terms"
+  ],
+  "rows": [
+    [
+      "GoProLean",
+      "$66.33/mo (enclomiphene)",
+      "Included / $0",
+      "Included",
+      "$1,548/yr ($129/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ],
+    [
+      "TRT Nation",
+      "$99.99/mo (enclomiphene)",
+      "Included / $0",
+      "Extra ($129 initial)",
+      "$1,458/yr ($121.49/mo all-in)",
+      "Under 10 reviews / BBB",
+      "See clinic terms"
+    ]
+  ],
+  "notes": [
+    "GoProLean lab model: \"Bloodwork is required before treatment and is included in the price.\"; \"Baseline bloodwork typically covers total and free testosterone, estradiol, and a CBC, with PSA depending on your age. Follow-ups continue through treatment.\"",
+    "TRT Nation lab model: trtnation.com/lab-orders/ and /faqs/: \"TRT Bloodwork - $129 (includes TT, CBC, CMP, E2, *PSA)\"; \"TRT and Weight Loss Bloodwork - $179 (includes TT, CBC, CMP, E2, TSH, *PSA)\"; \"We require blood work after the first 10 weeks of treatment, 6 months after the first lab appointment, and then once yearly thereafter.\"; /pay/new-patient/: \"I'll upload my own labs later: Free Today (Labs must be no older than 6 months ... No at-home saliva or finger-prick kits).\"",
+    "2027 DEA telemedicine status: GoProLean (no post-rule statement found on site as of 2026-12-12); TRT Nation (no post-rule statement found on site as of 2026-12-12).",
+    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
+  ],
+  "relatedUrls": [
+    {
+      "label": "GoProLean vs TRT Nation live interactive comparison",
+      "url": "https://trtcompare.co/providers/compare/goprolean-vs-trt-nation"
+    },
+    {
+      "label": "GoProLean 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/goprolean"
+    },
+    {
+      "label": "TRT Nation 2027 TRT pricing & terms",
+      "url": "https://trtcompare.co/providers/trt-nation"
+    },
+    {
+      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
+      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
+    },
+    {
+      "label": "2027 Online TRT Hidden Fees Audit",
+      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
+    }
+  ]
+}
