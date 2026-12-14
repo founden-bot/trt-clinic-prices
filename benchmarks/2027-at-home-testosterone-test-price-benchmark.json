@@ -1,0 +1,67 @@
+{
+  "title": "2027 benchmark: what a testosterone test costs without a doctor's visit",
+  "question": "How much does an at-home or self-ordered testosterone blood test cost in the US, and where can't you order one?",
+  "summary": "4 US tests read: Walk-In Lab $59, Everlywell $69, Private MD Labs $69, myLAB Box $79. Most cannot be ordered to New York, New Jersey or Rhode Island, whose laws require a doctor's order.",
+  "published": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "source": "TRTcompare.co",
+  "live_page": "https://trtcompare.co/testosterone-test-online",
+  "related": [
+    "https://trtcompare.co/trt-labs",
+    "https://trtcompare.co/testosterone-levels"
+  ],
+  "figures": {
+    "tests": 4,
+    "lowest": 59
+  },
+  "columns": [
+    "Provider",
+    "Test",
+    "Price",
+    "How the sample is taken",
+    "Not available in",
+    "Reader code",
+    "Read on"
+  ],
+  "rows": [
+    [
+      "Walk-In Lab",
+      "Testosterone Total Serum Test",
+      "$59",
+      "walk-in venous blood draw",
+      "NY; NJ; RI",
+      "",
+      "2026-12-08"
+    ],
+    [
+      "Everlywell",
+      "Testosterone Test",
+      "$69",
+      "at-home finger-prick kit",
+      "NY",
+      "",
+      "2026-11-24"
+    ],
+    [
+      "Private MD Labs",
+      "Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS)",
+      "$69",
+      "Quest or Labcorp venous blood draw",
+      "NY; NJ; RI",
+      "RICHARD436 (15% off every Quest or Labcorp panel)",
+      "2026-12-04"
+    ],
+    [
+      "myLAB Box",
+      "At-Home Testosterone Test ($79) & Men's Health Panel ($259)",
+      "$79",
+      "at-home mail-in kit",
+      "NY",
+      "",
+      "2026-12-13"
+    ]
+  ],
+  "notes": [
+    "Prices and states are each provider's own published terms, before any code."
+  ]
+}

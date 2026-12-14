@@ -1,0 +1,52 @@
+{
+  "title": "2027 benchmark: compounded vs FDA-approved testosterone prices online",
+  "question": "Do compounded testosterone products cost less than FDA-approved ones at US online TRT clinics?",
+  "summary": "Across 73 current testosterone quotes, compounded products have a median of $149 a month (27 quotes) and products a clinic calls FDA-approved or names by brand $179 (7 quotes). The label comes only from each clinic's own page: where a page does not say, the quote is counted as not stated.",
+  "published": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "source": "TRTcompare.co",
+  "live_page": "https://trtcompare.co/drugs/testosterone",
+  "related": [
+    "https://trtcompare.co/prices",
+    "https://trtcompare.co/compare/testosterone-cypionate-vs-enanthate"
+  ],
+  "figures": {
+    "compounded_median": 149,
+    "fda_median": 179
+  },
+  "columns": [
+    "Group",
+    "Quotes",
+    "Lowest a month",
+    "Median a month",
+    "Highest a month"
+  ],
+  "rows": [
+    [
+      "Compounded (the clinic says so)",
+      27,
+      "$60",
+      "$149",
+      "$300"
+    ],
+    [
+      "FDA-approved or brand (the clinic says so)",
+      7,
+      "$123",
+      "$179",
+      "$260"
+    ],
+    [
+      "Not stated",
+      39,
+      "$28",
+      "$149",
+      "$395"
+    ]
+  ],
+  "notes": [
+    "Every figure is computed from 112 current price quotes in TRTcompare.co's catalog of 57 US online TRT clinics, each read on the clinic's own web page between 2026-12-01 to 2026-12-13 (12 older or unpriced quotes left out).",
+    "A month is the price for 30 days: a price per supply of days (a 90-day supply) is divided by the days. The medicine alone leaves out a clinic's care fee held inside its price; a month with required membership adds back the membership the clinic says the medicine cannot be had without. Labs and one-time fees are in the first-year benchmark.",
+    "Prices are cash prices before insurance, HSA/FSA or any discount code."
+  ]
+}

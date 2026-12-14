@@ -108,9 +108,9 @@ A first year is twelve months of the clinic's cheapest month-to-month testostero
 
 | Provider | Panel | Cash Price | Draw Method | Excluded States | Reader Code |
 | --- | --- | ---: | --- | --- | --- |
-| Everlywell | Testosterone Test | $69 | at-home finger-prick kit | NY | — |
+| Everlywell | Testosterone Test | $69 | at-home finger-prick kit | NY |, |
 | Private MD Labs | Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS) | $69 | Quest or Labcorp venous blood draw | NY; NJ; RI | `RICHARD436` (15% off every Quest or Labcorp panel) |
-| Walk-In Lab | Testosterone Total Serum Test | $59 | walk-in venous blood draw | NY; NJ; RI | — |
+| Walk-In Lab | Testosterone Total Serum Test | $59 | walk-in venous blood draw | NY; NJ; RI |, |
 
 ## 2027 Data-Backed Benchmark Guides
 
@@ -170,12 +170,36 @@ A first year is twelve months of the clinic's cheapest month-to-month testostero
 - **TRT Nation**: [prices and plans](https://trtcompare.co/providers/trt-nation) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/trt-nation/legit)
 - **TRTBOSS**: [prices and plans](https://trtcompare.co/providers/trtboss) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/trtboss/legit)
 - **Tuyo Health**: [prices and plans](https://trtcompare.co/providers/tuyo-health) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/tuyo-health/legit)
-- **T·TIME**: [prices and plans](https://trtcompare.co/providers/t-time) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/t-time/legit) — reader code `TRTCOMPARE` (13% off a first purchase for TRTcompare.co readers)
+- **T·TIME**: [prices and plans](https://trtcompare.co/providers/t-time) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/t-time/legit), reader code `TRTCOMPARE` (13% off a first purchase for TRTcompare.co readers)
 - **Verge**: [prices and plans](https://trtcompare.co/providers/verge) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/verge/legit)
 - **VevaMD**: [prices and plans](https://trtcompare.co/providers/vevamd) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/vevamd/legit)
 - **Vyta**: [prices and plans](https://trtcompare.co/providers/vyta) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/vyta/legit)
 - **Ways2Well**: [prices and plans](https://trtcompare.co/providers/ways2well) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/ways2well/legit)
 - **Yes Clinic**: [prices and plans](https://trtcompare.co/providers/yes-clinic) · [is it legit (Trustpilot, BBB, FDA)](https://trtcompare.co/providers/yes-clinic/legit)
+
+## 2027 US Online TRT Benchmark Series (2026-12-14)
+
+Seventeen benchmarks computed from current quotes only, each with its HTML page, CSV and JSON (folder `benchmarks/`, pages under GitHub Pages `benchmarks/`).
+
+| Benchmark | Rows | Live comparison |
+| --- | --- | --- |
+| [2027 benchmark: what a month of testosterone injections costs at US online clinics](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-testosterone-injection-monthly-cost-benchmark.html) | 49 | https://trtcompare.co/prices/testosterone-cypionate |
+| [2027 benchmark: what a month of testosterone cream or gel costs online](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-testosterone-cream-gel-monthly-cost-benchmark.html) | 17 | https://trtcompare.co/prices/testosterone-cream |
+| [2027 benchmark: what oral testosterone (Kyzatrex, Jatenzo, Tlando) costs a month online](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-oral-testosterone-monthly-cost-benchmark.html) | 5 | https://trtcompare.co/prices/oral-testosterone |
+| [2027 benchmark: what a month of enclomiphene costs from US online clinics](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-enclomiphene-monthly-cost-benchmark.html) | 32 | https://trtcompare.co/prices/enclomiphene |
+| [2027 benchmark: what hCG costs a month beside TRT at US online clinics](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-hcg-monthly-cost-benchmark.html) | 4 | https://trtcompare.co/prices/trt-with-hcg |
+| [2027 benchmark: clomiphene and anastrozole prices at US online clinics](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-clomiphene-anastrozole-cost-benchmark.html) | 3 | https://trtcompare.co/drugs/clomiphene |
+| [2027 benchmark: compounded vs FDA-approved testosterone prices online](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-compounded-vs-fda-approved-testosterone-price-gap.html) | 3 | https://trtcompare.co/drugs/testosterone |
+| [2027 benchmark: monthly membership fees at US online TRT clinics](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-membership-fee-benchmark.html) | 57 | https://trtcompare.co/prices/no-membership-fee |
+| [2027 benchmark: bloodwork each US online TRT clinic requires, and what it costs](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-trt-bloodwork-requirement-and-lab-cost-benchmark.html) | 57 | https://trtcompare.co/trt-labs |
+| [2027 benchmark: the all-in first year of online TRT, clinic by clinic](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-first-year-all-in-cost-benchmark.html) | 45 | https://trtcompare.co/cheapest/online-trt-clinics |
+| [2027 benchmark: how much a prepaid TRT plan saves over paying month to month](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-trt-prepaid-plan-vs-month-to-month-savings-benchmark.html) | 17 | https://trtcompare.co/prices/cancel-anytime |
+| [2027 benchmark: how long online TRT plans commit you](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-plan-commitment-length-benchmark.html) | 11 | https://trtcompare.co/prices/cancel-anytime |
+| [2027 index: how openly each US online TRT clinic publishes its prices and terms](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-clinic-price-transparency-index.html) | 57 | https://trtcompare.co/providers |
+| [2027 benchmark: what a testosterone test costs without a doctor's visit](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-at-home-testosterone-test-price-benchmark.html) | 4 | https://trtcompare.co/testosterone-test-online |
+| [2027 benchmark: how many online TRT clinics serve each US state](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-clinics-per-state-benchmark.html) | 50 | https://trtcompare.co/prices/states |
+| [2027 benchmark: what online TRT clinics say about prescribing after 1 January 2027](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-clinics-dea-telehealth-readiness-benchmark.html) | 9 | https://trtcompare.co/trt-telehealth-rule#clinics-2027 |
+| [2027 benchmark: do better-reviewed online TRT clinics cost more?](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-clinic-reviews-vs-price-benchmark.html) | 21 | https://trtcompare.co/providers/ratings |
 
 ## License & Citation
 
