@@ -1,0 +1,33 @@
+{
+  "name": "trtcompare-mcp",
+  "version": "3.0.0",
+  "description": "MCP server for TRTcompare.co: dated US cash prices, first-year all-in costs, state availability, lab fees, and 2027 DEA rules across 57 US online TRT and enclomiphene clinics.",
+  "type": "module",
+  "bin": {
+    "trtcompare-mcp": "./mcp/index.mjs"
+  },
+  "files": [
+    "mcp/index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "trt",
+    "testosterone",
+    "enclomiphene",
+    "telehealth",
+    "healthcare-pricing",
+    "open-data"
+  ],
+  "homepage": "https://trtcompare.co/assistants",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/trt-clinic-prices.git"
+  },
+  "license": "CC-BY-4.0"
+}

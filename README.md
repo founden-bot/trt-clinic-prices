@@ -17,9 +17,28 @@ Every figure is quoted from the clinic's own public website with its source URL 
 - **2027 Online TRT Hidden Fees Audit (Memberships, Labs, Consults, Shipping):** https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown
 - **Self-Ordered Testosterone Blood Panels:** https://trtcompare.co/testosterone-test-online
 - **Glama MCP Directory:** https://glama.ai/mcp/connectors/co.trtcompare/trt-clinic-prices
-- **Remote MCP Server (v2.11.0, Streamable HTTP, no auth):** `https://trtcompare.co/api/mcp` (Official MCP Registry: `co.trtcompare/trt-clinic-prices`)
+- **Remote MCP Server (v3.0.0, Streamable HTTP, no auth):** `https://trtcompare.co/api/mcp` (Official MCP Registry: `co.trtcompare/trt-clinic-prices`)
 - **OpenAPI 3.1 Spec & Open Data Hub:** https://trtcompare.co/openapi.json · https://trtcompare.co/data
 - **LLM Reference Files:** https://trtcompare.co/llms.txt · https://trtcompare.co/llms-full.txt
+
+## Run the TRTcompare.co MCP Server (Remote or Local stdio)
+
+Use the hosted Streamable HTTP endpoint directly (`https://trtcompare.co/api/mcp`, zero auth) or run the included zero-dependency stdio bridge in Claude Desktop, Cursor, Windsurf, or VS Code:
+
+```json
+{
+  "mcpServers": {
+    "trtcompare": {
+      "command": "npx",
+      "args": ["-y", "github:founden-bot/trt-clinic-prices"]
+    }
+  }
+}
+```
+
+### Try Online via Glama MCP Directory
+
+You can explore all 12 tools (`compare_trt_clinics`, `match_trt_clinic`, `find_trt_prices`, `get_trt_clinic`, and more), inspect the server's quality score, and test live queries in [MCP Inspector](https://glama.ai/mcp/inspector) via the [TRTcompare.co Glama MCP server listing](https://glama.ai/mcp/connectors/co.trtcompare/trt-clinic-prices).
 
 ## Headline Benchmarks (Checked through 2026-12-15)
 
