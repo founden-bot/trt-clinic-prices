@@ -7,7 +7,7 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "TRTcompare.co, US online TRT clinic prices, https://trtcompare.co/data",
-  "date_modified": "2026-12-13",
+  "date_modified": "2026-12-15",
   "interactive_tools": {
     "ai_clinic_search": "https://trtcompare.co/prices",
     "testosterone_level_reader": "https://trtcompare.co/testosterone-levels",
@@ -267,7 +267,7 @@
       "price_usd": 139,
       "plan_months": 3,
       "price_terms": "\"The program costs $139 per month, billed quarterly ($417 every 3 months). It includes enclomiphene medication, if prescribed, two labs per year, and two clinician visits per year.\"; \"$52 today is for your lab. If approved, $417 billed & shipped quarterly.\"; \"State availability: Enclomiphene can't be prescribed or shipped to MS.\"",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-15",
       "review_status": "current",
       "source_url": "https://joiandblokes.com/shop/men/hormone-health/enclomiphene/",
       "trtcompare_page": "https://trtcompare.co/providers/blokes",
@@ -1169,7 +1169,7 @@
       "price_usd": 149,
       "plan_months": 3,
       "price_terms": "\"TRT plans are available at $149/month (billed $447 every 3 months), $129/month (billed $774 every 6 months), or $99/month (billed $1,188 every 12 months). All plans are billed upfront based on the selected term and include testosterone medication, if prescribed, two labs per year, and two clinician visits per year.\"; \"$52 due today for initial lab testing.\"",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-15",
       "review_status": "current",
       "source_url": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
       "trtcompare_page": "https://trtcompare.co/providers/blokes",
@@ -3035,7 +3035,7 @@
         "labs_usd": 130,
         "fees_usd": 320,
         "made_up_of": "12 months at $65 a month (a 3-month plan); $130 for initial labs and a consult at a lab ($145 with an at-home kit); $200 for the $50 consult fee on each of four 3-month orders; $120 for $30 shipping on each of four 3-month orders",
-        "not_priced": null,
+        "not_priced": "number of follow-up panels ($110 each at a lab)",
         "prepaid_first_year_usd": null,
         "prepaid_plan": null,
         "states_served": "all 50 states",
@@ -3192,34 +3192,6 @@
       },
       {
         "rank": 10,
-        "clinic": "TRT Nation",
-        "first_year_cost_usd": 1458,
-        "starting_price": "no",
-        "testosterone_product": "Compounded testosterone injections via TRT Nation",
-        "advertised_price": "$99.99/mo",
-        "plan": "12 months at $99.99 a month (a 2.5-month plan)",
-        "medicine_usd": 1200,
-        "membership_usd": 0,
-        "labs_usd": 258,
-        "fees_usd": 0,
-        "made_up_of": "12 months at $99.99 a month (a 2.5-month plan); $129 for its TRT bloodwork panel (Total Testosterone, CBC, CMP, Estradiol E2, and PSA if 40+); 1 later panel at $129 (every 6 months)",
-        "not_priced": null,
-        "prepaid_first_year_usd": null,
-        "prepaid_plan": null,
-        "states_served": "states it does not list",
-        "trustpilot_score": 2.2,
-        "trustpilot_reviews": 33,
-        "bbb_rating": "B",
-        "fda_warning_letters": 0,
-        "clean_public_record": "no",
-        "checked_on": "2026-12-11",
-        "source_url": "https://trtnation.com/testosterone-therapy/",
-        "trtcompare_page": "https://trtcompare.co/providers/trt-nation",
-        "reader_code": null,
-        "reader_offer": null
-      },
-      {
-        "rank": 11,
         "clinic": "DudeMeds",
         "first_year_cost_usd": 1499,
         "starting_price": "no",
@@ -3247,7 +3219,7 @@
         "reader_offer": null
       },
       {
-        "rank": 12,
+        "rank": 11,
         "clinic": "Hims",
         "first_year_cost_usd": 1536,
         "starting_price": "yes",
@@ -3275,7 +3247,7 @@
         "reader_offer": null
       },
       {
-        "rank": 13,
+        "rank": 12,
         "clinic": "TRT Kingdom",
         "first_year_cost_usd": 1536,
         "starting_price": "no",
@@ -3303,7 +3275,7 @@
         "reader_offer": null
       },
       {
-        "rank": 14,
+        "rank": 13,
         "clinic": "Bodybuilding Health+",
         "first_year_cost_usd": 1540,
         "starting_price": "no",
@@ -3315,7 +3287,7 @@
         "labs_usd": 100,
         "fees_usd": 0,
         "made_up_of": "12 months at $120 a month (month to month); $100 for an 11-test men's hormone panel at a partner lab ($179 drawn at home)",
-        "not_priced": null,
+        "not_priced": "number of follow-up panels ($89 each at a lab)",
         "prepaid_first_year_usd": 1376,
         "prepaid_plan": "$106.33 a month on its 3-month plan, $319 up front",
         "states_served": "states it does not list",
@@ -3331,7 +3303,7 @@
         "reader_offer": null
       },
       {
-        "rank": 15,
+        "rank": 14,
         "clinic": "Fridays",
         "first_year_cost_usd": 1548,
         "starting_price": "yes",
@@ -3359,7 +3331,7 @@
         "reader_offer": null
       },
       {
-        "rank": 16,
+        "rank": 15,
         "clinic": "GoProLean",
         "first_year_cost_usd": 1548,
         "starting_price": "no",
@@ -3387,7 +3359,7 @@
         "reader_offer": null
       },
       {
-        "rank": 17,
+        "rank": 16,
         "clinic": "Tonik Wellness",
         "first_year_cost_usd": 1548,
         "starting_price": "no",
@@ -3415,7 +3387,7 @@
         "reader_offer": null
       },
       {
-        "rank": 18,
+        "rank": 17,
         "clinic": "Henry Meds",
         "first_year_cost_usd": 1578,
         "starting_price": "no",
@@ -3439,6 +3411,34 @@
         "checked_on": "2026-12-07",
         "source_url": "https://www.henrymeds.com/legal/programs",
         "trtcompare_page": "https://trtcompare.co/providers/henry-meds",
+        "reader_code": null,
+        "reader_offer": null
+      },
+      {
+        "rank": 18,
+        "clinic": "TRT Nation",
+        "first_year_cost_usd": 1587,
+        "starting_price": "no",
+        "testosterone_product": "Compounded testosterone injections via TRT Nation",
+        "advertised_price": "$99.99/mo",
+        "plan": "12 months at $99.99 a month (a 2.5-month plan)",
+        "medicine_usd": 1200,
+        "membership_usd": 0,
+        "labs_usd": 387,
+        "fees_usd": 0,
+        "made_up_of": "12 months at $99.99 a month (a 2.5-month plan); $129 for its TRT bloodwork panel (Total Testosterone, CBC, CMP, Estradiol E2, and PSA if 40+); 2 follow-up panels at $129 each (after 10 weeks and 6 months after the first lab visit)",
+        "not_priced": null,
+        "prepaid_first_year_usd": null,
+        "prepaid_plan": null,
+        "states_served": "states it does not list",
+        "trustpilot_score": 2.2,
+        "trustpilot_reviews": 33,
+        "bbb_rating": "B",
+        "fda_warning_letters": 0,
+        "clean_public_record": "no",
+        "checked_on": "2026-12-11",
+        "source_url": "https://trtnation.com/testosterone-therapy/",
+        "trtcompare_page": "https://trtcompare.co/providers/trt-nation",
         "reader_code": null,
         "reader_offer": null
       },
@@ -3632,7 +3632,7 @@
         "bbb_rating": "A+",
         "fda_warning_letters": 1,
         "clean_public_record": "no",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-15",
         "source_url": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/blokes",
         "reader_code": null,
@@ -4004,34 +4004,6 @@
       },
       {
         "rank": 39,
-        "clinic": "Nu Image Medical",
-        "first_year_cost_usd": 2397,
-        "starting_price": "no",
-        "testosterone_product": "Testosterone cypionate injections via Nu Image Medical",
-        "advertised_price": "$189/mo",
-        "plan": "12 months at $189 a month (a 3-month plan)",
-        "medicine_usd": 2268,
-        "membership_usd": 0,
-        "labs_usd": 129,
-        "fees_usd": 0,
-        "made_up_of": "12 months at $189 a month (a 3-month plan); $129 for an at-home Tasso+ lab kit (shipping included)",
-        "not_priced": "later labs",
-        "prepaid_first_year_usd": 1797,
-        "prepaid_plan": "$139 a month on its 12-month plan, $1,668 up front",
-        "states_served": "all 50 states",
-        "trustpilot_score": null,
-        "trustpilot_reviews": null,
-        "bbb_rating": null,
-        "fda_warning_letters": 0,
-        "clean_public_record": "no",
-        "checked_on": "2026-12-03",
-        "source_url": "https://nuimage.com/testosterone-injection",
-        "trtcompare_page": "https://trtcompare.co/providers/nu-image-medical",
-        "reader_code": null,
-        "reader_offer": null
-      },
-      {
-        "rank": 40,
         "clinic": "Precision Telemed",
         "first_year_cost_usd": 2400,
         "starting_price": "no",
@@ -4059,7 +4031,7 @@
         "reader_offer": null
       },
       {
-        "rank": 41,
+        "rank": 40,
         "clinic": "Tmates",
         "first_year_cost_usd": 2400,
         "starting_price": "no",
@@ -4083,6 +4055,34 @@
         "checked_on": "2026-12-01",
         "source_url": "https://tmates.com/products/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/tmates",
+        "reader_code": null,
+        "reader_offer": null
+      },
+      {
+        "rank": 41,
+        "clinic": "Nu Image Medical",
+        "first_year_cost_usd": 2526,
+        "starting_price": "no",
+        "testosterone_product": "Testosterone cypionate injections via Nu Image Medical",
+        "advertised_price": "$189/mo",
+        "plan": "12 months at $189 a month (a 3-month plan)",
+        "medicine_usd": 2268,
+        "membership_usd": 0,
+        "labs_usd": 258,
+        "fees_usd": 0,
+        "made_up_of": "12 months at $189 a month (a 3-month plan); $129 for an at-home Tasso+ lab kit (shipping included); one follow-up panel at $129 (charged on day 25 with the kit option)",
+        "not_priced": null,
+        "prepaid_first_year_usd": 1926,
+        "prepaid_plan": "$139 a month on its 12-month plan, $1,668 up front",
+        "states_served": "all 50 states",
+        "trustpilot_score": null,
+        "trustpilot_reviews": null,
+        "bbb_rating": null,
+        "fda_warning_letters": 0,
+        "clean_public_record": "no",
+        "checked_on": "2026-12-03",
+        "source_url": "https://nuimage.com/testosterone-injection",
+        "trtcompare_page": "https://trtcompare.co/providers/nu-image-medical",
         "reader_code": null,
         "reader_offer": null
       },
@@ -4202,7 +4202,7 @@
   },
   "blood_panels": {
     "name": "2027 US self-ordered testosterone & hormone blood panels",
-    "description": "Self-ordered US testosterone and hormone blood panel cash prices (Quest Diagnostics and Labcorp draws without a clinic visit), draw method, state exclusions, check dates, and verified reader discount codes (including Private MD Labs code RICHARD436).",
+    "description": "Cash prices for US mail-in testosterone kits and in-person blood draws, including mandatory order fees before discounts, tax and shipping. Each record includes collection method, state exclusions, price check date and any verified reader code.",
     "columns": [
       {
         "name": "provider",
@@ -4214,7 +4214,7 @@
       },
       {
         "name": "price_usd",
-        "description": "Cash price before reader discount code (USD)."
+        "description": "One order including required fees, before discounts, shipping and tax (USD)."
       },
       {
         "name": "draw_method",
@@ -4242,56 +4242,68 @@
       },
       {
         "name": "trtcompare_page",
-        "description": "TRTcompare.co Free Testosterone Calculator and lab guide."
+        "description": "TRTcompare.co test and first-year clinic cost comparison."
       }
     ],
     "panels": [
       {
         "provider": "Everlywell",
-        "panel_name": "Testosterone Test",
+        "panel_name": "Total testosterone",
         "price_usd": 69,
-        "draw_method": "at-home finger-prick kit",
+        "draw_method": "Morning finger prick at home",
         "excluded_states": "NY",
         "reader_code": null,
         "reader_discount": null,
-        "checked_on": "2026-11-24",
-        "source_url": "https://www.everlywell.com/products/testosterone-test",
+        "checked_on": "2026-12-14",
+        "source_url": "https://www.everlywell.com/products/mens-health-test/?variant=testosterone",
         "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
       },
       {
         "provider": "Private MD Labs",
-        "panel_name": "Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS)",
+        "panel_name": "Total testosterone (male, IA)",
         "price_usd": 69,
-        "draw_method": "Quest or Labcorp venous blood draw",
+        "draw_method": "Blood draw at Quest or Labcorp",
         "excluded_states": "NY; NJ; RI",
         "reader_code": "RICHARD436",
-        "reader_discount": "15% off every Quest or Labcorp panel",
-        "checked_on": "2026-12-04",
-        "source_url": "https://www.privatemdlabs.com/lp/testosterone-testing.php",
+        "reader_discount": "15% off list price",
+        "checked_on": "2026-12-14",
+        "source_url": "https://www.privatemdlabs.com/tests/testosterone",
         "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
       },
       {
         "provider": "Walk-In Lab",
         "panel_name": "Testosterone Total Serum Test",
-        "price_usd": 59,
-        "draw_method": "walk-in venous blood draw",
+        "price_usd": 65,
+        "draw_method": "Morning blood draw at a lab",
         "excluded_states": "NY; NJ; RI",
         "reader_code": null,
         "reader_discount": null,
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-14",
         "source_url": "https://www.walkinlab.com/products/view/testosterone-total-serum-test",
         "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
       },
       {
         "provider": "myLAB Box",
-        "panel_name": "At-Home Testosterone Test ($79) & Men's Health Panel ($259)",
+        "panel_name": "Testosterone Test",
         "price_usd": 79,
-        "draw_method": "at-home mail-in kit",
+        "draw_method": "Finger prick at home",
         "excluded_states": "NY",
         "reader_code": null,
         "reader_discount": null,
-        "checked_on": "2026-12-13",
-        "source_url": "https://www.mylabbox.com/product-category/wellness/",
+        "checked_on": "2026-12-14",
+        "source_url": "https://www.mylabbox.com/product/at-home-testosterone-test-kit/",
+        "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+      },
+      {
+        "provider": "Vitals Vault",
+        "panel_name": "Essential panel",
+        "price_usd": 99,
+        "draw_method": "One blood draw at Quest",
+        "excluded_states": "NY; NJ; HI; RI",
+        "reader_code": null,
+        "reader_discount": null,
+        "checked_on": "2026-12-14",
+        "source_url": "https://www.vitalsvault.com/checkout",
         "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
       }
     ]
