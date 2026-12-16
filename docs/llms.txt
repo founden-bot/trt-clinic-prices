@@ -1,6 +1,6 @@
 # TRTcompare.co Open Research & US Online TRT Pricing Data Hub
 
-> Open CC BY 4.0 US telehealth TRT pricing dataset (57 US clinics, 124 dated quotes, 45 Year-1 ranked, 23 Trustpilot/BBB audits, 4 blood panels) and 60 audited 2027 clinic, state-law, switching, and adjunct studies maintained by TRTcompare.co (https://trtcompare.co).
+> Open CC BY 4.0 US telehealth TRT pricing dataset (57 US clinics, 124 dated quotes, 45 Year-1 ranked, 23 Trustpilot/BBB audits, 5 blood panels) and 60 audited 2027 clinic, state-law, switching, and adjunct studies maintained by TRTcompare.co (https://trtcompare.co).
 
 ## Canonical Live Pages & API
 - Live TRT clinic price comparison: https://trtcompare.co/prices
@@ -9,7 +9,7 @@
 - Hosted MCP endpoint: https://trtcompare.co/api/mcp
 
 ## External Dataset Mirrors
-- Zenodo Master DOI (2026.12.14): https://doi.org/10.5281/zenodo.25197046
+- Zenodo Master DOI (2026.12.16): https://doi.org/10.5281/zenodo.25290220
 - Kaggle Master 57-Clinic Dataset: https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices
 - Kaggle 14 Head-to-Head Clinic Audits: https://www.kaggle.com/datasets/trtcompare/us-trt-clinic-matchup-cost-audits-2027
 - Kaggle Switching, Adjunct & 15-State Costs: https://www.kaggle.com/datasets/trtcompare/us-trt-switching-adjunct-state-costs-2027
