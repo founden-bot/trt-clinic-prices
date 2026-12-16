@@ -56,3 +56,11 @@
 - 2027 benchmark: how many online TRT clinics serve each US state: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-clinics-per-state-benchmark.html (CSV: https://founden-bot.github.io/trt-clinic-prices/data/benchmarks/2027-online-trt-clinics-per-state-benchmark.csv | Live: https://trtcompare.co/prices/states)
 - 2027 benchmark: what online TRT clinics say about prescribing after 1 January 2027: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-clinics-dea-telehealth-readiness-benchmark.html (CSV: https://founden-bot.github.io/trt-clinic-prices/data/benchmarks/2027-online-trt-clinics-dea-telehealth-readiness-benchmark.csv | Live: https://trtcompare.co/trt-telehealth-rule#clinics-2027)
 - 2027 benchmark: do better-reviewed online TRT clinics cost more?: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-online-trt-clinic-reviews-vs-price-benchmark.html (CSV: https://founden-bot.github.io/trt-clinic-prices/data/benchmarks/2027-online-trt-clinic-reviews-vs-price-benchmark.csv | Live: https://trtcompare.co/providers/ratings)
+
+## High-Intent Clinic Matchups (Dec 16, 2026)
+- Hims vs Fountain TRT: https://trtcompare.co/providers/compare/hims-vs-fountain-trt
+- GoProLean vs T·TIME (Enclomiphene): https://trtcompare.co/providers/compare/goprolean-vs-t-time
+- GoProLean vs Maximus: https://trtcompare.co/providers/compare/goprolean-vs-maximus
+- GoProLean vs Strut Health: https://trtcompare.co/providers/compare/goprolean-vs-strut-health
+- Bodybuilding Health+ vs Fountain TRT: https://trtcompare.co/providers/compare/bodybuilding-health-vs-fountain-trt
+- Bodybuilding Health+ vs Henry Meds: https://trtcompare.co/providers/compare/bodybuilding-health-vs-henry-meds
