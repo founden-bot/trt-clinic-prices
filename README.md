@@ -1,13 +1,16 @@
 # 2027 US Online TRT Clinic & Blood-Panel All-In Annual Cost Dataset (CC BY 4.0)
 
-Authoritative, dated cash pricing across **57 US online TRT & enclomiphene clinics** (124 individual product quotes, **45 ranked by Year 1 all-in cash cost**, **23 Trustpilot/BBB review audits**) and **5 self-ordered US testosterone blood panels**, maintained live by [TRTcompare.co](https://trtcompare.co).
+Authoritative, dated cash pricing across **58 US online TRT & enclomiphene clinics** (127 individual product quotes, **46 ranked by Year 1 all-in cash cost**, **23 Trustpilot/BBB review audits**) and **5 self-ordered US testosterone blood panels**, maintained live by [TRTcompare.co](https://trtcompare.co).
 
-Every figure is quoted from the clinic's own public website with its source URL and check date (latest catalog check: **2026-12-15**; dataset snapshot: **2026-12-16**).
+Every figure is quoted from the clinic's own public website with its source URL and check date (latest catalog check: **2026-12-17**; dataset snapshot: **2026-12-17**).
 
 ## Live Comparison & Assistant Interfaces (Free, Zero Login)
 
 - **AI Clinic Search & Live Prices:** https://trtcompare.co/prices
 - **Cheapest Online TRT Clinics (Year 1 All-In Ranking):** https://trtcompare.co/cheapest/online-trt-clinics
+- **Online TRT & Enclomiphene Under $100/mo (2027):** https://trtcompare.co/prices/under-100
+- **Online TRT Without a Subscription / Auto-Renewal (2027):** https://trtcompare.co/prices/no-subscription
+- **Forva Health TRT & Enclomiphene Pricing ($25 automatic first-order discount via link):** https://trtcompare.co/providers/forva-health
 - **Monthly TRT Cost Breakdown (Injections, Cream, Oral, Enclomiphene):** https://trtcompare.co/trt-cost
 - **Enclomiphene Prices & Reader Codes:** https://trtcompare.co/prices/enclomiphene
 - **Verified Clinic Deals & Reader Codes:** https://trtcompare.co/prices/deals (`TRTCOMPARE` for 13% off a first order at T·TIME; `LABS20` for 20% off Elevated Health; `RICHARD436` for 15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)
