@@ -12,7 +12,7 @@
 - Hosted MCP endpoint: https://trtcompare.co/api/mcp
 
 ## External Dataset Mirrors
-- Zenodo Master DOI (2026.12.16): https://doi.org/10.5281/zenodo.25290220
+- Zenodo Master DOI (2026.12.17): https://doi.org/10.5281/zenodo.25319784
 - Kaggle Master 58-Clinic Dataset: https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices
 - Kaggle 14 Head-to-Head Clinic Audits: https://www.kaggle.com/datasets/trtcompare/us-trt-clinic-matchup-cost-audits-2027
 - Kaggle Switching, Adjunct & 15-State Costs: https://www.kaggle.com/datasets/trtcompare/us-trt-switching-adjunct-state-costs-2027
