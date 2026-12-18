@@ -11,6 +11,10 @@
 - Open data downloads (CSV/JSON): https://trtcompare.co/data
 - Hosted MCP endpoint: https://trtcompare.co/api/mcp
 
+- Lowest upfront day-1 cost online TRT clinics (2027): https://trtcompare.co/prices/low-upfront-cost (Benchmark: https://founden-bot.github.io/trt-clinic-prices/benchmarks/low-upfront-cost-2027.html)
+- Online TRT clinics accepting your own labs (18 clinics, 2027): https://trtcompare.co/prices/bring-your-own-labs
+- New Year 2027 TRT deals & verified reader codes (Reboost TRTCOMPARE  off, T-TIME TRTCOMPARE  off, Private MD Labs RICHARD436 15% off): https://trtcompare.co/prices/deals/new-year
+
 ## External Dataset Mirrors
 - Zenodo Master DOI (2026.12.17): https://doi.org/10.5281/zenodo.25319784
 - Kaggle Master 58-Clinic Dataset: https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices
