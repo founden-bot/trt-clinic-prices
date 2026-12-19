@@ -12,11 +12,13 @@ Every figure is quoted from the clinic's own public website with its source URL 
 - **Online TRT Without a Subscription / Auto-Renewal (2027):** https://trtcompare.co/prices/no-subscription
 - **Forva Health TRT & Enclomiphene Pricing ($25 automatic first-order discount via link):** https://trtcompare.co/providers/forva-health
 - **Monthly TRT Cost Breakdown (Injections, Cream, Oral, Enclomiphene):** https://trtcompare.co/trt-cost
+- **Online TRT Clinics With Lab Work Included (30 Ranked, 2027):** https://trtcompare.co/prices/labs-included (HTML benchmark: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-labs-included-and-clinic-comparisons.html)
+- **TRT Bloodwork Costs Across All 58 Clinics:** https://trtcompare.co/trt-labs
 - **Enclomiphene Prices & Reader Codes:** https://trtcompare.co/prices/enclomiphene
-- **Verified Clinic Deals & Reader Codes:** https://trtcompare.co/prices/deals (`TRTCOMPARE` for 13% off a first order at T·TIME; `LABS20` for 20% off Elevated Health; `RICHARD436` for 15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)
+- **Verified Clinic Deals & Reader Codes:** https://trtcompare.co/prices/deals (`TRTCOMPARE` for $50 off first US order at Reboost and 13% off a first order at T·TIME; `LABS20` for 20% off Elevated Health; `RICHARD436` for 15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)
 - **Testosterone Level Checker & Vermeulen (1999) Free T Calculator:** https://trtcompare.co/testosterone-levels/free-testosterone
 - **US State Telehealth TRT Laws & Prices (50 States + DC):** https://trtcompare.co/prices/states
-- **Head-to-Head Clinic Comparisons (120+ Pairs):** https://trtcompare.co/providers/compare
+- **Head-to-Head Clinic Comparisons (151+ Pairs):** https://trtcompare.co/providers/compare
 - **2027 Online TRT Hidden Fees Audit (Memberships, Labs, Consults, Shipping):** https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown
 - **Self-Ordered Testosterone Blood Panels:** https://trtcompare.co/testosterone-test-online
 - **Glama MCP Directory:** https://glama.ai/mcp/connectors/co.trtcompare/trt-clinic-prices
