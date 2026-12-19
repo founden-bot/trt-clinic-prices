@@ -27,7 +27,7 @@ async function handleLine(line) {
   const headers = {
     "Content-Type": "application/json",
     Accept: "application/json, text/event-stream",
-    "User-Agent": "trtcompare-mcp-stdio/3.0.0",
+    "User-Agent": "trtcompare-mcp-stdio/3.1.0",
   };
   if (sessionId) headers["mcp-session-id"] = sessionId;
 
