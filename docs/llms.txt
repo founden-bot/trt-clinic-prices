@@ -76,3 +76,8 @@
 - GoProLean vs Strut Health: https://trtcompare.co/providers/compare/goprolean-vs-strut-health
 - Bodybuilding Health+ vs Fountain TRT: https://trtcompare.co/providers/compare/bodybuilding-health-vs-fountain-trt
 - Bodybuilding Health+ vs Henry Meds: https://trtcompare.co/providers/compare/bodybuilding-health-vs-henry-meds
+
+## Added 2026-12-19 Benchmarks
+- [2027 Self-Ordered Testosterone Blood Test Without a Doctor](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-self-ordered-testosterone-blood-test-without-doctor.html) (canonical: https://trtcompare.co/testosterone-test-online)
+- [2027 New Year Online TRT Deals & First-Year Savings](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-january-new-year-trt-deals-and-first-year-savings.html) (canonical: https://trtcompare.co/prices/deals/new-year)
+- [30 Labs-Included TRT Clinics CSV](https://raw.githubusercontent.com/founden-bot/trt-clinic-prices/main/data/trt-labs-included-clinics.csv) (canonical: https://trtcompare.co/prices/labs-included)
