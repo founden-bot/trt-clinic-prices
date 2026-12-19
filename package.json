@@ -1,7 +1,7 @@
 {
   "name": "trtcompare-mcp",
-  "version": "3.0.0",
-  "description": "MCP server for TRTcompare.co: dated US cash prices, first-year all-in costs, state availability, lab fees, and 2027 DEA rules across 57 US online TRT and enclomiphene clinics.",
+  "version": "3.1.0",
+  "description": "MCP server for TRTcompare.co: dated US cash prices, first-year all-in costs, 30 labs-included clinics, state availability, lab fees, and 2027 DEA rules across 58 US online TRT and enclomiphene clinics.",
   "type": "module",
   "bin": {
     "trtcompare-mcp": "./mcp/index.mjs"
