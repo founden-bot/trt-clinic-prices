@@ -4,6 +4,11 @@
 
 ## Canonical Live Pages & API
 - Live TRT clinic price comparison: https://trtcompare.co/prices
+- Online TRT cost per month & year (2027): https://trtcompare.co/trt-cost
+- Online TRT clinics with lab work included (30 clinics, 2027): https://trtcompare.co/prices/labs-included (Benchmark: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-labs-included-and-clinic-comparisons.html)
+- TRT bloodwork costs across all 58 clinics: https://trtcompare.co/trt-labs
+- Side-by-side TRT clinic comparisons (151+ matchups): https://trtcompare.co/providers/compare
+- Best online TRT clinics (Trustpilot, BBB & FDA): https://trtcompare.co/best/online-trt-clinics
 - Cheapest US online TRT clinics (Year 1 ranked): https://trtcompare.co/cheapest/online-trt-clinics
 - Online TRT & enclomiphene under $100/mo (2027): https://trtcompare.co/prices/under-100
 - Online TRT without a subscription or auto-renewal (2027): https://trtcompare.co/prices/no-subscription
@@ -13,7 +18,7 @@
 
 - Lowest upfront day-1 cost online TRT clinics (2027): https://trtcompare.co/prices/low-upfront-cost (Benchmark: https://founden-bot.github.io/trt-clinic-prices/benchmarks/low-upfront-cost-2027.html)
 - Online TRT clinics accepting your own labs (18 clinics, 2027): https://trtcompare.co/prices/bring-your-own-labs
-- New Year 2027 TRT deals & verified reader codes (Reboost TRTCOMPARE  off, T-TIME TRTCOMPARE  off, Private MD Labs RICHARD436 15% off): https://trtcompare.co/prices/deals/new-year
+- New Year 2027 TRT deals & verified reader codes (Reboost TRTCOMPARE $50 off, T-TIME TRTCOMPARE 13% off, Private MD Labs RICHARD436 15% off): https://trtcompare.co/prices/deals/new-year
 
 ## External Dataset Mirrors
 - Zenodo Master DOI (2026.12.17): https://doi.org/10.5281/zenodo.25319784
