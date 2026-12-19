@@ -1,0 +1,31 @@
+clinic,slug,first_year_cost_usd,monthly_effective_usd,medicine_year_usd,membership_year_usd,labs_year_usd,first_lab_usd,followup_lab_usd,draw_method,accepts_outside_labs,plan_words,trtcompare_url,checked_on
+Enhanced,enhanced,1188,99,1188,0,0,0,0,,no,12 months at $99 a month (its page names no plan length),https://trtcompare.co/providers/enhanced,2026-12-11
+Vyta,vyta,1308,109,1308,0,0,0,0,,no,12 months at $109 a month (month to month),https://trtcompare.co/providers/vyta,2026-12-10
+Heva Health,heva-health,1428,119,1428,0,0,0,0,a lab location near you (optional mobile phlebotomist at-home draw is $100 per draw),yes,12 months at $119 a month (a 3-month plan),https://trtcompare.co/providers/heva-health,2026-12-14
+Matrix Reformed,matrix-reformed,1440,120,1440,0,0,0,0,,no,12 months at $120 a month (month to month),https://trtcompare.co/providers/matrix-reformed,2026-12-07
+DudeMeds,dudemeds,1499,125,1499,0,0,0,0,,no,84-day supplies at $345 each,https://trtcompare.co/providers/dudemeds,2026-11-22
+Hims,hims,1536,128,948,588,0,0,0,an at-home blood test,no,12 months at $79 a month (its page names no plan length),https://trtcompare.co/providers/hims,2026-12-10
+Fridays,fridays,1548,129,1548,0,0,0,0,Quest Diagnostics or Labcorp,no,12 months at $129 a month (its page names no plan length),https://trtcompare.co/providers/fridays,2026-11-22
+GoProLean,goprolean,1548,129,1548,0,0,0,0,CLIA-certified labs,no,12 months at $129 a month (month to month),https://trtcompare.co/providers/goprolean,2026-12-12
+Henry Meds,henry-meds,1578,132,1548,0,0,0,0,,no,12 months at $129 a month (month to month),https://trtcompare.co/providers/henry-meds,2026-12-16
+MangoRx,mangorx,1788,149,1788,0,0,0,0,,no,12 months at $149 a month (month to month),https://trtcompare.co/providers/mangorx,2026-11-22
+Taurus Meds,taurus-meds,1837,153,1788,0,49,49,0,,no,12 months at $149 a month (month to month),https://trtcompare.co/providers/taurus-meds,2026-11-22
+Gala,gala,1838,153,1788,0,50,50,0,a lab facility near you,yes,12 months at $149 a month (a 3-month plan),https://trtcompare.co/providers/gala,2026-12-10
+Blokes,blokes,1840,153,1788,0,52,52,0,,no,12 months at $149 a month (a 3-month plan),https://trtcompare.co/providers/blokes,2026-12-15
+FEEL30,feel30,1887,157,1788,0,99,99,0,an at-home test kit or a concierge nurse visit,yes,12 months at $149 a month (a 12-month plan),https://trtcompare.co/providers/feel30,2026-12-14
+VevaMD,vevamd,1887,157,1788,0,0,0,0,"an at-home kit that ships to you, or a panel you upload",yes,12 months at $149 a month (month to month),https://trtcompare.co/providers/vevamd,2026-12-12
+Verge,verge,1920,160,1920,0,0,0,0,,no,12 months at $160 a month (a 3-month plan),https://trtcompare.co/providers/verge,2026-12-12
+TRTBOSS,trtboss,1937,161,1788,0,149,149,0,,no,12 months at $149 a month (its page names no plan length),https://trtcompare.co/providers/trtboss,2026-12-10
+ARSYNL Rx,arsynl-rx,2028,169,2028,0,0,0,0,a local lab or a mobile blood draw at home,yes,12 months at $169 a month (month to month),https://trtcompare.co/providers/arsynl-rx,2026-11-25
+Elevated Health,elevated-health,2028,169,2028,0,0,0,0,Quest Diagnostics or Labcorp,yes,12 months at $169 a month (month to month),https://trtcompare.co/providers/elevated-health,2026-12-04
+Healthspan,healthspan,2209,184,1021,1188,0,0,0,"one of its 2,000+ partner labs: Quest Diagnostics first, Labcorp, BioReference or another local lab by state",no,12 months of the medicine at $85.07 a month (a 3-month plan),https://trtcompare.co/providers/healthspan,2026-12-16
+Royal Medical Center,royal-medical-center,2340,195,2340,0,0,0,0,,no,12 months at $195 a month (month to month),https://trtcompare.co/providers/royal-medical-center,2026-12-04
+Precision Telemed,precision-telemed,2400,200,2400,0,0,0,0,,yes,12 months at $199.99 a month (month to month),https://trtcompare.co/providers/precision-telemed,2026-12-12
+Tmates,tmates,2400,200,2400,0,0,0,0,,no,12 months at $200 a month (month to month),https://trtcompare.co/providers/tmates,2026-12-16
+Fountain TRT,fountain-trt,2594,216,2594,0,0,0,0,"a local Labcorp scheduled by Fountain, or an upgraded at-home lab collection",no,28-day supplies at $199 each,https://trtcompare.co/providers/fountain-trt,2026-12-11
+Rex MD,rex-md,3099,258,3000,0,99,99,0,,no,12 months at $250 a month (its page names no plan length),https://trtcompare.co/providers/rex-md,2026-11-22
+Hendrx Health,hendrx-health,4740,395,4740,0,0,0,0,,no,12 months at $395 a month (month to month),https://trtcompare.co/providers/hendrx-health,2026-12-07
+BrightMeds,brightmeds,,,,,100,100,0,,no,,https://trtcompare.co/providers/brightmeds,2026-11-23
+GoodLife Health,goodlife-health,,,,,0,0,0,walk-in Quest Diagnostics draws four times a year,no,,https://trtcompare.co/providers/goodlife-health,2026-12-12
+Keeps,keeps,,,,,49,49,0,"a nearby Quest or Labcorp, or an at-home kit",no,,https://trtcompare.co/providers/keeps,2026-12-17
+Ways2Well,ways2well,,,,,0,0,0,,no,,https://trtcompare.co/providers/ways2well,2026-12-07
