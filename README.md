@@ -2,7 +2,7 @@
 
 Authoritative, dated cash pricing across **58 US online TRT & enclomiphene clinics** (127 individual product quotes, **46 ranked by Year 1 all-in cash cost**, **23 Trustpilot/BBB review audits**) and **5 self-ordered US testosterone blood panels**, maintained live by [TRTcompare.co](https://trtcompare.co).
 
-Every figure is quoted from the clinic's own public website with its source URL and check date (latest catalog check: **2026-12-17**; dataset snapshot: **2026-12-17**).
+Every figure is quoted from the clinic's own public website with its source URL and check date (latest catalog check: **2026-12-19**; dataset snapshot: **2026-12-19**).
 
 ## Live Comparison & Assistant Interfaces (Free, Zero Login)
 
@@ -136,11 +136,11 @@ A first year is twelve months of the clinic's cheapest month-to-month testostero
 
 | Provider | Panel | Cash Price | Draw Method | Excluded States | Reader Code |
 | --- | --- | ---: | --- | --- | --- |
-| Everlywell | Total testosterone | $69 | Morning finger prick at home | NY | — |
+| Everlywell | Total testosterone | $69 | Morning finger prick at home | NY |  -  |
 | Private MD Labs | Total testosterone (male, IA) | $69 | Blood draw at Quest or Labcorp | NY; NJ; RI | `RICHARD436` (15% off list price) |
-| Walk-In Lab | Testosterone Total Serum Test | $65 | Morning blood draw at a lab | NY; NJ; RI | — |
-| myLAB Box | Testosterone Test | $79 | Finger prick at home | NY | — |
-| Vitals Vault | Essential panel | $99 | One blood draw at Quest | NY; NJ; HI; RI | — |
+| Walk-In Lab | Testosterone Total Serum Test | $65 | Morning blood draw at a lab | NY; NJ; RI |  -  |
+| myLAB Box | Testosterone Test | $79 | Finger prick at home | NY |  -  |
+| Vitals Vault | Essential panel | $99 | One blood draw at Quest | NY; NJ; HI; RI |  -  |
 
 ## 2027 Data-Backed Benchmark Guides
 
@@ -318,3 +318,13 @@ In addition to the master 57-clinic CSV/JSON tables, TRTcompare.co publishes 22 
 | 2027 Online TRT Cost & State Telehealth Laws: Tennessee, Indiana, Maryland, Minnesota & Missouri | [Read](https://founden-bot.github.io/trt-clinic-prices/studies/2027-online-trt-cost-and-laws-tn-in-md-mn-mo.html) | [10.5281/zenodo.25198300](https://doi.org/10.5281/zenodo.25198300) | [Live](https://trtcompare.co/prices/states/tennessee) |
 | 2027 Online TRT Cost & State Telehealth Laws: Wisconsin, South Carolina, Alabama, Louisiana & Connecticut | [Read](https://founden-bot.github.io/trt-clinic-prices/studies/2027-online-trt-cost-and-laws-wi-sc-al-la-ct.html) | [10.5281/zenodo.25198304](https://doi.org/10.5281/zenodo.25198304) | [Live](https://trtcompare.co/prices/states/wisconsin) |
 | 2027 Online TRT Cost & State Telehealth Laws: Oregon, Oklahoma, Nevada, Utah & Kentucky | [Read](https://founden-bot.github.io/trt-clinic-prices/studies/2027-online-trt-cost-and-laws-or-ok-nv-ut-ky.html) | [10.5281/zenodo.25198306](https://doi.org/10.5281/zenodo.25198306) | [Live](https://trtcompare.co/prices/states/oregon) |
+
+## Verified 2026-12-19 Permanent Mirrors (Zenodo DataCite DOIs & Kaggle)
+
+- **Zenodo Master Dataset (v2026-12-19, 6 CSV/JSON files):** https://doi.org/10.5281/zenodo.25411554
+- **Zenodo 30 Labs-Included TRT Clinics Audit:** https://doi.org/10.5281/zenodo.25411561
+- **Zenodo Self-Ordered Testosterone Blood Test Benchmark:** https://doi.org/10.5281/zenodo.25411614
+- **Zenodo Lowest Upfront Cost & New Year 2027 TRT Deals Audit:** https://doi.org/10.5281/zenodo.25411618
+- **Kaggle Master Dataset (v16):** https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices
+- **Kaggle 2027 Labs-Included Clinics & Blood Tests:** https://www.kaggle.com/datasets/trtcompare/us-trt-labs-included-and-blood-tests-2027
+- **GitHub Release v2026.12.19 (MCP v3.1.0):** https://github.com/founden-bot/trt-clinic-prices/releases/tag/v2026.12.19
