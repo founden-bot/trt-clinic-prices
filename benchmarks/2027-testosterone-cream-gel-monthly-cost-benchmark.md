@@ -6,24 +6,26 @@ How much does topical testosterone (cream or gel) cost per month from US online 
 
 ## Summary
 
-Topical testosterone, a month with any membership the clinic requires: 15 quotes, lowest $85, 25th percentile $130, median $180, 75th percentile $189, highest $239. 16 clinics quote it. The lowest is Hone Health at $85 a month (month to month: $60 of medicine and its $25 membership). 2 more quotes (BiltRx, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month.
+Topical testosterone, a month with any membership the clinic requires: 15 quotes, lowest $99, 25th percentile $144, median $184, 75th percentile $192, highest $239. 16 clinics quote it. The lowest is Enhanced at $99 a month (plan length not stated). 2 more quotes (BiltRx, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month.
+
+Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them.
 
 ## The benchmark
 
 | Rank | Clinic | Product | Advertised price | A month with required membership | Medicine alone a month | Plan | Compounded | Read on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Hone Health | Compounded testosterone cream via Hone Health | $60/mo + membership | $85 | $60 | month to month | yes | 2026-12-05 |
-| 2 | Enhanced | Compounded testosterone cream via Enhanced | from $99/mo | $99 | $99 | plan length not stated | yes | 2026-12-11 |
-| 3 | Heva Health | Testosterone cream (TRT program) via Heva Health | $119/mo | $119 | $119 | 3-month plan | no | 2026-12-12 |
-| 4 | Bodybuilding Health+ | Testosterone cream 200 mg/g via Bodybuilding Health+ | $120/mo | $120 | $120 | month to month | no | 2026-12-08 |
-| 5 | Reboost | Compounded testosterone cream via Reboost | from $139/mo | $139 | $139 | month to month | yes | 2026-12-13 |
-| 6 | Gala | Testosterone cypionate gel via Gala | $149/mo | $149 | $149 | 3-month plan | no | 2026-12-10 |
-| 7 | Matrix Reformed | Compounded testosterone cream via Matrix Reformed | $175/mo | $175 | $175 | month to month | yes | 2026-12-07 |
-| 8 | Maximus | Compounded testosterone cream via Maximus | $179.99/mo | $179.99 | $179.99 | month to month | yes | 2026-12-02 |
-| 9 | Healthspan | Compounded testosterone gel via Healthspan | $184.07/mo | $184.07 | $85.07 | 3-month plan | yes | 2026-12-07 |
-| 10 | Male Excel | Compounded testosterone cream or gel via Male Excel | from $189/mo | $189 | $90 | month to month | yes | 2026-12-05 |
-| 11 | Nu Image Medical | Testosterone gel (Topi-CLICK) via Nu Image Medical | $189/mo | $189 | $189 | 3-month plan | no | 2026-12-03 |
-| 12 | Reboost | Compounded testosterone spray via Reboost | from $189/mo | $189 | $189 | month to month | yes | 2026-12-13 |
+| 1 | Enhanced | Compounded testosterone cream via Enhanced | from $99/mo | $99 | $99 | plan length not stated | yes | 2026-12-11 |
+| 2 | Heva Health | Testosterone cream (TRT program) via Heva Health | $119/mo | $119 | $119 | 3-month plan | no | 2026-12-12 |
+| 3 | Bodybuilding Health+ | Testosterone cream 200 mg/g via Bodybuilding Health+ | $120/mo | $120 | $120 | month to month | no | 2026-12-08 |
+| 4 | Reboost | Compounded testosterone cream via Reboost | from $139/mo | $139 | $139 | month to month | yes | 2026-12-13 |
+| 5 | Gala | Testosterone cypionate gel via Gala | $149/mo | $149 | $149 | 3-month plan | no | 2026-12-10 |
+| 6 | Matrix Reformed | Compounded testosterone cream via Matrix Reformed | $175/mo | $175 | $175 | month to month | yes | 2026-12-07 |
+| 7 | Maximus | Compounded testosterone cream via Maximus | $179.99/mo | $179.99 | $179.99 | month to month | yes | 2026-12-02 |
+| 8 | Healthspan | Compounded testosterone gel via Healthspan | $184.07/mo | $184.07 | $85.07 | 3-month plan | yes | 2026-12-07 |
+| 9 | Male Excel | Compounded testosterone cream or gel via Male Excel | from $189/mo | $189 | $90 | month to month | yes | 2026-12-05 |
+| 10 | Nu Image Medical | Testosterone gel (Topi-CLICK) via Nu Image Medical | $189/mo | $189 | $189 | 3-month plan | no | 2026-12-03 |
+| 11 | Reboost | Compounded testosterone spray via Reboost | from $189/mo | $189 | $189 | month to month | yes | 2026-12-13 |
+| 12 | Hone Health | Compounded testosterone cream via Hone Health | $60/mo + membership | $195 | $60 | month to month | yes | 2026-12-05 |
 | 13 | HealthRX | Testosterone cream via HealthRX | $206/mo | $206 | $206 | month to month | no | 2026-12-12 |
 | 14 | Fountain TRT | Testosterone cream via Fountain TRT | $199/28 days | $213.21 | $213.21 | 28-day supply | no | 2026-12-11 |
 | 15 | ARSYNL Rx | Testosterone HypoSpray needle-free spray via ARSYNL Rx | $239/mo | $239 | $239 | month to month | no | 2026-12-02 |

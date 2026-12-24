@@ -40,11 +40,11 @@
       "category": "Injectable TRT",
       "clinic_a": {
         "name": "Hone Health",
-        "year_1_all_in_usd": 701,
-        "monthly_all_in_usd": 58,
+        "year_1_all_in_usd": 2001,
+        "monthly_all_in_usd": 167,
         "meds_year_usd": 336,
-        "membership_year_usd": 300,
-        "labs_fees_year_usd": 65,
+        "membership_year_usd": 1620,
+        "labs_fees_year_usd": 45,
         "hsa_fsa": "Eligible",
         "states": "states it does not list",
         "active_code": null
@@ -60,8 +60,8 @@
         "states": "every state but Alabama and Idaho",
         "active_code": null
       },
-      "cheaper_year_1": "Hone Health",
-      "year_1_savings_usd": 1062
+      "cheaper_year_1": "PeterMD",
+      "year_1_savings_usd": 238
     },
     {
       "slug": "trt-nation-vs-petermd",
@@ -283,17 +283,17 @@
       },
       "clinic_b": {
         "name": "Hone Health",
-        "year_1_all_in_usd": 701,
-        "monthly_all_in_usd": 58,
+        "year_1_all_in_usd": 2001,
+        "monthly_all_in_usd": 167,
         "meds_year_usd": 336,
-        "membership_year_usd": 300,
-        "labs_fees_year_usd": 65,
+        "membership_year_usd": 1620,
+        "labs_fees_year_usd": 45,
         "hsa_fsa": "Eligible",
         "states": "states it does not list",
         "active_code": null
       },
       "cheaper_year_1": "Hone Health",
-      "year_1_savings_usd": 1327
+      "year_1_savings_usd": 27
     },
     {
       "slug": "biltrx-vs-gala",

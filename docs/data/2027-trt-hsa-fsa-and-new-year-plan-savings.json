@@ -3,7 +3,7 @@
   "publisher": "TRTcompare.co",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/prices/hsa-fsa",
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-24",
   "row_count": 25,
   "rows": [
     {
@@ -14,7 +14,7 @@
       "prepaid_plan": "$83 a month on its 12-month plan, $1,000 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-01"
+      "checked_on": "2026-12-24"
     },
     {
       "clinic": "Precision Telemed",
@@ -28,13 +28,13 @@
     },
     {
       "clinic": "Maximus",
-      "monthly_year1_usd": 2260,
-      "prepaid_year1_usd": 1300,
+      "monthly_year1_usd": 2460,
+      "prepaid_year1_usd": 1500,
       "annual_savings_usd": 960,
       "prepaid_plan": "$99.99 a month on its 9-month plan, $899.91 up front",
       "hsa_fsa": "eligible",
       "reader_code": "None",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-24"
     },
     {
       "clinic": "Tuyo Health",
@@ -44,14 +44,14 @@
       "prepaid_plan": "$99 a month on its 12-month plan, $1,188 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-23"
     },
     {
       "clinic": "Fountain TRT",
       "monthly_year1_usd": 2594,
-      "prepaid_year1_usd": 1799,
-      "annual_savings_usd": 795,
-      "prepaid_plan": "$150 a month on its 12-month plan, $1,799 up front",
+      "prepaid_year1_usd": 1954,
+      "annual_savings_usd": 640,
+      "prepaid_plan": "$150 every 4 weeks on its 48-week plan, $1,799 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
       "checked_on": "2026-12-11"
@@ -64,7 +64,7 @@
       "prepaid_plan": "$79 a month on its 12-month plan, $948 up front",
       "hsa_fsa": "eligible",
       "reader_code": "None",
-      "checked_on": "2026-12-05"
+      "checked_on": "2026-12-24"
     },
     {
       "clinic": "Blokes",
@@ -74,17 +74,17 @@
       "prepaid_plan": "$99 a month on its 12-month plan, $1,188 up front",
       "hsa_fsa": "eligible",
       "reader_code": "None",
-      "checked_on": "2026-12-03"
+      "checked_on": "2026-12-15"
     },
     {
       "clinic": "Nu Image Medical",
-      "monthly_year1_usd": 2397,
-      "prepaid_year1_usd": 1797,
+      "monthly_year1_usd": 2526,
+      "prepaid_year1_usd": 1926,
       "annual_savings_usd": 600,
       "prepaid_plan": "$139 a month on its 12-month plan, $1,668 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-03"
+      "checked_on": "2026-12-17"
     },
     {
       "clinic": "Tonik Wellness",
@@ -94,7 +94,7 @@
       "prepaid_plan": "$85 a month on its 12-month plan, $1,020 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-23"
     },
     {
       "clinic": "HealthRX",
@@ -114,17 +114,17 @@
       "prepaid_plan": "$133 a month on its 12-month plan, $1,599 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-16"
     },
     {
       "clinic": "AlphaMD",
-      "monthly_year1_usd": 1685,
-      "prepaid_year1_usd": 1313,
+      "monthly_year1_usd": 1597,
+      "prepaid_year1_usd": 1225,
       "annual_savings_usd": 372,
       "prepaid_plan": "$98 a month on its 12-month plan",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-12"
+      "checked_on": "2026-12-23"
     },
     {
       "clinic": "VevaMD",
@@ -144,7 +144,7 @@
       "prepaid_plan": "$99 a month on its 12-month plan",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-23"
     },
     {
       "clinic": "Gala",
@@ -154,7 +154,7 @@
       "prepaid_plan": "$128.92 a month on its 12-month plan, $1,547 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-10"
+      "checked_on": "2026-12-20"
     },
     {
       "clinic": "TRT Kingdom",
@@ -174,17 +174,17 @@
       "prepaid_plan": "$106.33 a month on its 3-month plan, $319 up front",
       "hsa_fsa": "Not stated",
       "reader_code": "None",
-      "checked_on": "2026-12-08"
+      "checked_on": "2026-12-23"
     },
     {
       "clinic": "Hone Health",
-      "monthly_year1_usd": 701,
+      "monthly_year1_usd": 2001,
       "prepaid_year1_usd": "",
       "annual_savings_usd": 0,
       "prepaid_plan": "Month-to-month only",
       "hsa_fsa": "accepts",
       "reader_code": "None",
-      "checked_on": "2026-12-05"
+      "checked_on": "2026-12-23"
     },
     {
       "clinic": "Vyta",
@@ -194,7 +194,7 @@
       "prepaid_plan": "Month-to-month only",
       "hsa_fsa": "eligible",
       "reader_code": "None",
-      "checked_on": "2026-12-10"
+      "checked_on": "2026-12-24"
     },
     {
       "clinic": "Heva Health",
@@ -214,7 +214,7 @@
       "prepaid_plan": "Month-to-month only",
       "hsa_fsa": "not-accepted",
       "reader_code": "None",
-      "checked_on": "2026-12-10"
+      "checked_on": "2026-12-20"
     },
     {
       "clinic": "GoProLean",
@@ -234,7 +234,7 @@
       "prepaid_plan": "Month-to-month only",
       "hsa_fsa": "eligible",
       "reader_code": "None",
-      "checked_on": "2026-12-10"
+      "checked_on": "2026-12-24"
     },
     {
       "clinic": "Male Excel",
@@ -244,7 +244,7 @@
       "prepaid_plan": "Month-to-month only",
       "hsa_fsa": "reimbursement",
       "reader_code": "None",
-      "checked_on": "2026-12-05"
+      "checked_on": "2026-12-20"
     },
     {
       "clinic": "Healthspan",
@@ -254,7 +254,8 @@
       "prepaid_plan": "Month-to-month only",
       "hsa_fsa": "accepts",
       "reader_code": "None",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-23"
     }
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
 }

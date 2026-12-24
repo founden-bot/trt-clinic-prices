@@ -1,25 +1,60 @@
 state,state_name,rank_in_state,clinic,first_year_cost_usd,medicine_usd,membership_usd,labs_usd,fees_usd,prepaid_first_year_usd,advertised_price,state_coverage,checked_on,trtcompare_page
-OH,Ohio,1,Hone Health,701,336,300,65,0,,from $28/mo + membership,Check at intake,2026-12-05,undefined/providers/hone-health
-OH,Ohio,2,HormonesForMe,940,940,0,0,0,,$78/mo,Check at intake,2026-12-04,undefined/providers/hormones-for-me
-OH,Ohio,3,Enhanced,1188,1188,0,0,0,,from $99/mo,Check at intake,2026-12-11,undefined/providers/enhanced
-OH,Ohio,4,BiltRx,1230,780,0,130,320,,$65/mo + $80 consult and shipping an order,Confirmed (all 50),2026-12-06,undefined/providers/biltrx
-OH,Ohio,5,Vyta,1308,1308,0,0,0,,$109/mo,"Confirmed (Florida, Michigan and Ohio...)",2026-12-10,undefined/providers/vyta
-OH,Ohio,6,Yes Clinic,1320,1320,0,0,0,,$110/mo,Check at intake,2026-12-07,undefined/providers/yes-clinic
-OH,Ohio,7,Heva Health,1428,1428,0,0,0,,$119/mo,every state but Alaska...,2026-12-12,undefined/providers/heva-health
-OH,Ohio,8,Matrix Reformed,1440,1440,0,0,0,1188,$120/mo,all but 12 states,2026-12-07,undefined/providers/matrix-reformed
-OH,Ohio,9,TRT Nation,1458,1200,0,258,0,,$99.99/mo,Check at intake,2026-12-11,undefined/providers/trt-nation
-OH,Ohio,10,DudeMeds,1499,1499,0,0,0,,$345 per 84 days,Confirmed (all 50),2026-12-02,undefined/providers/dudemeds
-OH,Ohio,11,Hims,1536,948,588,0,0,,from $79/mo + Care+,Check at intake,2026-12-10,undefined/providers/hims
-OH,Ohio,12,TRT Kingdom,1536,1188,0,249,99,1296,$99/mo,Confirmed (all 50),2026-12-11,undefined/providers/trt-kingdom
-OH,Ohio,13,Bodybuilding Health+,1540,1440,0,100,0,1376,$120/mo,Check at intake,2026-12-08,undefined/providers/bodybuilding-health
-OH,Ohio,14,Fridays,1548,1548,0,0,0,,from $129/mo,Check at intake,2026-12-07,undefined/providers/fridays
-OH,Ohio,15,GoProLean,1548,1548,0,0,0,,$129/mo,every state but Alaska...,2026-12-12,undefined/providers/goprolean
-OH,Ohio,16,Tonik Wellness,1548,1548,0,0,0,1020,$129/mo,Check at intake,2026-12-07,undefined/providers/tonik-wellness
-OH,Ohio,17,Henry Meds,1578,1548,0,0,30,,$129/mo,Check at intake,2026-12-07,undefined/providers/henry-meds
-OH,Ohio,18,AlphaMD,1685,1548,0,88,49,1313,$129/mo,Confirmed (all 50),2026-12-12,undefined/providers/alphamd
-OH,Ohio,19,PeterMD,1763,1668,0,95,0,1043,$139/mo,every state but Alabama and...,2026-12-05,undefined/providers/petermd
-OH,Ohio,20,MangoRx,1788,1788,0,0,0,,$149/mo,every state but Alabama...,2026-12-07,undefined/providers/mangorx
-OH,Ohio,21,Taurus Meds,1837,1788,0,49,0,,$149/mo,Confirmed (all 50),2026-12-07,undefined/providers/taurus-meds
-OH,Ohio,22,Gala,1838,1788,0,50,0,1597,$149/mo,all but 15 states,2026-12-10,undefined/providers/gala
-OH,Ohio,23,Blokes,1840,1788,0,52,0,1240,$149/mo,all but 16 states,2026-12-03,undefined/providers/blokes
-OH,Ohio,24,FEEL30,1887,1788,0,99,0,,from $149/mo,Check at intake,2026-12-10,undefined/providers/feel30
+OH,Ohio,1,Nuform Health,1123,708,0,195,220,,$59/mo,Confirmed (every state but Rhode Island),2026-12-22,https://trtcompare.co/providers/nuform-health
+OH,Ohio,2,BiltRx,1230,780,0,130,320,,$65/mo + $50 consult and $30 shipping,Confirmed (all 50 states),2026-12-20,https://trtcompare.co/providers/biltrx
+OH,Ohio,3,NRG Clinic,1244,1020,0,79,145,,$85/mo,Confirmed (18 states),2026-12-22,https://trtcompare.co/providers/nrg-clinic
+OH,Ohio,4,Vyta,1308,1308,0,0,0,,$109/mo,"Confirmed (Florida, Michigan and Ohio only)",2026-12-24,https://trtcompare.co/providers/vyta
+OH,Ohio,5,FYRE Body,1343,1188,0,155,0,,from $99/mo,Confirmed (all 50 states),2026-12-22,https://trtcompare.co/providers/fyre-body
+OH,Ohio,6,Heva Health,1428,1428,0,0,0,,$119/mo,"Confirmed (every state but Alaska, Montana and Rhode Island)",2026-12-12,https://trtcompare.co/providers/heva-health
+OH,Ohio,7,DudeMeds,1499,1499,0,0,0,,$345 per 84 days,"Confirmed (all 50 states, District of Columbia)",2026-12-16,https://trtcompare.co/providers/dudemeds
+OH,Ohio,8,TRT Kingdom,1536,1188,0,249,99,1296,$99/mo,Confirmed (all 50 states),2026-12-11,https://trtcompare.co/providers/trt-kingdom
+OH,Ohio,9,Bodybuilding Health+,1540,1440,0,100,0,1376,$120/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/bodybuilding-health
+OH,Ohio,10,GoProLean,1548,1548,0,0,0,,$129/mo,"Confirmed (every state but Alaska, Mississippi and District of Columbia)",2026-12-12,https://trtcompare.co/providers/goprolean
+OH,Ohio,11,Henry Meds,1548,1548,0,0,0,,$129/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/henry-meds
+OH,Ohio,12,TRT Nation,1587,1200,0,387,0,,$99.99/mo,Check at intake,2026-12-11,https://trtcompare.co/providers/trt-nation
+OH,Ohio,13,AlphaMD,1597,1548,0,0,49,1225,$129/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/alphamd
+OH,Ohio,14,Wittmer Rejuvenation Clinic,1713,1416,0,297,0,,$117.97/mo,"Confirmed (every state but Massachusetts, Maryland, New Jersey, New York and Rhode Island)",2026-12-23,https://trtcompare.co/providers/wittmer-rejuvenation-clinic
+OH,Ohio,15,Rugiet,1717,1668,0,49,0,,from $139/mo,Confirmed (all but 14 states),2026-12-22,https://trtcompare.co/providers/rugiet
+OH,Ohio,16,RespondWell,1718,1668,0,50,0,1238,$139/mo,Confirmed (all but 16 states),2026-12-23,https://trtcompare.co/providers/respondwell
+OH,Ohio,17,Vita Bella Health,1736,1548,0,89,99,1587,$129/mo,"Confirmed (every state but Alabama, Arkansas and Kansas)",2026-12-22,https://trtcompare.co/providers/vita-bella
+OH,Ohio,18,Superior Genetix,1754,1304,0,250,200,,$250 per 70 days,Confirmed (39 states with confirmed coverage),2026-12-24,https://trtcompare.co/providers/superior-genetix
+OH,Ohio,19,PeterMD,1763,1668,0,95,0,1043,$139/mo,Confirmed (every state but Alabama and Idaho),2026-12-24,https://trtcompare.co/providers/petermd
+OH,Ohio,20,Healthy Living Clinic,1788,1788,0,0,0,,$149/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/healthy-living-clinic
+OH,Ohio,21,MangoRx,1788,1788,0,0,0,,$149/mo,"Confirmed (every state but Alabama, Alaska, Arkansas and Mississippi)",2026-12-23,https://trtcompare.co/providers/mangorx
+OH,Ohio,22,PrescribedRx,1824,1548,0,276,0,,$129/mo,Confirmed (all but 8 states),2026-12-22,https://trtcompare.co/providers/prescribedrx
+OH,Ohio,23,Harley Meds,1837,1788,0,49,0,,from $149/mo,Check at intake,2026-12-22,https://trtcompare.co/providers/harley-meds
+OH,Ohio,24,Taurus Meds,1837,1788,0,49,0,,$149/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/taurus-meds
+OH,Ohio,25,Gala,1838,1788,0,50,0,1597,$149/mo,Confirmed (all but 15 states),2026-12-20,https://trtcompare.co/providers/gala
+OH,Ohio,26,Blokes,1840,1788,0,52,0,1240,$149/mo,Confirmed (all but 16 states),2026-12-15,https://trtcompare.co/providers/blokes
+OH,Ohio,27,Freedom RX,1897,1788,0,109,0,,$149/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/freedom-rx
+OH,Ohio,28,Verge,1920,1920,0,0,0,,$160/mo,Confirmed (all 50 states),2026-12-20,https://trtcompare.co/providers/verge
+OH,Ohio,29,TRTBOSS,1937,1788,0,149,0,,from $149/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/trtboss
+OH,Ohio,30,Hone Health,2001,336,1620,45,0,,from $28/mo + membership,Confirmed (37 states),2026-12-23,https://trtcompare.co/providers/hone-health
+OH,Ohio,31,Elevated Health,2028,2028,0,0,0,,$169/mo,Confirmed (all but 8 states),2026-12-17,https://trtcompare.co/providers/elevated-health
+OH,Ohio,32,Male Excel,2037,750,1188,99,0,,from $161.50/mo,Confirmed (all but 11 states),2026-12-20,https://trtcompare.co/providers/male-excel
+OH,Ohio,33,GobyMeds,2056,1596,0,460,0,,from $133/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/gobymeds
+OH,Ohio,34,Core Medical Group,2160,1971,0,189,0,,$189 per 35 days,Check at intake,2026-12-22,https://trtcompare.co/providers/core-medical-group
+OH,Ohio,35,Low T Center,2160,1620,0,540,0,,$135/mo + $135 a follow-up visit,Check at intake,2026-12-20,https://trtcompare.co/providers/low-t-center
+OH,Ohio,36,Healthspan,2209,1021,1188,0,0,,$184.07/mo,"Confirmed (every state but New York, New Jersey and Rhode Island)",2026-12-23,https://trtcompare.co/providers/healthspan
+OH,Ohio,37,Royal Medical Center,2340,2340,0,0,0,,$195/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/royal-medical-center
+OH,Ohio,38,HeydayMD,2385,1788,0,597,0,1785,$149/mo,Confirmed (all but 8 states),2026-12-21,https://trtcompare.co/providers/heydaymd
+OH,Ohio,39,HealSend,2388,2388,0,0,0,1308,$199/mo,Confirmed (all 50 states),2026-12-24,https://trtcompare.co/providers/healsend
+OH,Ohio,40,Forva Health,2389,2073,0,316,0,1998,$159/4 weeks,Confirmed (all but 8 states),2026-12-17,https://trtcompare.co/providers/forva-health
+OH,Ohio,41,Precision Telemed,2400,2400,0,0,0,1400,$199.99/mo,Check at intake,2026-12-12,https://trtcompare.co/providers/precision-telemed
+OH,Ohio,42,Tmates,2400,2400,0,0,0,1000,$200/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/tmates
+OH,Ohio,43,Maximus,2460,2160,0,300,0,1500,$179.99/mo,Confirmed (every state but Connecticut),2026-12-24,https://trtcompare.co/providers/maximus
+OH,Ohio,44,FEEL30,2487,2388,0,99,0,1887,$199/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/feel30
+OH,Ohio,45,Nu Image Medical,2526,2268,0,258,0,1926,$189/mo,Confirmed (all 50 states),2026-12-17,https://trtcompare.co/providers/nu-image-medical
+OH,Ohio,46,Tuyo Health,2544,2148,0,396,0,1584,$179/mo,Confirmed (20 states),2026-12-23,https://trtcompare.co/providers/tuyo-health
+OH,Ohio,47,eūvita,2794,2594,0,200,0,,$199/4 weeks,Check at intake,2026-12-22,https://trtcompare.co/providers/euvita
+OH,Ohio,48,UVG Health,2868,2388,0,480,0,,$199/mo,Confirmed (all but 29 states),2026-12-23,https://trtcompare.co/providers/uvg-health
+OH,Ohio,49,Rex MD,3099,3000,0,99,0,,from $250/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/rex-md
+OH,Ohio,50,Opt Health,3135,2940,0,195,0,,$245/mo,Check at intake,2026-12-22,https://trtcompare.co/providers/opt-health
+OH,Ohio,51,HormonesForMe,940,940,0,0,0,,$78/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/hormones-for-me
+OH,Ohio,52,Enhanced,1188,1188,0,0,0,,from $99/mo,Check at intake,2026-12-11,https://trtcompare.co/providers/enhanced
+OH,Ohio,53,Yes Clinic,1320,1320,0,0,0,1258,$110/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/yes-clinic
+OH,Ohio,54,Matrix Reformed,1440,1440,0,0,0,1188,$120/mo,Confirmed (all but 12 states),2026-12-23,https://trtcompare.co/providers/matrix-reformed
+OH,Ohio,55,Hims,1536,948,588,0,0,,from $79/mo + Care+,Check at intake,2026-12-20,https://trtcompare.co/providers/hims
+OH,Ohio,56,Tonik Wellness,1548,1548,0,0,0,1020,$129/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/tonik-wellness
+OH,Ohio,57,ARSYNL Rx,2028,2028,0,0,0,1599,$169/mo,Confirmed (all 50 states),2026-12-16,https://trtcompare.co/providers/arsynl-rx
+OH,Ohio,58,HealthRX,2148,2148,0,0,0,1716,$179/mo,Check at intake,2026-12-12,https://trtcompare.co/providers/healthrx
+OH,Ohio,59,Fountain TRT,2594,2594,0,0,0,1954,$199/28 days,Confirmed (20 states),2026-12-11,https://trtcompare.co/providers/fountain-trt

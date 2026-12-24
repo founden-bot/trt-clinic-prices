@@ -6,7 +6,9 @@ How many online TRT clinics charge a membership on top of the medicine, and how 
 
 ## Summary
 
-5 of 57 clinics bill a membership the medicine cannot be had without, from $25 to $299 a month (median $99); 52 include care in the medicine's price or charge none.
+5 of 57 clinics bill a membership the medicine cannot be had without, from $49 to $299 a month (median $99); 52 include care in the medicine's price or charge none.
+
+Corrected 24 December 2026: an earlier version gave Hone Health's $25 Basic membership, which leaves hormone therapy out. Its help center names the $135 Plus plan for men's hormone therapy.
 
 ## The benchmark
 
@@ -64,7 +66,7 @@ How many online TRT clinics charge a membership on top of the medicine, and how 
 | Vyta | none billed apart |  |
 | Ways2Well | none billed apart |  |
 | Yes Clinic | none billed apart |  |
-| Hone Health | $25 | a membership its TRT page prices at $25 a month (Basic) or $155 a month (Premium) |
+| Hone Health | $135 | its Plus plan at $135 a month, the plan its help center names for men's hormone therapy ($155 for Premium; the $25 Basic plan leaves hormone therapy out) |
 | Hims | $49 | a Care+ plan, required to receive medication, auto-renewing at $49 a month |
 | Healthspan | $99 | a required Men's Hormone Care Membership, $297 every 3 months or $950 a year |
 | Male Excel | $99 | a required Proactive Healthcare Membership, $99 a month paid monthly or $79 a month on the annual plan paid up front |

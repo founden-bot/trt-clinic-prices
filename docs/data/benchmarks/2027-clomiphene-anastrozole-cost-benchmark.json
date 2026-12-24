@@ -1,7 +1,7 @@
 {
   "title": "2027 benchmark: clomiphene and anastrozole prices at US online clinics",
   "question": "What do clomiphene and anastrozole cost per month when prescribed online for low testosterone?",
-  "summary": "Clomiphene and anastrozole, a month with any membership the clinic requires: 3 quotes, lowest $47, 25th percentile $55, median $63, 75th percentile $81, highest $99. 2 clinics quote it. The lowest is Hone Health at $47 a month (month to month: $22 of medicine and its $25 membership). The medicine alone has a median of $38 a month.",
+  "summary": "Clomiphene and anastrozole, a month with any membership the clinic requires: 3 quotes, lowest $99, 25th percentile $128, median $157, 75th percentile $165, highest $173. 2 clinics quote it. The lowest is Bodybuilding Health+ at $99 a month (month to month). The medicine alone has a median of $38 a month.",
   "published": "2026-12-14",
   "license": "CC-BY-4.0",
   "source": "TRTcompare.co",
@@ -21,11 +21,11 @@
     },
     "with_required_membership": {
       "n": 3,
-      "min": 47,
-      "p25": 55,
-      "median": 63,
-      "p75": 81,
-      "max": 99
+      "min": 99,
+      "p25": 128,
+      "median": 157,
+      "p75": 165,
+      "max": 173
     },
     "clinics": 2,
     "ranked_quotes": 3,
@@ -47,28 +47,6 @@
   "rows": [
     [
       1,
-      "Hone Health",
-      "Anastrozole via Hone Health",
-      "$22/mo + membership",
-      "$47",
-      "$22",
-      "month to month",
-      "no",
-      "2026-12-05"
-    ],
-    [
-      2,
-      "Hone Health",
-      "Clomiphene citrate via Hone Health",
-      "from $38/mo + membership",
-      "$63",
-      "$38",
-      "month to month",
-      "no",
-      "2026-12-05"
-    ],
-    [
-      3,
       "Bodybuilding Health+",
       "Clomiphene citrate 25 mg capsules via Bodybuilding Health+",
       "$99/mo",
@@ -77,6 +55,28 @@
       "month to month",
       "no",
       "2026-12-08"
+    ],
+    [
+      2,
+      "Hone Health",
+      "Anastrozole via Hone Health",
+      "$22/mo + membership",
+      "$157",
+      "$22",
+      "month to month",
+      "no",
+      "2026-12-05"
+    ],
+    [
+      3,
+      "Hone Health",
+      "Clomiphene citrate via Hone Health",
+      "from $38/mo + membership",
+      "$173",
+      "$38",
+      "month to month",
+      "no",
+      "2026-12-05"
     ]
   ],
   "notes": [
@@ -84,5 +84,6 @@
     "A month is the price for 30 days: a price per supply of days (a 90-day supply) is divided by the days. The medicine alone leaves out a clinic's care fee held inside its price; a month with required membership adds back the membership the clinic says the medicine cannot be had without. Labs and one-time fees are in the first-year benchmark.",
     "Prices are cash prices before insurance, HSA/FSA or any discount code.",
     "A quote is ranked only where its month is all-in: a price that leaves out labs, visits, consults or shipping billed beside it is listed after the ranked rows, as on trtcompare.co's own price lists."
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them."
 }

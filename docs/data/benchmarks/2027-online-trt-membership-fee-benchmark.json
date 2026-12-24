@@ -1,7 +1,7 @@
 {
   "title": "2027 benchmark: monthly membership fees at US online TRT clinics",
   "question": "How many online TRT clinics charge a membership on top of the medicine, and how much is it a month?",
-  "summary": "5 of 57 clinics bill a membership the medicine cannot be had without, from $25 to $299 a month (median $99); 52 include care in the medicine's price or charge none.",
+  "summary": "5 of 57 clinics bill a membership the medicine cannot be had without, from $49 to $299 a month (median $99); 52 include care in the medicine's price or charge none.",
   "published": "2026-12-14",
   "license": "CC-BY-4.0",
   "source": "TRTcompare.co",
@@ -283,8 +283,8 @@
     ],
     [
       "Hone Health",
-      "$25",
-      "a membership its TRT page prices at $25 a month (Basic) or $155 a month (Premium)"
+      "$135",
+      "its Plus plan at $135 a month, the plan its help center names for men's hormone therapy ($155 for Premium; the $25 Basic plan leaves hormone therapy out)"
     ],
     [
       "Hims",
@@ -310,5 +310,6 @@
   "notes": [
     "Read from each clinic's own pricing and terms pages; a membership counts only where the clinic says the medicine needs it.",
     "Prices are cash, before insurance or codes."
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: an earlier version gave Hone Health's $25 Basic membership, which leaves hormone therapy out. Its help center names the $135 Plus plan for men's hormone therapy."
 }

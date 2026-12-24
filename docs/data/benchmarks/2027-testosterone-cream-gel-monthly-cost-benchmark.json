@@ -1,7 +1,7 @@
 {
   "title": "2027 benchmark: what a month of testosterone cream or gel costs online",
   "question": "How much does topical testosterone (cream or gel) cost per month from US online clinics?",
-  "summary": "Topical testosterone, a month with any membership the clinic requires: 15 quotes, lowest $85, 25th percentile $130, median $180, 75th percentile $189, highest $239. 16 clinics quote it. The lowest is Hone Health at $85 a month (month to month: $60 of medicine and its $25 membership). 2 more quotes (BiltRx, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month.",
+  "summary": "Topical testosterone, a month with any membership the clinic requires: 15 quotes, lowest $99, 25th percentile $144, median $184, 75th percentile $192, highest $239. 16 clinics quote it. The lowest is Enhanced at $99 a month (plan length not stated). 2 more quotes (BiltRx, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month.",
   "published": "2026-12-14",
   "license": "CC-BY-4.0",
   "source": "TRTcompare.co",
@@ -21,10 +21,10 @@
     },
     "with_required_membership": {
       "n": 15,
-      "min": 85,
-      "p25": 129.5,
-      "median": 179.99,
-      "p75": 189,
+      "min": 99,
+      "p25": 144,
+      "median": 184.07,
+      "p75": 192,
       "max": 239
     },
     "clinics": 16,
@@ -47,17 +47,6 @@
   "rows": [
     [
       1,
-      "Hone Health",
-      "Compounded testosterone cream via Hone Health",
-      "$60/mo + membership",
-      "$85",
-      "$60",
-      "month to month",
-      "yes",
-      "2026-12-05"
-    ],
-    [
-      2,
       "Enhanced",
       "Compounded testosterone cream via Enhanced",
       "from $99/mo",
@@ -68,7 +57,7 @@
       "2026-12-11"
     ],
     [
-      3,
+      2,
       "Heva Health",
       "Testosterone cream (TRT program) via Heva Health",
       "$119/mo",
@@ -79,7 +68,7 @@
       "2026-12-12"
     ],
     [
-      4,
+      3,
       "Bodybuilding Health+",
       "Testosterone cream 200 mg/g via Bodybuilding Health+",
       "$120/mo",
@@ -90,7 +79,7 @@
       "2026-12-08"
     ],
     [
-      5,
+      4,
       "Reboost",
       "Compounded testosterone cream via Reboost",
       "from $139/mo",
@@ -101,7 +90,7 @@
       "2026-12-13"
     ],
     [
-      6,
+      5,
       "Gala",
       "Testosterone cypionate gel via Gala",
       "$149/mo",
@@ -112,7 +101,7 @@
       "2026-12-10"
     ],
     [
-      7,
+      6,
       "Matrix Reformed",
       "Compounded testosterone cream via Matrix Reformed",
       "$175/mo",
@@ -123,7 +112,7 @@
       "2026-12-07"
     ],
     [
-      8,
+      7,
       "Maximus",
       "Compounded testosterone cream via Maximus",
       "$179.99/mo",
@@ -134,7 +123,7 @@
       "2026-12-02"
     ],
     [
-      9,
+      8,
       "Healthspan",
       "Compounded testosterone gel via Healthspan",
       "$184.07/mo",
@@ -145,7 +134,7 @@
       "2026-12-07"
     ],
     [
-      10,
+      9,
       "Male Excel",
       "Compounded testosterone cream or gel via Male Excel",
       "from $189/mo",
@@ -156,7 +145,7 @@
       "2026-12-05"
     ],
     [
-      11,
+      10,
       "Nu Image Medical",
       "Testosterone gel (Topi-CLICK) via Nu Image Medical",
       "$189/mo",
@@ -167,7 +156,7 @@
       "2026-12-03"
     ],
     [
-      12,
+      11,
       "Reboost",
       "Compounded testosterone spray via Reboost",
       "from $189/mo",
@@ -176,6 +165,17 @@
       "month to month",
       "yes",
       "2026-12-13"
+    ],
+    [
+      12,
+      "Hone Health",
+      "Compounded testosterone cream via Hone Health",
+      "$60/mo + membership",
+      "$195",
+      "$60",
+      "month to month",
+      "yes",
+      "2026-12-05"
     ],
     [
       13,
@@ -240,5 +240,6 @@
     "A quote is ranked only where its month is all-in: a price that leaves out labs, visits, consults or shipping billed beside it is listed after the ranked rows, as on trtcompare.co's own price lists.",
     "Not ranked: BiltRx's price leaves out a $50 consult fee and $30 shipping on every order, the consult billed once every 12 weeks; labs are billed apart, $130 at a lab or $145 with a home kit to start and $110 or $133 at renewal (the clinic's own words).",
     "Not ranked: GobyMeds's price leaves out lab work at $115 a panel, at the start and every 90 days (the clinic's own words)."
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them."
 }

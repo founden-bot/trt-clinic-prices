@@ -1,7 +1,7 @@
 {
   "title": "2027 benchmark: what a month of enclomiphene costs from US online clinics",
   "question": "How much does compounded enclomiphene cost per month online, and which clinics price it lowest?",
-  "summary": "Enclomiphene, a month with any membership the clinic requires: 28 quotes, lowest $66, 25th percentile $99, median $136, 75th percentile $159, highest $213. 31 clinics quote it. The lowest is GoProLean at $66.33 a month (3-month plan). 4 more quotes (BiltRx, Talon Wellness, TRT Kingdom, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $108 a month.",
+  "summary": "Enclomiphene, a month with any membership the clinic requires: 28 quotes, lowest $66, 25th percentile $99, median $144, 75th percentile $162, highest $213. 31 clinics quote it. The lowest is GoProLean at $66.33 a month (3-month plan). 4 more quotes (BiltRx, Talon Wellness, TRT Kingdom, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $108 a month.",
   "published": "2026-12-14",
   "license": "CC-BY-4.0",
   "source": "TRTcompare.co",
@@ -23,9 +23,9 @@
       "n": 28,
       "min": 66.33,
       "p25": 99,
-      "median": 136.46428571428572,
-      "p75": 159,
-      "max": 213.21428571428572
+      "median": 144,
+      "p75": 161.5,
+      "max": 213.21
     },
     "clinics": 31,
     "ranked_quotes": 28,
@@ -58,17 +58,6 @@
     ],
     [
       2,
-      "Hone Health",
-      "Compounded enclomiphene capsules via Hone Health",
-      "from $42/mo + membership",
-      "$67",
-      "$42",
-      "month to month",
-      "yes",
-      "2026-12-05"
-    ],
-    [
-      3,
       "T·TIME",
       "Compounded enclomiphene 12.5 or 25 mg tablets via T·TIME",
       "$207 per 90 days",
@@ -79,7 +68,7 @@
       "2026-12-07"
     ],
     [
-      4,
+      3,
       "Strut Health",
       "Compounded enclomiphene 6.25 mg via Strut Health",
       "$79 per 30 days",
@@ -90,7 +79,7 @@
       "2026-12-02"
     ],
     [
-      5,
+      4,
       "Bodybuilding Health+",
       "Compounded enclomiphene 12.5 mg capsules via Bodybuilding Health+",
       "$79/mo",
@@ -101,7 +90,7 @@
       "2026-12-08"
     ],
     [
-      6,
+      5,
       "Hims",
       "Testosterone Rx+ (compounded enclomiphene with tadalafil and supplements) via Hims",
       "from $49/mo + Care+",
@@ -112,7 +101,7 @@
       "2026-12-10"
     ],
     [
-      7,
+      6,
       "Ascend Vitality",
       "Compounded enclomiphene tablets (Oral TRT) via Ascend Vitality",
       "$99/mo",
@@ -123,7 +112,7 @@
       "2026-12-04"
     ],
     [
-      8,
+      7,
       "Bodybuilding Health+",
       "Compounded enclomiphene 25 mg capsules via Bodybuilding Health+",
       "$99/mo",
@@ -134,7 +123,7 @@
       "2026-12-08"
     ],
     [
-      9,
+      8,
       "Matrix Reformed",
       "Compounded enclomiphene 25 mg via Matrix Reformed",
       "$99/mo",
@@ -145,7 +134,7 @@
       "2026-12-07"
     ],
     [
-      10,
+      9,
       "Enhanced",
       "Compounded enclomiphene tablets via Enhanced",
       "from $99/mo",
@@ -156,7 +145,7 @@
       "2026-12-11"
     ],
     [
-      11,
+      10,
       "TRT Nation",
       "Compounded enclomiphene capsules via TRT Nation",
       "$99.99 for 30 days",
@@ -167,7 +156,7 @@
       "2026-12-11"
     ],
     [
-      12,
+      11,
       "Heva Health",
       "Enclomiphene via Heva Health",
       "$119/mo",
@@ -178,7 +167,7 @@
       "2026-12-12"
     ],
     [
-      13,
+      12,
       "ARSYNL Rx",
       "Compounded enclomiphene via ARSYNL Rx",
       "$129/mo",
@@ -189,7 +178,7 @@
       "2026-12-02"
     ],
     [
-      14,
+      13,
       "DudeMeds",
       "Compounded enclomiphene via DudeMeds",
       "$375 per 84 days",
@@ -200,7 +189,7 @@
       "2026-12-02"
     ],
     [
-      15,
+      14,
       "Blokes",
       "Compounded enclomiphene via Blokes",
       "$139/mo",
@@ -211,7 +200,7 @@
       "2026-12-03"
     ],
     [
-      16,
+      15,
       "FEEL30",
       "Compounded enclomiphene tablets via FEEL30",
       "from $149/mo",
@@ -222,7 +211,7 @@
       "2026-12-10"
     ],
     [
-      17,
+      16,
       "Gala",
       "Compounded enclomiphene via Gala",
       "$149/mo",
@@ -233,7 +222,7 @@
       "2026-12-10"
     ],
     [
-      18,
+      17,
       "Nu Image Medical",
       "Compounded enclomiphene RDT via Nu Image Medical",
       "$149/mo",
@@ -244,7 +233,7 @@
       "2026-12-03"
     ],
     [
-      19,
+      18,
       "Taurus Meds",
       "Compounded enclomiphene via Taurus Meds",
       "$149/mo",
@@ -255,7 +244,7 @@
       "2026-12-07"
     ],
     [
-      20,
+      19,
       "VevaMD",
       "Compounded enclomiphene via VevaMD",
       "$149/mo + $99 setup",
@@ -266,7 +255,7 @@
       "2026-12-12"
     ],
     [
-      21,
+      20,
       "Healthspan",
       "Compounded enclomiphene capsules via Healthspan",
       "$159/mo",
@@ -277,7 +266,7 @@
       "2026-12-07"
     ],
     [
-      22,
+      21,
       "AlphaMD",
       "Compounded enclomiphene via AlphaMD",
       "$159/mo",
@@ -288,7 +277,7 @@
       "2026-12-12"
     ],
     [
-      23,
+      22,
       "Fridays",
       "Compounded enclomiphene via Fridays",
       "from $169/mo",
@@ -299,12 +288,23 @@
       "2026-12-07"
     ],
     [
-      24,
+      23,
       "Male Excel",
       "Compounded enclomiphene citrate via Male Excel",
       "from $174/mo",
       "$174",
       "$75",
+      "month to month",
+      "yes",
+      "2026-12-05"
+    ],
+    [
+      24,
+      "Hone Health",
+      "Compounded enclomiphene capsules via Hone Health",
+      "from $42/mo + membership",
+      "$177",
+      "$42",
       "month to month",
       "yes",
       "2026-12-05"
@@ -408,5 +408,6 @@
     "Not ranked: TRT Kingdom's price leaves out a $100 new-patient start lab panel (or upload qualifying labs from the last 6 to 9 months free), a one-time $99 first provider appointment, and $149 follow-up lab panels (6 to 8 weeks after starting or changing dose; every 6 months once stable) (the clinic's own words).",
     "Not ranked: GobyMeds's price leaves out labs at $115 a session (the clinic's own words).",
     "Enclomiphene has no FDA approval; every quote here is compounded, as each clinic's page says."
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them."
 }

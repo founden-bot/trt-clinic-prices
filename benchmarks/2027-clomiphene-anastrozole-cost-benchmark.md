@@ -6,15 +6,17 @@ What do clomiphene and anastrozole cost per month when prescribed online for low
 
 ## Summary
 
-Clomiphene and anastrozole, a month with any membership the clinic requires: 3 quotes, lowest $47, 25th percentile $55, median $63, 75th percentile $81, highest $99. 2 clinics quote it. The lowest is Hone Health at $47 a month (month to month: $22 of medicine and its $25 membership). The medicine alone has a median of $38 a month.
+Clomiphene and anastrozole, a month with any membership the clinic requires: 3 quotes, lowest $99, 25th percentile $128, median $157, 75th percentile $165, highest $173. 2 clinics quote it. The lowest is Bodybuilding Health+ at $99 a month (month to month). The medicine alone has a median of $38 a month.
+
+Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them.
 
 ## The benchmark
 
 | Rank | Clinic | Product | Advertised price | A month with required membership | Medicine alone a month | Plan | Compounded | Read on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Hone Health | Anastrozole via Hone Health | $22/mo + membership | $47 | $22 | month to month | no | 2026-12-05 |
-| 2 | Hone Health | Clomiphene citrate via Hone Health | from $38/mo + membership | $63 | $38 | month to month | no | 2026-12-05 |
-| 3 | Bodybuilding Health+ | Clomiphene citrate 25 mg capsules via Bodybuilding Health+ | $99/mo | $99 | $99 | month to month | no | 2026-12-08 |
+| 1 | Bodybuilding Health+ | Clomiphene citrate 25 mg capsules via Bodybuilding Health+ | $99/mo | $99 | $99 | month to month | no | 2026-12-08 |
+| 2 | Hone Health | Anastrozole via Hone Health | $22/mo + membership | $157 | $22 | month to month | no | 2026-12-05 |
+| 3 | Hone Health | Clomiphene citrate via Hone Health | from $38/mo + membership | $173 | $38 | month to month | no | 2026-12-05 |
 
 *Some of the links are from our partners. We might earn a commission if you click one.*
 

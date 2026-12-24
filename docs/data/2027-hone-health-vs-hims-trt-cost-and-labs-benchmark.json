@@ -3,7 +3,7 @@
   "publisher": "TRTcompare.co",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/compare/hone-health-vs-hims",
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-24",
   "row_count": 17,
   "rows": [
     {
@@ -15,9 +15,9 @@
     },
     {
       "metric": "All-In Year-1 Cash Cost",
-      "hone-health": "$701",
-      "hims": "$1,536",
-      "checked_on": "2026-12-13",
+      "hone-health": "$2,001",
+      "hims": "$1,536 + first home test",
+      "checked_on": "2026-12-24",
       "canonical_url": "https://trtcompare.co/compare/hone-health-vs-hims"
     },
     {
@@ -31,21 +31,21 @@
       "metric": "Annual Medication Cost",
       "hone-health": "$336",
       "hims": "$948",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-24",
       "canonical_url": "https://trtcompare.co/compare/hone-health-vs-hims"
     },
     {
       "metric": "Annual Membership Fee",
-      "hone-health": "$300",
+      "hone-health": "$1,620",
       "hims": "$588",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-24",
       "canonical_url": "https://trtcompare.co/compare/hone-health-vs-hims"
     },
     {
       "metric": "Year-1 Bloodwork / Labs",
-      "hone-health": "$65",
-      "hims": "$0",
-      "checked_on": "2026-12-13",
+      "hone-health": "$45",
+      "hims": "first home test not priced",
+      "checked_on": "2026-12-24",
       "canonical_url": "https://trtcompare.co/compare/hone-health-vs-hims"
     },
     {
@@ -125,5 +125,6 @@
       "checked_on": "2026-12-13",
       "canonical_url": "https://trtcompare.co/compare/hone-health-vs-hims"
     }
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
 }

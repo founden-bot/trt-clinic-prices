@@ -8,6 +8,8 @@ Which online TRT clinics include labs, which bill them apart, and what do the fi
 
 Of 57 clinics, 30 include labs in their price or plan, 20 bill them apart and 7 do not say. Where a first lab panel is priced on its own it runs $49 to $450 (median $100). 17 clinics say they accept your own recent labs.
 
+Corrected 24 December 2026: Hone Health's first blood test and video consult cost $45 on the $135 Plus plan its help center names for men's hormone therapy ($65 on Premium), and later labs are in that membership.
+
 ## The benchmark
 
 | Clinic | Labs | First labs | What the first payment covers | Later panels | Your own labs | How blood is drawn | Labs in a first year |
@@ -39,7 +41,7 @@ Of 57 clinics, 30 include labs in their price or plan, 20 bill them apart and 7 
 | Henry Meds | included |  |  |  |  |  |  |
 | Heva Health | included |  |  |  | Qualifying lab results from the past six months may be accepted. | a lab location near you (optional mobile phlebotomist at-home draw is $100 per draw) |  |
 | Hims | included |  |  |  |  | an at-home blood test |  |
-| Hone Health | billed apart | $65 | a biomarker test and a video consult |  |  | an at-home biomarker test | $65 |
+| Hone Health | in the $135 Plus membership after the first test | $45 | a biomarker test and a video consult |  |  | an at-home biomarker test | $45 |
 | HormonesForMe | billed apart |  |  |  | Labs are optional and you choose your own lab source. |  |  |
 | Keeps | included | $49 | baseline labs, a clinician consult and a plan (its TRT Starter Kit, listed at $149) |  |  | a nearby Quest or Labcorp, or an at-home kit | $49 |
 | Low T Center | billed apart | $135 | a second, confirming test with the provider consultation and first injection (the first test is free) | $135 every 3 months |  | one of its centers (in Texas, a Labcorp for its online program) | $540 |

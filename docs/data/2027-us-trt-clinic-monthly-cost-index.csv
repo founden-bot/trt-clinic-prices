@@ -1,45 +1,66 @@
 rank,clinic,advertised_price,first_year_cost_usd,medicine_usd,membership_usd,labs_usd,fees_usd,prepaid_first_year_usd,not_priced,trustpilot_score,bbb_rating,checked_on,trtcompare_page
-1,Hone Health,from $28/mo + membership,701,336,300,65,0,,later labs; extra vials for higher doses,4.8,A+,2026-12-05,undefined/providers/hone-health
-2,HormonesForMe,$78/mo,940,940,0,0,0,,labs (self-pay),,,2026-12-04,undefined/providers/hormones-for-me
-3,Enhanced,from $99/mo,1188,1188,0,0,0,,the lab and consultation fee its FAQ names,,,2026-12-11,undefined/providers/enhanced
-4,BiltRx,$65/mo + $80 consult and shipping an order,1230,780,0,130,320,,,,,2026-12-06,undefined/providers/biltrx
-5,Vyta,$109/mo,1308,1308,0,0,0,,,4,,2026-12-10,undefined/providers/vyta
-6,Yes Clinic,$110/mo,1320,1320,0,0,0,,labs,,,2026-12-07,undefined/providers/yes-clinic
-7,Atlas HRT,from $92/mo,1353,1104,0,199,50,,later labs,,,2026-12-07,undefined/providers/atlas-hrt
-8,Heva Health,$119/mo,1428,1428,0,0,0,,,,,2026-12-12,undefined/providers/heva-health
-9,Matrix Reformed,$120/mo,1440,1440,0,0,0,1188,,,,2026-12-07,undefined/providers/matrix-reformed
-10,TRT Nation,$99.99/mo,1458,1200,0,258,0,,,2.2,B,2026-12-11,undefined/providers/trt-nation
-11,DudeMeds,$345 per 84 days,1499,1499,0,0,0,,,2.3,D+,2026-12-02,undefined/providers/dudemeds
-12,Hims,from $79/mo + Care+,1536,948,588,0,0,,the first at-home test,2.9,NR,2026-12-10,undefined/providers/hims
-13,TRT Kingdom,$99/mo,1536,1188,0,249,99,1296,,,A,2026-12-11,undefined/providers/trt-kingdom
-14,Bodybuilding Health+,$120/mo,1540,1440,0,100,0,1376,,,,2026-12-08,undefined/providers/bodybuilding-health
-15,Fridays,from $129/mo,1548,1548,0,0,0,,later labs,4.2,F,2026-12-07,undefined/providers/fridays
-16,GoProLean,$129/mo,1548,1548,0,0,0,,,,,2026-12-12,undefined/providers/goprolean
-17,Tonik Wellness,$129/mo,1548,1548,0,0,0,1020,labs,4,,2026-12-07,undefined/providers/tonik-wellness
-18,Henry Meds,$129/mo,1578,1548,0,0,30,,,4.3,F,2026-12-07,undefined/providers/henry-meds
-19,AlphaMD,$129/mo,1685,1548,0,88,49,1313,,4.5,,2026-12-12,undefined/providers/alphamd
-20,PeterMD,$139/mo,1763,1668,0,95,0,1043,later labs,,A+,2026-12-05,undefined/providers/petermd
-21,MangoRx,$149/mo,1788,1788,0,0,0,,,4.4,A-,2026-12-07,undefined/providers/mangorx
-22,Taurus Meds,$149/mo,1837,1788,0,49,0,,,4.2,A-,2026-12-07,undefined/providers/taurus-meds
-23,Gala,$149/mo,1838,1788,0,50,0,1597,,4.6,,2026-12-10,undefined/providers/gala
-24,Blokes,$149/mo,1840,1788,0,52,0,1240,,4.5,A+,2026-12-03,undefined/providers/blokes
-25,FEEL30,from $149/mo,1887,1788,0,99,0,,,3.7,,2026-12-10,undefined/providers/feel30
-26,VevaMD,$149/mo + $99 setup,1887,1788,0,0,99,1548,,,,2026-12-12,undefined/providers/vevamd
-27,Verge,$160/mo,1920,1920,0,0,0,,,,,2026-12-12,undefined/providers/verge
-28,TRTBOSS,from $149/mo,1937,1788,0,149,0,,,,NR,2026-12-10,undefined/providers/trtboss
-29,ARSYNL Rx,$169/mo,2028,2028,0,0,0,1599,the first lab panel,,,2026-12-02,undefined/providers/arsynl-rx
-30,Elevated Health,$169/mo,2028,2028,0,0,0,,,4.5,,2026-12-04,undefined/providers/elevated-health
-31,Male Excel,from $161.50/mo,2037,750,1188,99,0,,later labs; the injection kit,4.4,A+,2026-12-05,undefined/providers/male-excel
-32,GobyMeds,from $133/mo,2056,1596,0,460,0,,,4.6,F,2026-12-07,undefined/providers/gobymeds
-33,HealthRX,$179/mo,2148,2148,0,0,0,1716,labs,,,2026-12-12,undefined/providers/healthrx
-34,Low T Center,$135/mo + $135 a follow-up visit,2160,1620,0,540,0,,,,,2026-12-06,undefined/providers/low-t-center
-35,Healthspan,$184.07/mo,2209,1021,1188,0,0,,,,,2026-12-07,undefined/providers/healthspan
-36,Maximus,$179.99/mo,2260,2160,0,100,0,1300,later labs,4.4,A+,2026-12-02,undefined/providers/maximus
-37,Royal Medical Center,$195/mo,2340,2340,0,0,0,,,,,2026-12-04,undefined/providers/royal-medical-center
-38,Nu Image Medical,$189/mo,2397,2268,0,129,0,1797,later labs,,,2026-12-03,undefined/providers/nu-image-medical
-39,Precision Telemed,$199.99/mo,2400,2400,0,0,0,1400,,4.8,NR,2026-12-12,undefined/providers/precision-telemed
-40,Tmates,$200/mo,2400,2400,0,0,0,1000,,,,2026-12-01,undefined/providers/tmates
-41,Tuyo Health,$179/mo,2544,2148,0,396,0,1584,,4.5,A,2026-12-07,undefined/providers/tuyo-health
-42,Fountain TRT,$199/28 days,2594,2594,0,0,0,1799,the initial evaluation fee,,,2026-12-11,undefined/providers/fountain-trt
-43,Rex MD,from $250/mo,3099,3000,0,99,0,,,4.7,B-,2026-12-07,undefined/providers/rex-md
-44,Hendrx Health,$395/mo,4740,4740,0,0,0,,,,,2026-12-07,undefined/providers/hendrx-health
+1,Nuform Health,$59/mo,1123,708,0,195,220,,later labs,4.9,B+,2026-12-22,https://trtcompare.co/providers/nuform-health
+2,BiltRx,$65/mo + $50 consult and $30 shipping,1230,780,0,130,320,,number of follow-up panels ($110 each at a lab),,,2026-12-20,https://trtcompare.co/providers/biltrx
+3,NRG Clinic,$85/mo,1244,1020,0,79,145,,,4.5,A+,2026-12-22,https://trtcompare.co/providers/nrg-clinic
+4,Vyta,$109/mo,1308,1308,0,0,0,,,4,,2026-12-24,https://trtcompare.co/providers/vyta
+5,FYRE Body,from $99/mo,1343,1188,0,155,0,,later labs,,,2026-12-22,https://trtcompare.co/providers/fyre-body
+6,Atlas HRT,from $92/mo,1353,1104,0,199,50,,later labs,,,2026-12-23,https://trtcompare.co/providers/atlas-hrt
+7,Heva Health,$119/mo,1428,1428,0,0,0,,,,,2026-12-12,https://trtcompare.co/providers/heva-health
+8,DudeMeds,$345 per 84 days,1499,1499,0,0,0,,,2.3,D+,2026-12-16,https://trtcompare.co/providers/dudemeds
+9,TRT Kingdom,$99/mo,1536,1188,0,249,99,1296,,,A,2026-12-11,https://trtcompare.co/providers/trt-kingdom
+10,Bodybuilding Health+,$120/mo,1540,1440,0,100,0,1376,number of follow-up panels ($89 each at a lab),,,2026-12-23,https://trtcompare.co/providers/bodybuilding-health
+11,GoProLean,$129/mo,1548,1548,0,0,0,,,,,2026-12-12,https://trtcompare.co/providers/goprolean
+12,Henry Meds,$129/mo,1548,1548,0,0,0,,,4.3,F,2026-12-23,https://trtcompare.co/providers/henry-meds
+13,TRT Nation,$99.99/mo,1587,1200,0,387,0,,,2.2,B,2026-12-11,https://trtcompare.co/providers/trt-nation
+14,AlphaMD,$129/mo,1597,1548,0,0,49,1225,,4.5,,2026-12-23,https://trtcompare.co/providers/alphamd
+15,Wittmer Rejuvenation Clinic,$117.97/mo,1713,1416,0,297,0,,,,A+,2026-12-23,https://trtcompare.co/providers/wittmer-rejuvenation-clinic
+16,Rugiet,from $139/mo,1717,1668,0,49,0,,,4.3,A+,2026-12-22,https://trtcompare.co/providers/rugiet
+17,RespondWell,$139/mo,1718,1668,0,50,0,1238,,,,2026-12-23,https://trtcompare.co/providers/respondwell
+18,Vita Bella Health,$129/mo,1736,1548,0,89,99,1587,later labs; shipping,4.7,NR,2026-12-22,https://trtcompare.co/providers/vita-bella
+19,Superior Genetix,$250 per 70 days,1754,1304,0,250,200,,,,NR,2026-12-24,https://trtcompare.co/providers/superior-genetix
+20,PeterMD,$139/mo,1763,1668,0,95,0,1043,number of follow-up panels ($124.50 each at a lab),,A,2026-12-24,https://trtcompare.co/providers/petermd
+21,TestDepot,$139/mo,1787,1668,0,119,0,1307,,4.8,,2026-12-23,https://trtcompare.co/providers/testdepot
+22,Healthy Living Clinic,$149/mo,1788,1788,0,0,0,,,,,2026-12-24,https://trtcompare.co/providers/healthy-living-clinic
+23,MangoRx,$149/mo,1788,1788,0,0,0,,,4.4,A-,2026-12-23,https://trtcompare.co/providers/mangorx
+24,PrescribedRx,$129/mo,1824,1548,0,276,0,,,,A-,2026-12-22,https://trtcompare.co/providers/prescribedrx
+25,Harley Meds,from $149/mo,1837,1788,0,49,0,,,4.8,,2026-12-22,https://trtcompare.co/providers/harley-meds
+26,Taurus Meds,$149/mo,1837,1788,0,49,0,,,4.2,A-,2026-12-23,https://trtcompare.co/providers/taurus-meds
+27,Gala,$149/mo,1838,1788,0,50,0,1597,,4.6,C+,2026-12-20,https://trtcompare.co/providers/gala
+28,Blokes,$149/mo,1840,1788,0,52,0,1240,,4.5,A+,2026-12-15,https://trtcompare.co/providers/blokes
+29,VevaMD,$149/mo + $99 setup,1887,1788,0,0,99,1548,,,,2026-12-12,https://trtcompare.co/providers/vevamd
+30,Freedom RX,$149/mo,1897,1788,0,109,0,,the later blood tests,,,2026-12-23,https://trtcompare.co/providers/freedom-rx
+31,Verge,$160/mo,1920,1920,0,0,0,,,4.2,,2026-12-20,https://trtcompare.co/providers/verge
+32,TRTBOSS,from $149/mo,1937,1788,0,149,0,,,,NR,2026-12-24,https://trtcompare.co/providers/trtboss
+33,Hone Health,from $28/mo + membership,2001,336,1620,45,0,,extra vials for higher doses,4.8,A+,2026-12-23,https://trtcompare.co/providers/hone-health
+34,Elevated Health,$169/mo,2028,2028,0,0,0,,,4.5,,2026-12-17,https://trtcompare.co/providers/elevated-health
+35,IonMD,$164.33/mo,2033,1972,0,61,0,1639,later blood tests,,,2026-12-24,https://trtcompare.co/providers/ionmd
+36,Male Excel,from $161.50/mo,2037,750,1188,99,0,,later labs; the injection kit,4.4,A+,2026-12-20,https://trtcompare.co/providers/male-excel
+37,GobyMeds,from $133/mo,2056,1596,0,460,0,,,4.6,F,2026-12-17,https://trtcompare.co/providers/gobymeds
+38,Core Medical Group,$189 per 35 days,2160,1971,0,189,0,,later labs; how often labs repeat; the onboarding fee its telehealth page mentions,,A+,2026-12-22,https://trtcompare.co/providers/core-medical-group
+39,Low T Center,$135/mo + $135 a follow-up visit,2160,1620,0,540,0,,,,NR,2026-12-20,https://trtcompare.co/providers/low-t-center
+40,Healthspan,$184.07/mo,2209,1021,1188,0,0,,,4.7,,2026-12-23,https://trtcompare.co/providers/healthspan
+41,Royal Medical Center,$195/mo,2340,2340,0,0,0,,,4.5,,2026-12-17,https://trtcompare.co/providers/royal-medical-center
+42,HeydayMD,$149/mo,2385,1788,0,597,0,1785,,,,2026-12-21,https://trtcompare.co/providers/heydaymd
+43,HealSend,$199/mo,2388,2388,0,0,0,1308,,,,2026-12-24,https://trtcompare.co/providers/healsend
+44,Forva Health,$159/4 weeks,2389,2073,0,316,0,1998,,,,2026-12-17,https://trtcompare.co/providers/forva-health
+45,Precision Telemed,$199.99/mo,2400,2400,0,0,0,1400,,4.8,NR,2026-12-12,https://trtcompare.co/providers/precision-telemed
+46,Tmates,$200/mo,2400,2400,0,0,0,1000,,2.7,F,2026-12-24,https://trtcompare.co/providers/tmates
+47,Maximus,$179.99/mo,2460,2160,0,300,0,1500,,4.4,A+,2026-12-24,https://trtcompare.co/providers/maximus
+48,FEEL30,$199/mo,2487,2388,0,99,0,1887,,3.7,,2026-12-24,https://trtcompare.co/providers/feel30
+49,Nu Image Medical,$189/mo,2526,2268,0,258,0,1926,,4.4,,2026-12-17,https://trtcompare.co/providers/nu-image-medical
+50,Tuyo Health,$179/mo,2544,2148,0,396,0,1584,,4.5,A,2026-12-23,https://trtcompare.co/providers/tuyo-health
+51,eūvita,$199/4 weeks,2794,2594,0,200,0,,,3.9,,2026-12-22,https://trtcompare.co/providers/euvita
+52,UVG Health,$199/mo,2868,2388,0,480,0,,,,,2026-12-23,https://trtcompare.co/providers/uvg-health
+53,Total Men's Primary Care,$249/mo,3008,2988,0,20,0,,labs; whether the $149 office visit is needed first; labs after the first screening,3.2,C-,2026-12-22,https://trtcompare.co/providers/total-mens
+54,Rex MD,from $250/mo,3099,3000,0,99,0,,,4.7,B-,2026-12-23,https://trtcompare.co/providers/rex-md
+55,Opt Health,$245/mo,3135,2940,0,195,0,,,,C+,2026-12-22,https://trtcompare.co/providers/opt-health
+56,HormonesForMe,$78/mo,940,940,0,0,0,,labs (self-pay),,,2026-12-17,https://trtcompare.co/providers/hormones-for-me
+57,Enhanced,from $99/mo,1188,1188,0,0,0,,the lab and consultation fee its FAQ names,3,,2026-12-11,https://trtcompare.co/providers/enhanced
+58,Yes Clinic,$110/mo,1320,1320,0,0,0,1258,labs (self-pay),,,2026-12-23,https://trtcompare.co/providers/yes-clinic
+59,Matrix Reformed,$120/mo,1440,1440,0,0,0,1188,the first blood test,,,2026-12-23,https://trtcompare.co/providers/matrix-reformed
+60,Hims,from $79/mo + Care+,1536,948,588,0,0,,the first at-home test,2.9,NR,2026-12-20,https://trtcompare.co/providers/hims
+61,Tonik Wellness,$129/mo,1548,1548,0,0,0,1020,labs,4,,2026-12-23,https://trtcompare.co/providers/tonik-wellness
+62,Reboost,from $139/mo,1668,1668,0,0,0,,labs; the at-home lab kit price if you have no recent results; quarterly follow-up lab prices,3.7,,2026-12-13,https://trtcompare.co/providers/reboost
+63,ARSYNL Rx,$169/mo,2028,2028,0,0,0,1599,the first lab panel,,,2026-12-16,https://trtcompare.co/providers/arsynl-rx
+64,HealthRX,$179/mo,2148,2148,0,0,0,1716,labs,,,2026-12-12,https://trtcompare.co/providers/healthrx
+65,Fountain TRT,$199/28 days,2594,2594,0,0,0,1954,the initial evaluation fee,4.4,,2026-12-11,https://trtcompare.co/providers/fountain-trt

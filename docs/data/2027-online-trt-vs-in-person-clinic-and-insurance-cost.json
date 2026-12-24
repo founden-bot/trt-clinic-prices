@@ -3,39 +3,39 @@
   "publisher": "TRTcompare.co",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/compare/online-trt-vs-in-person-clinic",
-  "generated_on": "2026-12-13",
+  "generated_on": "2026-12-24",
   "row_count": 6,
   "rows": [
     {
       "channel": "Online TRT (Lowest Year 1)",
-      "provider": "Hone Health",
-      "monthly_equiv": 58,
-      "year_1_usd": 701,
-      "labs_included": "See terms",
+      "provider": "Nuform Health",
+      "monthly_equiv": 94,
+      "year_1_usd": 1123,
+      "labs_included": "$195 of labs counted",
       "visit_model": "Live video / async telehealth"
     },
     {
       "channel": "Online TRT (25th Percentile)",
-      "provider": "Hims",
-      "monthly_equiv": 128,
-      "year_1_usd": 1536,
-      "labs_included": "Varies by plan",
+      "provider": "GoProLean",
+      "monthly_equiv": 129,
+      "year_1_usd": 1548,
+      "labs_included": "See terms",
       "visit_model": "Online telehealth"
     },
     {
-      "channel": "Online TRT (Median of 44)",
-      "provider": "Gala",
+      "channel": "Online TRT (Median of 65)",
+      "provider": "Harley Meds",
       "monthly_equiv": 153,
-      "year_1_usd": 1838,
-      "labs_included": "Varies by plan",
+      "year_1_usd": 1837,
+      "labs_included": "$49 of labs counted",
       "visit_model": "Online telehealth"
     },
     {
       "channel": "Online TRT (75th Percentile)",
-      "provider": "Low T Center",
-      "monthly_equiv": 180,
-      "year_1_usd": 2160,
-      "labs_included": "Often bundled",
+      "provider": "Healthspan",
+      "monthly_equiv": 184,
+      "year_1_usd": 2209,
+      "labs_included": "See terms",
       "visit_model": "Online telehealth"
     },
     {
@@ -54,5 +54,6 @@
       "labs_included": "In-clinic",
       "visit_model": "In-person clinic visits"
     }
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
 }

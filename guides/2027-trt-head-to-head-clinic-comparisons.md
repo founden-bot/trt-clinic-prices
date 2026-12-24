@@ -12,7 +12,7 @@ Some of the links are from our partners. We might earn a commission if you click
 | Matchup | Category | Clinic A Year-1 | Clinic B Year-1 | Lower Year-1 Total | Live Page |
 |---|---|---:|---:|---|---|
 | **PeterMD vs Maximus** | Injectable TRT | $1,763/yr (~$147/mo) | $2,500/yr (~$208/mo) | PeterMD (saves $737/yr) | [petermd-vs-maximus](https://trtcompare.co/vs/petermd-vs-maximus) |
-| **Hone Health vs PeterMD** | Injectable TRT | $701/yr (~$58/mo) | $1,763/yr (~$147/mo) | Hone Health (saves $1,062/yr) | [hone-health-vs-petermd](https://trtcompare.co/vs/hone-health-vs-petermd) |
+| **Hone Health vs PeterMD** | Injectable TRT | $2,001/yr (~$167/mo) | $1,763/yr (~$147/mo) | PeterMD (saves $238/yr) | [hone-health-vs-petermd](https://trtcompare.co/vs/hone-health-vs-petermd) |
 | **TRT Nation vs PeterMD** | Injectable TRT | $1,329/yr (~$111/mo) | $1,763/yr (~$147/mo) | TRT Nation (saves $434/yr) | [trt-nation-vs-petermd](https://trtcompare.co/vs/trt-nation-vs-petermd) |
 | **Hims vs Maximus** | Full-Protocol TRT | $1,176/yr (~$98/mo) | $2,260/yr (~$188/mo) | Hims (saves $1,084/yr) | [hims-vs-maximus](https://trtcompare.co/vs/hims-vs-maximus) |
 | **Gala vs PeterMD** | Full-Protocol TRT | $1,838/yr (~$153/mo) | $1,763/yr (~$147/mo) | PeterMD (saves $75/yr) | [gala-vs-petermd](https://trtcompare.co/vs/gala-vs-petermd) |
@@ -20,7 +20,7 @@ Some of the links are from our partners. We might earn a commission if you click
 | **DudeMeds vs PeterMD** | Injectable TRT | $1,499/yr (~$125/mo) | $1,763/yr (~$147/mo) | DudeMeds (saves $264/yr) | [dudemeds-vs-petermd](https://trtcompare.co/vs/dudemeds-vs-petermd) |
 | **T·TIME vs Strut Health** | Enclomiphene & Fertility | $889/yr (~$74/mo) | $961/yr (~$80/mo) | T·TIME (saves $72/yr) | [t-time-vs-strut-health](https://trtcompare.co/vs/t-time-vs-strut-health) |
 | **T·TIME vs Maximus** | Enclomiphene & Fertility | $889/yr (~$74/mo) | $2,260/yr (~$188/mo) | T·TIME (saves $1,371/yr) | [t-time-vs-maximus](https://trtcompare.co/vs/t-time-vs-maximus) |
-| **Elevated Health vs Hone Health** | Injectable TRT | $2,028/yr (~$169/mo) | $701/yr (~$58/mo) | Hone Health (saves $1,327/yr) | [elevated-health-vs-hone-health](https://trtcompare.co/vs/elevated-health-vs-hone-health) |
+| **Elevated Health vs Hone Health** | Injectable TRT | $2,028/yr (~$169/mo) | $2,001/yr (~$167/mo) | Hone Health (saves $27/yr) | [elevated-health-vs-hone-health](https://trtcompare.co/vs/elevated-health-vs-hone-health) |
 | **BiltRx vs Gala** | Full-Protocol TRT | $1,230/yr (~$103/mo) | $1,838/yr (~$153/mo) | BiltRx (saves $608/yr) | [biltrx-vs-gala](https://trtcompare.co/vs/biltrx-vs-gala) |
 | **Fountain TRT vs Hone Health** | Full-Protocol TRT | $2,388/yr (~$199/mo) | $1,085/yr (~$90/mo) | Hone Health (saves $1,303/yr) | [fountain-trt-vs-hone-health](https://trtcompare.co/vs/fountain-trt-vs-hone-health) |
 

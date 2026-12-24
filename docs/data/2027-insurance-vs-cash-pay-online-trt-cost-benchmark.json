@@ -4,7 +4,7 @@
   "published": "2026-12-14",
   "license": "CC BY 4.0",
   "canonicalUrl": "https://trtcompare.co/insurance",
-  "summary": "Most US commercial insurers (Aetna, Cigna, UnitedHealthcare, BCBS) and Medicare/TRICARE require two separate morning total testosterone labs below 264 to 300 ng/dL plus prior authorization, whereas cash-pay online TRT clinics run $701 to $4,740 in Year 1 (median $1,837) across 45 ranked clinics.",
+  "summary": "Most US commercial insurers (Aetna, Cigna, UnitedHealthcare, BCBS) and Medicare/TRICARE require two separate morning total testosterone labs below 264 to 300 ng/dL plus prior authorization, whereas cash-pay online TRT clinics run $1,123 to $3,135 in Year 1 (median $1,837) across 65 ranked clinics.",
   "headers": [
     "Payer / Path",
     "Typical Qualifying Threshold",
@@ -17,13 +17,13 @@
       "Cash-Pay Online TRT (Lowest Ranked)",
       "Clinician review + baseline panel",
       "Telehealth video, no insurer PA",
-      "$701/yr (Hone Health)",
+      "$1,123/yr (Nuform Health)",
       "https://trtcompare.co/cheapest/online-trt-clinics"
     ],
     [
       "Cash-Pay Online TRT (Market Median)",
       "Clinician review + baseline panel",
-      "Telehealth video, 45 clinics ranked",
+      "Telehealth video, 65 clinics ranked",
       "$1,837/yr median",
       "https://trtcompare.co/trt-cost"
     ],
@@ -70,5 +70,6 @@
       "label": "HSA & FSA eligible online TRT clinics",
       "url": "https://trtcompare.co/prices/hsa-fsa"
     }
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001."
 }

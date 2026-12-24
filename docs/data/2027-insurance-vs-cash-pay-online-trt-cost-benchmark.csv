@@ -1,6 +1,6 @@
 Payer / Path,Typical Qualifying Threshold,Prior Auth / Visits,Estimated Year 1 Out-of-Pocket,Live Guide
-Cash-Pay Online TRT (Lowest Ranked),Clinician review + baseline panel,"Telehealth video, no insurer PA",$701/yr (Hone Health),https://trtcompare.co/cheapest/online-trt-clinics
-Cash-Pay Online TRT (Market Median),Clinician review + baseline panel,"Telehealth video, 45 clinics ranked","$1,837/yr median",https://trtcompare.co/trt-cost
+Cash-Pay Online TRT (Lowest Ranked),Clinician review + baseline panel,"Telehealth video, no insurer PA","$1,123/yr (Nuform Health)",https://trtcompare.co/cheapest/online-trt-clinics
+Cash-Pay Online TRT (Market Median),Clinician review + baseline panel,"Telehealth video, 65 clinics ranked","$1,837/yr median",https://trtcompare.co/trt-cost
 Medicare Part B / Part D,2 morning labs below normal range + symptoms,In-person/enrolled clinician + PA,Part D copay + 20% Part B visits/labs,https://trtcompare.co/insurance/medicare
 TRICARE,2 morning total T labs <300 ng/dL (typical),Prior authorization required,TRICARE pharmacy copay + MTF/network visits,https://trtcompare.co/insurance/tricare
 Aetna / Cigna / UHC / BCBS,2 separate AM labs below lab cutoff (~264-300 ng/dL),Prior auth + specialist/PCP copays,"Deductible + copays ($300-$1,800+/yr typical)",https://trtcompare.co/insurance

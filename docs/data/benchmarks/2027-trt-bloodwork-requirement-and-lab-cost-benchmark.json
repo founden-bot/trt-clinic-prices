@@ -300,13 +300,13 @@
     ],
     [
       "Hone Health",
-      "billed apart",
-      "$65",
+      "in the $135 Plus membership after the first test",
+      "$45",
       "a biomarker test and a video consult",
       "",
       "",
       "an at-home biomarker test",
-      "$65"
+      "$45"
     ],
     [
       "HormonesForMe",
@@ -602,5 +602,6 @@
   "notes": [
     "Each clinic's lab terms are its own words from its pricing, FAQ or terms pages.",
     "Labs in a first year: the first panel plus the later panels the clinic prices within twelve months."
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: Hone Health's first blood test and video consult cost $45 on the $135 Plus plan its help center names for men's hormone therapy ($65 on Premium), and later labs are in that membership."
 }

@@ -75,14 +75,6 @@
       ],
       "top_rows": [
         {
-          "slug": "hone-health",
-          "label": "Hone Health",
-          "col2": "$701",
-          "col3": "-$168",
-          "col4": "$533 ($44/mo)",
-          "col5": "—"
-        },
-        {
           "slug": "vyta",
           "label": "Vyta",
           "col2": "$1,308",
@@ -112,6 +104,14 @@
           "col2": "$1,937",
           "col3": "-$465",
           "col4": "$1,472 ($123/mo)",
+          "col5": "—"
+        },
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "$2,001",
+          "col3": "-$480",
+          "col4": "$1,521 ($127/mo)",
           "col5": "—"
         }
       ]
@@ -263,9 +263,9 @@
         {
           "slug": "hone-health",
           "label": "Hone Health",
-          "col2": "$701/yr base TRT",
+          "col2": "$2,001/yr base TRT",
           "col3": "+$600/yr est. HCG",
-          "col4": "$1,301/yr est.",
+          "col4": "$2,601/yr est.",
           "col5": "Base TRT + est. HCG"
         },
         {
@@ -402,14 +402,6 @@
       ],
       "top_rows": [
         {
-          "slug": "hone-health",
-          "label": "Hone Health",
-          "col2": "$701",
-          "col3": "$58/mo",
-          "col4": "$365",
-          "col5": "Eligible"
-        },
-        {
           "slug": "hormones-for-me",
           "label": "HormonesForMe",
           "col2": "$940",
@@ -440,6 +432,14 @@
           "col3": "$110/mo",
           "col4": "$0",
           "col5": "Unstated"
+        },
+        {
+          "slug": "hone-health",
+          "label": "Hone Health",
+          "col2": "$2,001",
+          "col3": "$167/mo",
+          "col4": "$1,665",
+          "col5": "Eligible"
         }
       ]
     },

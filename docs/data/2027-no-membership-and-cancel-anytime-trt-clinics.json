@@ -3,13 +3,13 @@
   "publisher": "TRTcompare.co",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/prices/cancel-anytime",
-  "generated_on": "2026-12-13",
-  "row_count": 44,
+  "generated_on": "2026-12-24",
+  "row_count": 42,
   "rows": [
     {
       "clinic": "Hone Health",
-      "membership_usd": 300,
-      "first_year_cost_usd": 701,
+      "membership_usd": 1620,
+      "first_year_cost_usd": 2001,
       "plan": "12 months at $28 a month (month to month)",
       "cancel_where": "not-stated",
       "notice_days": null,
@@ -90,7 +90,7 @@
       "clinic": "Matrix Reformed",
       "membership_usd": 0,
       "first_year_cost_usd": 1440,
-      "plan": "12 months at $120 a month (month to month)",
+      "plan": "12 months at $120 a month (a 3-month plan)",
       "cancel_where": "not-stated",
       "notice_days": null,
       "cancel_quote": "Not stated in public terms",
@@ -99,7 +99,7 @@
     {
       "clinic": "TRT Nation",
       "membership_usd": 0,
-      "first_year_cost_usd": 1458,
+      "first_year_cost_usd": 1587,
       "plan": "12 months at $99.99 a month (a 2.5-month plan)",
       "cancel_where": "not-stated",
       "notice_days": null,
@@ -147,16 +147,6 @@
       "checked_on": "2026-12-08"
     },
     {
-      "clinic": "Fridays",
-      "membership_usd": 0,
-      "first_year_cost_usd": 1548,
-      "plan": "12 months at $129 a month (its page names no plan length)",
-      "cancel_where": "not-stated",
-      "notice_days": null,
-      "cancel_quote": "Not stated in public terms",
-      "checked_on": "2026-12-07"
-    },
-    {
       "clinic": "GoProLean",
       "membership_usd": 0,
       "first_year_cost_usd": 1548,
@@ -179,7 +169,7 @@
     {
       "clinic": "Henry Meds",
       "membership_usd": 0,
-      "first_year_cost_usd": 1578,
+      "first_year_cost_usd": 1548,
       "plan": "12 months at $129 a month (month to month)",
       "cancel_where": "not-stated",
       "notice_days": null,
@@ -189,7 +179,7 @@
     {
       "clinic": "AlphaMD",
       "membership_usd": 0,
-      "first_year_cost_usd": 1685,
+      "first_year_cost_usd": 1597,
       "plan": "12 months at $129 a month (a 3-month plan)",
       "cancel_where": "email",
       "notice_days": null,
@@ -249,8 +239,8 @@
     {
       "clinic": "FEEL30",
       "membership_usd": 0,
-      "first_year_cost_usd": 1887,
-      "plan": "12 months at $149 a month (a 12-month plan)",
+      "first_year_cost_usd": 2487,
+      "plan": "12 months at $199 a month (month to month)",
       "cancel_where": "not-stated",
       "notice_days": null,
       "cancel_quote": "Not stated in public terms",
@@ -283,7 +273,7 @@
       "plan": "12 months at $149 a month (its page names no plan length)",
       "cancel_where": "dashboard",
       "notice_days": 2,
-      "cancel_quote": "How to cancel \u2013 Please use your patient portal to cancel your subscription or email us at support@trtboss.com ",
+      "cancel_quote": "How to cancel – Please use your patient portal to cancel your subscription or email us at support@trtboss.com ",
       "checked_on": "2026-11-30"
     },
     {
@@ -359,7 +349,7 @@
     {
       "clinic": "Maximus",
       "membership_usd": 0,
-      "first_year_cost_usd": 2260,
+      "first_year_cost_usd": 2460,
       "plan": "12 months at $179.99 a month (month to month)",
       "cancel_where": "not-stated",
       "notice_days": null,
@@ -379,7 +369,7 @@
     {
       "clinic": "Nu Image Medical",
       "membership_usd": 0,
-      "first_year_cost_usd": 2397,
+      "first_year_cost_usd": 2526,
       "plan": "12 months at $189 a month (a 3-month plan)",
       "cancel_where": "phone",
       "notice_days": 2,
@@ -435,16 +425,7 @@
       "notice_days": null,
       "cancel_quote": "We offer the flexibility to pause or cancel your subscription at any time.",
       "checked_on": "2026-11-22"
-    },
-    {
-      "clinic": "Hendrx Health",
-      "membership_usd": 0,
-      "first_year_cost_usd": 4740,
-      "plan": "12 months at $395 a month (month to month)",
-      "cancel_where": "not-stated",
-      "notice_days": null,
-      "cancel_quote": "Not stated in public terms",
-      "checked_on": "2026-12-07"
     }
-  ]
+  ],
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
 }
