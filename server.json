@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.trtcompare/trt-clinic-prices",
   "title": "TRTcompare.co: US online TRT clinic prices",
-  "description": "58 US online TRT clinics (127 quotes, 30 labs-included): 12-month cash costs, protocol/state matcher, labs & Free-T calculator.",
-  "version": "3.1.0",
+  "description": "What 90+ US online TRT clinics charge: monthly price, first year with labs and fees, states, reviews",
+  "version": "3.2.0",
   "websiteUrl": "https://trtcompare.co/assistants",
   "repository": {
     "url": "https://github.com/founden-bot/trt-clinic-prices",
