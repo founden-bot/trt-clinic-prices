@@ -2539,7 +2539,7 @@
    "trtcompare_page": "https://trtcompare.co/providers/gala",
    "reader_code": null,
    "reader_offer": null,
-   "notes": "The plan covers the medication, a lab panel ordered by your provider, a video visit with a licensed provider, a review before every refill and care-team messaging 7 days a week, with free discreet shipping at most 12 weeks at a time. The first payment adds the $50 lab panel, drawn at a lab, which is non-refundable once ordered; if a provider cannot prescribe, the medication is refunded in full. Cash-pay only. Its pages say compounded medications are prepared by a licensed compounding pharmacy and are not FDA-approved, without naming which of its TRT medicines are."
+   "notes": "The plan covers the medication, a video visit with a licensed provider, a review before every refill and care-team messaging 7 days a week, with free discreet shipping at most 12 weeks at a time. The first payment adds the $50 lab panel, drawn at a lab, which is non-refundable once ordered; if a provider cannot prescribe, the medication is refunded in full. Cash-pay only. Its pages say compounded medications are prepared by a licensed compounding pharmacy and are not FDA-approved, without naming which of its TRT medicines are."
   },
   {
    "quote_id": "gala-testosterone-cypionate-injections-via-gala",
@@ -2561,7 +2561,7 @@
    "trtcompare_page": "https://trtcompare.co/providers/gala",
    "reader_code": null,
    "reader_offer": null,
-   "notes": "The plan covers the medication, a lab panel ordered by your provider, a video visit with a licensed provider, a review before every refill and care-team messaging 7 days a week, with free discreet shipping at most 12 weeks at a time. The first payment adds the $50 lab panel, drawn at a lab, which is non-refundable once ordered; if a provider cannot prescribe, the medication is refunded in full. Cash-pay only. Its pages say compounded medications are prepared by a licensed compounding pharmacy and are not FDA-approved, without naming which of its TRT medicines are."
+   "notes": "The plan covers the medication, a video visit with a licensed provider, a review before every refill and care-team messaging 7 days a week, with free discreet shipping at most 12 weeks at a time. The first payment adds the $50 lab panel, drawn at a lab, which is non-refundable once ordered; if a provider cannot prescribe, the medication is refunded in full. Cash-pay only. Its pages say compounded medications are prepared by a licensed compounding pharmacy and are not FDA-approved, without naming which of its TRT medicines are."
   },
   {
    "quote_id": "gameday-mens-health-testosterone-therapy-injections-kyzatrex-clomiphene-or-enclomiphene-pellets-via-gameday-men-s-health",
@@ -4576,7 +4576,7 @@
    "price_kind": "medicine",
    "membership_fee": "none",
    "advertised_price": "$110/mo",
-   "price_usd": 110,
+   "price_usd": 109.67,
    "plan_months": 3,
    "price_terms": "\"$329 total\"; \"3-month minimum\"; 6 months \"$629\", \"Ships in two parts\", \"month-3 labs extra (from $129)\"; \"Includes medication, physician consultation, supplies, and shipping.\"; \"Transparent pricing, no hidden fees\"; \"No long-term contract\", \"cancel anytime\"",
    "checked_on": "2026-12-23",
@@ -4674,7 +4674,7 @@
    },
    {
     "name": "clean_public_record",
-    "description": "yes for 4.0+ Trustpilot stars over 100+ reviews, a BBB grade above D and no FDA warning letter."
+    "description": "yes for 4.0+ Trustpilot stars over 100+ reviews, no BBB grade of D or F and no FDA warning letter."
    },
    {
     "name": "checked_on",
@@ -4817,12 +4817,12 @@
     "starting_price": "yes",
     "testosterone_product": "Testosterone injections (TRT plus) via FYRE Body",
     "advertised_price": "from $99/mo",
-    "plan": "12 months at $99 a month (its page names no plan length)",
+    "plan": "12 months at $99 a month (its page gives this price no plan length)",
     "medicine_usd": 1188,
     "membership_usd": 0,
     "labs_usd": 155,
     "fees_usd": 0,
-    "made_up_of": "12 months at $99 a month (its page names no plan length); $155 for labs, up to $155 without insurance",
+    "made_up_of": "12 months at $99 a month (its page gives this price no plan length); $155 for labs, up to $155 without insurance",
     "not_priced": "later labs",
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
@@ -4845,12 +4845,12 @@
     "starting_price": "yes",
     "testosterone_product": "Testosterone cypionate injections via Atlas HRT",
     "advertised_price": "from $92/mo",
-    "plan": "12 months at $92 a month (its page names no plan length)",
+    "plan": "12 months at $92 a month (its page gives this price no plan length)",
     "medicine_usd": 1104,
     "membership_usd": 0,
     "labs_usd": 199,
     "fees_usd": 50,
-    "made_up_of": "12 months at $92 a month (its page names no plan length); $199 for labs; $50 for a yearly physician visit",
+    "made_up_of": "12 months at $92 a month (its page gives this price no plan length); $199 for labs; $50 for a yearly physician visit",
     "not_priced": "later labs",
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
@@ -4952,6 +4952,34 @@
    },
    {
     "rank": 10,
+    "clinic": "Hims",
+    "first_year_cost_usd": 1536,
+    "starting_price": "yes",
+    "testosterone_product": "Compounded testosterone cypionate injections via Hims",
+    "advertised_price": "from $79/mo + Care+",
+    "plan": "12 months at $79 a month (its page gives this price no plan length)",
+    "medicine_usd": 948,
+    "membership_usd": 588,
+    "labs_usd": 0,
+    "fees_usd": 0,
+    "made_up_of": "12 months at $79 a month (its page gives this price no plan length); $588 for a Care+ plan, required to receive medication, auto-renewing at $49 a month (12 x $49); labs in the price",
+    "not_priced": null,
+    "prepaid_first_year_usd": null,
+    "prepaid_plan": null,
+    "states_served": "states it does not list",
+    "trustpilot_score": 2.9,
+    "trustpilot_reviews": 9861,
+    "bbb_rating": "NR",
+    "fda_warning_letters": 1,
+    "clean_public_record": "no",
+    "checked_on": "2026-12-20",
+    "source_url": "https://www.hims.com/testosterone",
+    "trtcompare_page": "https://trtcompare.co/providers/hims",
+    "reader_code": null,
+    "reader_offer": null
+   },
+   {
+    "rank": 11,
     "clinic": "TRT Kingdom",
     "first_year_cost_usd": 1536,
     "starting_price": "no",
@@ -4979,7 +5007,7 @@
     "reader_offer": null
    },
    {
-    "rank": 11,
+    "rank": 12,
     "clinic": "Bodybuilding Health+",
     "first_year_cost_usd": 1540,
     "starting_price": "no",
@@ -5007,7 +5035,7 @@
     "reader_offer": null
    },
    {
-    "rank": 12,
+    "rank": 13,
     "clinic": "GoProLean",
     "first_year_cost_usd": 1548,
     "starting_price": "no",
@@ -5035,7 +5063,7 @@
     "reader_offer": null
    },
    {
-    "rank": 13,
+    "rank": 14,
     "clinic": "Henry Meds",
     "first_year_cost_usd": 1548,
     "starting_price": "no",
@@ -5063,7 +5091,7 @@
     "reader_offer": null
    },
    {
-    "rank": 14,
+    "rank": 15,
     "clinic": "TRT Nation",
     "first_year_cost_usd": 1587,
     "starting_price": "no",
@@ -5091,7 +5119,7 @@
     "reader_offer": null
    },
    {
-    "rank": 15,
+    "rank": 16,
     "clinic": "AlphaMD",
     "first_year_cost_usd": 1597,
     "starting_price": "no",
@@ -5119,7 +5147,7 @@
     "reader_offer": null
    },
    {
-    "rank": 16,
+    "rank": 17,
     "clinic": "Wittmer Rejuvenation Clinic",
     "first_year_cost_usd": 1713,
     "starting_price": "no",
@@ -5147,18 +5175,18 @@
     "reader_offer": null
    },
    {
-    "rank": 17,
+    "rank": 18,
     "clinic": "Rugiet",
     "first_year_cost_usd": 1717,
     "starting_price": "yes",
     "testosterone_product": "Testosterone cypionate injections via Rugiet",
     "advertised_price": "from $139/mo",
-    "plan": "12 months at $139 a month (its page names no plan length)",
+    "plan": "12 months at $139 a month (its page gives this price no plan length)",
     "medicine_usd": 1668,
     "membership_usd": 0,
     "labs_usd": 49,
     "fees_usd": 0,
-    "made_up_of": "12 months at $139 a month (its page names no plan length); $49 for a testosterone blood test and a video call with a doctor",
+    "made_up_of": "12 months at $139 a month (its page gives this price no plan length); $49 for a testosterone blood test and a video call with a doctor",
     "not_priced": null,
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
@@ -5175,7 +5203,7 @@
     "reader_offer": null
    },
    {
-    "rank": 18,
+    "rank": 19,
     "clinic": "RespondWell",
     "first_year_cost_usd": 1718,
     "starting_price": "no",
@@ -5203,7 +5231,7 @@
     "reader_offer": null
    },
    {
-    "rank": 19,
+    "rank": 20,
     "clinic": "Vita Bella Health",
     "first_year_cost_usd": 1736,
     "starting_price": "no",
@@ -5231,7 +5259,7 @@
     "reader_offer": null
    },
    {
-    "rank": 20,
+    "rank": 21,
     "clinic": "Superior Genetix",
     "first_year_cost_usd": 1754,
     "starting_price": "no",
@@ -5259,7 +5287,7 @@
     "reader_offer": null
    },
    {
-    "rank": 21,
+    "rank": 22,
     "clinic": "PeterMD",
     "first_year_cost_usd": 1763,
     "starting_price": "no",
@@ -5287,7 +5315,7 @@
     "reader_offer": null
    },
    {
-    "rank": 22,
+    "rank": 23,
     "clinic": "TestDepot",
     "first_year_cost_usd": 1787,
     "starting_price": "no",
@@ -5315,7 +5343,7 @@
     "reader_offer": null
    },
    {
-    "rank": 23,
+    "rank": 24,
     "clinic": "Healthy Living Clinic",
     "first_year_cost_usd": 1788,
     "starting_price": "no",
@@ -5343,7 +5371,7 @@
     "reader_offer": null
    },
    {
-    "rank": 24,
+    "rank": 25,
     "clinic": "MangoRx",
     "first_year_cost_usd": 1788,
     "starting_price": "no",
@@ -5371,7 +5399,7 @@
     "reader_offer": null
    },
    {
-    "rank": 25,
+    "rank": 26,
     "clinic": "PrescribedRx",
     "first_year_cost_usd": 1824,
     "starting_price": "no",
@@ -5399,7 +5427,7 @@
     "reader_offer": null
    },
    {
-    "rank": 26,
+    "rank": 27,
     "clinic": "Harley Meds",
     "first_year_cost_usd": 1837,
     "starting_price": "yes",
@@ -5427,7 +5455,7 @@
     "reader_offer": null
    },
    {
-    "rank": 27,
+    "rank": 28,
     "clinic": "Taurus Meds",
     "first_year_cost_usd": 1837,
     "starting_price": "no",
@@ -5455,7 +5483,7 @@
     "reader_offer": null
    },
    {
-    "rank": 28,
+    "rank": 29,
     "clinic": "Gala",
     "first_year_cost_usd": 1838,
     "starting_price": "no",
@@ -5483,7 +5511,7 @@
     "reader_offer": null
    },
    {
-    "rank": 29,
+    "rank": 30,
     "clinic": "Blokes",
     "first_year_cost_usd": 1840,
     "starting_price": "no",
@@ -5511,7 +5539,7 @@
     "reader_offer": null
    },
    {
-    "rank": 30,
+    "rank": 31,
     "clinic": "VevaMD",
     "first_year_cost_usd": 1887,
     "starting_price": "no",
@@ -5539,7 +5567,7 @@
     "reader_offer": null
    },
    {
-    "rank": 31,
+    "rank": 32,
     "clinic": "Freedom RX",
     "first_year_cost_usd": 1897,
     "starting_price": "no",
@@ -5567,7 +5595,7 @@
     "reader_offer": null
    },
    {
-    "rank": 32,
+    "rank": 33,
     "clinic": "Verge",
     "first_year_cost_usd": 1920,
     "starting_price": "no",
@@ -5595,18 +5623,18 @@
     "reader_offer": null
    },
    {
-    "rank": 33,
+    "rank": 34,
     "clinic": "TRTBOSS",
     "first_year_cost_usd": 1937,
     "starting_price": "yes",
     "testosterone_product": "Testosterone injections via TRTBOSS",
     "advertised_price": "from $149/mo",
-    "plan": "12 months at $149 a month (its page names no plan length)",
+    "plan": "12 months at $149 a month (its page gives this price no plan length)",
     "medicine_usd": 1788,
     "membership_usd": 0,
     "labs_usd": 149,
     "fees_usd": 0,
-    "made_up_of": "12 months at $149 a month (its page names no plan length); $149 for initial lab work and a consult",
+    "made_up_of": "12 months at $149 a month (its page gives this price no plan length); $149 for initial lab work and a consult",
     "not_priced": null,
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
@@ -5623,7 +5651,7 @@
     "reader_offer": null
    },
    {
-    "rank": 34,
+    "rank": 35,
     "clinic": "Hone Health",
     "first_year_cost_usd": 2001,
     "starting_price": "yes",
@@ -5651,7 +5679,7 @@
     "reader_offer": null
    },
    {
-    "rank": 35,
+    "rank": 36,
     "clinic": "Elevated Health",
     "first_year_cost_usd": 2028,
     "starting_price": "no",
@@ -5679,7 +5707,7 @@
     "reader_offer": null
    },
    {
-    "rank": 36,
+    "rank": 37,
     "clinic": "IonMD",
     "first_year_cost_usd": 2033,
     "starting_price": "no",
@@ -5707,7 +5735,7 @@
     "reader_offer": null
    },
    {
-    "rank": 37,
+    "rank": 38,
     "clinic": "Male Excel",
     "first_year_cost_usd": 2037,
     "starting_price": "yes",
@@ -5735,7 +5763,7 @@
     "reader_offer": null
    },
    {
-    "rank": 38,
+    "rank": 39,
     "clinic": "GobyMeds",
     "first_year_cost_usd": 2056,
     "starting_price": "yes",
@@ -5763,7 +5791,7 @@
     "reader_offer": null
    },
    {
-    "rank": 39,
+    "rank": 40,
     "clinic": "Core Medical Group",
     "first_year_cost_usd": 2160,
     "starting_price": "no",
@@ -5791,18 +5819,18 @@
     "reader_offer": null
    },
    {
-    "rank": 40,
+    "rank": 41,
     "clinic": "Low T Center",
     "first_year_cost_usd": 2160,
     "starting_price": "no",
     "testosterone_product": "Self-inject testosterone (pre-filled syringes) via Low T Center",
     "advertised_price": "$135/mo + $135 a follow-up visit",
-    "plan": "12 months at $135 a month (its page names no plan length)",
+    "plan": "12 months at $135 a month (its page gives this price no plan length)",
     "medicine_usd": 1620,
     "membership_usd": 0,
     "labs_usd": 540,
     "fees_usd": 0,
-    "made_up_of": "12 months at $135 a month (its page names no plan length); $135 for a second, confirming test with the provider consultation and first injection (the first test is free); 3 later panels at $135 (every 3 months)",
+    "made_up_of": "12 months at $135 a month (its page gives this price no plan length); $135 for a second, confirming test with the provider consultation and first injection (the first test is free); 3 later panels at $135 (every 3 months)",
     "not_priced": null,
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
@@ -5819,7 +5847,7 @@
     "reader_offer": null
    },
    {
-    "rank": 41,
+    "rank": 42,
     "clinic": "Healthspan",
     "first_year_cost_usd": 2209,
     "starting_price": "no",
@@ -5847,7 +5875,7 @@
     "reader_offer": null
    },
    {
-    "rank": 42,
+    "rank": 43,
     "clinic": "Royal Medical Center",
     "first_year_cost_usd": 2340,
     "starting_price": "no",
@@ -5875,7 +5903,7 @@
     "reader_offer": null
    },
    {
-    "rank": 43,
+    "rank": 44,
     "clinic": "HeydayMD",
     "first_year_cost_usd": 2385,
     "starting_price": "no",
@@ -5888,7 +5916,7 @@
     "fees_usd": 0,
     "made_up_of": "12 months at $149 a month (a 3-month plan); $199 for an at-home Tasso+ 8-marker hormone lab kit ($99 with the annual plan; $199 on 3- and 6-month plans); 2 follow-up panels at $199 each (at 6 weeks and every 3 to 6 months after)",
     "not_priced": null,
-    "prepaid_first_year_usd": 1785,
+    "prepaid_first_year_usd": 1685,
     "prepaid_plan": "$99 a month on its 12-month plan, $1,188 up front",
     "states_served": "all but 8 states",
     "trustpilot_score": null,
@@ -5903,7 +5931,7 @@
     "reader_offer": null
    },
    {
-    "rank": 44,
+    "rank": 45,
     "clinic": "HealSend",
     "first_year_cost_usd": 2388,
     "starting_price": "no",
@@ -5931,7 +5959,7 @@
     "reader_offer": null
    },
    {
-    "rank": 45,
+    "rank": 46,
     "clinic": "Forva Health",
     "first_year_cost_usd": 2389,
     "starting_price": "no",
@@ -5959,7 +5987,7 @@
     "reader_offer": "for TRTcompare.co readers through our link: $25 off the first treatment payment on any men's plan (excludes the $79 lab panel)"
    },
    {
-    "rank": 46,
+    "rank": 47,
     "clinic": "Precision Telemed",
     "first_year_cost_usd": 2400,
     "starting_price": "no",
@@ -5987,7 +6015,7 @@
     "reader_offer": null
    },
    {
-    "rank": 47,
+    "rank": 48,
     "clinic": "Tmates",
     "first_year_cost_usd": 2400,
     "starting_price": "no",
@@ -6015,7 +6043,7 @@
     "reader_offer": null
    },
    {
-    "rank": 48,
+    "rank": 49,
     "clinic": "Maximus",
     "first_year_cost_usd": 2460,
     "starting_price": "no",
@@ -6043,7 +6071,7 @@
     "reader_offer": null
    },
    {
-    "rank": 49,
+    "rank": 50,
     "clinic": "FEEL30",
     "first_year_cost_usd": 2487,
     "starting_price": "no",
@@ -6071,7 +6099,7 @@
     "reader_offer": null
    },
    {
-    "rank": 50,
+    "rank": 51,
     "clinic": "Nu Image Medical",
     "first_year_cost_usd": 2526,
     "starting_price": "no",
@@ -6099,7 +6127,7 @@
     "reader_offer": null
    },
    {
-    "rank": 51,
+    "rank": 52,
     "clinic": "Tuyo Health",
     "first_year_cost_usd": 2544,
     "starting_price": "no",
@@ -6127,7 +6155,7 @@
     "reader_offer": null
    },
    {
-    "rank": 52,
+    "rank": 53,
     "clinic": "eūvita",
     "first_year_cost_usd": 2794,
     "starting_price": "no",
@@ -6155,7 +6183,7 @@
     "reader_offer": null
    },
    {
-    "rank": 53,
+    "rank": 54,
     "clinic": "UVG Health",
     "first_year_cost_usd": 2868,
     "starting_price": "no",
@@ -6183,7 +6211,7 @@
     "reader_offer": null
    },
    {
-    "rank": 54,
+    "rank": 55,
     "clinic": "Total Men's Primary Care",
     "first_year_cost_usd": 3008,
     "starting_price": "no",
@@ -6211,18 +6239,18 @@
     "reader_offer": null
    },
    {
-    "rank": 55,
+    "rank": 56,
     "clinic": "Rex MD",
     "first_year_cost_usd": 3099,
     "starting_price": "yes",
     "testosterone_product": "Testosterone cypionate or testosterone gel via Rex MD",
     "advertised_price": "from $250/mo",
-    "plan": "12 months at $250 a month (its page names no plan length)",
+    "plan": "12 months at $250 a month (its page gives this price no plan length)",
     "medicine_usd": 3000,
     "membership_usd": 0,
     "labs_usd": 99,
     "fees_usd": 0,
-    "made_up_of": "12 months at $250 a month (its page names no plan length); $99 for the first lab panel and consult",
+    "made_up_of": "12 months at $250 a month (its page gives this price no plan length); $99 for the first lab panel and consult",
     "not_priced": null,
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
@@ -6239,7 +6267,7 @@
     "reader_offer": null
    },
    {
-    "rank": 56,
+    "rank": 57,
     "clinic": "Opt Health",
     "first_year_cost_usd": 3135,
     "starting_price": "no",
@@ -6267,7 +6295,7 @@
     "reader_offer": null
    },
    {
-    "rank": 57,
+    "rank": 58,
     "clinic": "HormonesForMe",
     "first_year_cost_usd": 940,
     "starting_price": "no",
@@ -6295,18 +6323,18 @@
     "reader_offer": null
    },
    {
-    "rank": 58,
+    "rank": 59,
     "clinic": "Enhanced",
     "first_year_cost_usd": 1188,
     "starting_price": "yes",
     "testosterone_product": "Compounded testosterone cream via Enhanced",
     "advertised_price": "from $99/mo",
-    "plan": "12 months at $99 a month (its page names no plan length)",
+    "plan": "12 months at $99 a month (its page gives this price no plan length)",
     "medicine_usd": 1188,
     "membership_usd": 0,
     "labs_usd": 0,
     "fees_usd": 0,
-    "made_up_of": "12 months at $99 a month (its page names no plan length); labs in the price",
+    "made_up_of": "12 months at $99 a month (its page gives this price no plan length); later labs in the price",
     "not_priced": "the lab and consultation fee its FAQ names",
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
@@ -6323,18 +6351,18 @@
     "reader_offer": null
    },
    {
-    "rank": 59,
+    "rank": 60,
     "clinic": "Yes Clinic",
-    "first_year_cost_usd": 1320,
+    "first_year_cost_usd": 1316,
     "starting_price": "no",
     "testosterone_product": "Compounded testosterone cypionate (3-month supply) via Yes Clinic",
     "advertised_price": "$110/mo",
-    "plan": "12 months at $110 a month (a 3-month plan)",
-    "medicine_usd": 1320,
+    "plan": "12 months at $109.67 a month (a 3-month plan)",
+    "medicine_usd": 1316,
     "membership_usd": 0,
     "labs_usd": 0,
     "fees_usd": 0,
-    "made_up_of": "12 months at $110 a month (a 3-month plan)",
+    "made_up_of": "12 months at $109.67 a month (a 3-month plan)",
     "not_priced": "labs (self-pay)",
     "prepaid_first_year_usd": 1258,
     "prepaid_plan": "$104.83 a month on its 6-month plan, $629 up front",
@@ -6351,7 +6379,7 @@
     "reader_offer": null
    },
    {
-    "rank": 60,
+    "rank": 61,
     "clinic": "Matrix Reformed",
     "first_year_cost_usd": 1440,
     "starting_price": "no",
@@ -6362,7 +6390,7 @@
     "membership_usd": 0,
     "labs_usd": 0,
     "fees_usd": 0,
-    "made_up_of": "12 months at $120 a month (a 3-month plan); labs in the price",
+    "made_up_of": "12 months at $120 a month (a 3-month plan); later labs in the price",
     "not_priced": "the first blood test",
     "prepaid_first_year_usd": 1188,
     "prepaid_plan": "$99 a month on its 12-month plan",
@@ -6375,34 +6403,6 @@
     "checked_on": "2026-12-23",
     "source_url": "https://matrixreformed.com/testosterone/",
     "trtcompare_page": "https://trtcompare.co/providers/matrix-reformed",
-    "reader_code": null,
-    "reader_offer": null
-   },
-   {
-    "rank": 61,
-    "clinic": "Hims",
-    "first_year_cost_usd": 1536,
-    "starting_price": "yes",
-    "testosterone_product": "Compounded testosterone cypionate injections via Hims",
-    "advertised_price": "from $79/mo + Care+",
-    "plan": "12 months at $79 a month (its page names no plan length)",
-    "medicine_usd": 948,
-    "membership_usd": 588,
-    "labs_usd": 0,
-    "fees_usd": 0,
-    "made_up_of": "12 months at $79 a month (its page names no plan length); $588 for a Care+ plan, required to receive medication, auto-renewing at $49 a month (12 x $49); labs in the price",
-    "not_priced": "the first at-home test",
-    "prepaid_first_year_usd": null,
-    "prepaid_plan": null,
-    "states_served": "states it does not list",
-    "trustpilot_score": 2.9,
-    "trustpilot_reviews": 9861,
-    "bbb_rating": "NR",
-    "fda_warning_letters": 1,
-    "clean_public_record": "no",
-    "checked_on": "2026-12-20",
-    "source_url": "https://www.hims.com/testosterone",
-    "trtcompare_page": "https://trtcompare.co/providers/hims",
     "reader_code": null,
     "reader_offer": null
    },
@@ -6447,7 +6447,7 @@
     "labs_usd": 0,
     "fees_usd": 0,
     "made_up_of": "12 months at $139 a month (month to month)",
-    "not_priced": "labs; the at-home lab kit price if you have no recent results; quarterly follow-up lab prices",
+    "not_priced": "labs; the at-home lab kit if you have no recent results; quarterly follow-up labs",
     "prepaid_first_year_usd": null,
     "prepaid_plan": null,
     "states_served": "30 states",
@@ -6474,7 +6474,7 @@
     "membership_usd": 0,
     "labs_usd": 0,
     "fees_usd": 0,
-    "made_up_of": "12 months at $169 a month (month to month); labs in the price",
+    "made_up_of": "12 months at $169 a month (month to month); later labs in the price",
     "not_priced": "the first lab panel",
     "prepaid_first_year_usd": 1599,
     "prepaid_plan": "$133 a month on its 12-month plan, $1,599 up front",
@@ -6530,7 +6530,7 @@
     "membership_usd": 0,
     "labs_usd": 0,
     "fees_usd": 0,
-    "made_up_of": "28-day supplies at $199 each; labs in the price",
+    "made_up_of": "28-day supplies at $199 each; later labs in the price",
     "not_priced": "the initial evaluation fee",
     "prepaid_first_year_usd": 1954,
     "prepaid_plan": "$150 every 4 weeks on its 48-week plan, $1,799 up front",
