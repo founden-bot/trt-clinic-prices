@@ -395,6 +395,7 @@ Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testost
 | `trt-clinic-prices.csv` | Every testosterone, enclomiphene, clomiphene, hCG and anastrozole price in the clinic's own words, with its page and the day it was read |
 | `trt-clinic-reviews.csv` | Trustpilot reviews of each clinic, invited against unprompted, and what its low reviews are about |
 | `trt-blood-panels.csv` | Testosterone tests a man can order himself |
+| `data/trt-labs-included-clinics.csv` | The clinics whose price covers the blood tests, with a first year at each |
 | `trt-clinic-treatment-rules.csv` | Whom each clinic says it treats: testosterone level, age, health conditions, in its own words |
 | `trt-clinic-prices.json` | All of it in one JSON file |
 
