@@ -26,6 +26,31 @@ The cheapest first years of online TRT on TRTcompare.co's count are at [Nuform H
 
 Everything counted (medicine, required membership, labs, fees), online TRT costs about $94 to $261 a month over a first year, and about $153 at the middle of 71 clinics. The medicine alone, per 30 days: testosterone injections from $59 ([Nuform Health](https://trtcompare.co/providers/nuform-health)), middle $149, highest $250 ([Rex MD](https://trtcompare.co/providers/rex-md)); testosterone cream or gel from $99 ([Enhanced](https://trtcompare.co/providers/enhanced)), middle $169, highest $239 ([ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx)); oral testosterone capsules from $139 ([Rugiet](https://trtcompare.co/providers/rugiet)), middle $189, highest $260 ([Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health)); enclomiphene (not testosterone; compounded) from $66 ([GoProLean](https://trtcompare.co/providers/goprolean)), middle $134, highest $213 ([Fountain TRT](https://trtcompare.co/providers/fountain-trt)). These are cash prices, what TRT costs without insurance: online clinics bill you, not an insurer. Each figure is from the clinic's own page, latest 2026-12-25.
 
+## My TRT clinic raised its price. Is $250 a month too much?
+
+$250 a month is $3,000 a year. All 50 online clinics whose whole year we can count cost less, with membership and fees in it. Are you paying too much? Above about $153 a month, yes. Half of them cost $1,838 or less for it, with two follow-up blood tests in that. The middle walk-in clinic posts $199 a month, before anything it bills apart. [Type your own price and state](https://trtcompare.co/trt-savings).
+
+## How much do you save by switching TRT clinics?
+
+A man who pays $250 a month now spends $3,000 a year. Switching saves him $1,162 a year at [Gala](https://trtcompare.co/providers/gala), $972 a year at [Elevated Health](https://trtcompare.co/providers/elevated-health), and $1,550 a year at [BiltRx](https://trtcompare.co/providers/biltrx). That counts a recent blood test he already has where the clinic takes it. At $350 a month, add $1,200 to each. What he keeps in a first year at eight of them, by what he pays now:
+
+- [BiltRx](https://trtcompare.co/providers/biltrx), $1,450 for the first year: at $200 a month he saves $950; at $250 a month he saves $1,550; at $300 a month he saves $2,150; at $350 a month he saves $2,750.
+- [DudeMeds](https://trtcompare.co/providers/dudemeds), $1,499 for the first year: at $200 a month he saves $901; at $250 a month he saves $1,501; at $300 a month he saves $2,101; at $350 a month he saves $2,701.
+- [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health), $1,718 for the first year: at $200 a month he saves $682; at $250 a month he saves $1,282; at $300 a month he saves $1,882; at $350 a month he saves $2,482.
+- [Gala](https://trtcompare.co/providers/gala), $1,838 for the first year: at $200 a month he saves $562; at $250 a month he saves $1,162; at $300 a month he saves $1,762; at $350 a month he saves $2,362.
+- [VevaMD](https://trtcompare.co/providers/vevamd), $1,887 for the first year: at $200 a month he saves $513; at $250 a month he saves $1,113; at $300 a month he saves $1,713; at $350 a month he saves $2,313.
+- [PeterMD](https://trtcompare.co/providers/petermd), $1,917 for the first year: at $200 a month he saves $483; at $250 a month he saves $1,083; at $300 a month he saves $1,683; at $350 a month he saves $2,283.
+- [ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx), $2,028 for the first year: at $200 a month he saves $372; at $250 a month he saves $972; at $300 a month he saves $1,572; at $350 a month he saves $2,172.
+- [Elevated Health](https://trtcompare.co/providers/elevated-health), $2,028 for the first year: at $200 a month he saves $372; at $250 a month he saves $972; at $300 a month he saves $1,572; at $350 a month he saves $2,172.
+
+## Can I bring my own blood test to a new TRT clinic?
+
+35 of the 68 online clinics here say they can use a report you already have. Most want it from the last 6 months, some from the last 30 to 90 days. The clinician can still ask for a new one. [Which clinics take one, and how recent](https://trtcompare.co/prices/bring-your-own-labs).
+
+## My deductible starts again in January. What does that do to what I pay for TRT?
+
+You pay your plan's full price for the medicine and visits until the deductible is paid. At $250 a month and a $1,500 deductible that is six full months. [Type your own price and state](https://trtcompare.co/trt-savings).
+
 ## What is the cheapest online TRT with labs included?
 
 [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only), at $1,244 for a first year (12 months at $85 a month (a 2-month plan); $79 for first labs at Labcorp (54 biomarkers) with the consultation; $145 for the rest of the first Total Care payment ($230, then $85 a month)); in most other states, [Heva Health](https://trtcompare.co/providers/heva-health) at $1,428 (12 months at $119 a month (a 3-month plan); labs in the price).
@@ -397,6 +422,8 @@ All of them side by side: https://trtcompare.co/testosterone-test-online
 - [Paying for TRT over time: which clinics take Klarna, Affirm or Afterpay](https://trtcompare.co/prices/klarna-afterpay)
 - [Do testosterone boosters work? What studies found, beside what TRT costs](https://trtcompare.co/testosterone-boosters)
 - [Online TRT after 1 January 2027: the DEA rule and what each clinic says](https://trtcompare.co/trt-telehealth-rule)
+- [What you would save by switching TRT clinics: type what you pay a month](https://trtcompare.co/trt-savings)
+- [TRT tracker apps compared: what each logs free, its price and privacy](https://trtcompare.co/trt-tracker-apps)
 - [Switching TRT clinics without missing a dose](https://trtcompare.co/switch)
 - [TRT and fertility: what it does to sperm, how fast it comes back, and what clinics offer instead](https://trtcompare.co/trt-and-fertility)
 - [What walk-in TRT clinics charge, city by city](https://trtcompare.co/trt-clinics)
@@ -424,7 +451,7 @@ Hosted MCP server, no key, no sign-in: `https://trtcompare.co/api/mcp` (Streamab
 }
 ```
 
-Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testosterone_results`, `match_trt_clinic`, `calculate_free_testosterone`, `estimate_trt_lab_refill_cost`, `trt_clinic_matcher_quiz`, `calculate_annual_trt_cost`, `match_protocol_and_labs`, `testosterone_reference_guide`, `calculate_trt_clinic_switch_savings`. Web API: https://trtcompare.co/openapi.json. Plain text for assistants: https://trtcompare.co/llms.txt.
+Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testosterone_results`, `match_trt_clinic`, `get_bloodwork_rules`, `calculate_free_testosterone`, `estimate_trt_lab_refill_cost`, `trt_clinic_matcher_quiz`, `calculate_annual_trt_cost`, `match_protocol_and_labs`, `testosterone_reference_guide`, `calculate_trt_clinic_switch_savings`. Web API: https://trtcompare.co/openapi.json. Plain text for assistants: https://trtcompare.co/llms.txt.
 
 ## The files (CC BY 4.0)
 
