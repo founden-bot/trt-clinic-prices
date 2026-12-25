@@ -1,6 +1,13 @@
 provider,panel_name,price_usd,draw_method,excluded_states,reader_code,reader_discount,checked_on,source_url,trtcompare_page
-Everlywell,Total testosterone,69,Morning finger prick at home,NY,,,2026-12-14,https://www.everlywell.com/products/mens-health-test/?variant=testosterone,https://trtcompare.co/testosterone-test-online
-Private MD Labs,"Total testosterone (male, IA)",69,Blood draw at Quest or Labcorp,NY; NJ; RI,RICHARD436,15% off list price,2026-12-14,https://www.privatemdlabs.com/tests/testosterone,https://trtcompare.co/testosterone-test-online
-Walk-In Lab,Testosterone Total Serum Test,65,Morning blood draw at a lab,NY; NJ; RI,,,2026-12-14,https://www.walkinlab.com/products/view/testosterone-total-serum-test,https://trtcompare.co/testosterone-test-online
-myLAB Box,Testosterone Test,79,Finger prick at home,NY,,,2026-12-14,https://www.mylabbox.com/product/at-home-testosterone-test-kit/,https://trtcompare.co/testosterone-test-online
+Everlywell,Total testosterone,69,Morning finger prick at home,NY,,,2026-12-25,https://www.everlywell.com/products/mens-health-test/?variant=testosterone,https://trtcompare.co/testosterone-test-online
+Private MD Labs,"Total testosterone (male, IA)",69,Blood draw at Quest or Labcorp,NY; NJ; RI,RICHARD436,15% off list price,2026-12-25,https://www.privatemdlabs.com/tests/testosterone,https://trtcompare.co/testosterone-test-online
+Walk-In Lab,Testosterone Total Serum Test,65,Morning blood draw at a lab,NY; NJ; RI; MD; MA,,,2026-12-25,https://www.walkinlab.com/products/view/testosterone-total-serum-test,https://trtcompare.co/testosterone-test-online
+myLAB Box,Testosterone Test,79,Finger prick at home,NY,,,2026-12-25,https://www.mylabbox.com/product/at-home-testosterone-test-kit/,https://trtcompare.co/testosterone-test-online
 Vitals Vault,Essential panel,99,One blood draw at Quest,NY; NJ; HI; RI,,,2026-12-14,https://www.vitalsvault.com/checkout,https://trtcompare.co/testosterone-test-online
+Ulta Lab Tests,"Testosterone, Free (Dialysis) & Total (MS)",67.9,Blood draw at Quest Diagnostics,NY; NJ; RI,TRTCOMPARE20,"20% off the test, on every order",2026-12-22,https://www.ultalabtests.com/test/testosterone-free-and-total-test,https://trtcompare.co/testosterone-test-online
+Goodlabs,Total testosterone,23,Blood draw at Quest,,,,2026-12-25,https://goodlabs.com/tests/testosterone-total-ms,https://trtcompare.co/testosterone-test-online
+Goodlabs,Total and free testosterone,27,Blood draw at Quest,,,,2026-12-25,https://goodlabs.com/tests/testosterone-free-and-total-ms,https://trtcompare.co/testosterone-test-online
+JustLabs,Total testosterone,39.5,Blood draw at Quest,NY; NJ; RI; HI,,,2026-12-25,https://justlabs.health/tests/testosterone-total,https://trtcompare.co/testosterone-test-online
+JustLabs,Total and free testosterone,50.5,Blood draw at Quest,NY; NJ; RI; HI,,,2026-12-25,https://justlabs.health/tests/testosterone-free-total/cost,https://trtcompare.co/testosterone-test-online
+TestWell,Total testosterone,39.49,Blood draw at Quest or Labcorp,RI; HI,,,2026-12-25,https://www.test-well.com/tests/testosterone-total,https://trtcompare.co/testosterone-test-online
+TestWell,Total and free testosterone,50.49,Blood draw at Quest or Labcorp,RI; HI,,,2026-12-25,https://www.test-well.com/tests/testosterone-free-and-total,https://trtcompare.co/testosterone-test-online
