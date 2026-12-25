@@ -45,7 +45,7 @@ A man who pays $250 a month now spends $3,000 a year. Switching saves him $1,162
 
 ## Can I bring my own blood test to a new TRT clinic?
 
-35 of the 68 online clinics here say they can use a report you already have. Most want it from the last 6 months, some from the last 30 to 90 days. The clinician can still ask for a new one. [Which clinics take one, and how recent](https://trtcompare.co/prices/bring-your-own-labs).
+35 of the 68 online clinics here say they can use a report you already have. Most want it from the last 6 months, some from the last 30 to 90 days. The clinician can still ask for a new one. [Which clinics take one, and how recent](https://trtcompare.co/prices/bring-your-own-labs) · [Check your exact bloodwork markers and state against every clinic's published rules](https://trtcompare.co/bloodwork).
 
 ## My deductible starts again in January. What does that do to what I pay for TRT?
 
@@ -423,6 +423,8 @@ All of them side by side: https://trtcompare.co/testosterone-test-online
 - [Do testosterone boosters work? What studies found, beside what TRT costs](https://trtcompare.co/testosterone-boosters)
 - [Online TRT after 1 January 2027: the DEA rule and what each clinic says](https://trtcompare.co/trt-telehealth-rule)
 - [What you would save by switching TRT clinics: type what you pay a month](https://trtcompare.co/trt-savings)
+- [Bloodwork-to-clinic matcher: check which online TRT clinics accept your Quest or Labcorp report](https://trtcompare.co/bloodwork)
+- [En español (EE. UU.): precios de TRT en línea, enclomifeno, exámenes de sangre y regla DEA 2027 por estado](https://trtcompare.co/es) ([Testosterona](https://trtcompare.co/es/precios/testosterona), [Enclomifeno](https://trtcompare.co/es/precios/enclomifeno), [Exámenes](https://trtcompare.co/es/precios/analisis-testosterona), [Regla DEA 2027](https://trtcompare.co/es/precios/regla-telemedicina), [Por estado](https://trtcompare.co/es/estados): [Texas](https://trtcompare.co/es/estados/texas), [California](https://trtcompare.co/es/estados/california), [Florida](https://trtcompare.co/es/estados/florida), [Nueva York](https://trtcompare.co/es/estados/nueva-york), [Arizona](https://trtcompare.co/es/estados/arizona), [Puerto Rico](https://trtcompare.co/es/estados/puerto-rico))
 - [TRT tracker apps compared: what each logs free, its price and privacy](https://trtcompare.co/trt-tracker-apps)
 - [Switching TRT clinics without missing a dose](https://trtcompare.co/switch)
 - [TRT and fertility: what it does to sperm, how fast it comes back, and what clinics offer instead](https://trtcompare.co/trt-and-fertility)
