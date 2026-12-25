@@ -42,6 +42,22 @@ Everything counted (medicine, required membership, labs, fees), online TRT costs
 
 TRT raises testosterone more; losing weight raises it too, and European urologists write that "weight loss and lifestyle changes should be the first approach for all men with hypogonadism that are overweight or obese". In two trials that gave men with obesity and low testosterone one or the other, testosterone added 170 to 199 ng/dL and the GLP-1 46 to 75, while the men on the GLP-1 lost 13 to 17 lb. Prices: compounded semaglutide (not FDA-approved) from $49/mo at Embody, no membership; compounded tirzepatide (not FDA-approved) from $99/mo at Embody, no membership. The studies, one that points the other way included: https://trtcompare.co/compare/glp-1-vs-trt. Every seller by yearly cost: https://trtcompare.co/trt-and-weight-loss
 
+## Which online clinic does both TRT and semaglutide, and what do both cost?
+
+The lowest first years for testosterone and compounded semaglutide at one clinic that states the whole price, with blood tests, memberships and fees counted: [Gala](https://trtcompare.co/providers/gala) $2,735, about $224 a month; [GoProLean](https://trtcompare.co/providers/goprolean) $2,736, about $228 a month; [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) $2,829, about $227 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,034, about $249 a month; [Heva Health](https://trtcompare.co/providers/heva-health) $3,216, about $268 a month. The figures at Gala, GoProLean, and Bodybuilding Health+ need a 12-month semaglutide plan.
+
+Two, at today's prices. [Nuform Health](https://trtcompare.co/providers/nuform-health)'s testosterone and Embody's compounded semaglutide come to about $108 a month, $1,711 for a first year with blood tests and fees. The lowest at one clinic is $2,735, at [Gala](https://trtcompare.co/providers/gala). One clinic means one prescriber who sees both medicines; with two, tell each about the other.
+
+39 online TRT clinics price both. TRT and a GLP-1 side by side: https://trtcompare.co/trt-and-weight-loss
+
+## Can I treat low testosterone and ED online for under $200 a month?
+
+Yes, when a clinician prescribes both. Clinics that state the whole price: [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) at $168 a month (tadalafil $69/mo for 2.5 months); [PrescribedRx](https://trtcompare.co/providers/prescribedrx) at $196 a month (tadalafil with sildenafil $201 every 3 months, 18 tablets); [VevaMD](https://trtcompare.co/providers/vevamd) at $199 a month (one plan for both: $597 every 3 months); [TRT Nation](https://trtcompare.co/providers/trt-nation) at $199.98 a month (tadalafil $99.99 for 30 tablets). Starting prices under $200: [Vita Bella Health](https://trtcompare.co/providers/vita-bella) ($169), [Hone Health](https://trtcompare.co/providers/hone-health) ($188), [Freedom RX](https://trtcompare.co/providers/freedom-rx) ($194), and [MangoRx](https://trtcompare.co/providers/mangorx) ($199.15). Blood tests and fees come on top where the clinic bills them.
+
+Sold as one plan: [VevaMD](https://trtcompare.co/providers/vevamd): $199 a month, billed as $597 every 3 months. Its page puts testosterone, a daily 5 mg tadalafil tablet, a live video visit with a physician, blood tests by an at-home kit and shipping in that price. Read Dec 25, 2026 on its own site.
+
+32 online TRT clinics price both. TRT and ED: https://trtcompare.co/trt-and-ed
+
 ## Can I still get TRT online in 2027?
 
 Yes. Testosterone is Schedule III (21 CFR 1308.13(f)), and the DEA's final telemedicine rule, read Dec 23, 2026 (DEA, federalregister.gov/d/2026-24421), says: "This Final Rule is effective January 1, 2027. Temporary Authority to Prescribe Pursuant to Practitioner-Patient Communications via Interactive Telecommunications System, 21 CFR 1307.42, will remain in effect until the end of the day August 15, 2027." Through that date clinicians prescribe by video as they do now; after it, a clinician with the rule's Telemedicine Prescribing Registration, or who applied by Aug 15, 2027, keeps prescribing testosterone by video, and one without it needs a prescriber who has "a practitioner who has conducted at least 1 in-person medical evaluation of the patient" (21 U.S.C. 829(e)). Ask your clinic whether it will apply.
@@ -365,6 +381,7 @@ All of them side by side: https://trtcompare.co/testosterone-test-online
 - [Testosterone at your own pharmacy: what a month costs with your doctor's prescription](https://trtcompare.co/testosterone-prescription-cost)
 - [GLP-1 or TRT: what each did to men's testosterone in studies, and what each costs](https://trtcompare.co/compare/glp-1-vs-trt)
 - [GLP-1 online beside TRT: every seller by yearly cost](https://trtcompare.co/trt-and-weight-loss)
+- [TRT and ED medicine: what each costs, and what testosterone does for ED](https://trtcompare.co/trt-and-ed)
 - [Insurance, Medicare, HSA and FSA for TRT](https://trtcompare.co/insurance)
 
 ## Use it from Claude, ChatGPT, Cursor or any MCP client
