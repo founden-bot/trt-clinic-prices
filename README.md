@@ -42,9 +42,33 @@ Everything counted (medicine, required membership, labs, fees), online TRT costs
 
 TRT raises testosterone more; losing weight raises it too, and European urologists write that "weight loss and lifestyle changes should be the first approach for all men with hypogonadism that are overweight or obese". In two trials that gave men with obesity and low testosterone one or the other, testosterone added 170 to 199 ng/dL and the GLP-1 46 to 75, while the men on the GLP-1 lost 13 to 17 lb. Prices: compounded semaglutide (not FDA-approved) from $49/mo at Embody, no membership; compounded tirzepatide (not FDA-approved) from $99/mo at Embody, no membership. The studies, one that points the other way included: https://trtcompare.co/compare/glp-1-vs-trt. Every seller by yearly cost: https://trtcompare.co/trt-and-weight-loss
 
-## Can I still get TRT online after 2026?
+## Can I still get TRT online in 2027?
 
 Yes. Testosterone is Schedule III (21 CFR 1308.13(f)), and the DEA's final telemedicine rule, read Dec 23, 2026 (DEA, federalregister.gov/d/2026-24421), says: "This Final Rule is effective January 1, 2027. Temporary Authority to Prescribe Pursuant to Practitioner-Patient Communications via Interactive Telecommunications System, 21 CFR 1307.42, will remain in effect until the end of the day August 15, 2027." Through that date clinicians prescribe by video as they do now; after it, a clinician with the rule's Telemedicine Prescribing Registration, or who applied by Aug 15, 2027, keeps prescribing testosterone by video, and one without it needs a prescriber who has "a practitioner who has conducted at least 1 in-person medical evaluation of the patient" (21 U.S.C. 829(e)). Ask your clinic whether it will apply.
+
+## What testosterone level qualifies for TRT?
+
+Usually below 300 ng/dL on two separate mornings, with symptoms: the cutoff US urologists use. Some online clinics name a line of their own for testosterone: [AlphaMD](https://trtcompare.co/providers/alphamd), [GoProLean](https://trtcompare.co/providers/goprolean), [Precision Telemed](https://trtcompare.co/providers/precision-telemed), and [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) below 300, [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only) below 350, [Forva Health](https://trtcompare.co/providers/forva-health) and [PrescribedRx](https://trtcompare.co/providers/prescribedrx) below 450, [HeydayMD](https://trtcompare.co/providers/heydaymd) up to 500, and [RespondWell](https://trtcompare.co/providers/respondwell) below 700. The higher ones ask for a symptom score, more symptoms or a low free testosterone. A clinician decides.
+
+## Can you get TRT with a testosterone level of 400?
+
+At some clinics, with enough symptoms. 400 ng/dL is above 300, the cutoff US urologists use. These are the clinics' own rules, read Dec 24, 2026. Inside the line at [RespondWell](https://trtcompare.co/providers/respondwell). At these it takes more than the number: [PrescribedRx](https://trtcompare.co/providers/prescribedrx), with a symptom score of 37 or more (the AMS questionnaire), which its table marks off-label; [Low T Center](https://trtcompare.co/providers/low-t-center), only if your free testosterone is low; [HeydayMD](https://trtcompare.co/providers/heydaymd), whose line is 500 and whose provider decides; [Forva Health](https://trtcompare.co/providers/forva-health), which asks for more symptoms the closer you are to 450. Outside the line at [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only), [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom), [GoProLean](https://trtcompare.co/providers/goprolean), [AlphaMD](https://trtcompare.co/providers/alphamd), and [Precision Telemed](https://trtcompare.co/providers/precision-telemed). A clinician decides.
+
+## My doctor won't prescribe testosterone. What can I do?
+
+Ask for the reason first. A normal number: ask for a second morning test with free testosterone, and what else could cause the symptoms. A health reason (blood pressure, prostate, sleep apnea, blood count): get that treated or cleared, since a clinic will ask about it too. A doctor who does not treat low testosterone: ask for a referral, or take your results to a clinic that does.
+
+## How old do you have to be for online TRT?
+
+18 at most of the 62 online clinics that state an age. [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) from 21, [Henry Meds](https://trtcompare.co/providers/henry-meds) and [TRT Nation](https://trtcompare.co/providers/trt-nation) from 24, [HealSend](https://trtcompare.co/providers/healsend), [RespondWell](https://trtcompare.co/providers/respondwell), [Rugiet](https://trtcompare.co/providers/rugiet), [T·TIME](https://trtcompare.co/providers/t-time), [VevaMD](https://trtcompare.co/providers/vevamd), and [Wittmer Rejuvenation Clinic](https://trtcompare.co/providers/wittmer-rejuvenation-clinic) from 25, [Matrix Reformed](https://trtcompare.co/providers/matrix-reformed) and [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only) from 30, and [GobyMeds](https://trtcompare.co/providers/gobymeds) from 35. Henry Meds stops at 70, and [Tuyo Health](https://trtcompare.co/providers/tuyo-health) stops at 75.
+
+## Can you get TRT with high blood pressure, sleep apnea or prostate problems?
+
+Often yes once it is treated: labels and clinics want high blood pressure and severe sleep apnea under control first, and a raised PSA or hematocrit explained. Active or suspected prostate cancer and breast cancer rule testosterone out.
+
+## Already on testosterone: how do refills and switching clinics work?
+
+A testosterone prescription may be refilled up to five times within six months of the day it was written (21 CFR 1306.22), and its remaining refills may move to another pharmacy once (21 CFR 1306.25). New York allows no refills but lets one prescription cover up to six months. Federal law sets no earliest day for a refill. From 41 online TRT clinics' own pages, read Dec 24, 2026: refills come by themselves at [Blokes](https://trtcompare.co/providers/blokes), [Enhanced](https://trtcompare.co/providers/enhanced), [Freedom RX](https://trtcompare.co/providers/freedom-rx), [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical), [RespondWell](https://trtcompare.co/providers/respondwell), [Superior Genetix](https://trtcompare.co/providers/superior-genetix), and [Valhalla Vitality](https://trtcompare.co/providers/valhalla-vitality); the man asks for each one at [Defy Medical](https://trtcompare.co/providers/defy-medical), [Evolve Telemed](https://trtcompare.co/providers/evolve-telemed), [FYRE Body](https://trtcompare.co/providers/fyre-body), [GoProLean](https://trtcompare.co/providers/goprolean), [Male Excel](https://trtcompare.co/providers/male-excel), [MangoRx](https://trtcompare.co/providers/mangorx), [Maximus](https://trtcompare.co/providers/maximus), [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only), [Talon Wellness](https://trtcompare.co/providers/talon-wellness), [TestDepot](https://trtcompare.co/providers/testdepot) (Florida only), [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom), [TRT Nation](https://trtcompare.co/providers/trt-nation), [TRTBOSS](https://trtcompare.co/providers/trtboss), [UVG Health](https://trtcompare.co/providers/uvg-health), [Verge](https://trtcompare.co/providers/verge), and [Ways2Well](https://trtcompare.co/providers/ways2well); his own pharmacy can fill the prescription at [ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx), [Elevated Health](https://trtcompare.co/providers/elevated-health), GoProLean, [HealthRX](https://trtcompare.co/providers/healthrx), [Hims](https://trtcompare.co/providers/hims), [Marek Health](https://trtcompare.co/providers/marek-health), and [Vyta](https://trtcompare.co/providers/vyta) (Florida, Michigan and Ohio only).
 
 ## Can I pay for TRT with an HSA or FSA?
 
@@ -335,6 +359,8 @@ All of them side by side: https://trtcompare.co/testosterone-test-online
 - [Trustpilot, BBB and FDA record of every clinic](https://trtcompare.co/providers/ratings)
 - [Two clinics side by side](https://trtcompare.co/providers/compare)
 - [Online TRT after 1 January 2027: the DEA rule and what each clinic says](https://trtcompare.co/trt-telehealth-rule)
+- [Switching TRT clinics without missing a dose](https://trtcompare.co/switch)
+- [TRT and fertility: what it does to sperm, how fast it comes back, and what clinics offer instead](https://trtcompare.co/trt-and-fertility)
 - [What walk-in TRT clinics charge, city by city](https://trtcompare.co/trt-clinics)
 - [Testosterone at your own pharmacy: what a month costs with your doctor's prescription](https://trtcompare.co/testosterone-prescription-cost)
 - [GLP-1 or TRT: what each did to men's testosterone in studies, and what each costs](https://trtcompare.co/compare/glp-1-vs-trt)
@@ -369,6 +395,7 @@ Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testost
 | `trt-clinic-prices.csv` | Every testosterone, enclomiphene, clomiphene, hCG and anastrozole price in the clinic's own words, with its page and the day it was read |
 | `trt-clinic-reviews.csv` | Trustpilot reviews of each clinic, invited against unprompted, and what its low reviews are about |
 | `trt-blood-panels.csv` | Testosterone tests a man can order himself |
+| `trt-clinic-treatment-rules.csv` | Whom each clinic says it treats: testosterone level, age, health conditions, in its own words |
 | `trt-clinic-prices.json` | All of it in one JSON file |
 
 The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs, studies and archived snapshots are listed in [REPORTS.md](REPORTS.md). Cite as: TRTcompare.co (2026), *US online TRT clinic prices*, https://trtcompare.co/data, DOI [10.5281/zenodo.24547738](https://doi.org/10.5281/zenodo.24547738).
