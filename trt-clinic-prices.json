@@ -6570,7 +6570,7 @@
    },
    {
     "name": "excluded_states",
-    "description": "US states where direct self-ordered testing is restricted."
+    "description": "US states this seller does not sell the test in."
    },
    {
     "name": "reader_code",
@@ -6664,6 +6664,78 @@
     "reader_discount": "20% off the test, on every order",
     "checked_on": "2026-12-22",
     "source_url": "https://www.ultalabtests.com/test/testosterone-free-and-total-test",
+    "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+   },
+   {
+    "provider": "Goodlabs",
+    "panel_name": "Total testosterone",
+    "price_usd": 23,
+    "draw_method": "Blood draw at Quest",
+    "excluded_states": null,
+    "reader_code": null,
+    "reader_discount": null,
+    "checked_on": "2026-12-25",
+    "source_url": "https://goodlabs.com/tests/testosterone-total-ms",
+    "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+   },
+   {
+    "provider": "Goodlabs",
+    "panel_name": "Total and free testosterone",
+    "price_usd": 27,
+    "draw_method": "Blood draw at Quest",
+    "excluded_states": null,
+    "reader_code": null,
+    "reader_discount": null,
+    "checked_on": "2026-12-25",
+    "source_url": "https://goodlabs.com/tests/testosterone-free-and-total-ms",
+    "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+   },
+   {
+    "provider": "JustLabs",
+    "panel_name": "Total testosterone",
+    "price_usd": 39.5,
+    "draw_method": "Blood draw at Quest",
+    "excluded_states": "NY; NJ; RI; HI",
+    "reader_code": null,
+    "reader_discount": null,
+    "checked_on": "2026-12-25",
+    "source_url": "https://justlabs.health/tests/testosterone-total",
+    "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+   },
+   {
+    "provider": "JustLabs",
+    "panel_name": "Total and free testosterone",
+    "price_usd": 50.5,
+    "draw_method": "Blood draw at Quest",
+    "excluded_states": "NY; NJ; RI; HI",
+    "reader_code": null,
+    "reader_discount": null,
+    "checked_on": "2026-12-25",
+    "source_url": "https://justlabs.health/tests/testosterone-free-total/cost",
+    "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+   },
+   {
+    "provider": "TestWell",
+    "panel_name": "Total testosterone",
+    "price_usd": 39.49,
+    "draw_method": "Blood draw at Quest or Labcorp",
+    "excluded_states": "RI; HI",
+    "reader_code": null,
+    "reader_discount": null,
+    "checked_on": "2026-12-25",
+    "source_url": "https://www.test-well.com/tests/testosterone-total",
+    "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+   },
+   {
+    "provider": "TestWell",
+    "panel_name": "Total and free testosterone",
+    "price_usd": 50.49,
+    "draw_method": "Blood draw at Quest or Labcorp",
+    "excluded_states": "RI; HI",
+    "reader_code": null,
+    "reader_discount": null,
+    "checked_on": "2026-12-25",
+    "source_url": "https://www.test-well.com/tests/testosterone-free-and-total",
     "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
    }
   ]
