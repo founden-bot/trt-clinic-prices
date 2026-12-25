@@ -46,7 +46,7 @@ TRT raises testosterone more; losing weight raises it too, and European urologis
 
 The lowest first years for testosterone and compounded semaglutide at one clinic that states the whole price, with blood tests, memberships and fees counted: [Gala](https://trtcompare.co/providers/gala) $2,735, about $224 a month; [GoProLean](https://trtcompare.co/providers/goprolean) $2,736, about $228 a month; [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) $2,829, about $227 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,034, about $249 a month; [Heva Health](https://trtcompare.co/providers/heva-health) $3,216, about $268 a month. The figures at Gala, GoProLean, and Bodybuilding Health+ need a 12-month semaglutide plan.
 
-Two, at today's prices. [Nuform Health](https://trtcompare.co/providers/nuform-health)'s testosterone and Embody's compounded semaglutide come to about $108 a month, $1,711 for a first year with blood tests and fees. The lowest at one clinic is $2,735, at [Gala](https://trtcompare.co/providers/gala). One clinic means one prescriber who sees both medicines; with two, tell each about the other.
+Is it cheaper to get TRT and a GLP-1 from one clinic or two? Two, at today's prices. [Nuform Health](https://trtcompare.co/providers/nuform-health)'s testosterone and Embody's compounded semaglutide come to about $108 a month, $1,711 for a first year with blood tests and fees. The lowest at one clinic is $2,735, at [Gala](https://trtcompare.co/providers/gala). One clinic means one prescriber who sees both medicines; with two, tell each about the other.
 
 39 online TRT clinics price both. TRT and a GLP-1 side by side: https://trtcompare.co/trt-and-weight-loss
 
