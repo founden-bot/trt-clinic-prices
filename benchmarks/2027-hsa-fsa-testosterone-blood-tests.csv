@@ -1,0 +1,18 @@
+group,seller,price_usd,code,beside,measures,where,card_status,itemized_receipt,excluded_states,read_on
+A blood draw at Quest or Labcorp,Goodlabs,23.00,,,Total testosterone,Quest,Says it is HSA and FSA eligible,not_stated,"NY, NJ, RI",2026-12-25
+A blood draw at Quest or Labcorp,CalaDX,26.10,TRTCOMPARE,with code TRTCOMPARE,Total and free testosterone,Quest,Takes HSA and FSA cards,yes,"HI, RI",2026-12-26
+A blood draw at Quest or Labcorp,TestWell,39.49,,,Total testosterone,Quest,Takes HSA and FSA cards,yes,"RI, HI, NY, NJ",2026-12-25
+A blood draw at Quest or Labcorp,JustLabs,39.50,,,Total testosterone,Quest,Says it is HSA and FSA eligible,yes,"NY, NJ, RI, HI",2026-12-25
+A blood draw at Quest or Labcorp,Ulta Lab Tests,56.91,TRTCOMPARE20,with code TRTCOMPARE20,Total and free testosterone,Quest,Takes most HSA cards,not_stated,"NY, NJ, RI",2026-12-22
+A blood draw at Quest or Labcorp,Private MD Labs,58.65,RICHARD436,with code RICHARD436,Total testosterone,Quest,Takes HSA and FSA cards,not_stated,"NY, NJ, RI",2026-12-25
+A blood draw at Quest or Labcorp,Everlywell,60.00,,,Total testosterone,Quest,Takes HSA and FSA cards,not_stated,,2026-12-25
+A blood draw at Quest or Labcorp,Labcorp OnDemand,69.00,,,Total testosterone,Labcorp,Takes HSA and FSA cards,not_stated,,2026-12-25
+A blood draw at Quest or Labcorp,Quest's own shop,75.00,,,Total testosterone,Quest,Takes HSA and FSA cards,not_stated,"AZ, HI",2026-12-25
+A blood draw at Quest or Labcorp,Vitals Vault,99.00,,,"Total and free testosterone, a blood count and a metabolic panel",Quest,Takes HSA and FSA cards,yes,"NY, NJ, HI, RI",2026-12-14
+A home kit by mail,Maximus,49.99,,for new customers,Total and free testosterone and 8 more markers,Home kit by mail,Says it is HSA and FSA eligible,not_stated,,2026-12-25
+A home kit by mail,Hone Health,65.00,,,"Total and free testosterone among more than 50 markers, with a doctor's visit",Home kit or lab draw,Takes HSA and FSA cards,not_stated,,2026-12-25
+A home kit by mail,Everlywell,69.00,,,Total testosterone,Finger prick at home,Takes HSA and FSA cards,not_stated,NY,2026-12-25
+A home kit by mail,Hims,69.00,,,Total and free testosterone and 20 more markers,Home kit by mail,Takes neither card,not_stated,,2026-12-25
+A home kit by mail,imaware,69.00,,,Total testosterone,Finger prick at home,Takes HSA and FSA cards,not_stated,NY,2026-12-25
+A home kit by mail,myLAB Box,79.00,,plus shipping,Testosterone,Finger prick at home,Takes HSA and FSA cards,not_stated,NY,2026-12-25
+A home kit by mail,LetsGetChecked,89.00,,,Total testosterone,Finger prick at home,Takes HSA and FSA cards,not_stated,,2026-12-25
