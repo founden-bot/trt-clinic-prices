@@ -481,6 +481,7 @@ The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs
 - **Dev.to (Python & JSON Price-Gap Analysis of 81 Clinics):** https://dev.to/trtcompare/advertised-monthly-vs-real-year-1-cash-cost-of-online-trt-in-2027-python-json-analysis-of-81-us-4dcg
 - **Substack (Spanish 2027 Cash-Pay Report):** https://trtcompare.substack.com/p/precios-reales-de-trt-y-enclomifeno
 - **Pinterest 2027 Switching Savings Video Pin:** https://www.pinterest.com/pin/260645897182909828/
+- **Zenodo Permanent DOI (Enclomiphene Strength & Self-Order Labs 2027):** https://doi.org/10.5281/zenodo.25647968
 - **2027 Enclomiphene Dosage/Timeline/Side Effects & Self-Order Lab Benchmarks:** https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-enclomiphene-dosage-timeline-side-effects-benchmark.html · https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-self-order-testosterone-hormone-lab-panel-prices.html
 - **GitHub Pages 2027 Cash-Pay Benchmarks (EN & ES):** https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-cash-pay-online-trt-enclomiphene-benchmark.html · https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-precio-trt-enclomifeno-sin-seguro-eeuu.html
 - **Telegraph 2027 Summary (EN & ES):** https://telegra.ph/2027-US-Online-TRT--Enclomiphene-Clinic-Prices-Advertised-vs-Real-Year-1-Totals-81-Clinics-12-26 · https://telegra.ph/Precios-Reales-de-TRT-y-Enclomifeno-Online-en-EE-UU-sin-Seguro-2027-81-Cl%C3%ADnicas-12-26
