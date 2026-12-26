@@ -466,7 +466,9 @@ Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testost
 | `data/trt-labs-included-clinics.csv` | The clinics whose price covers the blood tests, with a first year at each |
 | `trt-clinic-treatment-rules.csv` | Whom each clinic says it treats: testosterone level, age, health conditions, in its own words |
 | `trt-clinic-prices.json` | All of it in one JSON file |
+| `trt-2027-cash-pay-feed.json` | Live 2027 Year-1 cash-pay benchmark across 81 clinics (injections, cream, oral, enclomiphene, bilingual EN/ES) |
+| `trt-enclomiphene-first-year.csv` | 2027 non-controlled enclomiphene Year-1 cash-pay comparison (50 rows, outside DEA Schedule III telemedicine rules) |
 
-The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs, studies and archived snapshots are listed in [REPORTS.md](REPORTS.md). Cite as: TRTcompare.co (2026), *US online TRT clinic prices*, https://trtcompare.co/data, DOI [10.5281/zenodo.24547738](https://doi.org/10.5281/zenodo.24547738).
+The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs, studies and archived snapshots are listed in [REPORTS.md](REPORTS.md). Cite as: TRTcompare.co (2026), *US online TRT clinic prices*, https://trtcompare.co/data, DOI [10.5281/zenodo.24547738](https://doi.org/10.5281/zenodo.24547738) (2026 baseline) and [10.5281/zenodo.25643416](https://doi.org/10.5281/zenodo.25643416) (2027 bilingual cash-pay & enclomiphene release).
 
 Information only, not medical advice.
