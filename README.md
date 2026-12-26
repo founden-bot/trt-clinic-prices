@@ -589,3 +589,9 @@ Interactive zero-signup calculators with downloadable 1200×630 share cards:
 - [2027 TRT Clinic Switching Savings Calculator](https://trtcompare.co/trt-savings) (`/trt-savings/card.png`)
 - [Clinic-vs-Clinic Comparisons & Share Cards](https://trtcompare.co/providers/compare) (`/providers/compare/[pair]/card.png`)
 - [DR 96 Switching & HSA/FSA Benchmark Mirror](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-trt-switching-and-hsa-fsa-savings.html)
+
+## Audio Briefings (Podcast RSS)
+
+Short 2-minute spoken summaries of our 2027 US TRT clinic price audit, January 1 HSA/FSA rules, and enclomiphene vs testosterone costs:
+- Listen & read transcripts: https://trtcompare.co/podcast
+- Subscribe via RSS 2.0 (Apple Podcasts, Pocket Casts, Overcast, Podcast Addict): https://trtcompare.co/podcast.xml
