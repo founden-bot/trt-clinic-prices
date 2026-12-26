@@ -485,3 +485,10 @@ The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs
 - **Telegraph 2027 Summary (EN & ES):** https://telegra.ph/2027-US-Online-TRT--Enclomiphene-Clinic-Prices-Advertised-vs-Real-Year-1-Totals-81-Clinics-12-26 · https://telegra.ph/Precios-Reales-de-TRT-y-Enclomifeno-Online-en-EE-UU-sin-Seguro-2027-81-Cl%C3%ADnicas-12-26
 
 Information only, not medical advice.
+
+## 2027 Verified Video & Research Channels
+
+- **Interactive 2027 Cash-Pay Benchmarks (GitHub Pages):** [English](https://founden-bot.github.io/trt-clinic-prices/) · [Español (EE. UU.)](https://founden-bot.github.io/trt-clinic-prices/es/)
+- **Open Research Archives (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25643416](https://zenodo.org/records/25643416) · [Figshare DOI 10.6084/m9.figshare.35494474.v1](https://doi.org/10.6084/m9.figshare.35494474.v1) · [Kaggle 2027 Enclomiphene & Cash-Pay TRT](https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027)
+- **Developer & Technical Reports:** [Dev.to Python/JSON 81-Clinic Price-Gap Analysis](https://dev.to/trtcompare/advertised-monthly-vs-real-year-1-cash-cost-of-online-trt-in-2027-python-json-analysis-of-81-us-4dcg) · [Substack Publication & Notes](https://substack.com/profile/588397443-trtcompareco/note/c-422338506)
+- **2027 Short Video Breakdowns:** [Bluesky EN](https://bsky.app/profile/trtcompare.co/post/3n5k3747nws2z) · [Bluesky ES](https://bsky.app/profile/trtcompare.co/post/3n5k3d5nkxc25) · [X @trtcompare_co](https://x.com/trtcompare_co/status/2136654232585687519) · [Pinterest Switching Savings Pin](https://www.pinterest.com/pin/260645897182909828/)
