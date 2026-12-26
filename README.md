@@ -478,6 +478,10 @@ The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs
 - **Figshare Archive (CC BY 4.0):** https://doi.org/10.6084/m9.figshare.35494474.v1
 - **Kaggle 2027 Enclomiphene & TRT Dataset:** https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027
 - **Pinterest 2027 Price-Gap Video Pins (EN & ES):** https://www.pinterest.com/pin/260645897182907227/ · https://www.pinterest.com/pin/260645897182907416/
+- **Dev.to (Python & JSON Price-Gap Analysis of 81 Clinics):** https://dev.to/trtcompare/advertised-monthly-vs-real-year-1-cash-cost-of-online-trt-in-2027-python-json-analysis-of-81-us-4dcg
+- **Substack (Spanish 2027 Cash-Pay Report):** https://trtcompare.substack.com/p/precios-reales-de-trt-y-enclomifeno
+- **Pinterest 2027 Switching Savings Video Pin:** https://www.pinterest.com/pin/260645897182909828/
+- **GitHub Pages 2027 Cash-Pay Benchmarks (EN & ES):** https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-cash-pay-online-trt-enclomiphene-benchmark.html · https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-precio-trt-enclomifeno-sin-seguro-eeuu.html
 - **Telegraph 2027 Summary (EN & ES):** https://telegra.ph/2027-US-Online-TRT--Enclomiphene-Clinic-Prices-Advertised-vs-Real-Year-1-Totals-81-Clinics-12-26 · https://telegra.ph/Precios-Reales-de-TRT-y-Enclomifeno-Online-en-EE-UU-sin-Seguro-2027-81-Cl%C3%ADnicas-12-26
 
 Information only, not medical advice.
