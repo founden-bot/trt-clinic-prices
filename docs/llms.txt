@@ -3,6 +3,10 @@
 > Open CC BY 4.0 US telehealth TRT pricing dataset (81+ priced US clinics, 71 TRT Year-1 ranked, 50 enclomiphene Year-1 ranked, 206 head-to-head matchups, 23+ Trustpilot/BBB audits, 5 blood panels) and 60 audited 2027 clinic, state-law, switching, and adjunct studies maintained by TRTcompare.co (https://trtcompare.co).
 
 ## Canonical Live Pages & API
+- 2027 HSA/FSA Online TRT & Enclomiphene Guide (EN, 51 verified clinics, $3,500 IRS FSA limit): https://trtcompare.co/prices/hsa-fsa
+- Guía HSA y FSA 2027 para TRT, Enclomifeno y Análisis en EE. UU. (ES, 50 clínicas elegibles): https://trtcompare.co/es/precios/hsa-fsa
+- Zenodo 2027 51-Clinic HSA/FSA Dataset (CC BY 4.0 DOI, CSV + JSON): https://doi.org/10.5281/zenodo.25651476 (https://zenodo.org/records/25651476)
+- Kaggle 2027 51-Clinic HSA/FSA Dataset (CC BY 4.0 CSV): https://www.kaggle.com/datasets/trtcompare/us-trt-clinics-hsa-fsa-cards-2027
 - 2027 Cheapest Online TRT & Enclomiphene Cash-Pay Guide (EN, 81 clinics): https://trtcompare.co/prices/cheapest-online-trt-2027
 - Guía 2027 de Precios de TRT y Enclomifeno Online sin Seguro (ES, EE. UU.): https://trtcompare.co/es/precio-trt-sin-seguro-2027
 - Live 2027 bilingual cash-pay JSON feed (71 TRT + 50 enclomiphene Year-1 rows): https://trtcompare.co/data/trt-2027-cash-pay-feed.json
