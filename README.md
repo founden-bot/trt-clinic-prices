@@ -28,13 +28,17 @@ Everything counted (medicine, required membership, labs, fees), online TRT costs
 
 ## Which online TRT clinics take HSA or FSA cards in 2027?
 
-22 of the 97 online clinics on TRTcompare.co say on their own pages that they take HSA or FSA cards for treatment, and 12 more say their plans are eligible or may be. The lowest first years among those that take the card, with membership, labs and fees counted: [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) $1,244, [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) $1,536, [RespondWell](https://trtcompare.co/providers/respondwell) $1,718. The 2027 health FSA limit is $3,500 (IRS Rev. Proc. 2026-35), and the whole amount a man chose can be spent from the plan year's first day. Paid with that untaxed money, the middle clinic's $1,838 year costs a man in the 22% bracket about $1,293, and one in the 12% bracket about $1,476. Prescribed enclomiphene counts under the same IRS words, though it is not FDA-approved, so a plan may ask for a letter of medical necessity. What each clinic says:
+29 of the 97 online clinics on TRTcompare.co say on their own pages that they take HSA or FSA cards for treatment, and 17 more say their plans are eligible or may be. The lowest first years among those that take the card, with membership, labs and fees counted: [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) $1,244, [Atlas HRT](https://trtcompare.co/providers/atlas-hrt) from $1,353, [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) $1,536. The 2027 health FSA limit is $3,500 (IRS Rev. Proc. 2026-35), and the whole amount a man chose can be spent from the plan year's first day. Paid with that untaxed money, the middle clinic's $1,838 year costs a man in the 22% bracket about $1,293, and one in the 12% bracket about $1,476. Prescribed enclomiphene counts under the same IRS words, though it is not FDA-approved, so a plan may ask for a letter of medical necessity. What each clinic says:
 
+- [BiltRx](https://trtcompare.co/providers/biltrx): says "Many patients use HSA or FSA funds toward their plan". First year $1,230, about $103 a month. Read Dec 26, 2026.
 - [NRG Clinic](https://trtcompare.co/providers/nrg-clinic): takes HSA and FSA cards. First year $1,244, about $104 a month. Read Dec 22, 2026.
 - [Vyta](https://trtcompare.co/providers/vyta): says "Most members can use HSA or FSA funds for visits, labs, and medication, and you can request a receipt for reimbursement any time". First year $1,308, about $109 a month. Read Nov 30, 2026.
+- [Atlas HRT](https://trtcompare.co/providers/atlas-hrt): takes HSA and FSA cards. First year from $1,353, about $113 a month. Read Dec 26, 2026.
 - [Heva Health](https://trtcompare.co/providers/heva-health): says "HSA / FSA eligible". First year $1,428, about $119 a month. Read Dec 12, 2026.
 - [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom): takes HSA and FSA cards. First year $1,536, about $128 a month. Read Dec 11, 2026.
 - [GoProLean](https://trtcompare.co/providers/goprolean): says "HSA / FSA eligible". First year $1,548, about $129 a month. Read Dec 12, 2026.
+- [Tonik Wellness](https://trtcompare.co/providers/tonik-wellness): takes HSA and FSA cards. First year $1,548, about $129 a month. Read Dec 26, 2026.
+- [AlphaMD](https://trtcompare.co/providers/alphamd): says "You may be able to use HSA or FSA funds where permitted, and medication or lab costs may be billed separately". First year $1,597, about $133 a month. Read Dec 26, 2026.
 - [Reboost](https://trtcompare.co/providers/reboost): says "You may use a health savings account (HSA) or flexible spending account (FSA) to pay for eligible Offerings, subject to your plan’s rules". First year from $1,668, about $139 a month, $50 off a first-time US order with code TRTCOMPARE for TRTcompare.co readers. Read Dec 26, 2026.
 - [RespondWell](https://trtcompare.co/providers/respondwell): takes HSA and FSA cards. First year $1,718, about $143 a month. Read Dec 23, 2026.
 - [Vita Bella Health](https://trtcompare.co/providers/vita-bella): takes HSA and FSA cards. First year $1,736, about $145 a month. Read Dec 22, 2026.
@@ -43,6 +47,8 @@ Everything counted (medicine, required membership, labs, fees), online TRT costs
 - [TestDepot](https://trtcompare.co/providers/testdepot): takes HSA and FSA cards. First year $1,787, about $149 a month. Read Dec 23, 2026.
 - [Healthy Living Clinic](https://trtcompare.co/providers/healthy-living-clinic): takes HSA and FSA cards. First year $1,788, about $149 a month. Read Dec 24, 2026.
 - [StackMD](https://trtcompare.co/providers/stackmd): says "FSA & HSA Eligible". First year $1,788, about $149 a month. Read Dec 25, 2026.
+- [PrescribedRx](https://trtcompare.co/providers/prescribedrx): says "Some people are able to use HSA or FSA funds. That depends on your plan and on your situation". First year $1,824, about $152 a month. Read Dec 26, 2026.
+- [Gala](https://trtcompare.co/providers/gala): takes HSA and FSA cards. First year $1,838, about $153 a month. Read Dec 26, 2026.
 - [Blokes](https://trtcompare.co/providers/blokes): says "HSA/FSA eligible". First year $1,840, about $153 a month. Read Dec 3, 2026.
 - [VevaMD](https://trtcompare.co/providers/vevamd): takes HSA and FSA cards. First year $1,887, about $157 a month. Read Dec 16, 2026.
 - [Freedom RX](https://trtcompare.co/providers/freedom-rx): says "HSA / FSA eligible". First year $1,897, about $158 a month. Read Dec 23, 2026.
@@ -51,7 +57,9 @@ Everything counted (medicine, required membership, labs, fees), online TRT costs
 - [Hone Health](https://trtcompare.co/providers/hone-health): takes HSA and FSA cards. First year from $2,001, about $167 a month. Read Nov 22, 2026.
 - [IonMD](https://trtcompare.co/providers/ionmd): you pay, then claim it from your HSA or FSA. First year $2,033, about $169 a month. Read Dec 24, 2026.
 - [Male Excel](https://trtcompare.co/providers/male-excel): you pay, then claim it from your HSA or FSA. First year from $2,037, about $170 a month. Read Nov 22, 2026.
+- [GobyMeds](https://trtcompare.co/providers/gobymeds): takes HSA and FSA cards. First year from $2,056, about $171 a month. Read Dec 26, 2026.
 - [LaSara Medical Group](https://trtcompare.co/providers/lasara): takes HSA and FSA cards. First year $2,097, about $175 a month. Read Dec 25, 2026.
+- [HealthRX](https://trtcompare.co/providers/healthrx): says "Plans are HSA and FSA eligible". First year $2,148, about $179 a month. Read Dec 26, 2026.
 - [Core Medical Group](https://trtcompare.co/providers/core-medical-group): takes HSA and FSA cards. First year $2,160, about $180 a month. Read Dec 22, 2026.
 - [HealSend](https://trtcompare.co/providers/healsend): says "FSA/HSA Eligible for Reimbursement". First year $2,388, about $199 a month. Read Dec 24, 2026.
 - [Forva Health](https://trtcompare.co/providers/forva-health): takes HSA and FSA cards. First year $2,389, about $199 a month, for TRTcompare.co readers through our link: $25 off the first treatment payment on any men's plan (excludes the $79 lab panel). Read Dec 17, 2026.
@@ -63,13 +71,18 @@ Everything counted (medicine, required membership, labs, fees), online TRT costs
 - [Affinity Whole Health](https://trtcompare.co/providers/affinity-whole-health): takes HSA and FSA cards. First year from $3,087, about $257 a month. Read Dec 25, 2026.
 - [Opt Health](https://trtcompare.co/providers/opt-health): takes HSA and FSA cards. First year $3,135, about $261 a month. Read Dec 22, 2026.
 - [Ascend Vitality](https://trtcompare.co/providers/ascend-vitality): takes HSA and FSA cards. Read Dec 4, 2026.
+- [Evolve Telemed](https://trtcompare.co/providers/evolve-telemed): takes HSA and FSA cards. Read Dec 26, 2026.
+- [Fridays](https://trtcompare.co/providers/fridays): you pay, then claim it from your HSA or FSA. Read Dec 26, 2026.
+- [Keeps](https://trtcompare.co/providers/keeps): takes HSA and FSA cards. Read Dec 26, 2026.
+- [Lifeforce](https://trtcompare.co/providers/lifeforce): says "All plans are HSA/FSA Eligible". Read Dec 26, 2026.
 - [Reform HRT](https://trtcompare.co/providers/reform-hrt): takes HSA and FSA cards. Read Dec 22, 2026.
 - [Regenics](https://trtcompare.co/providers/regenics): takes HSA and FSA cards. Read Dec 22, 2026.
 - [Valhalla Vitality](https://trtcompare.co/providers/valhalla-vitality): says "HSA/FSA cards may work depending on your plan, so confirm with your plan administrator". Read Dec 22, 2026.
+- [Viking Alternative Medicine](https://trtcompare.co/providers/viking-alternative-medicine): takes HSA and FSA cards. Read Dec 26, 2026.
 - [Ways2Well](https://trtcompare.co/providers/ways2well): takes HSA and FSA cards for its membership. Read Nov 22, 2026.
 - [Hims](https://trtcompare.co/providers/hims): does not take HSA or FSA. First year from $1,536, about $128 a month. Read Nov 23, 2026.
 
-The IRS rule, item by item, and the day FSA money ends: https://trtcompare.co/prices/hsa-fsa
+Each clinic's own sentence with the page it stands on, in one file: [trt-clinics-hsa-fsa-2027.csv](https://github.com/founden-bot/trt-clinic-prices/blob/main/data/trt-clinics-hsa-fsa-2027.csv). The IRS rule, item by item, and the day FSA money ends: https://trtcompare.co/prices/hsa-fsa
 
 ## My TRT clinic raised its price. Is $250 a month too much?
 
