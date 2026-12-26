@@ -7,7 +7,7 @@
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "attribution": "TRTcompare.co, US online TRT clinic prices, https://trtcompare.co/data",
- "date_modified": "2026-12-25",
+ "date_modified": "2026-12-26",
  "interactive_tools": {
   "ai_clinic_search": "https://trtcompare.co/prices",
   "testosterone_level_reader": "https://trtcompare.co/testosterone-levels",
@@ -4412,6 +4412,50 @@
    "notes": "$447 billed every 3 months ($149 a month), with no membership fee. Its page includes the initial comprehensive hormone lab panel, provider consultation, 90-day supply of subcutaneous testosterone cypionate, injection supplies, ongoing lab monitoring and free shipping. Not available in Alabama."
   },
   {
+   "quote_id": "steel-city-hrt-compounded-injectable-testosterone-via-steel-city-hrt-weight-loss",
+   "clinic": "Steel City HRT & Weight Loss",
+   "product": "Compounded injectable testosterone via Steel City HRT & Weight Loss",
+   "medicine": "Testosterone",
+   "form": "injection",
+   "compounded": "yes",
+   "fda_approved": "no",
+   "price_kind": "medicine",
+   "membership_fee": "none",
+   "advertised_price": "$180/28 days",
+   "price_usd": 180,
+   "plan_months": 1,
+   "price_terms": "\"Online TRT at Steel City HRT & Weight Loss costs $180 every 4 weeks, with testosterone, shipping, lab review and follow-up visits included, and injection supplies provided as a courtesy. You start with a one-time $99 Vitality Snapshot that includes baseline labs. Verified first responders, healthcare workers and military pay $162.\"; \"Follow-up labs are $51 cash at 6 weeks, 3 months and then every 6 months, or you can run them through your own insurance.\"; \"Your testosterone is prepared for you by prescription at a state-licensed 503a compounding pharmacy\"",
+   "checked_on": "2026-12-26",
+   "review_status": "current",
+   "source_url": "https://steelcity-trt.com/trt",
+   "trtcompare_page": "https://trtcompare.co/providers/steel-city-hrt",
+   "reader_code": null,
+   "reader_offer": null,
+   "notes": "Billed $180 every 4 weeks (about $193 per 30 days) with medication, standard shipping, lab review, follow-up visits and courtesy injection supplies included, no contracts and no separate platform fee. Starts with a one-time $99 Vitality Snapshot (baseline Quest labs and first video visit); follow-up labs are $51 cash (or billed to insurance) at 6 weeks, 3 months and every 6 months. Verified military, first responders and healthcare workers pay $162 every 4 weeks. Licensed in 9 states (AZ, CO, ID, ME, MT, NH, NM, WA, WY). Compounded at a 503A pharmacy, not FDA-approved. Its page also lists an unnamed oral fertility-preserving option at $140 every 4 weeks."
+  },
+  {
+   "quote_id": "steel-city-hrt-compounded-testosterone-cream-via-steel-city-hrt-weight-loss",
+   "clinic": "Steel City HRT & Weight Loss",
+   "product": "Compounded testosterone cream via Steel City HRT & Weight Loss",
+   "medicine": "Testosterone",
+   "form": "topical",
+   "compounded": "yes",
+   "fda_approved": "no",
+   "price_kind": "medicine",
+   "membership_fee": "none",
+   "advertised_price": "$180/28 days",
+   "price_usd": 180,
+   "plan_months": 1,
+   "price_terms": "\"Testosterone cream · Medication and shipping included · $180 / 4 weeks\"; \"You start with a one-time $99 Vitality Snapshot that includes baseline labs. Verified first responders, healthcare workers and military pay $162.\"; \"Follow-up labs are $51 cash at 6 weeks, 3 months and then every 6 months, or you can run them through your own insurance.\"; \"Compounded, not FDA-approved\"",
+   "checked_on": "2026-12-26",
+   "review_status": "current",
+   "source_url": "https://steelcity-trt.com/trt",
+   "trtcompare_page": "https://trtcompare.co/providers/steel-city-hrt",
+   "reader_code": null,
+   "reader_offer": null,
+   "notes": "Daily topical testosterone cream billed $180 every 4 weeks (about $193 per 30 days) with medication, standard shipping, lab review and follow-up visits included, no contracts and no separate platform fee. Starts with a one-time $99 Vitality Snapshot (baseline Quest labs and first video visit); follow-up labs are $51 cash (or billed to insurance) at 6 weeks, 3 months and every 6 months. Verified military, first responders and healthcare workers pay $162 every 4 weeks. Licensed in 9 states (AZ, CO, ID, ME, MT, NH, NM, WA, WY). Compounded at a 503A pharmacy, not FDA-approved."
+  },
+  {
    "quote_id": "superior-genetix-testosterone-cypionate-200-mg-ml-with-injection-supplies-via-superior-genetix",
    "clinic": "Superior Genetix",
    "product": "Testosterone cypionate 200 mg/mL with injection supplies via Superior Genetix",
@@ -6592,6 +6636,34 @@
    },
    {
     "rank": 56,
+    "clinic": "Steel City HRT & Weight Loss",
+    "first_year_cost_usd": 2598,
+    "starting_price": "no",
+    "testosterone_product": "Compounded injectable testosterone via Steel City HRT & Weight Loss",
+    "advertised_price": "$180/28 days",
+    "plan": "28-day supplies at $180 each",
+    "medicine_usd": 2346,
+    "membership_usd": 0,
+    "labs_usd": 252,
+    "fees_usd": 0,
+    "made_up_of": "28-day supplies at $180 each; $99 for the Vitality Snapshot (baseline Quest hormone panel and first video visit); 3 follow-up panels at $51 each (at 6 weeks, 3 months, and 9 months (every 6 months after))",
+    "not_priced": null,
+    "prepaid_first_year_usd": null,
+    "prepaid_plan": null,
+    "states_served": "Arizona, Colorado, Idaho, Maine, Montana, New Hampshire, New Mexico, Washington and Wyoming only",
+    "trustpilot_score": null,
+    "trustpilot_reviews": null,
+    "bbb_rating": null,
+    "fda_warning_letters": 0,
+    "clean_public_record": "no",
+    "checked_on": "2026-12-26",
+    "source_url": "https://steelcity-trt.com/trt",
+    "trtcompare_page": "https://trtcompare.co/providers/steel-city-hrt",
+    "reader_code": null,
+    "reader_offer": null
+   },
+   {
+    "rank": 57,
     "clinic": "OT Health",
     "first_year_cost_usd": 2687,
     "starting_price": "no",
@@ -6619,7 +6691,7 @@
     "reader_offer": null
    },
    {
-    "rank": 57,
+    "rank": 58,
     "clinic": "eūvita",
     "first_year_cost_usd": 2794,
     "starting_price": "no",
@@ -6647,7 +6719,7 @@
     "reader_offer": null
    },
    {
-    "rank": 58,
+    "rank": 59,
     "clinic": "UVG Health",
     "first_year_cost_usd": 2868,
     "starting_price": "no",
@@ -6675,7 +6747,7 @@
     "reader_offer": null
    },
    {
-    "rank": 59,
+    "rank": 60,
     "clinic": "Total Men's Primary Care",
     "first_year_cost_usd": 3008,
     "starting_price": "no",
@@ -6703,7 +6775,7 @@
     "reader_offer": null
    },
    {
-    "rank": 60,
+    "rank": 61,
     "clinic": "Affinity Whole Health",
     "first_year_cost_usd": 3087,
     "starting_price": "yes",
@@ -6731,7 +6803,7 @@
     "reader_offer": null
    },
    {
-    "rank": 61,
+    "rank": 62,
     "clinic": "Rex MD",
     "first_year_cost_usd": 3099,
     "starting_price": "yes",
@@ -6759,7 +6831,7 @@
     "reader_offer": null
    },
    {
-    "rank": 62,
+    "rank": 63,
     "clinic": "Opt Health",
     "first_year_cost_usd": 3135,
     "starting_price": "no",
@@ -6787,7 +6859,7 @@
     "reader_offer": null
    },
    {
-    "rank": 63,
+    "rank": 64,
     "clinic": "HormonesForMe",
     "first_year_cost_usd": 940,
     "starting_price": "no",
@@ -6815,7 +6887,7 @@
     "reader_offer": null
    },
    {
-    "rank": 64,
+    "rank": 65,
     "clinic": "Enhanced",
     "first_year_cost_usd": 1188,
     "starting_price": "yes",
@@ -6843,7 +6915,7 @@
     "reader_offer": null
    },
    {
-    "rank": 65,
+    "rank": 66,
     "clinic": "Yes Clinic",
     "first_year_cost_usd": 1316,
     "starting_price": "no",
@@ -6871,7 +6943,7 @@
     "reader_offer": null
    },
    {
-    "rank": 66,
+    "rank": 67,
     "clinic": "Matrix Reformed",
     "first_year_cost_usd": 1440,
     "starting_price": "no",
@@ -6899,7 +6971,7 @@
     "reader_offer": null
    },
    {
-    "rank": 67,
+    "rank": 68,
     "clinic": "Tonik Wellness",
     "first_year_cost_usd": 1548,
     "starting_price": "no",
@@ -6927,7 +6999,7 @@
     "reader_offer": null
    },
    {
-    "rank": 68,
+    "rank": 69,
     "clinic": "Reboost",
     "first_year_cost_usd": 1668,
     "starting_price": "yes",
@@ -6955,7 +7027,7 @@
     "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: $50 off a first-time US order"
    },
    {
-    "rank": 69,
+    "rank": 70,
     "clinic": "ARSYNL Rx",
     "first_year_cost_usd": 2028,
     "starting_price": "no",
@@ -6983,7 +7055,7 @@
     "reader_offer": null
    },
    {
-    "rank": 70,
+    "rank": 71,
     "clinic": "HealthRX",
     "first_year_cost_usd": 2148,
     "starting_price": "no",
@@ -7011,7 +7083,7 @@
     "reader_offer": null
    },
    {
-    "rank": 71,
+    "rank": 72,
     "clinic": "Fountain TRT",
     "first_year_cost_usd": 2594,
     "starting_price": "no",
@@ -7156,6 +7228,18 @@
     "reader_discount": "20% off the test, on every order",
     "checked_on": "2026-12-22",
     "source_url": "https://www.ultalabtests.com/test/testosterone-free-and-total-test",
+    "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
+   },
+   {
+    "provider": "CalaDX",
+    "panel_name": "Testosterone, total and free (LC/MS)",
+    "price_usd": 29,
+    "draw_method": "Blood draw at Quest Diagnostics ($0 draw fee)",
+    "excluded_states": "HI; RI",
+    "reader_code": "TRTCOMPARE",
+    "reader_discount": "10% off every order",
+    "checked_on": "2026-12-26",
+    "source_url": "https://caladx.com/tests/testosterone",
     "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
    },
    {
