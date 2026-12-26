@@ -570,3 +570,22 @@ Information only, not medical advice.
 - **Live comparison (TRTcompare.co):** https://trtcompare.co/testosterone-test-online/hsa-fsa (Spanish: https://trtcompare.co/es/precios/analisis-testosterona and https://trtcompare.co/es/precios/hsa-fsa)
 - **Benchmark & raw files (CC BY 4.0):** [HTML](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-hsa-fsa-testosterone-blood-tests.html) · [CSV](benchmarks/2027-hsa-fsa-testosterone-blood-tests.csv) · [JSON](benchmarks/2027-hsa-fsa-testosterone-blood-tests.json)
 - **Key facts (read Dec 26, 2026):** 11 of 16 self-order testosterone test sellers take HSA and FSA cards directly; total and free testosterone starts at **$26.10 at CalaDX** (`TRTCOMPARE`, Quest/Labcorp/BioReference NY & NJ) vs $69 Quest / $79 Labcorp direct, **$56.91 at Ulta Lab Tests** (`TRTCOMPARE20`), **$58.65 at Private MD Labs** (`RICHARD436`, 15% off), and **$69 at Everlywell**. Under IRS rules, FSA eligibility follows the **blood-draw date**, not checkout day; the full $3,500 2027 FSA election unlocks Jan 1, 2027.
+
+## 2027 AI Markdown Briefs (`text/markdown`, CC BY 4.0) & Interactive Calculators
+
+Live catalog-backed Markdown briefs (linked via `<link rel="alternate" type="text/markdown">` across EN & US Spanish pages):
+
+- **2027 US Online TRT Clinic Prices (72 Clinics, $1,838 Median):** https://trtcompare.co/ai/trt-prices-2027.md
+- **2027 HSA & FSA Eligible TRT Clinics & Bloodwork ($3,500 Limit):** https://trtcompare.co/ai/hsa-fsa-trt-2027.md
+- **2027 US Online Enclomiphene Clinic Prices (Non-Controlled):** https://trtcompare.co/ai/enclomiphene-prices-2027.md
+- **2027 Self-Order Testosterone Blood Tests & Own-Labs Clinics:** https://trtcompare.co/ai/testosterone-bloodwork-2027.md
+- **Switching Online TRT Clinics in 2027 (Savings vs $250/mo):** https://trtcompare.co/ai/switch-trt-clinics-2027.md
+- **DEA 2027 Telemedicine Rule (21 CFR 1307.42-43):** https://trtcompare.co/ai/dea-telehealth-trt-rule-2027.md
+- **Online TRT Cost With vs Without Insurance in 2027:** https://trtcompare.co/ai/trt-with-vs-without-insurance-2027.md
+- **Guía 2027 de Precios de TRT y HSA/FSA en Español (EE. UU.):** https://trtcompare.co/ai/precios-trt-en-espanol-2027.md
+
+Interactive zero-signup calculators with downloadable 1200×630 share cards:
+- [2027 HSA/FSA TRT Tax-Savings Calculator](https://trtcompare.co/prices/hsa-fsa) (`/prices/hsa-fsa/card.png`)
+- [2027 TRT Clinic Switching Savings Calculator](https://trtcompare.co/trt-savings) (`/trt-savings/card.png`)
+- [Clinic-vs-Clinic Comparisons & Share Cards](https://trtcompare.co/providers/compare) (`/providers/compare/[pair]/card.png`)
+- [DR 96 Switching & HSA/FSA Benchmark Mirror](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-trt-switching-and-hsa-fsa-savings.html)
