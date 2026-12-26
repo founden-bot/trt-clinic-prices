@@ -595,3 +595,9 @@ Interactive zero-signup calculators with downloadable 1200×630 share cards:
 Short 2-minute spoken summaries of our 2027 US TRT clinic price audit, January 1 HSA/FSA rules, and enclomiphene vs testosterone costs:
 - Listen & read transcripts: https://trtcompare.co/podcast
 - Subscribe via RSS 2.0 (Apple Podcasts, Pocket Casts, Overcast, Podcast Addict): https://trtcompare.co/podcast.xml
+
+## 2027 Machine-Readable CSV Datasets (Verified Dec 26, 2026)
+
+- [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) — 36 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
+- [`data/trt-first-year-2027.csv`](data/trt-first-year-2027.csv) — 72 US online TRT clinics ranked by all-in first-year cost (medicine + memberships + labs + consult/shipping fees) ([live calculator](https://trtcompare.co/cheapest/online-trt-clinics?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
+- [Audio Briefings Podcast RSS](https://trtcompare.co/podcast.xml) — 3 concise spoken 2027 TRT & HSA/FSA price briefings ([episode index](https://trtcompare.co/podcast?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
