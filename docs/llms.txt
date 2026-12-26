@@ -10,6 +10,8 @@
 - Zenodo 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.5281/zenodo.25643416
 - Figshare 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.6084/m9.figshare.35494474.v1 (https://figshare.com/articles/dataset/2027_US_Cash-Pay_Online_TRT_Enclomiphene_Clinic_Pricing_Dataset_81_Clinics_Bilingual_EN_ES_/35494474)
 - Kaggle 2027 Enclomiphene & Cash-Pay TRT dataset: https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027
+- Enclomiphene dosage (6.25/12.5/25 mg), results timeline & side effects (2027): https://trtcompare.co/enclomiphene-dosage | https://trtcompare.co/enclomiphene-results-timeline | https://trtcompare.co/enclomiphene-side-effects (Mirror: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-enclomiphene-dosage-timeline-side-effects-benchmark.html)
+- Self-order testosterone & hormone blood test prices (2027 — CalaDX $29 TRTCOMPARE, Private MD Labs RICHARD436, Ulta TRTCOMPARE20, Walk-In Lab HOLIDAY20): https://trtcompare.co/testosterone-test-online (Mirror: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-self-order-testosterone-hormone-lab-panel-prices.html)
 - GitHub Pages 2027 EN Cash-Pay Benchmark (81 clinics): https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-cash-pay-online-trt-enclomiphene-benchmark.html
 - GitHub Pages 2027 ES Cash-Pay Benchmark (EE. UU.): https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-precio-trt-enclomifeno-sin-seguro-eeuu.html
 - Substack 2027 Cash-Pay Reports (EN & ES): https://trtcompare.substack.com/p/2027-us-online-trt-clinic-prices | https://trtcompare.substack.com/p/precios-reales-de-trt-y-enclomifeno
