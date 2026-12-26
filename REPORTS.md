@@ -6,6 +6,7 @@ Everything [TRTcompare.co](https://trtcompare.co) has published from this datase
 
 - Archived on Zenodo (CC BY 4.0): DOI [10.5281/zenodo.25643416](https://doi.org/10.5281/zenodo.25643416) — 81 US cash-pay clinics (71 TRT Year-1 rows, 50 enclomiphene Year-1 rows).
 - Live bilingual editions: [Cheapest Online TRT 2027 (EN)](https://trtcompare.co/prices/cheapest-online-trt-2027) and [Precio TRT sin seguro 2027 (ES)](https://trtcompare.co/es/precio-trt-sin-seguro-2027).
+- Technical walkthrough (Dev.to): [Building an Open JSON, CSV & MCP Price Index for 81 US Cash-Pay TRT Clinics (2027 Data)](https://dev.to/trtcompare/building-an-open-json-csv-mcp-price-index-for-81-us-cash-pay-trt-clinics-2027-data-1epp).
 - Direct feeds: [`trt-2027-cash-pay-feed.json`](https://trtcompare.co/data/trt-2027-cash-pay-feed.json) and [`trt-enclomiphene-first-year.csv`](https://trtcompare.co/data/trt-enclomiphene-first-year.csv).
 
 ## 2027 Data-Backed Benchmark Guides
