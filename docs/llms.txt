@@ -96,3 +96,11 @@
 - [2027 Self-Ordered Testosterone Blood Test Without a Doctor](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-self-ordered-testosterone-blood-test-without-doctor.html) (canonical: https://trtcompare.co/testosterone-test-online)
 - [2027 New Year Online TRT Deals & First-Year Savings](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-january-new-year-trt-deals-and-first-year-savings.html) (canonical: https://trtcompare.co/prices/deals/new-year)
 - [30 Labs-Included TRT Clinics CSV](https://raw.githubusercontent.com/founden-bot/trt-clinic-prices/main/data/trt-labs-included-clinics.csv) (canonical: https://trtcompare.co/prices/labs-included)
+
+## Added 2026-12-26 Benchmarks, HSA/FSA (EN & ES), TRT+GLP-1 & Second-Payer Matchups
+- [2027 HSA/FSA Online TRT, Bloodwork & Weight-Loss Benchmark](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-hsa-fsa-trt-and-bloodwork.html) (canonical: https://trtcompare.co/prices/hsa-fsa | Spanish US guide: https://trtcompare.co/es/precios/hsa-fsa)
+- Active Verified Reader Codes: Reboost (`TRTCOMPARE`, $50 off), T-TIME Health (`TRTCOMPARE`, 13% off), BiltRx (`BILT20`, 20% off), CalaDX (`TRTCOMPARE`, 10% off hormone labs), Private MD Labs (`RICHARD436`, 15% off)
+- Online TRT + GLP-1 Weight Loss (Arbor Health from $89/mo Semaglutide / $119/mo Tirzepatide; Gala TRT + GLP-1 from $69/4 wks): https://trtcompare.co/trt-and-weight-loss
+- Reboost Matchups: https://trtcompare.co/providers/compare/reboost-vs-male-excel | https://trtcompare.co/providers/compare/reboost-vs-henry-meds | https://trtcompare.co/providers/compare/reboost-vs-marek-health | https://trtcompare.co/providers/compare/reboost-vs-defy-medical
+- HealthRX Matchups: https://trtcompare.co/providers/compare/healthrx-vs-male-excel | https://trtcompare.co/providers/compare/healthrx-vs-henry-meds | https://trtcompare.co/providers/compare/healthrx-vs-marek-health | https://trtcompare.co/providers/compare/healthrx-vs-defy-medical
+- PrescribedRx Matchups: https://trtcompare.co/providers/compare/prescribedrx-vs-male-excel | https://trtcompare.co/providers/compare/prescribedrx-vs-henry-meds | https://trtcompare.co/providers/compare/prescribedrx-vs-marek-health | https://trtcompare.co/providers/compare/prescribedrx-vs-defy-medical
