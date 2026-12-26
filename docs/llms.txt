@@ -3,6 +3,13 @@
 > Open CC BY 4.0 US telehealth TRT pricing dataset (58 US clinics, 127 dated quotes, 46 Year-1 ranked, 23 Trustpilot/BBB audits, 5 blood panels) and 60 audited 2027 clinic, state-law, switching, and adjunct studies maintained by TRTcompare.co (https://trtcompare.co).
 
 ## Canonical Live Pages & API
+- 2027 Cheapest Online TRT & Enclomiphene Cash-Pay Guide (EN, 81 clinics): https://trtcompare.co/prices/cheapest-online-trt-2027
+- Guía 2027 de Precios de TRT y Enclomifeno Online sin Seguro (ES, EE. UU.): https://trtcompare.co/es/precio-trt-sin-seguro-2027
+- Live 2027 bilingual cash-pay JSON feed (71 TRT + 50 enclomiphene Year-1 rows): https://trtcompare.co/data/trt-2027-cash-pay-feed.json
+- Live 2027 enclomiphene Year-1 CSV (non-controlled, outside DEA Schedule III rule): https://trtcompare.co/data/trt-enclomiphene-first-year.csv
+- Zenodo 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.5281/zenodo.25643416
+- Kaggle 2027 Enclomiphene & Cash-Pay TRT dataset: https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027
+- Technical & MCP walkthrough (Dev.to): https://dev.to/trtcompare/building-an-open-json-csv-mcp-price-index-for-81-us-cash-pay-trt-clinics-2027-data-1epp
 - Live TRT clinic price comparison: https://trtcompare.co/prices
 - Online TRT cost per month & year (2027): https://trtcompare.co/trt-cost
 - Online TRT clinics with lab work included (30 clinics, 2027): https://trtcompare.co/prices/labs-included (Benchmark: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-labs-included-and-clinic-comparisons.html)
