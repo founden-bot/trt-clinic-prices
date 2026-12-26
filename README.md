@@ -1,12 +1,12 @@
 # Online TRT clinic prices in the US, 2027: what each clinic charges, all fees counted
 
-A first year of online testosterone (TRT) costs from $1,123 to $3,135 across 71 US online clinics once the required membership, labs and fees are counted; the middle clinic is $1,837 a year, about $153 a month. Lowest: [Nuform Health](https://trtcompare.co/providers/nuform-health) $1,123, [BiltRx](https://trtcompare.co/providers/biltrx) $1,230, [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) $1,244. Read from 96 clinics' own websites, latest 2026-12-25, by [TRTcompare.co](https://trtcompare.co), which keeps every price current.
+A first year of online testosterone (TRT) costs from $1,123 to $3,135 across 72 US online clinics once the required membership, labs and fees are counted; the middle clinic is $1,838 a year, about $153 a month. Lowest: [Nuform Health](https://trtcompare.co/providers/nuform-health) $1,123, [BiltRx](https://trtcompare.co/providers/biltrx) $1,230, [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) $1,244. Read from 97 clinics' own websites, latest 2026-12-26, by [TRTcompare.co](https://trtcompare.co), which keeps every price current.
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
 ## Which online TRT clinic fits you?
 
-- **Lowest first year on testosterone injections:** [Nuform Health](https://trtcompare.co/providers/nuform-health) (lowest of 46 clinics on their shortest plans), from $1,123 for the first year, $710 to start. Price: $59/mo on a 5-month plan, $295 prepaid. Not counted: later labs. Serves 49 states. Trustpilot 4.9 (1,301 reviews), BBB B+. [BiltRx](https://trtcompare.co/providers/biltrx) (lowest that serves all 50 states, on its shortest plan), from $1,230 for the first year, $405 to start. Price: $65/mo + $50 consult and $30 shipping on a 3-month plan, $195 prepaid. Not counted: follow-up labs, $110 each. Serves all 50 states. Trustpilot: no reviews yet.
+- **Lowest first year on testosterone injections:** [Nuform Health](https://trtcompare.co/providers/nuform-health) (lowest of 46 clinics on their shortest plans), from $1,123 for the first year, $710 to start. Price: $59/mo on a 5-month plan, $295 prepaid. Not counted: later labs. Serves 49 states. Trustpilot 4.9 (1,301 reviews), BBB B+. [BiltRx](https://trtcompare.co/providers/biltrx) (lowest that serves all 50 states, on its shortest plan), from $1,230 for the first year, $405 to start. Price: $65/mo + $50 consult and $30 shipping on a 3-month plan, $195 prepaid. Not counted: follow-up labs, $110 each. Serves all 50 states. Trustpilot: no reviews yet. First-order code BILT20: 20% off your first month for new US patients.
 - **The lowest year if you commit to a longer plan:** [PeterMD](https://trtcompare.co/providers/petermd) (lowest of 16 clinics with a cheaper longer plan, and lowest that names 40 states or more), from $1,043 for the first year, $1,043 to start. Price: $79/mo on a 12-month plan, $948 paid at once. Not counted: follow-up labs, $124.50 each. On its monthly plan a year is from $1,763. If it says no, you lose at least $95. Its pages do not say whether the plan is charged before its clinician decides, so ask first. Serves 48 states. Trustpilot shows no profile for it, BBB A. [AlphaMD](https://trtcompare.co/providers/alphamd) (lowest with labs and every fee in its price), $1,225 for the first year. Price: $98/mo on a 12-month plan. Labs included. On its shortest plan a year is $1,597. If it says no, you lose at least $49. Its pages do not say whether the plan is charged before its clinician decides, so ask first. Serves all 50 states. Trustpilot 4.5 (67 reviews).
 - **FDA-approved injections, labs in the price:** [DudeMeds](https://trtcompare.co/providers/dudemeds) (lowest of 3 clinics on their shortest plans), $1,499 for the first year, $345 to start. Price: About $123/mo, $345 prepaid for 84 days. Labs included. Serves all 50 states. Trustpilot 2.3 (11 reviews), BBB D+.
 - **You already have recent labs:** [Heva Health](https://trtcompare.co/providers/heva-health) (lowest first payment, before codes, of 22 clinics that price a start with your own labs), $1,428 for the first year, $119 to start with your own labs, if accepted. Price: $119/mo on a 3-month plan. Labs included. Serves 47 states. Trustpilot: no reviews yet. [PeterMD](https://trtcompare.co/providers/petermd) (lowest first payment month to month, no membership), from $1,763 for the first year, $139 to start with your own labs, if accepted. Price: $139/mo. Not counted: follow-up labs, $124.50 each. On its 12-month plan, $948 paid at once, a year is from $1,043. Serves 48 states. Trustpilot shows no profile for it, BBB A.
@@ -20,15 +20,60 @@ Tell the search your state, labs and budget and it names the clinics that fit: h
 
 ## What is the cheapest online TRT clinic?
 
-The cheapest first years of online TRT on TRTcompare.co's count are at [Nuform Health](https://trtcompare.co/providers/nuform-health) ($1,123, its page does not price later labs), [BiltRx](https://trtcompare.co/providers/biltrx) ($1,230, plus follow-up labs, $110 each at a lab), and [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) ($1,244; 18 states only). Each counts twelve months of testosterone, the membership it needs, the labs and the fees the clinic's page states. Lower on paper, with the first blood test left unpriced: [HormonesForMe](https://trtcompare.co/providers/hormones-for-me) ($940, you bring or order your own labs). The cheapest whose page prices every part is NRG Clinic (18 states only) at $1,244; in most other states, [Heva Health](https://trtcompare.co/providers/heva-health) at $1,428. The middle of the 71 clinics is $1,837 a year. Your dose, your state and the plan you pick move every figure. Committing to a longer plan goes lower: [PeterMD](https://trtcompare.co/providers/petermd) at $1,043 ($79 a month on its 12-month plan, $948 up front; plus follow-up labs, $124.50 each at a lab). A low monthly price can sit beside a required membership or labs billed apart, which is why each total here is broken into its parts. Enclomiphene, a pill some of these clinics offer instead of testosterone, is not counted in these years; the lowest per 30 days is [GoProLean](https://trtcompare.co/providers/goprolean), $199 per 3 months (GoProLean's site, Dec 12, 2026).
+The cheapest first years of online TRT on TRTcompare.co's count are at [Nuform Health](https://trtcompare.co/providers/nuform-health) ($1,123, its page does not price later labs), [BiltRx](https://trtcompare.co/providers/biltrx) ($1,230, plus follow-up labs, $110 each at a lab), and [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) ($1,244; 18 states only). Each counts twelve months of testosterone, the membership it needs, the labs and the fees the clinic's page states. Lower on paper, with the first blood test left unpriced: [HormonesForMe](https://trtcompare.co/providers/hormones-for-me) ($940, you bring or order your own labs). The cheapest whose page prices every part is NRG Clinic (18 states only) at $1,244; in most other states, [Heva Health](https://trtcompare.co/providers/heva-health) at $1,428. The middle of the 72 clinics is $1,838 a year. Your dose, your state and the plan you pick move every figure. Committing to a longer plan goes lower: [PeterMD](https://trtcompare.co/providers/petermd) at $1,043 ($79 a month on its 12-month plan, $948 up front; plus follow-up labs, $124.50 each at a lab). A low monthly price can sit beside a required membership or labs billed apart, which is why each total here is broken into its parts. Enclomiphene, a pill some of these clinics offer instead of testosterone, is not counted in these years; the lowest per 30 days is [GoProLean](https://trtcompare.co/providers/goprolean), $199 per 3 months (GoProLean's site, Dec 12, 2026).
 
 ## How much does online TRT cost per month?
 
-Everything counted (medicine, required membership, labs, fees), online TRT costs about $94 to $261 a month over a first year, and about $153 at the middle of 71 clinics. The medicine alone, per 30 days: testosterone injections from $59 ([Nuform Health](https://trtcompare.co/providers/nuform-health)), middle $149, highest $250 ([Rex MD](https://trtcompare.co/providers/rex-md)); testosterone cream or gel from $99 ([Enhanced](https://trtcompare.co/providers/enhanced)), middle $169, highest $239 ([ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx)); oral testosterone capsules from $139 ([Rugiet](https://trtcompare.co/providers/rugiet)), middle $189, highest $260 ([Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health)); enclomiphene (not testosterone; compounded) from $66 ([GoProLean](https://trtcompare.co/providers/goprolean)), middle $134, highest $213 ([Fountain TRT](https://trtcompare.co/providers/fountain-trt)). These are cash prices, what TRT costs without insurance: online clinics bill you, not an insurer. Each figure is from the clinic's own page, latest 2026-12-25.
+Everything counted (medicine, required membership, labs, fees), online TRT costs about $94 to $261 a month over a first year, and about $153 at the middle of 72 clinics. The medicine alone, per 30 days: testosterone injections from $59 ([Nuform Health](https://trtcompare.co/providers/nuform-health)), middle $149, highest $250 ([Rex MD](https://trtcompare.co/providers/rex-md)); testosterone cream or gel from $99 ([Enhanced](https://trtcompare.co/providers/enhanced)), middle $170, highest $239 ([ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx)); oral testosterone capsules from $139 ([Rugiet](https://trtcompare.co/providers/rugiet)), middle $189, highest $260 ([Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health)); enclomiphene (not testosterone; compounded) from $66 ([GoProLean](https://trtcompare.co/providers/goprolean)), middle $134, highest $213 ([Fountain TRT](https://trtcompare.co/providers/fountain-trt)). These are cash prices, what TRT costs without insurance: online clinics bill you, not an insurer. Each figure is from the clinic's own page, latest 2026-12-26.
+
+## Which online TRT clinics take HSA or FSA cards in 2027?
+
+22 of the 97 online clinics on TRTcompare.co say on their own pages that they take HSA or FSA cards for treatment, and 12 more say their plans are eligible or may be. The lowest first years among those that take the card, with membership, labs and fees counted: [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) $1,244, [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) $1,536, [RespondWell](https://trtcompare.co/providers/respondwell) $1,718. The 2027 health FSA limit is $3,500 (IRS Rev. Proc. 2026-35), and the whole amount a man chose can be spent from the plan year's first day. Paid with that untaxed money, the middle clinic's $1,838 year costs a man in the 22% bracket about $1,293, and one in the 12% bracket about $1,476. Prescribed enclomiphene counts under the same IRS words, though it is not FDA-approved, so a plan may ask for a letter of medical necessity. What each clinic says:
+
+- [NRG Clinic](https://trtcompare.co/providers/nrg-clinic): takes HSA and FSA cards. First year $1,244, about $104 a month. Read Dec 22, 2026.
+- [Vyta](https://trtcompare.co/providers/vyta): says "Most members can use HSA or FSA funds for visits, labs, and medication, and you can request a receipt for reimbursement any time". First year $1,308, about $109 a month. Read Nov 30, 2026.
+- [Heva Health](https://trtcompare.co/providers/heva-health): says "HSA / FSA eligible". First year $1,428, about $119 a month. Read Dec 12, 2026.
+- [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom): takes HSA and FSA cards. First year $1,536, about $128 a month. Read Dec 11, 2026.
+- [GoProLean](https://trtcompare.co/providers/goprolean): says "HSA / FSA eligible". First year $1,548, about $129 a month. Read Dec 12, 2026.
+- [Reboost](https://trtcompare.co/providers/reboost): says "You may use a health savings account (HSA) or flexible spending account (FSA) to pay for eligible Offerings, subject to your plan’s rules". First year from $1,668, about $139 a month, $50 off a first-time US order with code TRTCOMPARE for TRTcompare.co readers. Read Dec 26, 2026.
+- [RespondWell](https://trtcompare.co/providers/respondwell): takes HSA and FSA cards. First year $1,718, about $143 a month. Read Dec 23, 2026.
+- [Vita Bella Health](https://trtcompare.co/providers/vita-bella): takes HSA and FSA cards. First year $1,736, about $145 a month. Read Dec 22, 2026.
+- [Superior Genetix](https://trtcompare.co/providers/superior-genetix): takes HSA and FSA cards. First year $1,754, about $146 a month. Read Dec 24, 2026.
+- [PeterMD](https://trtcompare.co/providers/petermd): says "May be HSA/FSA eligible, depending on your plan". First year $1,763, about $147 a month. Read Dec 3, 2026.
+- [TestDepot](https://trtcompare.co/providers/testdepot): takes HSA and FSA cards. First year $1,787, about $149 a month. Read Dec 23, 2026.
+- [Healthy Living Clinic](https://trtcompare.co/providers/healthy-living-clinic): takes HSA and FSA cards. First year $1,788, about $149 a month. Read Dec 24, 2026.
+- [StackMD](https://trtcompare.co/providers/stackmd): says "FSA & HSA Eligible". First year $1,788, about $149 a month. Read Dec 25, 2026.
+- [Blokes](https://trtcompare.co/providers/blokes): says "HSA/FSA eligible". First year $1,840, about $153 a month. Read Dec 3, 2026.
+- [VevaMD](https://trtcompare.co/providers/vevamd): takes HSA and FSA cards. First year $1,887, about $157 a month. Read Dec 16, 2026.
+- [Freedom RX](https://trtcompare.co/providers/freedom-rx): says "HSA / FSA eligible". First year $1,897, about $158 a month. Read Dec 23, 2026.
+- [Healthspan](https://trtcompare.co/providers/healthspan): takes HSA and FSA cards. First year $1,908, about $159 a month. Read Dec 7, 2026.
+- [TRTBOSS](https://trtcompare.co/providers/trtboss): says "$149/month FSA / HSA Eligible". First year from $1,937, about $161 a month. Read Nov 22, 2026.
+- [Hone Health](https://trtcompare.co/providers/hone-health): takes HSA and FSA cards. First year from $2,001, about $167 a month. Read Nov 22, 2026.
+- [IonMD](https://trtcompare.co/providers/ionmd): you pay, then claim it from your HSA or FSA. First year $2,033, about $169 a month. Read Dec 24, 2026.
+- [Male Excel](https://trtcompare.co/providers/male-excel): you pay, then claim it from your HSA or FSA. First year from $2,037, about $170 a month. Read Nov 22, 2026.
+- [LaSara Medical Group](https://trtcompare.co/providers/lasara): takes HSA and FSA cards. First year $2,097, about $175 a month. Read Dec 25, 2026.
+- [Core Medical Group](https://trtcompare.co/providers/core-medical-group): takes HSA and FSA cards. First year $2,160, about $180 a month. Read Dec 22, 2026.
+- [HealSend](https://trtcompare.co/providers/healsend): says "FSA/HSA Eligible for Reimbursement". First year $2,388, about $199 a month. Read Dec 24, 2026.
+- [Forva Health](https://trtcompare.co/providers/forva-health): takes HSA and FSA cards. First year $2,389, about $199 a month, for TRTcompare.co readers through our link: $25 off the first treatment payment on any men's plan (excludes the $79 lab panel). Read Dec 17, 2026.
+- [Precision Telemed](https://trtcompare.co/providers/precision-telemed): takes HSA and FSA cards. First year $2,400, about $200 a month. Read Dec 12, 2026.
+- [Maximus](https://trtcompare.co/providers/maximus): says "HSA/FSA ELIGIBLE". First year $2,460, about $205 a month. Read Dec 3, 2026.
+- [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical): takes HSA and FSA cards. First year $2,526, about $211 a month. Read Dec 17, 2026.
+- [eūvita](https://trtcompare.co/providers/euvita): takes HSA and FSA cards. First year $2,794, about $233 a month. Read Dec 22, 2026.
+- [UVG Health](https://trtcompare.co/providers/uvg-health): takes HSA and FSA cards. First year $2,868, about $239 a month. Read Dec 23, 2026.
+- [Affinity Whole Health](https://trtcompare.co/providers/affinity-whole-health): takes HSA and FSA cards. First year from $3,087, about $257 a month. Read Dec 25, 2026.
+- [Opt Health](https://trtcompare.co/providers/opt-health): takes HSA and FSA cards. First year $3,135, about $261 a month. Read Dec 22, 2026.
+- [Ascend Vitality](https://trtcompare.co/providers/ascend-vitality): takes HSA and FSA cards. Read Dec 4, 2026.
+- [Reform HRT](https://trtcompare.co/providers/reform-hrt): takes HSA and FSA cards. Read Dec 22, 2026.
+- [Regenics](https://trtcompare.co/providers/regenics): takes HSA and FSA cards. Read Dec 22, 2026.
+- [Valhalla Vitality](https://trtcompare.co/providers/valhalla-vitality): says "HSA/FSA cards may work depending on your plan, so confirm with your plan administrator". Read Dec 22, 2026.
+- [Ways2Well](https://trtcompare.co/providers/ways2well): takes HSA and FSA cards for its membership. Read Nov 22, 2026.
+- [Hims](https://trtcompare.co/providers/hims): does not take HSA or FSA. First year from $1,536, about $128 a month. Read Nov 23, 2026.
+
+The IRS rule, item by item, and the day FSA money ends: https://trtcompare.co/prices/hsa-fsa
 
 ## My TRT clinic raised its price. Is $250 a month too much?
 
-$250 a month is $3,000 a year. All 50 online clinics whose whole year we can count cost less, with membership and fees in it. Are you paying too much? Above about $153 a month, yes. Half of them cost $1,838 or less for it, with two follow-up blood tests in that. The middle walk-in clinic posts $199 a month, before anything it bills apart. [Type your own price and state](https://trtcompare.co/trt-savings).
+$250 a month is $3,000 a year. All 51 online clinics whose whole year we can count cost less, with membership and fees in it. Are you paying too much? Above about $153 a month, yes. Half of them cost $1,838 or less for it, with two follow-up blood tests in that. The middle walk-in clinic posts $199 a month, before anything it bills apart. [Type your own price and state](https://trtcompare.co/trt-savings).
 
 ## How much do you save by switching TRT clinics?
 
@@ -37,15 +82,15 @@ A man who pays $250 a month now spends $3,000 a year. Switching saves him $1,162
 - [BiltRx](https://trtcompare.co/providers/biltrx), $1,450 for the first year: at $200 a month he saves $950; at $250 a month he saves $1,550; at $300 a month he saves $2,150; at $350 a month he saves $2,750.
 - [DudeMeds](https://trtcompare.co/providers/dudemeds), $1,499 for the first year: at $200 a month he saves $901; at $250 a month he saves $1,501; at $300 a month he saves $2,101; at $350 a month he saves $2,701.
 - [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health), $1,718 for the first year: at $200 a month he saves $682; at $250 a month he saves $1,282; at $300 a month he saves $1,882; at $350 a month he saves $2,482.
+- [PrescribedRx](https://trtcompare.co/providers/prescribedrx), $1,824 for the first year: at $200 a month he saves $576; at $250 a month he saves $1,176; at $300 a month he saves $1,776; at $350 a month he saves $2,376.
 - [Gala](https://trtcompare.co/providers/gala), $1,838 for the first year: at $200 a month he saves $562; at $250 a month he saves $1,162; at $300 a month he saves $1,762; at $350 a month he saves $2,362.
 - [VevaMD](https://trtcompare.co/providers/vevamd), $1,887 for the first year: at $200 a month he saves $513; at $250 a month he saves $1,113; at $300 a month he saves $1,713; at $350 a month he saves $2,313.
 - [PeterMD](https://trtcompare.co/providers/petermd), $1,917 for the first year: at $200 a month he saves $483; at $250 a month he saves $1,083; at $300 a month he saves $1,683; at $350 a month he saves $2,283.
 - [ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx), $2,028 for the first year: at $200 a month he saves $372; at $250 a month he saves $972; at $300 a month he saves $1,572; at $350 a month he saves $2,172.
-- [Elevated Health](https://trtcompare.co/providers/elevated-health), $2,028 for the first year: at $200 a month he saves $372; at $250 a month he saves $972; at $300 a month he saves $1,572; at $350 a month he saves $2,172.
 
 ## Can I bring my own blood test to a new TRT clinic?
 
-35 of the 68 online clinics here say they can use a report you already have. Most want it from the last 6 months, some from the last 30 to 90 days. The clinician can still ask for a new one. [Which clinics take one, and how recent](https://trtcompare.co/prices/bring-your-own-labs) · [Check your exact bloodwork markers and state against every clinic's published rules](https://trtcompare.co/bloodwork).
+36 of the 69 online clinics here say they can use a report you already have. Most want it from the last 6 months, some from the last 30 to 90 days. The clinician can still ask for a new one. [Which clinics take one, and how recent](https://trtcompare.co/prices/bring-your-own-labs). [Check your own results and state against every clinic's rules](https://trtcompare.co/bloodwork).
 
 ## My deductible starts again in January. What does that do to what I pay for TRT?
 
@@ -61,7 +106,7 @@ You pay your plan's full price for the medicine and visits until the deductible 
 
 ## Which online TRT clinics serve all 50 states?
 
-19 of the clinics compared here name all 50 on their own pages. The lowest first year among them, with required memberships, labs and fees counted: for testosterone injections it is [BiltRx](https://trtcompare.co/providers/biltrx), from $1,230; for enclomiphene it is [T·TIME](https://trtcompare.co/providers/t-time), from $889. Enter TRTCOMPARE at checkout for 13% off the first plan payment.
+19 of the clinics compared here name all 50 on their own pages. The lowest first year among them, with required memberships, labs and fees counted: for testosterone injections it is [BiltRx](https://trtcompare.co/providers/biltrx), from $1,230; for enclomiphene it is [T·TIME](https://trtcompare.co/providers/t-time), from $889. First-order code BILT20: 20% off your first month for new US patients. Enter TRTCOMPARE at checkout for 13% off the first plan payment.
 
 ## GLP-1 or TRT for an overweight man with low testosterone?
 
@@ -69,9 +114,9 @@ TRT raises testosterone more; losing weight raises it too, and European urologis
 
 ## Which online clinic does both TRT and semaglutide, and what do both cost?
 
-The lowest first years for testosterone and compounded semaglutide at one clinic that states the whole price, with blood tests, memberships and fees counted: [Gala](https://trtcompare.co/providers/gala) $2,735, about $224 a month; [GoProLean](https://trtcompare.co/providers/goprolean) $2,736, about $228 a month; [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) $2,829, about $227 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,034, about $249 a month; [Heva Health](https://trtcompare.co/providers/heva-health) $3,216, about $268 a month. The figures at Gala, GoProLean, and Bodybuilding Health+ need a 12-month semaglutide plan.
+The lowest first years for testosterone and compounded semaglutide at one clinic that states the whole price, with blood tests, memberships and fees counted: [Gala](https://trtcompare.co/providers/gala) $2,725, about $223 a month; [GoProLean](https://trtcompare.co/providers/goprolean) $2,736, about $228 a month; [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) $2,829, about $227 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,034, about $249 a month; [Heva Health](https://trtcompare.co/providers/heva-health) $3,216, about $268 a month. The figures at Gala, GoProLean, and Bodybuilding Health+ need a 12-month semaglutide plan.
 
-Is it cheaper to get TRT and a GLP-1 from one clinic or two? Two, at today's prices. [Nuform Health](https://trtcompare.co/providers/nuform-health)'s testosterone and Embody's compounded semaglutide come to about $108 a month, $1,711 for a first year with blood tests and fees. The lowest at one clinic is $2,735, at [Gala](https://trtcompare.co/providers/gala). One clinic means one prescriber who sees both medicines; with two, tell each about the other.
+Is it cheaper to get TRT and a GLP-1 from one clinic or two? Two, at today's prices. [Nuform Health](https://trtcompare.co/providers/nuform-health)'s testosterone and Embody's compounded semaglutide come to about $108 a month, $1,711 for a first year with blood tests and fees. The lowest at one clinic is $2,725, at [Gala](https://trtcompare.co/providers/gala). One clinic means one prescriber who sees both medicines; with two, tell each about the other.
 
 39 online TRT clinics price both. TRT and a GLP-1 side by side: https://trtcompare.co/trt-and-weight-loss
 
@@ -113,7 +158,7 @@ Ask for the reason first. A normal number: ask for a second morning test with fr
 
 ## How old do you have to be for online TRT?
 
-18 at most of the 65 online clinics that state an age. [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) from 21, [Henry Meds](https://trtcompare.co/providers/henry-meds) and [TRT Nation](https://trtcompare.co/providers/trt-nation) from 24, [HealSend](https://trtcompare.co/providers/healsend), [RespondWell](https://trtcompare.co/providers/respondwell), [Rugiet](https://trtcompare.co/providers/rugiet), [T·TIME](https://trtcompare.co/providers/t-time), [VevaMD](https://trtcompare.co/providers/vevamd), and [Wittmer Rejuvenation Clinic](https://trtcompare.co/providers/wittmer-rejuvenation-clinic) from 25, [Matrix Reformed](https://trtcompare.co/providers/matrix-reformed) and [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only) from 30, and [GobyMeds](https://trtcompare.co/providers/gobymeds) from 35. Henry Meds stops at 70, and [Tuyo Health](https://trtcompare.co/providers/tuyo-health) stops at 75. [Each clinic's age limit](https://trtcompare.co/trt-requirements/age)
+18 at most of the 66 online clinics that state an age. [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) from 21, [Henry Meds](https://trtcompare.co/providers/henry-meds) and [TRT Nation](https://trtcompare.co/providers/trt-nation) from 24, [HealSend](https://trtcompare.co/providers/healsend), [RespondWell](https://trtcompare.co/providers/respondwell), [Rugiet](https://trtcompare.co/providers/rugiet), [T·TIME](https://trtcompare.co/providers/t-time), [VevaMD](https://trtcompare.co/providers/vevamd), and [Wittmer Rejuvenation Clinic](https://trtcompare.co/providers/wittmer-rejuvenation-clinic) from 25, [Matrix Reformed](https://trtcompare.co/providers/matrix-reformed) and [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only) from 30, and [GobyMeds](https://trtcompare.co/providers/gobymeds) from 35. Henry Meds stops at 70, and [Tuyo Health](https://trtcompare.co/providers/tuyo-health) stops at 75. [Each clinic's age limit](https://trtcompare.co/trt-requirements/age)
 
 ## Can you get TRT with high blood pressure, sleep apnea or prostate problems?
 
@@ -125,7 +170,7 @@ A testosterone prescription may be refilled up to five times within six months o
 
 ## Can I pay for TRT with an HSA or FSA?
 
-The IRS counts prescribed medicines as medical expenses: "You can include in medical expenses amounts you pay for prescribed medicines and drugs. A prescribed drug is one that requires a prescription by a doctor for its use by an individual." (IRS Publication 502 (2025), Medical and Dental Expenses, irs.gov/publications/p502, updated Apr 30, 2026). For an FSA, "Qualified medical expenses are those specified in the plan that would generally qualify for the medical and dental expenses deduction." (IRS Publication 969 (2025), Health Savings Accounts and Other Tax-Favored Health Plans). That is the general rule, not tax advice. What the clinics' own pages say, read Dec 25, 2026: [Hone Health](https://trtcompare.co/providers/hone-health), [Ways2Well](https://trtcompare.co/providers/ways2well) (for its care plan or membership only), [Precision Telemed](https://trtcompare.co/providers/precision-telemed), [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom), [VevaMD](https://trtcompare.co/providers/vevamd), [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical), [Ascend Vitality](https://trtcompare.co/providers/ascend-vitality), [Healthspan](https://trtcompare.co/providers/healthspan), [Forva Health](https://trtcompare.co/providers/forva-health), [eūvita](https://trtcompare.co/providers/euvita), [Core Medical Group](https://trtcompare.co/providers/core-medical-group), [Opt Health](https://trtcompare.co/providers/opt-health), [NRG Clinic](https://trtcompare.co/providers/nrg-clinic), [Superior Genetix](https://trtcompare.co/providers/superior-genetix), [Vita Bella Health](https://trtcompare.co/providers/vita-bella), [Healthy Living Clinic](https://trtcompare.co/providers/healthy-living-clinic), [Reform HRT](https://trtcompare.co/providers/reform-hrt), [Regenics](https://trtcompare.co/providers/regenics), [RespondWell](https://trtcompare.co/providers/respondwell), [TestDepot](https://trtcompare.co/providers/testdepot), [UVG Health](https://trtcompare.co/providers/uvg-health), [Affinity Whole Health](https://trtcompare.co/providers/affinity-whole-health) and [LaSara Medical Group](https://trtcompare.co/providers/lasara) take HSA or FSA cards. [Maximus](https://trtcompare.co/providers/maximus) ("HSA/FSA ELIGIBLE"), [Blokes](https://trtcompare.co/providers/blokes) ("HSA/FSA eligible."), [PeterMD](https://trtcompare.co/providers/petermd) ("May be HSA/FSA eligible, depending on your plan"), [Vyta](https://trtcompare.co/providers/vyta) ("Most members can use HSA or FSA funds for visits, labs, and medication, and you can request a receipt for reimbursement any time."), [TRTBOSS](https://trtcompare.co/providers/trtboss) ("$149/month FSA / HSA Eligible"), [Heva Health](https://trtcompare.co/providers/heva-health) ("HSA / FSA eligible"), [GoProLean](https://trtcompare.co/providers/goprolean) ("HSA / FSA eligible"), [HealSend](https://trtcompare.co/providers/healsend) ("FSA/HSA Eligible for Reimbursement"), [Valhalla Vitality](https://trtcompare.co/providers/valhalla-vitality) ("HSA/FSA cards may work depending on your plan, so confirm with your plan administrator."), [Freedom RX](https://trtcompare.co/providers/freedom-rx) ("HSA / FSA eligible") and [StackMD](https://trtcompare.co/providers/stackmd) ("FSA & HSA Eligible") say their plans are eligible, without saying how you pay. [Male Excel](https://trtcompare.co/providers/male-excel) says you pay and claim the cost from your account: "Hormone Replacement Therapy may be eligible for reimbursement with a flexible spending account (FSA), health savings account (HSA) or a health reimbursement arrangement (HRA)." [IonMD](https://trtcompare.co/providers/ionmd) says you pay and claim the cost from your account: "We can provide an itemized receipt. Whether an expense qualifies for HSA or FSA reimbursement is decided by your plan." [Hims](https://trtcompare.co/providers/hims) says HSA and FSA cards are not accepted. No HSA or FSA statement is on record for the other clinics.
+The IRS counts prescribed medicines as medical expenses: "You can include in medical expenses amounts you pay for prescribed medicines and drugs. A prescribed drug is one that requires a prescription by a doctor for its use by an individual." (IRS Publication 502 (2025), Medical and Dental Expenses, irs.gov/publications/p502, updated Apr 30, 2026). For an FSA, "Qualified medical expenses are those specified in the plan that would generally qualify for the medical and dental expenses deduction." (IRS Publication 969 (2025), Health Savings Accounts and Other Tax-Favored Health Plans). That is the general rule, not tax advice. Clinic by clinic: the list above.
 
 ## What does each online TRT clinic cost?
 
@@ -188,6 +233,7 @@ A first year is twelve months of the clinic's cheapest testosterone, month to mo
 | [FEEL30](https://trtcompare.co/providers/feel30) | $2,487 | $207 | "$199/mo" | Trustpilot 3.7 (8 reviews) |
 | [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical) | $2,526 | $211 | "$189/mo" | Trustpilot 4.4 (1,010 reviews) |
 | [Tuyo Health](https://trtcompare.co/providers/tuyo-health) (20 states only) | $2,544 | $212 | "$179/mo" | Trustpilot 4.5 (101 reviews) · BBB A · 1 FDA warning letter |
+| [Steel City HRT & Weight Loss](https://trtcompare.co/providers/steel-city-hrt) (9 states only) | $2,598 | $217 | "$180/28 days" |  |
 | [OT Health](https://trtcompare.co/providers/ot-health) | $2,687 | $224 | "$199/mo" | Trustpilot shows no profile for it |
 | [eūvita](https://trtcompare.co/providers/euvita) | $2,794 | $233 | "$199/4 weeks" | Trustpilot 3.9 (5 reviews) |
 | [UVG Health](https://trtcompare.co/providers/uvg-health) | $2,868 | $239 | "$199/mo" | Trustpilot: no reviews yet |
@@ -397,14 +443,21 @@ More on Keeps: [is it legit](https://trtcompare.co/providers/keeps/legit), [prom
 
 More on Enhanced: [is it legit](https://trtcompare.co/providers/enhanced/legit), [promo code](https://trtcompare.co/providers/enhanced/promo-code), [alternatives](https://trtcompare.co/providers/enhanced/alternatives), [how to cancel](https://trtcompare.co/providers/enhanced/cancel).
 
+### How much does Reboost TRT cost per month?
+
+[Reboost](https://trtcompare.co/providers/reboost) TRT costs from $139 a month: compounded testosterone cream. From $89 the first month with code TRTCOMPARE. A first year starts at $1,668 before labs, which its page does not price. Not stated on its page: the at-home lab kit if you have no recent results and quarterly follow-up labs. Compounded medicines are not FDA-approved. Read on Reboost's site, Dec 13, 2026. Trustpilot 3.7 (1 review).
+
+More on Reboost: [is it legit](https://trtcompare.co/providers/reboost/legit), [promo code](https://trtcompare.co/providers/reboost/promo-code), [alternatives](https://trtcompare.co/providers/reboost/alternatives), [how to cancel](https://trtcompare.co/providers/reboost/cancel), [states served](https://trtcompare.co/providers/reboost/states).
+
 ## Where can I test my testosterone without a doctor?
 
 - Everlywell: Total testosterone, $69, Morning finger prick at home; not sold in NY.
 - Private MD Labs: Total testosterone (male, IA), $58.65 with code RICHARD436 (15% off list price), Blood draw at Quest or Labcorp; not sold in NY, NJ, RI.
-- Walk-In Lab: Testosterone Total Serum Test, $65, Morning blood draw at a lab; not sold in NY, NJ, RI, MD, MA.
+- Walk-In Lab: Testosterone Total Serum Test, $53.20, Morning blood draw at a lab; not sold in NY, NJ, RI, MD, MA.
 - myLAB Box: Testosterone Test, $79, Finger prick at home; not sold in NY.
 - Vitals Vault: Essential panel, $99, One blood draw at Quest; not sold in NY, NJ, HI, RI.
 - Ulta Lab Tests: Testosterone, Free (Dialysis) & Total (MS), $56.91 with code TRTCOMPARE20 (20% off the test, on every order), Blood draw at Quest Diagnostics; not sold in NY, NJ, RI.
+- CalaDX: Testosterone, total and free (LC/MS), $26.10 with code TRTCOMPARE (10% off every order), Blood draw at Quest Diagnostics ($0 draw fee); not sold in HI, RI.
 
 All of them side by side: https://trtcompare.co/testosterone-test-online
 
@@ -423,8 +476,6 @@ All of them side by side: https://trtcompare.co/testosterone-test-online
 - [Do testosterone boosters work? What studies found, beside what TRT costs](https://trtcompare.co/testosterone-boosters)
 - [Online TRT after 1 January 2027: the DEA rule and what each clinic says](https://trtcompare.co/trt-telehealth-rule)
 - [What you would save by switching TRT clinics: type what you pay a month](https://trtcompare.co/trt-savings)
-- [Bloodwork-to-clinic matcher: check which online TRT clinics accept your Quest or Labcorp report](https://trtcompare.co/bloodwork)
-- [En español (EE. UU.): precios de TRT en línea, enclomifeno, exámenes de sangre y regla DEA 2027 por estado](https://trtcompare.co/es) ([Testosterona](https://trtcompare.co/es/precios/testosterona), [Enclomifeno](https://trtcompare.co/es/precios/enclomifeno), [Exámenes](https://trtcompare.co/es/precios/analisis-testosterona), [Regla DEA 2027](https://trtcompare.co/es/precios/regla-telemedicina), [Por estado](https://trtcompare.co/es/estados): [Texas](https://trtcompare.co/es/estados/texas), [California](https://trtcompare.co/es/estados/california), [Florida](https://trtcompare.co/es/estados/florida), [Nueva York](https://trtcompare.co/es/estados/nueva-york), [Arizona](https://trtcompare.co/es/estados/arizona), [Puerto Rico](https://trtcompare.co/es/estados/puerto-rico))
 - [TRT tracker apps compared: what each logs free, its price and privacy](https://trtcompare.co/trt-tracker-apps)
 - [Switching TRT clinics without missing a dose](https://trtcompare.co/switch)
 - [TRT and fertility: what it does to sperm, how fast it comes back, and what clinics offer instead](https://trtcompare.co/trt-and-fertility)
@@ -434,6 +485,8 @@ All of them side by side: https://trtcompare.co/testosterone-test-online
 - [GLP-1 online beside TRT: every seller by yearly cost](https://trtcompare.co/trt-and-weight-loss)
 - [TRT and ED medicine: what each costs, and what testosterone does for ED](https://trtcompare.co/trt-and-ed)
 - [Insurance, Medicare, HSA and FSA for TRT](https://trtcompare.co/insurance)
+- [Which clinics accept your Quest or Labcorp report: the bloodwork matcher](https://trtcompare.co/bloodwork)
+- [En español (EE. UU.): precios de TRT en línea, enclomifeno, exámenes de sangre y la regla de la DEA por estado](https://trtcompare.co/es)
 
 ## Use it from Claude, ChatGPT, Cursor or any MCP client
 
@@ -466,10 +519,10 @@ Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testost
 | `data/trt-labs-included-clinics.csv` | The clinics whose price covers the blood tests, with a first year at each |
 | `trt-clinic-treatment-rules.csv` | Whom each clinic says it treats: testosterone level, age, health conditions, in its own words |
 | `trt-clinic-prices.json` | All of it in one JSON file |
-| `trt-2027-cash-pay-feed.json` | Live 2027 Year-1 cash-pay benchmark across 81 clinics (injections, cream, oral, enclomiphene, bilingual EN/ES) |
-| `trt-enclomiphene-first-year.csv` | 2027 non-controlled enclomiphene Year-1 cash-pay comparison (50 rows, outside DEA Schedule III telemedicine rules) |
+| `trt-2027-cash-pay-feed.json` | A 2027 first year at each clinic, for injections, cream, oral testosterone and enclomiphene, in English and Spanish |
+| `trt-enclomiphene-first-year.csv` | A first year of enclomiphene at each clinic |
 
-The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs, studies and archived snapshots are listed in [REPORTS.md](REPORTS.md). Cite as: TRTcompare.co (2026), *US online TRT clinic prices*, https://trtcompare.co/data, DOI [10.5281/zenodo.24547738](https://doi.org/10.5281/zenodo.24547738) (2026 baseline) and [10.5281/zenodo.25643416](https://doi.org/10.5281/zenodo.25643416) (2027 bilingual cash-pay & enclomiphene release).
+The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs, studies and archived snapshots are listed in [REPORTS.md](REPORTS.md). Cite as: TRTcompare.co (2026), *US online TRT clinic prices*, https://trtcompare.co/data, DOI [10.5281/zenodo.24547738](https://doi.org/10.5281/zenodo.24547738).
 
 ### Published 2027 Mirrors & Distribution
 - **Substack (2027 Cash-Pay Report):** https://trtcompare.substack.com/p/2027-us-online-trt-clinic-prices
