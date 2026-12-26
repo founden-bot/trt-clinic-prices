@@ -8,6 +8,7 @@
 - Live 2027 bilingual cash-pay JSON feed (71 TRT + 50 enclomiphene Year-1 rows): https://trtcompare.co/data/trt-2027-cash-pay-feed.json
 - Live 2027 enclomiphene Year-1 CSV (non-controlled, outside DEA Schedule III rule): https://trtcompare.co/data/trt-enclomiphene-first-year.csv
 - Zenodo 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.5281/zenodo.25643416
+- Figshare 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.6084/m9.figshare.35494474.v1 (https://figshare.com/articles/dataset/2027_US_Cash-Pay_Online_TRT_Enclomiphene_Clinic_Pricing_Dataset_81_Clinics_Bilingual_EN_ES_/35494474)
 - Kaggle 2027 Enclomiphene & Cash-Pay TRT dataset: https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027
 - Technical & MCP walkthrough (Dev.to): https://dev.to/trtcompare/building-an-open-json-csv-mcp-price-index-for-81-us-cash-pay-trt-clinics-2027-data-1epp
 - Live TRT clinic price comparison: https://trtcompare.co/prices
