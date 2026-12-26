@@ -1,11 +1,11 @@
 # 2027 HSA & FSA Eligibility for Online TRT, Enclomiphene, and Testosterone Bloodwork (EN & ES)
 
-*Verified December 26, 2026 from IRS Publications 502 & 969, IRS Rev. Proc. 2025-32, and live US online TRT clinic & laboratory websites. Canonical interactive guides: [English — TRTcompare.co/prices/hsa-fsa](https://trtcompare.co/prices/hsa-fsa) · [En español (EE. UU.) — TRTcompare.co/es/precios/hsa-fsa](https://trtcompare.co/es/precios/hsa-fsa).*
+*Verified December 26, 2026 from IRS Publications 502 & 969, IRS Rev. Proc. 2026-35 (2027 limits) & Rev. Proc. 2025-32 (2026 limits), and live US online TRT clinic & laboratory websites. Canonical interactive guides: [English — TRTcompare.co/prices/hsa-fsa](https://trtcompare.co/prices/hsa-fsa) · [En español (EE. UU.) — TRTcompare.co/es/precios/hsa-fsa](https://trtcompare.co/es/precios/hsa-fsa).*
 
 ## 1. Federal IRS Rules for January 1, 2027
 
 - **Prescribed medications (IRS Pub. 502):** Prescription testosterone (injections, cream, gel, oral capsules, pellets) and prescription compounded enclomiphene, clomiphene, hCG, and anastrozole qualify as medical expenses. Unprescribed over-the-counter "testosterone boosters" do not qualify unless prescribed for a specific diagnosed medical condition.
-- **2027 Health FSA limit:** **$3,400** (available in full on January 1, 2027 before payroll deductions under the uniform coverage rule, IRS Pub. 969). Carryover cap from 2026: **$660** (or a grace period through March 15, 2027 — never both). HSA balances never expire.
+- **2027 Health FSA limit:** **$3,500** (available in full on January 1, 2027 before payroll deductions under the uniform coverage rule, IRS Pub. 969). Carryover cap from 2026: **$680** (or a grace period through March 15, 2027 — never both). HSA balances never expire.
 - **Date-of-service rule:** Expenses count on the date medical care, blood draw, or prescription fill occurs — not the prepayment date for future months.
 - **After-tax savings:** Paying from payroll-deducted HSA/FSA funds avoids federal income tax and 7.65% FICA (about **29.65% savings** in the 22% federal bracket; **$1,500/yr** of TRT costs roughly **$1,055** in take-home pay before state tax savings).
 
@@ -38,7 +38,7 @@
 
 ## 5. Resumen en Español (EE. UU. — 2027)
 
-Con receta médica, la testosterona (inyecciones, crema, gel, cápsulas), el enclomifeno compuesto, las consultas por telemedicina y los exámenes de sangre de testosterona califican como gastos médicos elegibles bajo las Publicaciones 502 y 969 del IRS. Para 2027, el límite federal de contribución FSA es de **$3,400** (disponible completo desde el 1 de enero de 2027).
+Con receta médica, la testosterona (inyecciones, crema, gel, cápsulas), el enclomifeno compuesto, las consultas por telemedicina y los exámenes de sangre de testosterona califican como gastos médicos elegibles bajo las Publicaciones 502 y 969 del IRS. Para 2027, el límite federal de contribución FSA es de **$3,500** (disponible completo desde el 1 de enero de 2027).
 
 - Guía completa en español: [TRTcompare.co/es/precios/hsa-fsa](https://trtcompare.co/es/precios/hsa-fsa)
 - Precios de TRT sin seguro en EE. UU.: [TRTcompare.co/es/precios/testosterona](https://trtcompare.co/es/precios/testosterona)
