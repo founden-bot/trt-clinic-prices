@@ -4,9 +4,11 @@ What does a first year of testosterone therapy cost at each US online clinic onc
 
 **Source:** TRTcompare.co, live page: https://trtcompare.co/cheapest/online-trt-clinics | **Published:** 2026-12-14 | **License:** CC BY 4.0
 
-## Summary
+**Pricing correction, December 27, 2026.** This December 2026 archive includes minimum prices, including a Nuform quote without later blood tests. It cannot establish the cheapest complete plan. The December 27 comparison separates 41 complete years from 31 minimums. [See the current comparison](https://trtcompare.co/prices/cheapest-online-trt-2027).
 
-First year all-in: 65 clinics, lowest $1,123 (Nuform Health), 25th percentile $1,548, median $1,837, 75th percentile $2,209, highest $3,135 (Opt Health). Across them the medicine is 89% of the money, required memberships 4%, priced labs 6% and fixed fees 1%. 10 clinics whose page leaves the first blood test or evaluation unpriced are listed after the rest, since their year costs more than the figure shown.
+## Archived summary
+
+Archived totals including minimums, 65 clinics. Lowest incomplete quote $1,123 (Nuform Health), 25th percentile $1,548, median $1,837, 75th percentile $2,209, highest $3,135 (Opt Health). Across them the medicine is 89% of the money, required memberships 4%, priced labs 6% and fixed fees 1%. 10 clinics whose page leaves the first blood test or evaluation unpriced are listed after the rest, since their year costs more than the figure shown.
 
 Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too.
 
