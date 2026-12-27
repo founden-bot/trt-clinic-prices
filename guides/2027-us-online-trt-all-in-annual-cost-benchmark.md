@@ -1,111 +1,83 @@
----
-title: "2027 US Online TRT All-In Annual Cost Benchmark: Advertised Monthly Rates vs. True Year-One Totals"
-date: "2026-12-09"
-excerpt: "An open-data benchmark of US online TRT and enclomiphene first-year totals: why separate memberships, mandatory blood panels, and Dec 31 HSA/FSA tax savings change which clinic actually costs least in 2027."
-author: "TRTcompare.co"
----
+# Online TRT costs in 2027, from the first bill to a full year
 
-*Published December 9, 2026. Every clinic cash rate, separate membership fee, mandatory lab charge, and prepaid discount below is sourced from the **TRTcompare.co 2027 US Online TRT Clinic & Blood-Panel Open Dataset (`v2027.1`, CC BY 4.0)**, archived permanently on Zenodo (`DOI: 10.5281/zenodo.24989988`), mirrored on Kaggle (`trtcompare/us-online-trt-clinic-prices`) and GitHub (`founden-bot/trt-clinic-prices`), and served live on our [open data hub](https://trtcompare.co/data) and [MCP server](https://trtcompare.co/assistants).*
+[TRTcompare.co](https://trtcompare.co/blog/2027-us-online-trt-all-in-annual-cost-benchmark?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) · December 9, 2026 · Updated December 27, 2026
 
-*Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The range below is today's.*
+**$1,244 to $3,135** was the first-year cost of online TRT at the 41 US clinics with complete prices in our [December 27 comparison](https://trtcompare.co/prices/cheapest-online-trt-2027?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees). The median was **$1,840**. Another 31 clinics quoted a minimum or left a charge open.
 
-**An online TRT clinic's headline monthly rate rarely equals what a patient spends over 12 months.** Across the 65 US online TRT clinics ranked in December 2026 (and 104 verified treatment quotes spanning testosterone cypionate, compounded cream, oral testosterone capsules, and enclomiphene), advertised monthly medication rates range from **$28/month to $250/month**—yet true **year-one all-in cash totals** span **$1,123 to $3,135/year** once required memberships, baseline and follow-up bloodwork, and consultation or shipping fees are totaled.
+[NRG Clinic](https://trtcompare.co/providers/nrg-clinic?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) had the lowest complete first year, but serves only 18 states. Its $309 starting bill includes $79 for initial tests and $230 for the first payment. Eleven more months at $85 bring the year to $1,244. [Vyta](https://trtcompare.co/providers/vyta?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) costs $64 more over the year at $109 a month, yet takes **$200 less to start**. Check [availability in your state](https://trtcompare.co/prices/states?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) before comparing the two.
 
-This benchmark breaks down the four hidden cost drivers behind 2027 online TRT pricing, shows how prepaid 6- to 12-month plans compare against month-to-month billing, and models how **pre-tax HSA and FSA funds** change the real net cost for US patients heading into the December 31 FSA deadline.
+## How much will I pay to start TRT?
 
-You can run these exact figures for your own state, protocol, optional hCG or anastrozole add-ons, and marginal tax bracket in our [12-Month All-In TRT Cost Calculator](https://trtcompare.co/calculators/trt-all-in-annual-cost) or narrow clinics in four taps with the [TRT Protocol Matcher](https://trtcompare.co/matcher).
+The first bill covers what you need to pay through your first order if prescribed. It can include several months of medicine. **It is already part of the annual price.** An unconfirmed first bill means the timing of the charges is unclear, even when the annual cost is known.
 
-## Live standing lowest prices by treatment form
+Here are eight examples with complete first years from the [2027 price data](https://trtcompare.co/data/trt-2027-cash-pay-feed.json). We compare each clinic's shortest listed plan before discounts, with any required membership, visits, blood tests and shipping. An annual figure spreads the cost of supplies over the days they cover. A refill that extends into the following year can make the cash you pay in a particular calendar year different.
 
-While the tables below capture the `v2027.1` open-data snapshot verified in December 2026, the summary table and chart directly below pull live from the [TRTcompare.co price catalog](https://trtcompare.co/prices) on the day you read this:
+| Clinic | To start | First year |
+|---|---:|---:|
+| [NRG Clinic](https://trtcompare.co/providers/nrg-clinic?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $309 | $1,244 |
+| [Vyta](https://trtcompare.co/providers/vyta?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $109 | $1,308 |
+| [DudeMeds](https://trtcompare.co/providers/dudemeds?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $345 | $1,499 |
+| [TRT Nation](https://trtcompare.co/providers/trt-nation?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | Unconfirmed | $1,587 |
+| [Taurus Meds](https://trtcompare.co/providers/taurus-meds?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $198 | $1,837 |
+| [Gala](https://trtcompare.co/providers/gala?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $497 | $1,838 |
+| [Healthspan](https://trtcompare.co/providers/healthspan?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $477 | $1,908 |
+| [Maximus](https://trtcompare.co/providers/maximus?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $279.98 | $2,460 |
 
-*Live standing lowest monthly rates are maintained dynamically at [https://trtcompare.co/prices](https://trtcompare.co/prices) and in `trt-clinic-prices.csv`.*
+[TRT Nation](https://trtcompare.co/providers/trt-nation?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) illustrates the difference between the advertised rate and the annual cost. Twelve months at $99.99 come to about $1,200. The initial blood panel and two follow-ups add $129 each. That brings the year to $1,587, about $132 a month. If you have recent results, check [which clinics accept outside labs](https://trtcompare.co/providers/compare?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) before you pay for another test.
 
-```chart
-{
-  "title": "Live lowest standing monthly TRT price by treatment form",
-  "subtitle": "Month-to-month cash plans across US online clinics tracked on TRTcompare.co",
-  "type": "bar",
-  "xKey": "product",
-  "yKeys": [{ "key": "price", "label": "Lowest monthly price (USD)" }],
-  "data": [],
-  "yAxisFormatter": "currency",
-  "source": "TRTcompare.co live clinic catalog (Zenodo DOI: 10.5281/zenodo.24989988)"
-}
-```
+## Why some smaller bills are only minimums
 
-## The 4 hidden gaps between advertised monthly rates and year-one totals
+A price marked **from** is a lower bound. We keep those prices out of the median and the lowest complete price. The next eight examples are for comparing published charges. The actual order can change once the clinic prices the missing items.
 
-Comparing clinics solely by their hero headline ("from $28/month", "$65/month", "$79/month") systematically misranks the true cost of care. Our `trt-first-year-cost.csv` open dataset decomposes every clinic's first 12 months into four explicit buckets:
+| Clinic | To start | First year |
+|---|---:|---:|
+| [Nuform Health](https://trtcompare.co/providers/nuform-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $710 | From $1,123 |
+| [BiltRx](https://trtcompare.co/providers/biltrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $405 | From $1,230 |
+| [Hims](https://trtcompare.co/providers/hims?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | Unconfirmed | From $1,536 |
+| [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $220 | From $1,540 |
+| [PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $234 | From $1,763 |
+| [Hone Health](https://trtcompare.co/providers/hone-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | From $208 | From $2,001 |
+| [Male Excel](https://trtcompare.co/providers/male-excel?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | Unconfirmed | From $2,037 |
+| [ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | Unconfirmed | From $2,028 |
 
-1. **Separate monthly memberships (`membership_usd`):** Clinics that unbundle physician care from medication can look cheapest on medication alone while adding $588 to $1,620/year in required membership dues. For example, [Hims](https://trtcompare.co/providers/hims) pairs $948/year in medication with $588/year in membership ($1,536/year all in), [Male Excel](https://trtcompare.co/providers/male-excel) pairs $750/year in medication with $1,188/year in membership ($2,037/year with $99 labs), and [Healthspan](https://trtcompare.co/providers/healthspan) pairs $1,021/year in medication with $1,188/year in membership ($2,209/year).
-2. **Baseline and follow-up blood panels (`labs_usd`):** Some clinics roll initial and monitoring labs into the monthly rate ([DudeMeds](https://trtcompare.co/providers/dudemeds) at $1,499/year on 84-day cycles, [Elevated Health](https://trtcompare.co/providers/elevated-health) at $2,028/year with follow-up labs included), while others bill **$49 to $540/year** separately ([PeterMD](https://trtcompare.co/providers/petermd) $95 base panel, [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) $100 labs, [TRT Nation](https://trtcompare.co/providers/trt-nation) $129 initial labs, [GobyMeds](https://trtcompare.co/providers/gobymeds) $460/year in lab panels, [Low T Center](https://trtcompare.co/providers/low-t-center) $540/year). Patients in most US states (excluding NY, NJ, and RI) can reduce upfront lab spend by ordering a Quest or Labcorp baseline panel directly—see our [self-ordered testosterone blood test guide](https://trtcompare.co/testosterone-test-online) (Private MD Labs starts at $69 before 15% off with reader code `RICHARD436`, bringing a baseline panel to $58.65).
-3. **Per-order consult and shipping fees (`fees_usd`):** [BiltRx](https://trtcompare.co/providers/biltrx) advertises $65/month on 3-month testosterone cypionate ($780/year medication), but adds $50 consultation and $30 shipping on quarterly orders ($320/year in fixed fees plus $130 labs = **$1,230/year** all in).
-4. **Shortest plan vs. prepaid 12-month savings (`prepaid_first_year_usd`):** Paying 6 to 12 months upfront routinely cuts year-one costs by **$350 to $1,400**: [PeterMD](https://trtcompare.co/providers/petermd) drops from $1,763/year month-to-month to **$1,043/year** on its 12-month prepaid plan ($79/mo + $95 labs); [Maximus](https://trtcompare.co/providers/maximus) drops from $2,260/year to **$1,300/year** on its 9-month prepaid plan; [Gala](https://trtcompare.co/providers/gala) drops from $1,838/year to **$1,597/year** on 12 months ($128.92/mo + $50 labs); [ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx) drops from $2,028/year to **$1,599/year** on 12 months ($133/mo).
+**Follow-up tests.** [Nuform Health](https://trtcompare.co/providers/nuform-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) charges $295 for five months of medication, $220 in fees and $195 for the first labs, or $710 to start. Its $1,123 first-year minimum includes the initial labs. The price of later tests is still open. [PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) lists $124.50 per follow-up panel at a lab, and [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) lists $89. Ask how many you will need. [ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) includes later labs but leaves the initial panel unpriced.
 
-## 2027 Benchmark Table: First-Year All-In Cost Decomposition
+**Quarterly charges.** At [BiltRx](https://trtcompare.co/providers/biltrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees), $195 covers three months of medication. Add $50 for the consult, $30 shipping and $130 for initial testing and the visit at a lab. That makes **$405 to start**. Four orders at $275 plus the initial $130 come to $1,230. Each additional panel at a lab adds $110. With one such panel your total would be $1,340. With two it would be $1,450.
 
-The table below compares 12 widely searched US online TRT clinics across every cost component from `trt-first-year-cost.csv` (`v2027.1`):
+**Membership.** [Hone Health](https://trtcompare.co/providers/hone-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) lists medication from $28 a month. The required Plus membership adds $135 a month and the first blood test and video visit cost $45. The result is at least $208 to start and $2,001 for a year, with extra vials possible at higher doses. [Hims](https://trtcompare.co/providers/hims?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) starts at $79 a month for medication plus $49 for Care+. [Male Excel](https://trtcompare.co/providers/male-excel?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) adds a $99 monthly membership and a $99 initial test to the medication price. Ask for the cost of the injection kit and later tests.
 
-| Clinic | Shortest-Plan Year 1 | Medicine | Membership | Labs & Fees | Prepaid Year 1 (Best Term) |
-|---|---|---|---|---|---|
-| [Hone Health](https://trtcompare.co/providers/hone-health) | $2,001/yr | $336 | $1,620 | $45 | — |
-| [BiltRx](https://trtcompare.co/providers/biltrx) | $1,230/yr | $780 | $0 | $450 | — |
-| [TRT Nation](https://trtcompare.co/providers/trt-nation) | $1,329/yr | $1,200 | $0 | $129 | — |
-| [DudeMeds](https://trtcompare.co/providers/dudemeds) | $1,499/yr | $1,499 | $0 | $0 | — |
-| [Hims](https://trtcompare.co/providers/hims) | $1,536/yr | $948 | $588 | $0 | — |
-| [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) | $1,540/yr | $1,440 | $0 | $100 | $1,376/yr (3-mo plan) |
-| [PeterMD](https://trtcompare.co/providers/petermd) | $1,763/yr | $1,668 | $0 | $95 | $1,043/yr (12-mo plan) |
-| [Taurus Meds](https://trtcompare.co/providers/taurus-meds) | $1,837/yr | $1,788 | $0 | $49 | — |
-| [Gala](https://trtcompare.co/providers/gala) | $1,838/yr | $1,788 | $0 | $50 | $1,597/yr (12-mo plan) |
-| [ARSYNL Rx](https://trtcompare.co/providers/arsynl-rx) | $2,028/yr | $2,028 | $0 | $0 | $1,599/yr (12-mo plan) |
-| [Male Excel](https://trtcompare.co/providers/male-excel) | $2,037/yr | $750 | $1,188 | $99 | — |
-| [Maximus](https://trtcompare.co/providers/maximus) | $2,260/yr | $2,160 | $0 | $100 | $1,300/yr (9-mo plan) |
+## Can I pay with an HSA or FSA card in January 2027?
 
-```chart
-{
-  "title": "2027 Benchmark: Shortest-Plan vs. Best Prepaid First-Year TRT Total",
-  "subtitle": "All-in year-one USD (medicine + required membership + mandatory labs & fees, v2027.1)",
-  "type": "grouped-bar",
-  "xKey": "clinic",
-  "yKeys": [
-    { "key": "shortestYear", "label": "Shortest plan ($/yr)" },
-    { "key": "prepaidYear", "label": "Best prepaid plan ($/yr)" }
-  ],
-  "data": [
-    { "clinic": "PeterMD", "shortestYear": 1763, "prepaidYear": 1043 },
-    { "clinic": "Maximus", "shortestYear": 2260, "prepaidYear": 1300 },
-    { "clinic": "Bodybuilding H+", "shortestYear": 1540, "prepaidYear": 1376 },
-    { "clinic": "Gala", "shortestYear": 1838, "prepaidYear": 1597 },
-    { "clinic": "ARSYNL Rx", "shortestYear": 2028, "prepaidYear": 1599 },
-    { "clinic": "Nu Image", "shortestYear": 2397, "prepaidYear": 1797 }
-  ],
-  "yAxisFormatter": "currency",
-  "source": "TRTcompare.co v2027.1 Open Dataset (Zenodo DOI: 10.5281/zenodo.24989988)"
-}
-```
+[NRG Clinic](https://trtcompare.co/providers/nrg-clinic?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) and [Gala](https://trtcompare.co/providers/gala?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) both mention HSA and FSA cards for treatment. Use the [card comparison](https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees#hsa-results) to check the clinic's statement for your state and treatment. Some clinics offer a receipt for reimbursement or mention possible eligibility without confirming that they accept your card.
 
-## How Dec 31 HSA/FSA pre-tax dollars reshape true net cost
+Ask for an itemized bill separating the medication, tests, visits and any membership. **Card acceptance alone cannot establish whether each expense qualifies.** Before prepaying, check the services and dates with your plan administrator. A health savings account (HSA) balance stays available across years. With a health flexible spending arrangement (FSA), the coverage period generally determines which expenses you can claim. Paying in December for care in January does not by itself make the January care a December expense.
 
-Under IRS Section 213(d), prescription testosterone replacement therapy and diagnostic hormone bloodwork ordered for medical hypogonadism are eligible medical expenses for Health Savings Accounts (HSA) and Flexible Spending Accounts (FSA) when the clinic accepts HSA/FSA cards or issues itemized medical receipts.
+The [HSA and FSA guide](https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees#hsa-calculator) includes a calculator. For example, if $1,600 qualifies and the whole amount would otherwise be taxed at a 24% federal rate, the federal income tax difference is $1,600 × 0.24 = **$384**. The clinic still charges $1,600. This example leaves out payroll and state taxes. See IRS Publication 969, sections on distributions from an HSA and distributions from an FSA.
 
-For a patient in the **24% federal marginal tax bracket** (before state income or FICA savings on payroll FSA contributions), paying $1,600/year with pre-tax FSA or HSA dollars reduces net after-tax outlay by roughly **$384/year**—lowering an HSA/FSA-eligible clinic's effective rate from $133/month to **$101/month**. For men in the 32% bracket, pre-tax savings reach **$512/year** on the same $1,600 annual plan.
+## When does prepaying lower the cost?
 
-Before using year-end FSA dollars ahead of December 31, confirm two details on our [TRT insurance and HSA/FSA guide](https://trtcompare.co/insurance):
+[Gala](https://trtcompare.co/providers/gala?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) costs $497 to start on its three-month plan, including $50 for labs. Paying for the year brings the medication bill to $1,547 up front. Add the same labs and the year costs $1,597. That saves **$241** over the shortest plan but requires **$1,100 more** at the start.
 
-- **Treatment vs. membership:** Some clinics only accept HSA/FSA on prescriptions and lab draws, not standalone administrative memberships.
-- **State exclusions:** Several clinics cannot ship Schedule III testosterone into specific states (for example, Gala excludes PA and LA for TRT). Check our [state-by-state TRT availability hub](https://trtcompare.co/prices/states) before paying upfront.
+In the same [price comparison](https://trtcompare.co/prices/cheapest-online-trt-2027?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees), [Healthspan](https://trtcompare.co/providers/healthspan?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) falls from $1,908 to $1,332 on its annual plan. [Maximus](https://trtcompare.co/providers/maximus?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) falls from $2,460 to an annualized $1,500 on its nine-month cream plan, including the three lab kits. Check the cancellation terms and what happens to any unused balance before paying for several months.
 
-## Enclomiphene vs. Injectable TRT: Year-One Cost Comparison
+| Clinic | Shortest plan, first year | Longer plan, first year |
+|---|---:|---:|
+| Gala | $1,838 | $1,597 |
+| Healthspan | $1,908 | $1,332 |
+| Maximus | $2,460 | $1,500 |
 
-Men preserving fertility often choose oral compounded **enclomiphene** rather than exogenous testosterone injections. On a 90-day plan, [T·TIME](https://trtcompare.co/providers/t-time) prices compounded enclomiphene (12.5 mg or 25 mg) at **$69/month** ($207 per 90 days, clinician review and shipping included; TRTcompare.co readers receive 13% off a first order with code `TRTCOMPARE`). Month-to-month, [Strut Health](https://trtcompare.co/providers/strut-health) starts at **$79/30 days** for 6.25 mg ($99 at 12.5 mg). See our full [enclomiphene vs. testosterone comparison](https://trtcompare.co/compare/enclomiphene-vs-testosterone) for mechanism, fertility preservation, and FDA regulatory distinctions.
+## What does enclomiphene cost?
 
-## Reproducible Open Data & Programmatic Access
+The [enclomiphene comparison](https://trtcompare.co/drugs/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) covers a separate treatment. In the December 27 data, 24 of 50 clinics had complete annual prices. [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) was lowest at $199 every three months, or $796 for four payments. [T·TIME](https://trtcompare.co/providers/t-time?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) lists $207 for 90 days plus $49 for initial testing. Its $256 first payment is known, but its first-year figure of $889 excludes later tests. The reader code `TRTCOMPARE` takes 13% off a first purchase at T·TIME. The figures here use prices before discounts.
 
-Researchers, journalists, and AI assistants can download every raw row behind this benchmark under a **CC BY 4.0** license:
+[Compare current monthly prices by treatment form](https://trtcompare.co/prices?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
-- **Live CSV & JSON downloads:** [TRTcompare.co Open Data Hub](https://trtcompare.co/data) (`/data/trt-clinic-prices.csv`, `/data/trt-first-year-cost.csv`, `/data/trt-clinic-reviews.csv`, `/data/trt-blood-panels.csv`, `/data/trt-clinic-prices.json`)
-- **Permanent Archival Snapshot:** Zenodo `DOI: 10.5281/zenodo.24989988`
-- **Public Mirrors:** Kaggle `trtcompare/us-online-trt-clinic-prices` and GitHub `founden-bot/trt-clinic-prices`
-- **Live MCP Tooling:** Connect Claude, ChatGPT, or Cursor directly via `/api/mcp` ([setup guide](https://trtcompare.co/assistants))
-- **Interactive Tools:** [12-Month All-In Cost Calculator](https://trtcompare.co/calculators/trt-all-in-annual-cost), [Vermeulen Free Testosterone Calculator](https://trtcompare.co/calculators/free-testosterone-calculator), and [4-Tap Protocol Matcher](https://trtcompare.co/matcher)
+## How to check these figures
+
+The [bilingual price file](https://trtcompare.co/data/trt-2027-cash-pay-feed.json) lists the clinic, source, check date and charges for each plan. In the [annual TRT table](https://trtcompare.co/data/trt-first-year-cost.csv), use only rows with `starting_price=no` to reproduce the complete-year comparison. In the JSON file, the equivalent is `first_year_is_minimum=false`. Sort the complete years from low to high. For 41 prices, the median is the 21st. The [open data page](https://trtcompare.co/data?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) has the current files and the [assistant setup guide](https://trtcompare.co/assistants?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) explains how to query them.
+
+If your quote includes separate peptide services, keep them out of the TRT total. The [PeptideCompare.co clinic comparison](https://peptidecompare.co/tools/peptide-telehealth-matcher), from the same publisher, lists those prices separately.
+
+**Correction history.** This report was first published December 9, 2026. On December 23 we corrected the membership required for hormone treatment at Hone Health. On December 24 we included the monthly option and three lab kits at Maximus. On December 27 we separated minimums from complete years, corrected the treatment of follow-up labs at BiltRx and updated the tables. The annual figures use the December 27 archive (Zenodo DOI `10.5281/zenodo.25677870`). The original December 9 snapshot remains available under `10.5281/zenodo.24989988`.
+
+Some of the links are from our partners. We might earn a commission if you click one.
