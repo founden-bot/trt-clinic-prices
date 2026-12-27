@@ -63,57 +63,433 @@
     },
     {
       "slug": "online-trt-clinics-accepting-hsa-fsa",
-      "url": "https://trtcompare.co/guides/online-trt-clinics-accepting-hsa-fsa",
-      "title": "Online TRT Clinics Accepting HSA & FSA (2027): Verified Pre-Tax Savings",
+      "url": "https://trtcompare.co/prices/hsa-fsa?utm_source=github_pages&utm_medium=benchmark&utm_campaign=trt_cards_2027#hsa-calculator",
+      "title": "Which US online TRT clinics take HSA or FSA cards in 2027?",
       "h1": "Online TRT clinics accepting HSA & FSA in 2027",
-      "badge": "9 clinics verified HSA/FSA eligible",
-      "summary": "9 ranked US online TRT clinics explicitly state HSA/FSA card acceptance or itemized reimbursement eligibility for treatment. In a 24% federal tax bracket, paying a $1,600 first year with pre-tax HSA/FSA dollars saves ~$384/year (up to $560/year in the 35% bracket).",
+      "badge": "51 clinic payment statements",
+      "summary": "16 of the 51 US clinics with a payment statement mention both cards for treatment. Vita Bella Health mentions an HSA card only. 11 clinics mention payment without confirming a card, 17 discuss possible eligibility, 3 describe reimbursement, 2 refer only to membership and 1 excludes testosterone reimbursement.",
       "takeaways": [
-        "Confirm whether HSA/FSA applies to both medication and required clinical memberships (some clinics cover prescriptions and labs only).",
-        "Self-ordered Quest/Labcorp testosterone blood panels through Private MD Labs (code RICHARD436, 15% off, excludes NY/NJ/RI) are also HSA/FSA eligible.",
-        "Use our /tools/trt-protocol-cost calculator to adjust pre-tax savings across 22%, 24%, 32%, and 35% federal brackets."
+        "An HSA balance carries over. For full-year eligibility the 2027 contribution limits including employer payments are $4,500 for self-only coverage and $9,000 for family coverage before catch-up contributions (IRS Rev. Proc. 2026-24). You can use deposited funds for eligible care incurred after the HSA was established.",
+        "The health FSA salary reduction limit is $3,500 (IRS Rev. Proc. 2026-35). Your full election is available for qualifying expenses from the first day of coverage. A plan may allow up to $680 from 2026 into 2027 or a grace period instead. Prepaying future care does not bring it into the current plan year. Ask for an itemized receipt and check each charge against your plan (IRS Publications 502 and 969).",
+        "A clinic may require a different panel. Check which tests it accepts and where you can get them. For a calendar-year FSA, a blood draw in January is generally a January expense even if you paid in December. [Check blood tests by state](https://trtcompare.co/testosterone-test-online/hsa-fsa?utm_source=github_pages&utm_medium=benchmark&utm_campaign=trt_cards_2027)."
       ],
       "top_rows": [
         {
+          "slug": "biltrx",
+          "label": "BiltRx",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$405",
+          "col4": "from $1,230",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "nrg-clinic",
+          "label": "NRG Clinic",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$309",
+          "col4": "$1,244",
+          "col5": "Dec 27, 2026"
+        },
+        {
           "slug": "vyta",
           "label": "Vyta",
-          "col2": "$1,308",
-          "col3": "-$314",
-          "col4": "$994 ($83/mo)",
-          "col5": "—"
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$109",
+          "col4": "$1,308",
+          "col5": "Nov 30, 2026"
+        },
+        {
+          "slug": "atlas-hrt",
+          "label": "Atlas HRT",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "First payment unconfirmed",
+          "col4": "from $1,353",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "heva-health",
+          "label": "Heva Health",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$119",
+          "col4": "$1,428",
+          "col5": "Dec 12, 2026"
+        },
+        {
+          "slug": "trt-kingdom",
+          "label": "TRT Kingdom",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$446.50",
+          "col4": "$1,536",
+          "col5": "Dec 11, 2026"
+        },
+        {
+          "slug": "goprolean",
+          "label": "GoProLean",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$129",
+          "col4": "$1,548",
+          "col5": "Dec 12, 2026"
+        },
+        {
+          "slug": "tonik-wellness",
+          "label": "Tonik Wellness",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "First lab price unknown",
+          "col4": "from $1,548",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "alphamd",
+          "label": "AlphaMD",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$178",
+          "col4": "$1,597",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "reboost",
+          "label": "Reboost",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "Kit priced at checkout",
+          "col4": "from $1,668",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "respondwell",
+          "label": "RespondWell",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$467",
+          "col4": "$1,718",
+          "col5": "Dec 23, 2026"
+        },
+        {
+          "slug": "vita-bella",
+          "label": "Vita Bella Health",
+          "col2": "HSA card confirmed (treatment)",
+          "col3": "$317",
+          "col4": "from $1,736",
+          "col5": "Dec 22, 2026"
+        },
+        {
+          "slug": "superior-genetix",
+          "label": "Superior Genetix",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$550",
+          "col4": "$1,754",
+          "col5": "Dec 24, 2026"
         },
         {
           "slug": "petermd",
           "label": "PeterMD",
-          "col2": "$1,763",
-          "col3": "-$423",
-          "col4": "$1,340 ($112/mo)",
-          "col5": "$1,043"
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$234",
+          "col4": "from $1,763",
+          "col5": "Dec 3, 2026"
+        },
+        {
+          "slug": "testdepot",
+          "label": "TestDepot",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$258",
+          "col4": "$1,787",
+          "col5": "Dec 23, 2026"
+        },
+        {
+          "slug": "healthy-living-clinic",
+          "label": "Healthy Living Clinic",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$149",
+          "col4": "$1,788",
+          "col5": "Dec 24, 2026"
+        },
+        {
+          "slug": "stackmd",
+          "label": "StackMD",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$447",
+          "col4": "$1,788",
+          "col5": "Dec 25, 2026"
+        },
+        {
+          "slug": "prescribedrx",
+          "label": "PrescribedRx",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$456",
+          "col4": "$1,824",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "gala",
+          "label": "Gala",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$497",
+          "col4": "$1,838",
+          "col5": "Dec 26, 2026"
         },
         {
           "slug": "blokes",
           "label": "Blokes",
-          "col2": "$1,840",
-          "col3": "-$442",
-          "col4": "$1,398 ($117/mo)",
-          "col5": "$1,240"
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$499",
+          "col4": "$1,840",
+          "col5": "Dec 3, 2026"
+        },
+        {
+          "slug": "vevamd",
+          "label": "VevaMD",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$248",
+          "col4": "$1,887",
+          "col5": "Dec 16, 2026"
+        },
+        {
+          "slug": "freedom-rx",
+          "label": "Freedom RX",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$258",
+          "col4": "from $1,897",
+          "col5": "Dec 23, 2026"
+        },
+        {
+          "slug": "healthspan",
+          "label": "Healthspan",
+          "col2": "HSA and FSA cards (membership only)",
+          "col3": "$477",
+          "col4": "$1,908",
+          "col5": "Dec 7, 2026"
         },
         {
           "slug": "trtboss",
           "label": "TRTBOSS",
-          "col2": "$1,937",
-          "col3": "-$465",
-          "col4": "$1,472 ($123/mo)",
-          "col5": "—"
+          "col2": "Possible eligibility (treatment)",
+          "col3": "First payment unconfirmed",
+          "col4": "from $1,937",
+          "col5": "Nov 22, 2026"
         },
         {
           "slug": "hone-health",
           "label": "Hone Health",
-          "col2": "$2,001",
-          "col3": "-$480",
-          "col4": "$1,521 ($127/mo)",
-          "col5": "—"
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "from $208",
+          "col4": "from $2,001",
+          "col5": "Nov 22, 2026"
+        },
+        {
+          "slug": "ionmd",
+          "label": "IonMD",
+          "col2": "Possible reimbursement (treatment)",
+          "col3": "$225.80",
+          "col4": "from $2,033",
+          "col5": "Dec 24, 2026"
+        },
+        {
+          "slug": "male-excel",
+          "label": "Male Excel",
+          "col2": "Possible reimbursement (treatment)",
+          "col3": "Injection kit price unknown",
+          "col4": "from $2,037",
+          "col5": "Nov 22, 2026"
+        },
+        {
+          "slug": "gobymeds",
+          "label": "GobyMeds",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "from $514",
+          "col4": "from $2,056",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "lasara",
+          "label": "LaSara Medical Group",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$238",
+          "col4": "$2,097",
+          "col5": "Dec 25, 2026"
+        },
+        {
+          "slug": "healthrx",
+          "label": "HealthRX",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "First lab price unknown",
+          "col4": "from $2,148",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "core-medical-group",
+          "label": "Core Medical Group",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$378",
+          "col4": "from $2,160",
+          "col5": "Dec 22, 2026"
+        },
+        {
+          "slug": "healsend",
+          "label": "HealSend",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$199",
+          "col4": "$2,388",
+          "col5": "Dec 24, 2026"
+        },
+        {
+          "slug": "forva-health",
+          "label": "Forva Health",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$556",
+          "col4": "$2,389",
+          "col5": "Dec 17, 2026"
+        },
+        {
+          "slug": "precision-telemed",
+          "label": "Precision Telemed",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$199.99",
+          "col4": "$2,400",
+          "col5": "Dec 12, 2026"
+        },
+        {
+          "slug": "maximus",
+          "label": "Maximus",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "$279.98",
+          "col4": "$2,460",
+          "col5": "Dec 3, 2026"
+        },
+        {
+          "slug": "nu-image-medical",
+          "label": "Nu Image Medical",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$696",
+          "col4": "$2,526",
+          "col5": "Dec 17, 2026"
+        },
+        {
+          "slug": "euvita",
+          "label": "eūvita",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$399",
+          "col4": "$2,794",
+          "col5": "Dec 22, 2026"
+        },
+        {
+          "slug": "uvg-health",
+          "label": "UVG Health",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "$717",
+          "col4": "$2,868",
+          "col5": "Dec 23, 2026"
+        },
+        {
+          "slug": "affinity-whole-health",
+          "label": "Affinity Whole Health",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "First payment unconfirmed",
+          "col4": "from $3,087",
+          "col5": "Dec 25, 2026"
+        },
+        {
+          "slug": "opt-health",
+          "label": "Opt Health",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "$440",
+          "col4": "$3,135",
+          "col5": "Dec 22, 2026"
+        },
+        {
+          "slug": "ascend-vitality",
+          "label": "Ascend Vitality",
+          "col2": "Payment stated, card unconfirmed (enclomiphene)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 4, 2026"
+        },
+        {
+          "slug": "evolve-telemed",
+          "label": "Evolve Telemed",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "fridays",
+          "label": "Fridays",
+          "col2": "Possible reimbursement (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "keeps",
+          "label": "Keeps",
+          "col2": "Payment stated, card unconfirmed (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "lifeforce",
+          "label": "Lifeforce",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "reform-hrt",
+          "label": "Reform HRT",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 22, 2026"
+        },
+        {
+          "slug": "regenics",
+          "label": "Regenics",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 22, 2026"
+        },
+        {
+          "slug": "valhalla-vitality",
+          "label": "Valhalla Vitality",
+          "col2": "Possible eligibility (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 22, 2026"
+        },
+        {
+          "slug": "viking-alternative-medicine",
+          "label": "Viking Alternative Medicine",
+          "col2": "HSA and FSA cards (treatment)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Dec 26, 2026"
+        },
+        {
+          "slug": "ways2well",
+          "label": "Ways2Well",
+          "col2": "HSA and FSA cards (membership only)",
+          "col3": "Unknown",
+          "col4": "Unknown",
+          "col5": "Nov 22, 2026"
+        },
+        {
+          "slug": "hims",
+          "label": "Hims",
+          "col2": "Clinic excludes treatment (testosterone)",
+          "col3": "First payment unconfirmed",
+          "col4": "from $1,536",
+          "col5": "Nov 23, 2026"
         }
+      ],
+      "updated_on": "2026-12-27",
+      "columns": [
+        "Clinic",
+        "Payment evidence",
+        "First payment",
+        "First year",
+        "Payment checked"
       ]
     },
     {
@@ -122,9 +498,9 @@
       "title": "TRT Bloodwork Costs & Hormone Panels (2027): Self-Ordered vs. Clinic Labs",
       "h1": "2027 TRT bloodwork costs & hormone panels",
       "badge": "Quest & Labcorp from $58.65 w/ code",
-      "summary": "Clinic-billed TRT lab fees range from $0 (bundled into monthly plans) to $540/year. In 47 US states (excluding NY, NJ, and RI), ordering your own morning Total T, Free T, SHBG, and Estradiol panel via Private MD Labs costs $58.65 with code RICHARD436 (15% off, HSA/FSA accepted)—and many clinics accept outside labs drawn within 90 days.",
+      "summary": "Clinic-billed TRT lab fees range from $0 (bundled into monthly plans) to $540/year. In 47 US states (excluding NY, NJ, and RI), ordering your own morning Total T, Free T, SHBG, and Estradiol panel via Private MD Labs costs $58.65 with code RICHARD436 (15% off, HSA/FSA accepted), and many clinics accept outside labs drawn within 90 days.",
       "takeaways": [
-        "Always draw baseline testosterone fasted between 7:00 AM and 10:00 AM—afternoon draws can read 20% to 35% lower.",
+        "Always draw baseline testosterone fasted between 7:00 AM and 10:00 AM, afternoon draws can read 20% to 35% lower.",
         "Residents of New York, New Jersey, and Rhode Island cannot buy direct-to-consumer Quest/Labcorp panels; pick a clinic that issues a clinician-ordered requisition.",
         "Include SHBG and Albumin on your panel so you can compute accurate Vermeulen Free Testosterone in /calculators/free-testosterone-calculator."
       ],
@@ -229,11 +605,11 @@
       "title": "HCG Add-On TRT Clinic Costs (2027): Preserving Fertility on Injectable TRT",
       "h1": "HCG add-on TRT clinic costs in 2027",
       "badge": "TRT + HCG annual add-on pricing",
-      "summary": "Adding HCG to injectable testosterone typically adds $50 to $200/month ($600 to $2,400/year) on top of base TRT pricing—putting total Year-1 TRT + HCG outlay around $1,830 to $3,600/year. Men prioritizing budget and fertility often compare TRT + HCG directly against enclomiphene ($889 to $961/year).",
+      "summary": "Adding HCG to injectable testosterone typically adds $50 to $200/month ($600 to $2,400/year) on top of base TRT pricing, putting total Year-1 TRT + HCG outlay around $1,830 to $3,600/year. Men prioritizing budget and fertility often compare TRT + HCG directly against enclomiphene ($889 to $961/year).",
       "takeaways": [
         "FDA testosterone labels warn exogenous testosterone suppresses spermatogenesis; clinicians frequently co-prescribe HCG to maintain intratesticular testosterone.",
         "Toggle the HCG fertility add-on inside /tools/trt-protocol-cost to see full Year-1 TRT + HCG vs. enclomiphene totals.",
-        "Verify state shipping eligibility—HCG availability depends on biologic pharmacy licensing and varies by state."
+        "Verify state shipping eligibility, HCG availability depends on biologic pharmacy licensing and varies by state."
       ],
       "top_rows": [
         {
@@ -297,7 +673,7 @@
           "col2": "$940",
           "col3": "$78/mo",
           "col4": "$0",
-          "col5": "—"
+          "col5": ", "
         },
         {
           "slug": "biltrx",
@@ -305,7 +681,7 @@
           "col2": "$1,230",
           "col3": "$103/mo",
           "col4": "$450",
-          "col5": "—"
+          "col5": ", "
         },
         {
           "slug": "vyta",
@@ -313,7 +689,7 @@
           "col2": "$1,308",
           "col3": "$109/mo",
           "col4": "$0",
-          "col5": "—"
+          "col5": ", "
         },
         {
           "slug": "yes-clinic",
@@ -321,7 +697,7 @@
           "col2": "$1,320",
           "col3": "$110/mo",
           "col4": "$0",
-          "col5": "—"
+          "col5": ", "
         },
         {
           "slug": "trt-nation",
@@ -329,7 +705,7 @@
           "col2": "$1,329",
           "col3": "$111/mo",
           "col4": "$129",
-          "col5": "—"
+          "col5": ", "
         }
       ]
     },
@@ -339,7 +715,7 @@
       "title": "Oral TRT (Kyzatrex / Jatenzo / Tlando) vs. Testosterone Injections Cost (2027)",
       "h1": "Oral TRT (Kyzatrex) vs. injections cost in 2027",
       "badge": "FDA-approved oral testosterone undecanoate",
-      "summary": "FDA-approved oral testosterone undecanoate (most commonly Kyzatrex at online cash clinics) starts around $169 to $229/month ($2,028 to $2,748/year)—roughly $600 to $1,200/year more than injectable testosterone cypionate, trading higher cash cost for needle-free twice-daily dosing with zero skin transfer risk.",
+      "summary": "FDA-approved oral testosterone undecanoate (most commonly Kyzatrex at online cash clinics) starts around $169 to $229/month ($2,028 to $2,748/year), roughly $600 to $1,200/year more than injectable testosterone cypionate, trading higher cash cost for needle-free twice-daily dosing with zero skin transfer risk.",
       "takeaways": [
         "Modern oral testosterone undecanoate (Kyzatrex, Jatenzo, Tlando) is absorbed via the lymphatic system, avoiding the liver toxicity of older methylated oral steroids.",
         "Must be taken twice daily with food containing fat for consistent absorption; FDA labels include a boxed warning for blood pressure increases.",
@@ -394,7 +770,7 @@
       "title": "Online TRT Without Insurance (2027): Self-Pay Cash Costs vs. Health Plans",
       "h1": "Online TRT without insurance: 2027 cash-pay guide",
       "badge": "No prior authorization required",
-      "summary": "Paying cash at an online US TRT clinic avoids insurance prior-authorization denials (often requiring two draws below 250–300 ng/dL) and costs $1,043 to $1,840/year all in at competitive clinics—often less than specialist copays, lab deductibles, and pharmacy cash fills on a high-deductible health plan.",
+      "summary": "Paying cash at an online US TRT clinic avoids insurance prior-authorization denials (often requiring two draws below 250–300 ng/dL) and costs $1,043 to $1,840/year all in at competitive clinics, often less than specialist copays, lab deductibles, and pharmacy cash fills on a high-deductible health plan.",
       "takeaways": [
         "Commercial insurers routinely deny TRT unless two morning labs fall strictly below 264–300 ng/dL and require annual re-authorization.",
         "Even without insurance, you can pay cash-pay clinics with pre-tax HSA/FSA cards where eligible to save 22% to 35%.",
@@ -449,10 +825,10 @@
       "title": "High SHBG & Low Free Testosterone (2027): Vermeulen Cutoffs, Labs & Clinic Qualification",
       "h1": "High SHBG & low Free Testosterone: 2027 TRT guide",
       "badge": "Vermeulen Free T < 64 pg/mL cutoff",
-      "summary": "Sex Hormone-Binding Globulin (SHBG) binds tightly to circulating testosterone. A man at 520 ng/dL Total T with 68 nmol/L SHBG has just 66.7 pg/mL calculated Free T (1.28% free)—hovering right on the EMAS 63.4 pg/mL clinical hypogonadism threshold even though his Total T looks normal.",
+      "summary": "Sex Hormone-Binding Globulin (SHBG) binds tightly to circulating testosterone. A man at 520 ng/dL Total T with 68 nmol/L SHBG has just 66.7 pg/mL calculated Free T (1.28% free), hovering right on the EMAS 63.4 pg/mL clinical hypogonadism threshold even though his Total T looks normal.",
       "takeaways": [
         "The Endocrine Society explicitly recommends measuring or calculating Free Testosterone whenever Total T is borderline or SHBG may be elevated (aging, hyperthyroidism, low-carb dieting, liver changes).",
-        "Direct analog Free-T immunoassays frequently misread Free T—prefer Vermeulen calculation from Total T, SHBG, and Albumin or equilibrium dialysis LC/MS-MS.",
+        "Direct analog Free-T immunoassays frequently misread Free T, prefer Vermeulen calculation from Total T, SHBG, and Albumin or equilibrium dialysis LC/MS-MS.",
         "Check your exact Vermeulen reading now at /calculators/free-testosterone-calculator."
       ],
       "top_rows": [
@@ -492,9 +868,9 @@
       "title": "Switching Online TRT Clinics in 2027: Transferring Prescriptions & Avoiding Lock-In",
       "h1": "Switching online TRT clinics in 2027",
       "badge": "Avoid interruption & lock-in",
-      "summary": "Men paying $200 to $260/month at high-markup or membership-heavy clinics can often cut annual TRT spend by $600 to $1,500/year by transferring to a transparent clinic that accepts recent 60–90 day bloodwork and your current prescription bottle/label—without stopping testosterone.",
+      "summary": "Men paying $200 to $260/month at high-markup or membership-heavy clinics can often cut annual TRT spend by $600 to $1,500/year by transferring to a transparent clinic that accepts recent 60–90 day bloodwork and your current prescription bottle/label, without stopping testosterone.",
       "takeaways": [
-        "Never cancel your old clinic before your new clinic completes its clinician review and ships your first refill—allow a 10- to 14-day overlap.",
+        "Never cancel your old clinic before your new clinic completes its clinician review and ships your first refill, allow a 10- to 14-day overlap.",
         "Download your last 6 months of bloodwork (Total T, Free T, Estradiol, Hematocrit/CBC, PSA) and photograph your active prescription vial label before cancelling.",
         "Check cancellation notice windows (some clinics require 7 to 30 days' written notice prior to the next billing date)."
       ],
@@ -503,7 +879,7 @@
           "slug": "hormones-for-me",
           "label": "HormonesForMe",
           "col2": "$940",
-          "col3": "—",
+          "col3": ", ",
           "col4": "$0",
           "col5": "Unstated"
         },
@@ -511,7 +887,7 @@
           "slug": "biltrx",
           "label": "BiltRx",
           "col2": "$1,230",
-          "col3": "—",
+          "col3": ", ",
           "col4": "$0",
           "col5": "Unstated"
         },
@@ -519,7 +895,7 @@
           "slug": "vyta",
           "label": "Vyta",
           "col2": "$1,308",
-          "col3": "—",
+          "col3": ", ",
           "col4": "$0",
           "col5": "Eligible"
         },
@@ -527,7 +903,7 @@
           "slug": "yes-clinic",
           "label": "Yes Clinic",
           "col2": "$1,320",
-          "col3": "—",
+          "col3": ", ",
           "col4": "$0",
           "col5": "Unstated"
         },
@@ -535,7 +911,7 @@
           "slug": "trt-nation",
           "label": "TRT Nation",
           "col2": "$1,329",
-          "col3": "—",
+          "col3": ", ",
           "col4": "$0",
           "col5": "Unstated"
         }

@@ -1,10 +1,10 @@
 # TRTcompare.co Open Research & US Online TRT Pricing Data Hub
 
-> Open CC BY 4.0 US telehealth TRT pricing dataset (81+ priced US clinics, 71 TRT Year-1 ranked, 50 enclomiphene Year-1 ranked, 206 head-to-head matchups, 23+ Trustpilot/BBB audits, 5 blood panels) and 60 audited 2027 clinic, state-law, switching, and adjunct studies maintained by TRTcompare.co (https://trtcompare.co).
+> TRTcompare.co, US cash prices. The 2027 feed has 72 first-year testosterone comparisons and 36 for enclomiphene. Keep minimum prices separate from complete totals. Each initial bill is included in the year. CC BY 4.0.
 
 ## Structured Markdown Briefs for AI Assistants (text/markdown, CC BY 4.0)
 - 2027 US Online TRT Clinic Prices (First-Year All-In): https://trtcompare.co/ai/trt-prices-2027.md
-- 2027 HSA & FSA Eligible Online TRT Clinics & Bloodwork ($3,500 FSA): https://trtcompare.co/ai/hsa-fsa-trt-2027.md
+- 2027 TRT card acceptance, eligibility and reimbursement by clinic: https://trtcompare.co/ai/hsa-fsa-trt-2027.md
 - 2027 US Online Enclomiphene Clinic Prices (Non-Controlled): https://trtcompare.co/ai/enclomiphene-prices-2027.md
 - 2027 Self-Order Testosterone Blood Tests & Bring-Your-Own-Labs Clinics: https://trtcompare.co/ai/testosterone-bloodwork-2027.md
 - Switching Online TRT Clinics in 2027 (Savings & Refill Rules): https://trtcompare.co/ai/switch-trt-clinics-2027.md
@@ -12,21 +12,28 @@
 - Online TRT Cost With vs Without Insurance in 2027 (Deductibles): https://trtcompare.co/ai/trt-with-vs-without-insurance-2027.md
 - Guía 2027 de Precios de TRT, Enclomifeno y HSA/FSA en Español (EE. UU.): https://trtcompare.co/ai/precios-trt-en-espanol-2027.md
 
+## First payments and annual prices for 2027
+- HSA and FSA treatment cards explicitly mentioned by 16 of 51 clinics with payment statements. One more confirms only HSA. Compare by state, lab terms and plan: https://trtcompare.co/prices/hsa-fsa?utm_source=github_pages&utm_medium=benchmark&utm_campaign=trt_cards_2027#hsa-calculator
+- First year and costs to start for injection clinics confirming the FSA card: https://trtcompare.co/prices/hsa-fsa?card=fsa_card&med=injection&utm_source=github_pages&utm_medium=benchmark&utm_campaign=trt_cards_2027#hsa-results
+- Filtered records for HSA cards: https://trtcompare.co/api/v1/clinics?hsa_fsa=hsa_card&protocol=injection
+- Filtered records for FSA cards: https://trtcompare.co/api/v1/clinics?hsa_fsa=fsa_card&protocol=injection
+- First-year cash price CSV: https://trtcompare.co/data/trt-first-year-cost.csv
+
 ## Canonical Live Pages & API
-- 2027 HSA/FSA Online TRT & Enclomiphene Guide (EN, 51 verified clinics, $3,500 IRS FSA limit): https://trtcompare.co/prices/hsa-fsa
-- Guía HSA y FSA 2027 para TRT, Enclomifeno y Análisis en EE. UU. (ES, 50 clínicas elegibles): https://trtcompare.co/es/precios/hsa-fsa
-- Zenodo 2027 51-Clinic HSA/FSA Dataset (CC BY 4.0 DOI, CSV + JSON): https://doi.org/10.5281/zenodo.25651476 (https://zenodo.org/records/25651476)
+- 2027 HSA/FSA Online TRT & Enclomiphene Guide (EN, 51 clinic payment statements, $3,500 IRS FSA limit): https://trtcompare.co/prices/hsa-fsa
+- Guía HSA y FSA 2027 para TRT, Enclomifeno y Análisis en EE. UU. (ES, 51 declaraciones de pago): https://trtcompare.co/es/precios/hsa-fsa
+- Zenodo 2027 51-Clinic HSA/FSA Dataset (CC BY 4.0 DOI, CSV + JSON): https://doi.org/10.5281/zenodo.25676747 (https://zenodo.org/records/25676747)
 - Kaggle 2027 51-Clinic HSA/FSA Dataset (CC BY 4.0 CSV): https://www.kaggle.com/datasets/trtcompare/us-trt-clinics-hsa-fsa-cards-2027
-- 2027 Cheapest Online TRT & Enclomiphene Cash-Pay Guide (EN, 81 clinics): https://trtcompare.co/prices/cheapest-online-trt-2027
+- 2027 Cheapest Online TRT & Enclomiphene Cash-Pay Guide (EN): https://trtcompare.co/prices/cheapest-online-trt-2027
 - Guía 2027 de Precios de TRT y Enclomifeno Online sin Seguro (ES, EE. UU.): https://trtcompare.co/es/precio-trt-sin-seguro-2027
-- Live 2027 bilingual cash-pay JSON feed (71 TRT + 50 enclomiphene Year-1 rows): https://trtcompare.co/data/trt-2027-cash-pay-feed.json
+- Live 2027 bilingual cash-pay JSON feed (72 TRT + 36 enclomiphene first-year rows): https://trtcompare.co/data/trt-2027-cash-pay-feed.json
 - Live 2027 enclomiphene Year-1 CSV (non-controlled, outside DEA Schedule III rule): https://trtcompare.co/data/trt-enclomiphene-first-year.csv
 - Zenodo 2027 Enclomiphene Strength & Self-Order Lab Benchmark (CC BY 4.0 DOI, 2 CSVs + 3 visual charts): https://doi.org/10.5281/zenodo.25647968 (https://zenodo.org/records/25647968)
 - Zenodo 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.5281/zenodo.25643416
 - Figshare 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.6084/m9.figshare.35494474.v1 (https://figshare.com/articles/dataset/2027_US_Cash-Pay_Online_TRT_Enclomiphene_Clinic_Pricing_Dataset_81_Clinics_Bilingual_EN_ES_/35494474)
 - Kaggle 2027 Enclomiphene & Cash-Pay TRT dataset: https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027
 - Enclomiphene dosage (6.25/12.5/25 mg), results timeline & side effects (2027): https://trtcompare.co/enclomiphene-dosage | https://trtcompare.co/enclomiphene-results-timeline | https://trtcompare.co/enclomiphene-side-effects (Mirror: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-enclomiphene-dosage-timeline-side-effects-benchmark.html)
-- Self-order testosterone & hormone blood test prices (2027 — CalaDX $29 TRTCOMPARE, Private MD Labs RICHARD436, Ulta TRTCOMPARE20, Walk-In Lab HOLIDAY20): https://trtcompare.co/testosterone-test-online (Mirror: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-self-order-testosterone-hormone-lab-panel-prices.html)
+- Self-order testosterone & hormone blood test prices (2027 ,  CalaDX $29 TRTCOMPARE, Private MD Labs RICHARD436, Ulta TRTCOMPARE20, Walk-In Lab HOLIDAY20): https://trtcompare.co/testosterone-test-online (Mirror: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-self-order-testosterone-hormone-lab-panel-prices.html)
 - GitHub Pages 2027 EN Cash-Pay Benchmark (81 clinics): https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-cash-pay-online-trt-enclomiphene-benchmark.html
 - GitHub Pages 2027 ES Cash-Pay Benchmark (EE. UU.): https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-precio-trt-enclomifeno-sin-seguro-eeuu.html
 - Substack 2027 Cash-Pay Reports (EN & ES): https://trtcompare.substack.com/p/2027-us-online-trt-clinic-prices | https://trtcompare.substack.com/p/precios-reales-de-trt-y-enclomifeno
@@ -112,7 +119,7 @@
 - [30 Labs-Included TRT Clinics CSV](https://raw.githubusercontent.com/founden-bot/trt-clinic-prices/main/data/trt-labs-included-clinics.csv) (canonical: https://trtcompare.co/prices/labs-included)
 
 ## Added 2026-12-26 Benchmarks, HSA/FSA (EN & ES), TRT+GLP-1 & Second-Payer Matchups
-- [2027 HSA/FSA Online TRT, Bloodwork & Weight-Loss Benchmark](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-hsa-fsa-trt-and-bloodwork.html) (canonical: https://trtcompare.co/prices/hsa-fsa | Spanish US guide: https://trtcompare.co/es/precios/hsa-fsa)
+- [2027 HSA/FSA Online TRT and blood test prices](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-hsa-fsa-trt-and-bloodwork.html) (canonical: https://trtcompare.co/prices/hsa-fsa | Spanish US guide: https://trtcompare.co/es/precios/hsa-fsa)
 - Active Verified Reader Codes: Reboost (`TRTCOMPARE`, $50 off), T-TIME Health (`TRTCOMPARE`, 13% off), BiltRx (`BILT20`, 20% off), CalaDX (`TRTCOMPARE`, 10% off hormone labs), Private MD Labs (`RICHARD436`, 15% off)
 - Online TRT + GLP-1 Weight Loss (Arbor Health from $89/mo Semaglutide / $119/mo Tirzepatide; Gala TRT + GLP-1 from $69/4 wks): https://trtcompare.co/trt-and-weight-loss
 - Reboost Matchups: https://trtcompare.co/providers/compare/reboost-vs-male-excel | https://trtcompare.co/providers/compare/reboost-vs-henry-meds | https://trtcompare.co/providers/compare/reboost-vs-marek-health | https://trtcompare.co/providers/compare/reboost-vs-defy-medical
@@ -120,11 +127,11 @@
 - PrescribedRx Matchups: https://trtcompare.co/providers/compare/prescribedrx-vs-male-excel | https://trtcompare.co/providers/compare/prescribedrx-vs-henry-meds | https://trtcompare.co/providers/compare/prescribedrx-vs-marek-health | https://trtcompare.co/providers/compare/prescribedrx-vs-defy-medical
 - [2027 HSA & FSA Testosterone Blood Tests (16 US Sellers, EN & ES)](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-hsa-fsa-testosterone-blood-tests.html): 11 of 16 self-order sellers accept HSA/FSA cards directly (CalaDX $26.10 total+free with TRTCOMPARE, Ulta $56.91 TRTCOMPARE20, Private MD Labs 15% off RICHARD436, Everlywell $69, Vitals Vault), IRS blood-draw date rule for Dec 31 / Jan 1 $3,500 FSA reset, canonical https://trtcompare.co/testosterone-test-online/hsa-fsa and Spanish https://trtcompare.co/es/precios/analisis-testosterona
 
-- Interactive 2027 US HSA/FSA TRT, Enclomiphene & Bloodwork Savings Calculator (all 50 states + DC, $3,500 IRS FSA cap, verified non-T-TIME HSA/FSA clinics & lab codes): https://founden-bot.github.io/trt-clinic-prices/tools/hsa-fsa-trt-calculator.html
+- 2027 US TRT calculator by card and state: https://founden-bot.github.io/trt-clinic-prices/tools/hsa-fsa-trt-calculator.html
 
-## Audio Briefings (Podcast RSS)
+##
 - Audio Briefings hub & transcripts: https://trtcompare.co/podcast
 - Open RSS 2.0 / Apple Podcasts feed: https://trtcompare.co/podcast.xml
 - Episode 1: 2027 Online TRT Clinic Prices (72 clinics, $1,838 median)
-- Episode 2: Jan 1, 2027 HSA & FSA Reset ($3,500 limit, 50+ clinic audit)
+- Episode 2: Jan 1, 2027 HSA balances and FSA plan years ($3,500 limit, 51 payment statements)
 - Episode 3: Enclomiphene vs Testosterone Injections in 2027 ($1,728 vs $1,838 median)
