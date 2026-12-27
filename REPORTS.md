@@ -2,6 +2,12 @@
 
 Everything [TRTcompare.co](https://trtcompare.co) has published from this dataset, each as it stood on its own date. Today's prices are in the [README](README.md) and at https://trtcompare.co/prices.
 
+## December 27, 2026 revision for 2027
+
+The [bilingual price archive](https://doi.org/10.5281/zenodo.25677870) covers 79 distinct clinics. Complete first-year prices are available for 41 of 72 testosterone clinics and 24 of 50 enclomiphene clinics. The other rows are lower bounds. Earlier snapshots include some of those lower bounds in the rankings.
+
+The [clinic payment archive](https://doi.org/10.5281/zenodo.25676747) separates explicit card acceptance from general payment statements and reimbursement. The [clinic comparison](https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees#hsa-results) lets you filter by state, treatment and card.
+
 ## 2027 Cash-Pay Online TRT & Enclomiphene Dataset Release (2026-12-25)
 
 - Archived on Zenodo (CC BY 4.0): DOI [10.5281/zenodo.25643416](https://doi.org/10.5281/zenodo.25643416) — 81 US cash-pay clinics (71 TRT Year-1 rows, 50 enclomiphene Year-1 rows).

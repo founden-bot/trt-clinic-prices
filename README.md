@@ -546,7 +546,7 @@ The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs
 ### Published 2027 Mirrors & Distribution
 - **Substack (2027 Cash-Pay Report):** https://trtcompare.substack.com/p/2027-us-online-trt-clinic-prices
 - **Dev.to (Open-Data & MCP Walkthrough):** https://dev.to/trtcompare/comparing-81-us-online-trt-enclomiphene-clinics-in-2027-open-json-csv-feeds-and-remote-mcp-server-1epp
-- **Zenodo Archive (CC BY 4.0):** https://doi.org/10.5281/zenodo.25643416
+- **Zenodo Archive (CC BY 4.0):** https://doi.org/10.5281/zenodo.25677870
 - **Figshare Archive (CC BY 4.0):** https://doi.org/10.6084/m9.figshare.35494474.v1
 - **Kaggle 2027 Enclomiphene & TRT Dataset:** https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027
 - **Pinterest 2027 Price-Gap Video Pins (EN & ES):** https://www.pinterest.com/pin/260645897182907227/ · https://www.pinterest.com/pin/260645897182907416/
@@ -563,7 +563,7 @@ Information only, not medical advice.
 ## 2027 Verified Video & Research Channels
 
 - **Interactive 2027 Cash-Pay Benchmarks (GitHub Pages):** [English](https://founden-bot.github.io/trt-clinic-prices/) · [Español (EE. UU.)](https://founden-bot.github.io/trt-clinic-prices/es/)
-- **Open Research Archives (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25643416](https://zenodo.org/records/25643416) · [Figshare DOI 10.6084/m9.figshare.35494474.v1](https://doi.org/10.6084/m9.figshare.35494474.v1) · [Kaggle 2027 Enclomiphene & Cash-Pay TRT](https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027)
+- **Open Research Archives (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25677870](https://zenodo.org/records/25677870) · [Historical Figshare v1 with minimums, DOI 10.6084/m9.figshare.35494474.v1](https://doi.org/10.6084/m9.figshare.35494474.v1) · [Kaggle 2027 Enclomiphene & Cash-Pay TRT](https://www.kaggle.com/datasets/trtcompare/us-enclomiphene-clinic-prices-2027)
 - **Developer & Technical Reports:** [Dev.to Python/JSON 81-Clinic Price-Gap Analysis](https://dev.to/trtcompare/advertised-monthly-vs-real-year-1-cash-cost-of-online-trt-in-2027-python-json-analysis-of-81-us-4dcg) · [Substack Publication & Notes](https://substack.com/profile/588397443-trtcompareco/note/c-422338506)
 - **2027 Short Video Breakdowns:** [Bluesky EN](https://bsky.app/profile/trtcompare.co/post/3n5k3747nws2z) · [Bluesky ES](https://bsky.app/profile/trtcompare.co/post/3n5k3d5nkxc25) · [X @trtcompare_co](https://x.com/trtcompare_co/status/2136654232585687519) · [Pinterest Switching Savings Pin](https://www.pinterest.com/pin/260645897182909828/)
 
