@@ -8,6 +8,8 @@ How much does compounded enclomiphene cost per month online, and which clinics p
 
 Enclomiphene, a month with any membership the clinic requires: 28 quotes, lowest $66, 25th percentile $99, median $144, 75th percentile $162, highest $213. 31 clinics quote it. The lowest is GoProLean at $66.33 a month (3-month plan). 4 more quotes (BiltRx, Talon Wellness, TRT Kingdom, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $108 a month.
 
+With our readers’ code TRTCOMPARE at checkout, plain enclomiphene tablets at T·TIME cost $180.09 for the first 90 days instead of $207, about $60 a month on that first order, before its first blood test (all 50 states). Read December 28, 2026.
+
 Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them.
 
 ## The benchmark
