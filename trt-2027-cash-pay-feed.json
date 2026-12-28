@@ -21,9 +21,9 @@
       "states_url": "https://trtcompare.co/prices/states",
       "telehealth_rule_url": "https://trtcompare.co/trt-telehealth-rule",
       "enclomiphene_fda_url": "https://trtcompare.co/enclomiphene-fda-status",
-      "summary": "TRTcompare.co found complete first-year TRT prices at 41 of 72 US clinics. NRG Clinic (18 states only) has the lowest total at $1,244, including lab work and fees. For enclomiphene, GoProLean is lowest at $796 among 24 complete prices. We exclude minimums and plans with missing charges from both comparisons.",
+      "summary": "TRTcompare.co found complete first-year TRT prices at 41 of 72 US clinics. NRG Clinic (18 states only) has the lowest total at $1,244, including lab work and fees. For enclomiphene, GoProLean is lowest at $796 among 23 complete prices. We exclude minimums and plans with missing charges from both comparisons.",
       "trt_complete_years": 41,
-      "enclomiphene_complete_years": 24,
+      "enclomiphene_complete_years": 23,
       "trt_clinics_ranked": 72,
       "enclomiphene_clinics_ranked": 50,
       "cheapest_trt_year_1": {
@@ -68,7 +68,7 @@
         "reader_code": null,
         "page": "https://trtcompare.co/providers/goprolean"
       },
-      "median_enclomiphene_year_1_usd": 1838,
+      "median_enclomiphene_year_1_usd": 1837,
       "dea_2027_telemedicine_rule": {
         "effective_date": "2027-01-01",
         "bridge_end_date": "2027-08-15",
@@ -95,7 +95,7 @@
         },
         {
           "question": "What is the cheapest online enclomiphene clinic in 2027 all-in?",
-          "answer": "Of 50 clinics with an enclomiphene price, 24 publish a complete first year. The lowest totals are GoProLean ($796), UVG Health ($1,196), TRT Kingdom ($1,296). The median among complete prices is $1,838. Compounded enclomiphene is not FDA-approved.",
+          "answer": "Of 50 clinics with an enclomiphene price, 23 publish a complete first year. The lowest totals are GoProLean ($796), UVG Health ($1,196), TRT Kingdom ($1,296). The median among complete prices is $1,837. Compounded enclomiphene is not FDA-approved.",
           "url": "https://trtcompare.co/prices/enclomiphene"
         },
         {
@@ -129,15 +129,15 @@
       "labs_url": "https://trtcompare.co/es/precios/analisis-testosterona",
       "telehealth_rule_url": "https://trtcompare.co/es/precios/regla-telemedicina",
       "states_url": "https://trtcompare.co/es/estados",
-      "summary": "TRTcompare.co encontró precios completos del primer año de TRT en 41 de 72 clínicas de EE. UU. El más bajo es $1,244 en NRG Clinic, con análisis y cuotas. Para el enclomifeno, GoProLean tiene el precio más bajo, $796, entre 24 clínicas con precios completos. Excluimos los precios mínimos y los planes con gastos sin confirmar. Verifique la disponibilidad en su estado.",
+      "summary": "TRTcompare.co encontró precios completos del primer año de TRT en 41 de 72 clínicas de EE. UU. El más bajo es $1,244 en NRG Clinic, con análisis y cuotas. Para el enclomifeno, GoProLean tiene el precio más bajo, $796, entre 23 clínicas con precios completos. Excluimos los precios mínimos y los planes con gastos sin confirmar. Verifique la disponibilidad en su estado.",
       "trt_complete_years": 41,
-      "enclomiphene_complete_years": 24,
+      "enclomiphene_complete_years": 23,
       "trt_clinics_ranked": 72,
       "enclomiphene_clinics_ranked": 50,
       "cheapest_trt_year_1_usd": 1244,
       "median_trt_year_1_usd": 1840,
       "cheapest_enclomiphene_year_1_usd": 796,
-      "median_enclomiphene_year_1_usd": 1838,
+      "median_enclomiphene_year_1_usd": 1837,
       "priority_states": [
         {
           "code": "TX",
@@ -283,7 +283,7 @@
         },
         {
           "question": "¿Cuánto cuesta el enclomifeno online durante el primer año sin seguro en 2027?",
-          "answer": "Entre 24 clínicas con precios completos, los totales más bajos del primer año son GoProLean ($796), UVG Health ($1,196) y TRT Kingdom ($1,296). La mediana es $1,838. El enclomifeno compuesto no está aprobado por la FDA.",
+          "answer": "Entre 23 clínicas con precios completos, los totales más bajos del primer año son GoProLean ($796), UVG Health ($1,196) y TRT Kingdom ($1,296). La mediana es $1,837. El enclomifeno compuesto no está aprobado por la FDA.",
           "url": "https://trtcompare.co/es/precios/enclomifeno"
         },
         {
@@ -4006,7 +4006,7 @@
       "source_url": "https://uvghealth.com/products/enclomiphene",
       "trtcompare_page": "https://trtcompare.co/providers/uvg-health",
       "cost_to_start_usd": 299,
-      "cost_to_start_with_accepted_labs_usd": 299,
+      "cost_to_start_with_accepted_labs_usd": null,
       "start_breakdown": "$299 plan + no extra intake lab charge",
       "start_unconfirmed": null,
       "start_is_minimum": false,
@@ -4671,46 +4671,6 @@
     },
     {
       "rank": 26,
-      "clinic": "StackMD",
-      "first_year_cost_usd": 1788,
-      "all_in_monthly_usd": 149,
-      "starting_price": "yes",
-      "advertised_price": "$149/mo",
-      "medicine_usd": 1788,
-      "membership_usd": 0,
-      "labs_usd": 0,
-      "fees_usd": 0,
-      "labs_included": "yes",
-      "not_priced": "whether blood tests are included in the $149 a month",
-      "fda_approved": "no",
-      "controlled_substance": "no",
-      "hsa_fsa_eligible": "yes",
-      "states_served": "every state but Alabama",
-      "trustpilot_score": null,
-      "trustpilot_reviews": null,
-      "bbb_rating": null,
-      "clean_public_record": "no",
-      "reader_code": null,
-      "reader_offer": null,
-      "checked_on": "2026-12-25",
-      "source_url": "https://stackmdhealth.com/product/enclomiphene/",
-      "trtcompare_page": "https://trtcompare.co/providers/stackmd",
-      "cost_to_start_usd": 447,
-      "cost_to_start_with_accepted_labs_usd": null,
-      "start_breakdown": "$447 plan + no extra intake lab charge",
-      "start_unconfirmed": null,
-      "start_is_minimum": false,
-      "first_year_is_minimum": true,
-      "hsa_fsa_evidence": {
-        "status": "eligible",
-        "cards_stated": null,
-        "wording": "Possible eligibility",
-        "quote": "FSA & HSA Eligible",
-        "checked_on": "2026-12-25"
-      }
-    },
-    {
-      "rank": 27,
       "clinic": "PrescribedRx",
       "first_year_cost_usd": 1824,
       "all_in_monthly_usd": 152,
@@ -4750,7 +4710,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 27,
       "clinic": "Taurus Meds",
       "first_year_cost_usd": 1837,
       "all_in_monthly_usd": 153,
@@ -4784,7 +4744,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 29,
+      "rank": 28,
       "clinic": "Gala",
       "first_year_cost_usd": 1838,
       "all_in_monthly_usd": 153,
@@ -4824,7 +4784,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 29,
       "clinic": "GobyMeds",
       "first_year_cost_usd": 1852,
       "all_in_monthly_usd": 154,
@@ -4864,7 +4824,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 30,
       "clinic": "VevaMD",
       "first_year_cost_usd": 1887,
       "all_in_monthly_usd": 157,
@@ -4904,7 +4864,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 31,
       "clinic": "Healthspan",
       "first_year_cost_usd": 1908,
       "all_in_monthly_usd": 159,
@@ -4938,7 +4898,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 33,
+      "rank": 32,
       "clinic": "NRG Clinic",
       "first_year_cost_usd": 1917,
       "all_in_monthly_usd": 160,
@@ -4978,7 +4938,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 33,
       "clinic": "AlphaMD",
       "first_year_cost_usd": 1957,
       "all_in_monthly_usd": 163,
@@ -5018,7 +4978,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 34,
       "clinic": "Fridays",
       "first_year_cost_usd": 2028,
       "all_in_monthly_usd": 169,
@@ -5058,7 +5018,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 35,
       "clinic": "Nu Image Medical",
       "first_year_cost_usd": 2046,
       "all_in_monthly_usd": 171,
@@ -5098,7 +5058,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 36,
       "clinic": "Hone Health",
       "first_year_cost_usd": 2169,
       "all_in_monthly_usd": 181,
@@ -5138,7 +5098,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 37,
       "clinic": "Male Excel",
       "first_year_cost_usd": 2187,
       "all_in_monthly_usd": 182,
@@ -5176,6 +5136,40 @@
         "quote": "Hormone Replacement Therapy may be eligible for reimbursement with a flexible spending account (FSA), health savings account (HSA) or a health reimbursement arrangement (HRA).",
         "checked_on": "2026-11-22"
       }
+    },
+    {
+      "rank": 38,
+      "clinic": "Tuyo Health",
+      "first_year_cost_usd": 2380,
+      "all_in_monthly_usd": 198,
+      "starting_price": "yes",
+      "advertised_price": "$185/mo",
+      "medicine_usd": 2220,
+      "membership_usd": 0,
+      "labs_usd": 160,
+      "fees_usd": 0,
+      "labs_included": "no",
+      "not_priced": "any tests after the second panel",
+      "fda_approved": "no",
+      "controlled_substance": "no",
+      "hsa_fsa_eligible": "no",
+      "states_served": "20 states",
+      "trustpilot_score": 4.5,
+      "trustpilot_reviews": 101,
+      "bbb_rating": "A",
+      "clean_public_record": "no",
+      "reader_code": null,
+      "reader_offer": null,
+      "checked_on": "2026-12-23",
+      "source_url": "https://www.tuyohealth.com/enclomiphene",
+      "trtcompare_page": "https://trtcompare.co/providers/tuyo-health",
+      "cost_to_start_usd": 265,
+      "cost_to_start_with_accepted_labs_usd": null,
+      "start_breakdown": "$185 plan + $80 initial labs",
+      "start_unconfirmed": null,
+      "start_is_minimum": false,
+      "first_year_is_minimum": true,
+      "hsa_fsa_evidence": null
     },
     {
       "rank": 39,
@@ -5333,40 +5327,6 @@
     },
     {
       "rank": 43,
-      "clinic": "Tuyo Health",
-      "first_year_cost_usd": 2540,
-      "all_in_monthly_usd": 212,
-      "starting_price": "no",
-      "advertised_price": "$185/mo",
-      "medicine_usd": 2220,
-      "membership_usd": 0,
-      "labs_usd": 320,
-      "fees_usd": 0,
-      "labs_included": "no",
-      "not_priced": null,
-      "fda_approved": "no",
-      "controlled_substance": "no",
-      "hsa_fsa_eligible": "no",
-      "states_served": "20 states",
-      "trustpilot_score": 4.5,
-      "trustpilot_reviews": 101,
-      "bbb_rating": "A",
-      "clean_public_record": "no",
-      "reader_code": null,
-      "reader_offer": null,
-      "checked_on": "2026-12-23",
-      "source_url": "https://www.tuyohealth.com/enclomiphene",
-      "trtcompare_page": "https://trtcompare.co/providers/tuyo-health",
-      "cost_to_start_usd": 265,
-      "cost_to_start_with_accepted_labs_usd": null,
-      "start_breakdown": "$185 plan + $80 initial labs",
-      "start_unconfirmed": null,
-      "start_is_minimum": false,
-      "first_year_is_minimum": false,
-      "hsa_fsa_evidence": null
-    },
-    {
-      "rank": 44,
       "clinic": "Fountain TRT",
       "first_year_cost_usd": 2594,
       "all_in_monthly_usd": 216,
@@ -5400,7 +5360,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 45,
+      "rank": 44,
       "clinic": "OT Health",
       "first_year_cost_usd": 2675,
       "all_in_monthly_usd": 223,
@@ -5434,7 +5394,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 46,
+      "rank": 45,
       "clinic": "Ascend Vitality",
       "first_year_cost_usd": 1188,
       "all_in_monthly_usd": 99,
@@ -5474,7 +5434,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 46,
       "clinic": "Matrix Reformed",
       "first_year_cost_usd": 1188,
       "all_in_monthly_usd": 99,
@@ -5508,7 +5468,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 48,
+      "rank": 47,
       "clinic": "ARSYNL Rx",
       "first_year_cost_usd": 1548,
       "all_in_monthly_usd": 129,
@@ -5540,6 +5500,46 @@
       "start_is_minimum": null,
       "first_year_is_minimum": true,
       "hsa_fsa_evidence": null
+    },
+    {
+      "rank": 48,
+      "clinic": "StackMD",
+      "first_year_cost_usd": 1788,
+      "all_in_monthly_usd": 149,
+      "starting_price": "yes",
+      "advertised_price": "$149/mo",
+      "medicine_usd": 1788,
+      "membership_usd": 0,
+      "labs_usd": 0,
+      "fees_usd": 0,
+      "labs_included": "no",
+      "not_priced": "labs",
+      "fda_approved": "no",
+      "controlled_substance": "no",
+      "hsa_fsa_eligible": "yes",
+      "states_served": "every state but Alabama",
+      "trustpilot_score": null,
+      "trustpilot_reviews": null,
+      "bbb_rating": null,
+      "clean_public_record": "no",
+      "reader_code": null,
+      "reader_offer": null,
+      "checked_on": "2026-12-25",
+      "source_url": "https://stackmdhealth.com/product/enclomiphene/",
+      "trtcompare_page": "https://trtcompare.co/providers/stackmd",
+      "cost_to_start_usd": null,
+      "cost_to_start_with_accepted_labs_usd": null,
+      "start_breakdown": null,
+      "start_unconfirmed": "Initial lab price unconfirmed",
+      "start_is_minimum": null,
+      "first_year_is_minimum": true,
+      "hsa_fsa_evidence": {
+        "status": "eligible",
+        "cards_stated": null,
+        "wording": "Possible eligibility",
+        "quote": "FSA & HSA Eligible",
+        "checked_on": "2026-12-25"
+      }
     },
     {
       "rank": 49,

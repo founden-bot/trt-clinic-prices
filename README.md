@@ -1,8 +1,28 @@
 # US online TRT prices for 2027, including labs and fees
 
-Of 72 US online TRT clinics, 41 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,840. The other 31 are minimums because charges are unpriced or the price can vary. Of 50 enclomiphene clinics, 24 have complete first-year prices. GoProLean has the lowest at $796. The 36 clinics with known initial bills are a separate comparison.
+Of 72 US online TRT clinics, 41 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,840. The other 31 are minimums because charges are unpriced or the price can vary. Of 50 enclomiphene clinics, 23 have complete first-year prices. GoProLean has the lowest at $796. The 35 clinics with known initial bills are a separate comparison.
 
 Some of the links are from our partners. We might earn a commission if you click one.
+
+## Which US clinics take HSA or FSA cards for enclomiphene, and what is due up front?
+
+Nine clinics in TRTcompare.co’s December 28, 2026 comparison explicitly accept both cards. These are standard first bills if prescribed, before promotions. A licensed clinician reviews your history and any required labs to decide whether to prescribe. Compounded enclomiphene is not FDA-approved.
+
+[Compare FSA card prices](https://trtcompare.co/prices/enclomiphene?utm_source=trt_guide&utm_medium=readme&utm_campaign=jan27-costs&payment=fsa#prices) · [Compare HSA card prices](https://trtcompare.co/prices/enclomiphene?utm_source=trt_guide&utm_medium=readme&utm_campaign=jan27-costs&payment=hsa#prices) · [Check prices with existing labs](https://trtcompare.co/prices/enclomiphene?utm_source=trt_guide&utm_medium=readme&utm_campaign=jan27-costs&payment=own#prices)
+
+- **NRG Clinic, $214**. $135 for one month and $79 for initial labs. Available in 18 states.
+- **Hone Health, from $222**. $42 for medication, $135 for the monthly membership and $45 for labs. The dose can change the price.
+- **VevaMD, $248**. $149 for one month and $99 for setup. Labs included.
+- **UVG Health, $299**. $299 for three months. Bloodwork is optional and separately priced.
+- **TestDepot, $318**. $199 for one month and $119 for initial labs. Florida only.
+- **Forva Health, $406**. $327 for 12 weeks and $79 for labs. Accepted outside results can bring the first bill down to $327.
+- **GobyMeds, $464**. $349 for three months and $115 for the first panel. Another $115 panel is required every 90 days.
+- **Gala, $497**. $447 for three months and $50 for initial labs. The fee still applies if the clinic accepts your results.
+- **Affinity Whole Health, first bill unconfirmed**. The published rate is $99 a month on a three-month plan. Confirm the first bill and any later lab charges.
+
+Vita Bella Health confirms HSA cards for medication only. Its $317 starting estimate includes $129 for the plan, $99 for the visit and $89 for labs, before shipping. Lab prices vary by state. Confirm which charges your plan covers.
+
+GoProLean lists $199 for three months including required bloodwork. It mentions HSA/FSA eligibility without confirming card payment. For January care, check the service dates against your health FSA plan year and ask for an itemized receipt. HSA balances carry over.
 
 ## Which online TRT clinic fits you?
 
@@ -123,7 +143,7 @@ You pay your plan's full price for the medicine and visits until the deductible 
 
 ## How much does enclomiphene cost online?
 
-Of 50 clinics with annual enclomiphene prices, 24 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
+Of 50 clinics with annual enclomiphene prices, 23 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
 ## Which online TRT clinics serve all 50 states?
 
@@ -602,6 +622,6 @@ Short 2-minute spoken summaries of our 2027 US TRT clinic price audit, January 1
 
 ## 2027 Machine-Readable CSV Datasets (Verified Dec 26, 2026)
 
-- [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) ,  36 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
+- [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) ,  35 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
 - [Annual TRT prices and initial payments](data/trt-first-year-2027.csv) for 72 clinics. The 41 complete years are ordered by annual cost, followed by 31 minimums.
 - [Audio Briefings Podcast RSS](https://trtcompare.co/podcast.xml) ,  3 concise spoken 2027 TRT & HSA/FSA price briefings ([episode index](https://trtcompare.co/podcast?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).

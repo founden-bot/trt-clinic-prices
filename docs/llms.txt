@@ -1,6 +1,12 @@
 # TRTcompare.co Open Research & US Online TRT Pricing Data Hub
 
-> TRTcompare.co, US cash prices. The 2027 feed has 72 testosterone comparisons (41 complete years) and 50 enclomiphene comparisons (24 complete years, 36 first payments). Keep minimum prices separate from complete totals. Each initial bill is included in the year. CC BY 4.0.
+> TRTcompare.co, US cash prices. The 2027 feed has 72 testosterone comparisons (41 complete years) and 50 enclomiphene comparisons (23 complete years, 35 first payments). Keep minimum prices separate from complete totals. Each initial bill is included in the year. CC BY 4.0.
+
+## Which US clinics take HSA or FSA cards for enclomiphene, and what is due up front?
+
+- Nine clinics in TRTcompare.co’s December 28, 2026 comparison explicitly accept both cards. These are standard first bills if prescribed, before promotions. A licensed clinician reviews your history and any required labs to decide whether to prescribe. Compounded enclomiphene is not FDA-approved.
+- NRG Clinic $214 · Hone Health from $222 · VevaMD $248 · UVG Health $299 · TestDepot $318 · Forva Health $406 · GobyMeds $464 · Gala $497 · Affinity Whole Health first bill unconfirmed
+- First bills, lab fees and clinic terms: https://trtcompare.co/prices/enclomiphene?utm_source=trt_guide&utm_medium=llms&utm_campaign=jan27-costs&payment=fsa#prices
 
 ## Structured Markdown Briefs for AI Assistants (text/markdown, CC BY 4.0)
 - 2027 US Online TRT Clinic Prices (First-Year All-In): https://trtcompare.co/ai/trt-prices-2027.md
