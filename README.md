@@ -1,6 +1,6 @@
 # US online TRT prices for 2027, including labs and fees
 
-Of 72 US online TRT clinics, 41 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,840. The other 31 are minimums because charges are unpriced or the price can vary. Of 50 enclomiphene clinics, 23 have complete first-year prices. GoProLean has the lowest at $796. The 35 clinics with known initial bills are a separate comparison.
+Of 72 US online TRT clinics, 41 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,840. The other 31 are minimums because charges are unpriced or the price can vary. Of 50 enclomiphene clinics, 24 have complete first-year prices. GoProLean has the lowest at $796. The 36 clinics with known initial bills are a separate comparison.
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
@@ -23,6 +23,14 @@ Nine clinics in TRTcompare.co’s December 28, 2026 comparison explicitly accept
 Vita Bella Health confirms HSA cards for medication only. Its $317 starting estimate includes $129 for the plan, $99 for the visit and $89 for labs, before shipping. Lab prices vary by state. Confirm which charges your plan covers.
 
 GoProLean lists $199 for three months including required bloodwork. It mentions HSA/FSA eligibility without confirming card payment. For January care, check the service dates against your health FSA plan year and ask for an itemized receipt. HSA balances carry over.
+
+## How much does enclomiphene with tadalafil cost?
+
+T·TIME lists CHARGE gum at $207 for 90 days. With code TRTCOMPARE, the first order is $180.09 with accepted labs, $229.09 with a Quest panel where available or $259.09 with a home kit. Strut Mojo starts at $79 for 30 days with accepted labs or $168 with a new panel.
+
+Hims starts at $98 a month including Care+. Check how many months of pills you pay for upfront. Rugiet lists $627 for three months with tadalafil. These prescription products differ in strength and ingredients. The compounded combinations are not FDA-approved. Do not take tadalafil with nitrates or riociguat.
+
+[Compare enclomiphene options and test costs](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=referral&utm_campaign=enclo-pair) (Dec 28, 2026).
 
 ## Which online TRT clinic fits you?
 
@@ -143,7 +151,7 @@ You pay your plan's full price for the medicine and visits until the deductible 
 
 ## How much does enclomiphene cost online?
 
-Of 50 clinics with annual enclomiphene prices, 23 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
+Of 50 clinics with annual enclomiphene prices, 24 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
 ## Which online TRT clinics serve all 50 states?
 
@@ -396,7 +404,7 @@ More on Nuform Health: [is it legit](https://trtcompare.co/providers/nuform-heal
 
 ### How much does Rugiet TRT cost per month?
 
-[Rugiet](https://trtcompare.co/providers/rugiet) TRT costs from $139 a month: testosterone cypionate injections. A first year starts at $1,717, counting $49 of labs. Enclomiphene there is $99 a month. Compounded medicines are not FDA-approved. Read on Rugiet's site, Dec 22, 2026. Trustpilot 4.3 (1,903 reviews) · BBB A+.
+[Rugiet](https://trtcompare.co/providers/rugiet) TRT costs from $139 a month: testosterone cypionate injections. A first year starts at $1,717, counting $49 of labs. The first three months of enclomiphene cost $597 alone or $627 with tadalafil. The $79 lab payment counts toward that price if prescribed. Rugiet’s billing guide lists $99 a month for a full year of enclomiphene alone after review. Confirm the plan before paying for labs. Compounded medicines are not FDA-approved. TRT prices checked Dec 22, 2026, enclomiphene prices Dec 28, 2026. Trustpilot 4.3 (1,903 reviews) · BBB A+.
 
 More on Rugiet: [is it legit](https://trtcompare.co/providers/rugiet/legit), [reviews](https://trtcompare.co/providers/rugiet/reviews), [promo code](https://trtcompare.co/providers/rugiet/promo-code), [alternatives](https://trtcompare.co/providers/rugiet/alternatives), [how to cancel](https://trtcompare.co/providers/rugiet/cancel), [states served](https://trtcompare.co/providers/rugiet/states).
 
@@ -622,6 +630,6 @@ Short 2-minute spoken summaries of our 2027 US TRT clinic price audit, January 1
 
 ## 2027 Machine-Readable CSV Datasets (Verified Dec 26, 2026)
 
-- [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) ,  35 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
+- [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) ,  36 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
 - [Annual TRT prices and initial payments](data/trt-first-year-2027.csv) for 72 clinics. The 41 complete years are ordered by annual cost, followed by 31 minimums.
 - [Audio Briefings Podcast RSS](https://trtcompare.co/podcast.xml) ,  3 concise spoken 2027 TRT & HSA/FSA price briefings ([episode index](https://trtcompare.co/podcast?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).

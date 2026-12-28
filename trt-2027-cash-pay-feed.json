@@ -21,9 +21,9 @@
       "states_url": "https://trtcompare.co/prices/states",
       "telehealth_rule_url": "https://trtcompare.co/trt-telehealth-rule",
       "enclomiphene_fda_url": "https://trtcompare.co/enclomiphene-fda-status",
-      "summary": "TRTcompare.co found complete first-year TRT prices at 41 of 72 US clinics. NRG Clinic (18 states only) has the lowest total at $1,244, including lab work and fees. For enclomiphene, GoProLean is lowest at $796 among 23 complete prices. We exclude minimums and plans with missing charges from both comparisons.",
+      "summary": "TRTcompare.co found complete first-year TRT prices at 41 of 72 US clinics. NRG Clinic (18 states only) has the lowest total at $1,244, including lab work and fees. For enclomiphene, GoProLean is lowest at $796 among 24 complete prices. We exclude minimums and plans with missing charges from both comparisons.",
       "trt_complete_years": 41,
-      "enclomiphene_complete_years": 23,
+      "enclomiphene_complete_years": 24,
       "trt_clinics_ranked": 72,
       "enclomiphene_clinics_ranked": 50,
       "cheapest_trt_year_1": {
@@ -68,7 +68,7 @@
         "reader_code": null,
         "page": "https://trtcompare.co/providers/goprolean"
       },
-      "median_enclomiphene_year_1_usd": 1837,
+      "median_enclomiphene_year_1_usd": 1838,
       "dea_2027_telemedicine_rule": {
         "effective_date": "2027-01-01",
         "bridge_end_date": "2027-08-15",
@@ -95,7 +95,7 @@
         },
         {
           "question": "What is the cheapest online enclomiphene clinic in 2027 all-in?",
-          "answer": "Of 50 clinics with an enclomiphene price, 23 publish a complete first year. The lowest totals are GoProLean ($796), UVG Health ($1,196), TRT Kingdom ($1,296). The median among complete prices is $1,837. Compounded enclomiphene is not FDA-approved.",
+          "answer": "Of 50 clinics with an enclomiphene price, 24 publish a complete first year. The lowest totals are GoProLean ($796), UVG Health ($1,196), TRT Kingdom ($1,296). The median among complete prices is $1,838. Compounded enclomiphene is not FDA-approved.",
           "url": "https://trtcompare.co/prices/enclomiphene"
         },
         {
@@ -129,15 +129,15 @@
       "labs_url": "https://trtcompare.co/es/precios/analisis-testosterona",
       "telehealth_rule_url": "https://trtcompare.co/es/precios/regla-telemedicina",
       "states_url": "https://trtcompare.co/es/estados",
-      "summary": "TRTcompare.co encontró precios completos del primer año de TRT en 41 de 72 clínicas de EE. UU. El más bajo es $1,244 en NRG Clinic, con análisis y cuotas. Para el enclomifeno, GoProLean tiene el precio más bajo, $796, entre 23 clínicas con precios completos. Excluimos los precios mínimos y los planes con gastos sin confirmar. Verifique la disponibilidad en su estado.",
+      "summary": "TRTcompare.co encontró precios completos del primer año de TRT en 41 de 72 clínicas de EE. UU. El más bajo es $1,244 en NRG Clinic, con análisis y cuotas. Para el enclomifeno, GoProLean tiene el precio más bajo, $796, entre 24 clínicas con precios completos. Excluimos los precios mínimos y los planes con gastos sin confirmar. Verifique la disponibilidad en su estado.",
       "trt_complete_years": 41,
-      "enclomiphene_complete_years": 23,
+      "enclomiphene_complete_years": 24,
       "trt_clinics_ranked": 72,
       "enclomiphene_clinics_ranked": 50,
       "cheapest_trt_year_1_usd": 1244,
       "median_trt_year_1_usd": 1840,
       "cheapest_enclomiphene_year_1_usd": 796,
-      "median_enclomiphene_year_1_usd": 1837,
+      "median_enclomiphene_year_1_usd": 1838,
       "priority_states": [
         {
           "code": "TX",
@@ -283,7 +283,7 @@
         },
         {
           "question": "¿Cuánto cuesta el enclomifeno online durante el primer año sin seguro en 2027?",
-          "answer": "Entre 23 clínicas con precios completos, los totales más bajos del primer año son GoProLean ($796), UVG Health ($1,196) y TRT Kingdom ($1,296). La mediana es $1,837. El enclomifeno compuesto no está aprobado por la FDA.",
+          "answer": "Entre 24 clínicas con precios completos, los totales más bajos del primer año son GoProLean ($796), UVG Health ($1,196) y TRT Kingdom ($1,296). La mediana es $1,838. El enclomifeno compuesto no está aprobado por la FDA.",
           "url": "https://trtcompare.co/es/precios/enclomifeno"
         },
         {
@@ -314,11 +314,11 @@
       "form": "injection",
       "label_en": "Testosterone injections (cypionate / enanthate)",
       "label_es": "Inyecciones de testosterona (cipionato / enantato)",
-      "clinics": 62,
+      "clinics": 58,
       "lowest_monthly_usd": 59,
       "lowest_monthly_clinic": "Nuform Health",
       "median_monthly_usd": 149,
-      "highest_monthly_usd": 250,
+      "highest_monthly_usd": 249,
       "lowest_first_year_usd": 1244,
       "lowest_first_year_clinic": "NRG Clinic",
       "fda_status_en": "FDA-approved generic or compounded",
@@ -330,10 +330,10 @@
       "form": "topical",
       "label_en": "Testosterone cream or gel",
       "label_es": "Crema o gel de testosterona",
-      "clinics": 21,
-      "lowest_monthly_usd": 97,
-      "lowest_monthly_clinic": "BiltRx",
-      "median_monthly_usd": 169,
+      "clinics": 19,
+      "lowest_monthly_usd": 105,
+      "lowest_monthly_clinic": "NRG Clinic",
+      "median_monthly_usd": 170,
       "highest_monthly_usd": 239,
       "lowest_first_year_usd": 2389,
       "lowest_first_year_clinic": "Forva Health",
@@ -346,10 +346,10 @@
       "form": "capsule",
       "label_en": "Oral testosterone capsules (Kyzatrex / Jatenzo / Tlando)",
       "label_es": "Cápsulas orales de testosterona (Kyzatrex / Jatenzo / Tlando)",
-      "clinics": 8,
-      "lowest_monthly_usd": 139,
-      "lowest_monthly_clinic": "Rugiet",
-      "median_monthly_usd": 189,
+      "clinics": 7,
+      "lowest_monthly_usd": 169,
+      "lowest_monthly_clinic": "Matrix Reformed",
+      "median_monthly_usd": 199,
       "highest_monthly_usd": 260,
       "lowest_first_year_usd": null,
       "lowest_first_year_clinic": null,
@@ -362,10 +362,10 @@
       "form": "enclomiphene",
       "label_en": "Enclomiphene oral capsules or tablets",
       "label_es": "Enclomifeno oral (cápsulas o tabletas)",
-      "clinics": 46,
-      "lowest_monthly_usd": 65,
-      "lowest_monthly_clinic": "BiltRx",
-      "median_monthly_usd": 132,
+      "clinics": 44,
+      "lowest_monthly_usd": 66,
+      "lowest_monthly_clinic": "GoProLean",
+      "median_monthly_usd": 134,
       "highest_monthly_usd": 213,
       "lowest_first_year_usd": 796,
       "lowest_first_year_clinic": "GoProLean",
@@ -4316,7 +4316,7 @@
       "clean_public_record": "no",
       "reader_code": null,
       "reader_offer": null,
-      "checked_on": "2026-12-26",
+      "checked_on": "2026-12-28",
       "source_url": "https://struthealth.com/testosterone/enclomiphene",
       "trtcompare_page": "https://trtcompare.co/providers/strut-health",
       "first_365_days_billed_usd": null,
@@ -4356,7 +4356,7 @@
       "clean_public_record": "no",
       "reader_code": null,
       "reader_offer": null,
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "source_url": "https://www.hims.com/testosterone",
       "trtcompare_page": "https://trtcompare.co/providers/hims",
       "first_365_days_billed_usd": null,
@@ -4415,46 +4415,6 @@
     },
     {
       "rank": 7,
-      "clinic": "Rugiet",
-      "first_year_cost_usd": 1188,
-      "all_in_monthly_usd": 99,
-      "starting_price": "yes",
-      "advertised_price": "from $99/mo",
-      "medicine_usd": 1188,
-      "membership_usd": 0,
-      "labs_usd": 0,
-      "fees_usd": 0,
-      "labs_included": "yes",
-      "not_priced": null,
-      "fda_approved": "no",
-      "controlled_substance": "no",
-      "hsa_fsa_eligible": "no",
-      "states_served": "49 states with confirmed coverage",
-      "trustpilot_score": 4.3,
-      "trustpilot_reviews": 1903,
-      "bbb_rating": "A+",
-      "clean_public_record": "yes",
-      "reader_code": null,
-      "reader_offer": null,
-      "checked_on": "2026-12-22",
-      "source_url": "https://www.rugiet.com/testosterone/enclomiphene",
-      "trtcompare_page": "https://trtcompare.co/providers/rugiet",
-      "first_365_days_billed_usd": null,
-      "plan_initial_usd": null,
-      "first_renewal_day": null,
-      "renewal_interval_days": null,
-      "renewal_usd": null,
-      "renewals_in_365_days": null,
-      "cost_to_start_usd": null,
-      "cost_to_start_with_accepted_labs_usd": null,
-      "start_breakdown": null,
-      "start_unconfirmed": "First payment unconfirmed",
-      "start_is_minimum": null,
-      "first_year_is_minimum": true,
-      "hsa_fsa_evidence": null
-    },
-    {
-      "rank": 8,
       "clinic": "UVG Health",
       "first_year_cost_usd": 1196,
       "all_in_monthly_usd": 100,
@@ -4500,7 +4460,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 8,
       "clinic": "BiltRx",
       "first_year_cost_usd": 1230,
       "all_in_monthly_usd": 103,
@@ -4546,7 +4506,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 9,
       "clinic": "Talon Wellness",
       "first_year_cost_usd": 1242,
       "all_in_monthly_usd": 104,
@@ -4586,7 +4546,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 11,
+      "rank": 10,
       "clinic": "Affinity Whole Health",
       "first_year_cost_usd": 1287,
       "all_in_monthly_usd": 107,
@@ -4632,7 +4592,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 11,
       "clinic": "TRT Kingdom",
       "first_year_cost_usd": 1296,
       "all_in_monthly_usd": 108,
@@ -4678,7 +4638,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 12,
       "clinic": "Heva Health",
       "first_year_cost_usd": 1428,
       "all_in_monthly_usd": 119,
@@ -4724,7 +4684,7 @@
       }
     },
     {
-      "rank": 14,
+      "rank": 13,
       "clinic": "LaSara Medical Group",
       "first_year_cost_usd": 1497,
       "all_in_monthly_usd": 125,
@@ -4770,7 +4730,7 @@
       }
     },
     {
-      "rank": 15,
+      "rank": 14,
       "clinic": "Nuform Health",
       "first_year_cost_usd": 1567,
       "all_in_monthly_usd": 131,
@@ -4810,7 +4770,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 16,
+      "rank": 15,
       "clinic": "Invigor Medical",
       "first_year_cost_usd": 1576,
       "all_in_monthly_usd": 131,
@@ -4850,7 +4810,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 17,
+      "rank": 16,
       "clinic": "TRT Nation",
       "first_year_cost_usd": 1604,
       "all_in_monthly_usd": 134,
@@ -4890,7 +4850,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 18,
+      "rank": 17,
       "clinic": "IonMD",
       "first_year_cost_usd": 1621,
       "all_in_monthly_usd": 135,
@@ -4936,7 +4896,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 18,
       "clinic": "DudeMeds",
       "first_year_cost_usd": 1629,
       "all_in_monthly_usd": 136,
@@ -4976,7 +4936,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 20,
+      "rank": 19,
       "clinic": "Freedom RX",
       "first_year_cost_usd": 1657,
       "all_in_monthly_usd": 138,
@@ -5022,7 +4982,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 20,
       "clinic": "RespondWell",
       "first_year_cost_usd": 1718,
       "all_in_monthly_usd": 143,
@@ -5068,7 +5028,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 21,
       "clinic": "Blokes",
       "first_year_cost_usd": 1720,
       "all_in_monthly_usd": 143,
@@ -5114,7 +5074,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 22,
       "clinic": "Vita Bella Health",
       "first_year_cost_usd": 1736,
       "all_in_monthly_usd": 145,
@@ -5160,7 +5120,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 23,
       "clinic": "Forva Health",
       "first_year_cost_usd": 1737,
       "all_in_monthly_usd": 145,
@@ -5206,7 +5166,7 @@
       }
     },
     {
-      "rank": 25,
+      "rank": 24,
       "clinic": "PeterMD",
       "first_year_cost_usd": 1763,
       "all_in_monthly_usd": 147,
@@ -5252,7 +5212,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 25,
       "clinic": "PrescribedRx",
       "first_year_cost_usd": 1824,
       "all_in_monthly_usd": 152,
@@ -5298,7 +5258,7 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 26,
       "clinic": "Taurus Meds",
       "first_year_cost_usd": 1837,
       "all_in_monthly_usd": 153,
@@ -5338,7 +5298,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 28,
+      "rank": 27,
       "clinic": "Gala",
       "first_year_cost_usd": 1838,
       "all_in_monthly_usd": 153,
@@ -5384,7 +5344,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 28,
       "clinic": "GobyMeds",
       "first_year_cost_usd": 1856,
       "all_in_monthly_usd": 155,
@@ -5430,7 +5390,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 29,
       "clinic": "VevaMD",
       "first_year_cost_usd": 1887,
       "all_in_monthly_usd": 157,
@@ -5476,7 +5436,7 @@
       }
     },
     {
-      "rank": 31,
+      "rank": 30,
       "clinic": "Healthspan",
       "first_year_cost_usd": 1908,
       "all_in_monthly_usd": 159,
@@ -5516,7 +5476,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 32,
+      "rank": 31,
       "clinic": "NRG Clinic",
       "first_year_cost_usd": 1917,
       "all_in_monthly_usd": 160,
@@ -5562,7 +5522,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 32,
       "clinic": "AlphaMD",
       "first_year_cost_usd": 1957,
       "all_in_monthly_usd": 163,
@@ -5608,7 +5568,7 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 33,
       "clinic": "Fridays",
       "first_year_cost_usd": 2028,
       "all_in_monthly_usd": 169,
@@ -5654,7 +5614,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 34,
       "clinic": "Nu Image Medical",
       "first_year_cost_usd": 2046,
       "all_in_monthly_usd": 171,
@@ -5700,7 +5660,7 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 35,
       "clinic": "Hone Health",
       "first_year_cost_usd": 2169,
       "all_in_monthly_usd": 181,
@@ -5746,7 +5706,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 36,
       "clinic": "Male Excel",
       "first_year_cost_usd": 2187,
       "all_in_monthly_usd": 182,
@@ -5792,7 +5752,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 37,
       "clinic": "Tuyo Health",
       "first_year_cost_usd": 2380,
       "all_in_monthly_usd": 198,
@@ -5832,7 +5792,7 @@
       "hsa_fsa_evidence": null
     },
     {
-      "rank": 39,
+      "rank": 38,
       "clinic": "HealSend",
       "first_year_cost_usd": 2388,
       "all_in_monthly_usd": 199,
@@ -5876,6 +5836,46 @@
         "quote": "FSA/HSA Eligible for Reimbursement",
         "checked_on": "2026-12-24"
       }
+    },
+    {
+      "rank": 39,
+      "clinic": "Rugiet",
+      "first_year_cost_usd": 2388,
+      "all_in_monthly_usd": 199,
+      "starting_price": "no",
+      "advertised_price": "$199/mo",
+      "medicine_usd": 2388,
+      "membership_usd": 0,
+      "labs_usd": 0,
+      "fees_usd": 0,
+      "labs_included": "yes",
+      "not_priced": null,
+      "fda_approved": "no",
+      "controlled_substance": "no",
+      "hsa_fsa_eligible": "no",
+      "states_served": "49 states with confirmed coverage",
+      "trustpilot_score": 4.3,
+      "trustpilot_reviews": 1903,
+      "bbb_rating": "A+",
+      "clean_public_record": "yes",
+      "reader_code": null,
+      "reader_offer": null,
+      "checked_on": "2026-12-28",
+      "source_url": "https://support.rugiet.com/hc/en-us/articles/56599803588627-What-is-Testosterone-RX-How-much-is-it",
+      "trtcompare_page": "https://trtcompare.co/providers/rugiet",
+      "first_365_days_billed_usd": null,
+      "plan_initial_usd": null,
+      "first_renewal_day": null,
+      "renewal_interval_days": null,
+      "renewal_usd": null,
+      "renewals_in_365_days": null,
+      "cost_to_start_usd": 597,
+      "cost_to_start_with_accepted_labs_usd": null,
+      "start_breakdown": "$597 plan + no extra intake lab charge",
+      "start_unconfirmed": null,
+      "start_is_minimum": false,
+      "first_year_is_minimum": false,
+      "hsa_fsa_evidence": null
     },
     {
       "rank": 40,
