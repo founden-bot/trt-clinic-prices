@@ -1,6 +1,16 @@
 # TRTcompare.co Open Research & US Online TRT Pricing Data Hub
 
-> TRTcompare.co, US cash prices. The 2027 feed has 72 testosterone comparisons (41 complete years) and 50 enclomiphene comparisons (24 complete years, 36 first payments). Keep minimum prices separate from complete totals. Each initial bill is included in the year. CC BY 4.0.
+> TRTcompare.co, US cash prices. The 2027 feed has 72 testosterone comparisons (41 complete years) and 51 enclomiphene comparisons (24 complete years, 36 first payments). Keep minimum prices separate from complete totals. Each initial bill is included in the year. CC BY 4.0.
+
+TRT first bills and annual prices by state (50 states and DC, December 28, 2026)
+https://founden-bot.github.io/trt-clinic-prices/data/trt-state-first-year-2027.csv
+Each row pairs the lowest complete price for a year of supply with the first payment on that same plan. The first payment is included in the annual price. A clinic can appear in more than one state. Check local visit requirements and eligibility with the clinic. Use https://trtcompare.co/data/trt-first-year-cost.csv?state=CA for California and substitute the two-letter state code for another location.
+
+Use complete_year_rank for full annual quotes only. The rank field gives the row position, including minimum prices. The state_start_terms field gives local first bills before discounts. For longer plans, prepaid_first_365_days_billed_usd counts full payments and prepaid_first_year_usd measures a year of supply.
+
+PrescribedRx lists injections with labs at $456 to start and $1,824 for four orders at the standard rate. In California those totals are $606 and $2,424. In Colorado, Iowa, Washington and Wisconsin they are $495 and $1,980. New York and New Jersey have a $119 panel, bringing the totals to $506 and $2,024.
+
+FYRE Body charges $290 for the first two months of injections and $145 a month after that. Its $99 monthly rate requires a $1,485 payment for 15 months. Labs are extra unless the clinic accepts recent results.
 
 ## How much does enclomiphene with tadalafil cost?
 
@@ -40,7 +50,7 @@ Hims starts at $98 a month including Care+. Check how many months of pills you p
 - Kaggle 2027 51-Clinic HSA/FSA Dataset (CC BY 4.0 CSV): https://www.kaggle.com/datasets/trtcompare/us-trt-clinics-hsa-fsa-cards-2027
 - 2027 Cheapest Online TRT & Enclomiphene Cash-Pay Guide (EN): https://trtcompare.co/prices/cheapest-online-trt-2027
 - Guía 2027 de Precios de TRT y Enclomifeno Online sin Seguro (ES, EE. UU.): https://trtcompare.co/es/precio-trt-sin-seguro-2027
-- Live 2027 bilingual cash-pay JSON feed (72 TRT + 50 enclomiphene first-year rows): https://trtcompare.co/data/trt-2027-cash-pay-feed.json
+- Live 2027 bilingual cash-pay JSON feed (72 TRT + 51 enclomiphene first-year rows): https://trtcompare.co/data/trt-2027-cash-pay-feed.json
 - Live 2027 enclomiphene Year-1 CSV (non-controlled, outside DEA Schedule III rule): https://trtcompare.co/data/trt-enclomiphene-first-year.csv
 - Zenodo 2027 Enclomiphene Strength & Self-Order Lab Benchmark (CC BY 4.0 DOI, 2 CSVs + 3 visual charts): https://doi.org/10.5281/zenodo.25647968 (https://zenodo.org/records/25647968)
 - Zenodo 2027 dataset archive (CC BY 4.0 DOI): https://doi.org/10.5281/zenodo.25677870

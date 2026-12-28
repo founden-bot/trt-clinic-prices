@@ -1,6 +1,8 @@
 # US online TRT prices for 2027, including labs and fees
 
-Of 72 US online TRT clinics, 41 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,840. The other 31 are minimums because charges are unpriced or the price can vary. Of 50 enclomiphene clinics, 24 have complete first-year prices. GoProLean has the lowest at $796. The 36 clinics with known initial bills are a separate comparison.
+Of 72 US online TRT clinics, 41 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,840. The other 31 are minimums because charges are unpriced or the price can vary. Of 51 enclomiphene clinics, 24 have complete first-year prices. GoProLean has the lowest at $796. The 36 clinics with known initial bills are a separate comparison.
+
+[Compare first bills and annual prices by state](docs/data/trt-state-first-year-2027.csv) or [open the state directory](https://trtcompare.co/prices/states?utm_source=github&utm_medium=benchmark&utm_campaign=state-bills-2027). On December 28, 2026, 1,176 of 1,846 state and clinic price quotes included a full year of costs. The other 670 leave a cost open or give only a starting price.
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
@@ -81,7 +83,7 @@ The lowest complete annual prices among clinics naming both cards are [NRG Clini
 - [TestDepot](https://trtcompare.co/providers/testdepot). HSA and FSA cards. $258 to start. First year $1,787. Payment checked Dec 23, 2026.
 - [Healthy Living Clinic](https://trtcompare.co/providers/healthy-living-clinic). HSA and FSA cards. $149 to start. First year $1,788. Payment checked Dec 24, 2026.
 - [StackMD](https://trtcompare.co/providers/stackmd). Possible eligibility. The clinic says "FSA & HSA Eligible". $447 to start. First year $1,788. Payment checked Dec 25, 2026.
-- [PrescribedRx](https://trtcompare.co/providers/prescribedrx). Possible eligibility. The clinic says "Some people are able to use HSA or FSA funds. That depends on your plan and on your situation". $456 to start. First year $1,824. Payment checked Dec 26, 2026.
+- [PrescribedRx](https://trtcompare.co/providers/prescribedrx). Possible eligibility. The clinic says "Some people are able to use HSA or FSA funds. That depends on your plan and on your situation". $456 to start and $1,824 for the first year at the standard rate. Card policy checked Dec 26, 2026.
 - [Gala](https://trtcompare.co/providers/gala). HSA and FSA cards. $497 to start. First year $1,838. Payment checked Dec 26, 2026.
 - [Blokes](https://trtcompare.co/providers/blokes). Possible eligibility. The clinic says "HSA/FSA eligible". $499 to start. First year $1,840. Payment checked Dec 3, 2026.
 - [VevaMD](https://trtcompare.co/providers/vevamd). HSA and FSA cards. $248 to start. First year $1,887. Payment checked Dec 16, 2026.
@@ -128,7 +130,7 @@ At $250 per month, the annual bill is $3,000. Of the 41 clinics with complete fi
 
 Subtract the new plan’s first-year price from 12 months of your current payments, then subtract any extra cost to switch. A minimum price cannot establish a saving. [Calculate the cost of switching](https://trtcompare.co/trt-savings?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
-- [PrescribedRx](https://trtcompare.co/providers/prescribedrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) costs $1,824 for the first year, $1,176 below $3,000 before switching costs.
+- [PrescribedRx](https://trtcompare.co/providers/prescribedrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) costs $1,824 for the first year at its standard rate, $1,176 below $3,000 before switching costs. State rates can reduce that difference.
 - [Gala](https://trtcompare.co/providers/gala?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) costs $1,838 for the first year, $1,162 below $3,000 before switching costs.
 - [VevaMD](https://trtcompare.co/providers/vevamd?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) costs $1,887 for the first year, $1,113 below $3,000 before switching costs.
 
@@ -151,7 +153,7 @@ You pay your plan's full price for the medicine and visits until the deductible 
 
 ## How much does enclomiphene cost online?
 
-Of 50 clinics with annual enclomiphene prices, 24 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
+Of 51 clinics with annual enclomiphene prices, 24 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
 ## Which online TRT clinics serve all 50 states?
 
@@ -244,7 +246,7 @@ Complete prices appear first, with 12 months of medication, required membership,
 | [Healthy Living Clinic](https://trtcompare.co/providers/healthy-living-clinic?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,788 | $149 | $149/mo | None listed |
 | [MangoRx](https://trtcompare.co/providers/mangorx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,788 | $149 | $149/mo | None listed |
 | [StackMD](https://trtcompare.co/providers/stackmd?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,788 | $447 | $149/mo | None listed |
-| [PrescribedRx](https://trtcompare.co/providers/prescribedrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,824 | $456 | $129/mo | None listed |
+| [PrescribedRx](https://trtcompare.co/providers/prescribedrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,824 | $456 | $129/mo at standard rates | None listed |
 | [Taurus Meds](https://trtcompare.co/providers/taurus-meds?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,837 | $198 | $149/mo | None listed |
 | [Gala](https://trtcompare.co/providers/gala?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,838 | $497 | $149/mo | None listed |
 | [Blokes](https://trtcompare.co/providers/blokes?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $1,840 | $499 | $149/mo | None listed |
@@ -273,7 +275,6 @@ Complete prices appear first, with 12 months of medication, required membership,
 | [Enhanced](https://trtcompare.co/providers/enhanced?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,188 | Unconfirmed | from $99/mo | the lab and consultation fee its FAQ names |
 | [BiltRx](https://trtcompare.co/providers/biltrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,230 | from $405 | From $275 per three months with consult and shipping | number of follow-up panels ($110 each at a lab) |
 | [Yes Clinic](https://trtcompare.co/providers/yes-clinic?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,316 | Unconfirmed | $110/mo | labs (self-pay) |
-| [FYRE Body](https://trtcompare.co/providers/fyre-body?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,343 | Unconfirmed | from $99/mo | later labs |
 | [Atlas HRT](https://trtcompare.co/providers/atlas-hrt?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,353 | Unconfirmed | from $92/mo | later labs |
 | [Matrix Reformed](https://trtcompare.co/providers/matrix-reformed?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,440 | Unconfirmed | $120/mo | the first blood test |
 | [beyondMD](https://trtcompare.co/providers/beyondmd?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,476 | Unconfirmed | from $99/mo | later blood tests and visits |
@@ -283,6 +284,7 @@ Complete prices appear first, with 12 months of medication, required membership,
 | [Reboost](https://trtcompare.co/providers/reboost?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,668 | Unconfirmed | from $139/mo | labs; the at-home lab kit if you have no recent results; quarterly follow-up labs |
 | [Rugiet](https://trtcompare.co/providers/rugiet?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,717 | Unconfirmed | from $139/mo | Variable price |
 | [Vita Bella Health](https://trtcompare.co/providers/vita-bella?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,736 | $317 | $129/mo | later labs; shipping |
+| [FYRE Body](https://trtcompare.co/providers/fyre-body?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,740 | estimated $340 to $445 with labs | $290 for two months, then $145/mo | lab charges |
 | [PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,763 | $234 | $139/mo | number of follow-up panels ($124.50 each at a lab) |
 | [Harley Meds](https://trtcompare.co/providers/harley-meds?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,837 | from $198 | from $149/mo | Variable price |
 | [Freedom RX](https://trtcompare.co/providers/freedom-rx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,897 | $258 | $149/mo | the later blood tests |
@@ -303,6 +305,10 @@ Complete prices appear first, with 12 months of medication, required membership,
 Also listed, without a testosterone price that can be put in this table: [BrightMeds](https://trtcompare.co/providers/brightmeds) (its price rises by $100 from the second payment on its 3, 6 and 12-month plans, and its page does not say which form the starting price is for); [Defy Medical](https://trtcompare.co/providers/defy-medical) (it publishes an average spend or no price for its testosterone, not a price per month); [Ways2Well](https://trtcompare.co/providers/ways2well) (its plan covers labs and consults, and the medicine is billed apart at a price its page does not state); [Marek Health](https://trtcompare.co/providers/marek-health) (it publishes an average spend or no price for its testosterone, not a price per month); [Fridays](https://trtcompare.co/providers/fridays) (its page says the medication is in the $129 plan and its terms say it is billed apart, at a price they do not give); [Strut Health](https://trtcompare.co/providers/strut-health) (it sells enclomiphene, not testosterone); [Ascend Vitality](https://trtcompare.co/providers/ascend-vitality) (it sells enclomiphene, not testosterone); [Evolve Telemed](https://trtcompare.co/providers/evolve-telemed) (it publishes an average spend or no price for its testosterone, not a price per month); [Gameday Men's Health](https://trtcompare.co/providers/gameday-mens-health) (it publishes an average spend or no price for its testosterone, not a price per month); [Talon Wellness](https://trtcompare.co/providers/talon-wellness) (it publishes an average spend or no price for its testosterone, not a price per month); [T·TIME](https://trtcompare.co/providers/t-time) (it sells enclomiphene, not testosterone); [Keeps](https://trtcompare.co/providers/keeps) (it publishes an average spend or no price for its testosterone, not a price per month); [GoodLife Health](https://trtcompare.co/providers/goodlife-health) (its plan covers labs and consults, and the medicine is billed apart at a price its page does not state); [HealthyMale](https://trtcompare.co/providers/healthymale) (it sells enclomiphene, not testosterone); [Lifeforce](https://trtcompare.co/providers/lifeforce) (its plan covers labs and consults, and the medicine is billed apart at a price its page does not state); [BodyLogicMD](https://trtcompare.co/providers/bodylogicmd) (its plan covers labs and consults, and the medicine is billed apart at a price its page does not state); [Limitless Male](https://trtcompare.co/providers/limitless-male) (it publishes an average spend or no price for its testosterone, not a price per month); [LifeMD](https://trtcompare.co/providers/lifemd) (it publishes an average spend or no price for its testosterone, not a price per month); [Viking Alternative Medicine](https://trtcompare.co/providers/viking-alternative-medicine) (it publishes an average spend or no price for its testosterone, not a price per month); [Titan Medical Center](https://trtcompare.co/providers/titan-medical-center) (it publishes an average spend or no price for its testosterone, not a price per month); [Gimme Care](https://trtcompare.co/providers/gimme-care) (it sells enclomiphene, not testosterone); [Reform HRT](https://trtcompare.co/providers/reform-hrt) (it publishes an average spend or no price for its testosterone, not a price per month); [Valhalla Vitality](https://trtcompare.co/providers/valhalla-vitality) (it publishes an average spend or no price for its testosterone, not a price per month); [Regenics](https://trtcompare.co/providers/regenics) (its plan covers labs and consults, and the medicine is billed apart at a price its page does not state); [Invigor Medical](https://trtcompare.co/providers/invigor-medical) (it publishes an average spend or no price for its testosterone, not a price per month).
 
 Every price with its plan, date and address is in the CSV files below and at https://trtcompare.co/prices.
+
+PrescribedRx lists injections with labs at $456 to start and $1,824 for four orders at the standard rate. In California those totals are $606 and $2,424. In Colorado, Iowa, Washington and Wisconsin they are $495 and $1,980. New York and New Jersey have a $119 panel, bringing the totals to $506 and $2,024.
+
+FYRE Body charges $290 for the first two months of injections and $145 a month after that. Its $99 monthly rate requires a $1,485 payment for 15 months. Labs are extra unless the clinic accepts recent results.
 
 ## Clinic by clinic: what each charges a month
 
@@ -559,6 +565,8 @@ Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testost
 
 ## The files (CC BY 4.0)
 
+Use `complete_year_rank` for full annual quotes only. The rank field gives the row position, including minimum prices. The `state_start_terms` field gives local first bills before discounts. For longer plans, `prepaid_first_365_days_billed_usd` counts full payments and `prepaid_first_year_usd` measures a year of supply.
+
 | File | What it holds |
 | --- | --- |
 | `trt-first-year-cost.csv` | Annual TRT cost with membership, labs and fees, plus full payments in 365 days for documented schedules |
@@ -631,5 +639,6 @@ Short 2-minute spoken summaries of our 2027 US TRT clinic price audit, January 1
 ## 2027 Machine-Readable CSV Datasets (Verified Dec 26, 2026)
 
 - [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) ,  36 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
+- [TRT prices in all 50 states and DC](docs/data/trt-state-first-year-2027.csv). Each row pairs the lowest complete price for a year of supply with the first payment on that same plan. The first payment is included in the annual price. A clinic can appear in more than one state. Check local visit requirements and eligibility with the clinic. Each row links to the full local table and CSV.
 - [Annual TRT prices and initial payments](data/trt-first-year-2027.csv) for 72 clinics. The 41 complete years are ordered by annual cost, followed by 31 minimums.
 - [Audio Briefings Podcast RSS](https://trtcompare.co/podcast.xml) ,  3 concise spoken 2027 TRT & HSA/FSA price briefings ([episode index](https://trtcompare.co/podcast?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).

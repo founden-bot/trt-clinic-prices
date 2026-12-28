@@ -2,6 +2,10 @@
 
 Everything [TRTcompare.co](https://trtcompare.co) has published from this dataset, each as it stood on its own date. Today's prices are in the [README](README.md) and at https://trtcompare.co/prices.
 
+## December 28, 2026, first bills and annual costs by state
+
+[Download all 50 states and DC](docs/data/trt-state-first-year-2027.csv). On December 28, 2026, 1,176 of 1,846 state and clinic price quotes included a full year of costs. The other 670 leave a cost open or give only a starting price. Each row pairs the lowest complete price for a year of supply with the first payment on that same plan. The first payment is included in the annual price. A clinic can appear in more than one state. Check local visit requirements and eligibility with the clinic. For the latest clinic quotes, use the links in each row or the [state directory](https://trtcompare.co/prices/states). The reports below retain their original publication dates and figures.
+
 ## December 27, 2026 revision for 2027
 
 The [bilingual price archive](https://doi.org/10.5281/zenodo.25677870) covers 79 distinct clinics. Complete first-year prices are available for 41 of 72 testosterone clinics and 24 of 50 enclomiphene clinics. The other rows are lower bounds. Earlier snapshots include some of those lower bounds in the rankings.
