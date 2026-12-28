@@ -8,6 +8,8 @@ How much does topical testosterone (cream or gel) cost per month from US online 
 
 Topical testosterone, a month with any membership the clinic requires: 15 quotes, lowest $99, 25th percentile $144, median $184, 75th percentile $192, highest $239. 16 clinics quote it. The lowest is Enhanced at $99 a month (plan length not stated). 2 more quotes (BiltRx, GobyMeds) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month.
 
+With our readers’ code TRTCOMPARE at checkout, testosterone cream at Reboost starts at $89 for the first month instead of $139, before labs (30 states). Read December 28, 2026.
+
 Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them.
 
 ## The benchmark
