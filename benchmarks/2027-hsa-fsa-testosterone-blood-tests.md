@@ -24,7 +24,7 @@ Audited on **December 26, 2026** from each seller's live checkout, FAQ, and prod
 
 ## Next Step After Bloodwork: Bring Your Own Labs to an Online TRT Clinic
 - [35 US Online TRT Clinics Accepting Outside Quest/Labcorp Labs](https://trtcompare.co/prices/bring-your-own-labs?utm_source=github&utm_medium=benchmark&utm_campaign=bloodwork-hsa-2027)
-- [51 US Online TRT & Enclomiphene Clinics Accepting HSA/FSA Cards](https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=benchmark&utm_campaign=bloodwork-hsa-2027) — featuring verified 2027 reader offers including **Reboost** (`TRTCOMPARE` for $50 off first US order), **BiltRx** (`BILT20` for 20% off first month via TRTcompare.co link), **Forva Health** ($25 off first treatment payment via link), **Gala Health**, and **Strut Health**.
+- [51 US Online TRT & Enclomiphene Clinics Accepting HSA/FSA Cards](https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=benchmark&utm_campaign=bloodwork-hsa-2027) — featuring verified 2027 reader offers including **Reboost** (`TRTCOMPARE` for $50 off first US order), [BiltRx (current offer and eligibility)](https://trtcompare.co/providers/biltrx/promo-code?utm_source=github&utm_medium=benchmark&utm_campaign=jan27-costs), **Forva Health** ($25 off first treatment payment via link), **Gala Health**, and **Strut Health**.
 - [Free Bloodwork Checker Tool](https://trtcompare.co/bloodwork?utm_source=github&utm_medium=benchmark&utm_campaign=bloodwork-hsa-2027)
 
 *Data files in this directory: `2027-hsa-fsa-testosterone-blood-tests.csv` and `2027-hsa-fsa-testosterone-blood-tests.json` (CC BY 4.0).*

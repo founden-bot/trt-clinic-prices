@@ -7,7 +7,7 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "TRTcompare.co, US online TRT clinic prices, https://trtcompare.co/data",
-  "date_modified": "2026-12-26",
+  "date_modified": "2026-12-28",
   "interactive_tools": {
     "ai_clinic_search": "https://trtcompare.co/prices",
     "testosterone_level_reader": "https://trtcompare.co/testosterone-levels",
@@ -399,7 +399,7 @@
       "price_usd": 65,
       "plan_months": 3,
       "price_terms": "its TRT options table: \"Enclomiphene | Capsule | Compounded, not FDA approved | $195 / 3 mo\"; \"Plus a $50 consult fee and $30 shipping per order. Labs are billed separately.\"",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://biltrx.com/all-medications/testosterone-injections/",
       "trtcompare_page": "https://trtcompare.co/providers/biltrx",
@@ -2155,11 +2155,11 @@
       "fda_approved": "no",
       "price_kind": "medicine; membership billed apart",
       "membership_fee": "separate",
-      "advertised_price": "$97/mo + $50 consult and $30 shipping",
+      "advertised_price": "from $97/mo + $50 consult and $30 shipping",
       "price_usd": 97.33,
       "plan_months": 3,
       "price_terms": "\"3 months | 25 mg daily pump | $292\"; 50 mg $292, 75 mg $299, 100 mg $305; \"Plus a $50 consult fee and $30 shipping per order. Labs are billed separately.\"; \"Compounded, not FDA approved\"",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://biltrx.com/all-medications/testosterone-cream/",
       "trtcompare_page": "https://trtcompare.co/providers/biltrx",
@@ -2177,11 +2177,11 @@
       "fda_approved": "no",
       "price_kind": "medicine; membership billed apart",
       "membership_fee": "separate",
-      "advertised_price": "$65/mo + $50 consult and $30 shipping",
+      "advertised_price": "from $65/mo + $50 consult and $30 shipping",
       "price_usd": 65,
       "plan_months": 3,
       "price_terms": "\"3 months | Testosterone cypionate 75 mg | $195\"; \"3 months | Testosterone cypionate 100 mg | $227\"; \"Plus a $50 consult fee and $30 shipping per order. Labs are billed separately.\"; \"Initial labs and consult (lab visit or at-home kit) | $130 / $145\"; \"Compounded, not FDA approved\"",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://biltrx.com/all-medications/testosterone-injections/",
       "trtcompare_page": "https://trtcompare.co/providers/biltrx",
@@ -4998,7 +4998,7 @@
       },
       {
         "name": "first_year_cost_usd",
-        "description": "Twelve months of the clinic's cheapest month-to-month testosterone (its shortest plan where it has no monthly one), plus the membership it requires, the first labs, the later panels its page prices within the year and its fixed fees."
+        "description": "Annualized cost for twelve months of the clinic's cheapest month-to-month testosterone (its shortest plan where it has no monthly one), plus the membership it requires, the first labs, the later panels its page prices within the year and its fixed fees."
       },
       {
         "name": "starting_price",
@@ -5091,6 +5091,30 @@
       {
         "name": "reader_offer",
         "description": "What that reader offer gives, in the clinic's terms."
+      },
+      {
+        "name": "first_365_days_billed_usd",
+        "description": "Full orders charged on days 0 through 364 plus the same priced labs, fees and membership. Before discounts. See starting_price and not_priced. Blank when the billing schedule is unconfirmed."
+      },
+      {
+        "name": "plan_initial_usd",
+        "description": "Initial plan charge before extra tests and fees."
+      },
+      {
+        "name": "first_renewal_day",
+        "description": "Day of the first renewal, with the initial order on day 0."
+      },
+      {
+        "name": "renewal_interval_days",
+        "description": "Days between subsequent renewal charges."
+      },
+      {
+        "name": "renewal_usd",
+        "description": "Amount per plan renewal before separate charges."
+      },
+      {
+        "name": "renewals_in_365_days",
+        "description": "Renewals before day 365, excluding the initial order."
       }
     ],
     "clinics": [
@@ -5120,7 +5144,13 @@
         "source_url": "https://www.nuformhealth.com/trt-therapy",
         "trtcompare_page": "https://trtcompare.co/providers/nuform-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 2,
@@ -5128,7 +5158,7 @@
         "first_year_cost_usd": 1230,
         "starting_price": "yes",
         "testosterone_product": "Compounded testosterone cypionate injections via BiltRx",
-        "advertised_price": "$65/mo + $50 consult and $30 shipping",
+        "advertised_price": "from $65/mo + $50 consult and $30 shipping",
         "plan": "3-month supplies at $195 each",
         "medicine_usd": 780,
         "membership_usd": 0,
@@ -5144,11 +5174,17 @@
         "bbb_rating": null,
         "fda_warning_letters": 0,
         "clean_public_record": "no",
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-28",
         "source_url": "https://biltrx.com/all-medications/testosterone-injections/",
         "trtcompare_page": "https://trtcompare.co/providers/biltrx",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": "See the current terms and code at https://trtcompare.co/providers/biltrx/promo-code",
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 3,
@@ -5176,7 +5212,13 @@
         "source_url": "https://nrgclinic.com/how-much-does-trt-cost-at-nrg-clinic/",
         "trtcompare_page": "https://trtcompare.co/providers/nrg-clinic",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 4,
@@ -5204,7 +5246,13 @@
         "source_url": "https://vyta.co/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/vyta",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 5,
@@ -5232,7 +5280,13 @@
         "source_url": "https://fyrebody.com/",
         "trtcompare_page": "https://trtcompare.co/providers/fyre-body",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 6,
@@ -5260,7 +5314,13 @@
         "source_url": "https://atlas-hrt.com/treatments/testosterone/",
         "trtcompare_page": "https://trtcompare.co/providers/atlas-hrt",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 7,
@@ -5288,7 +5348,13 @@
         "source_url": "https://www.hevahealth.com/mens-hormones",
         "trtcompare_page": "https://trtcompare.co/providers/heva-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 8,
@@ -5316,7 +5382,13 @@
         "source_url": "https://beyondmd.com/injectable-testosterone/",
         "trtcompare_page": "https://trtcompare.co/providers/beyondmd",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 9,
@@ -5344,7 +5416,13 @@
         "source_url": "https://www.dudemeds.com/storefront-data.js",
         "trtcompare_page": "https://trtcompare.co/providers/dudemeds",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 10,
@@ -5372,7 +5450,13 @@
         "source_url": "https://99trtclub.com/product/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/99-trt-club",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": 1698,
+        "plan_initial_usd": 250,
+        "first_renewal_day": 56,
+        "renewal_interval_days": 70,
+        "renewal_usd": 250,
+        "renewals_in_365_days": 5
       },
       {
         "rank": 11,
@@ -5400,7 +5484,13 @@
         "source_url": "https://www.hims.com/testosterone",
         "trtcompare_page": "https://trtcompare.co/providers/hims",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 12,
@@ -5428,7 +5518,13 @@
         "source_url": "https://trtkingdom.com/products/hormone-therapy-testosterone-cypionate-therapy",
         "trtcompare_page": "https://trtcompare.co/providers/trt-kingdom",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 13,
@@ -5456,7 +5552,13 @@
         "source_url": "https://bbhealthplus.com/trt",
         "trtcompare_page": "https://trtcompare.co/providers/bodybuilding-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 14,
@@ -5484,7 +5586,13 @@
         "source_url": "https://goprolean.com/product/trt-injectable",
         "trtcompare_page": "https://trtcompare.co/providers/goprolean",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 15,
@@ -5512,7 +5620,13 @@
         "source_url": "https://www.henrymeds.com/legal/programs",
         "trtcompare_page": "https://trtcompare.co/providers/henry-meds",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 16,
@@ -5540,7 +5654,13 @@
         "source_url": "https://trtnation.com/testosterone-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/trt-nation",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 17,
@@ -5568,7 +5688,13 @@
         "source_url": "https://www.alphamd.net/featured-treatments/testosterone-replacement-therapy-trt",
         "trtcompare_page": "https://trtcompare.co/providers/alphamd",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 18,
@@ -5596,7 +5722,13 @@
         "source_url": "https://wittmerrejuvenationclinic.com/trt-cost-comparison/",
         "trtcompare_page": "https://trtcompare.co/providers/wittmer-rejuvenation-clinic",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 19,
@@ -5624,7 +5756,13 @@
         "source_url": "https://www.rugiet.com/testosterone/injectable-trt",
         "trtcompare_page": "https://trtcompare.co/providers/rugiet",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 20,
@@ -5652,7 +5790,13 @@
         "source_url": "https://respondwell.health/testosterone",
         "trtcompare_page": "https://trtcompare.co/providers/respondwell",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 21,
@@ -5680,7 +5824,13 @@
         "source_url": "https://vitabella.com/trt/",
         "trtcompare_page": "https://trtcompare.co/providers/vita-bella",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 22,
@@ -5708,7 +5858,13 @@
         "source_url": "https://www.superiorgenetix.com/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/superior-genetix",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 23,
@@ -5736,7 +5892,13 @@
         "source_url": "https://getpetermd.com/mens-trt/",
         "trtcompare_page": "https://trtcompare.co/providers/petermd",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 24,
@@ -5764,7 +5926,13 @@
         "source_url": "https://testdepot.com/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/testdepot",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 25,
@@ -5792,7 +5960,13 @@
         "source_url": "https://healthyliving.clinic/trt/",
         "trtcompare_page": "https://trtcompare.co/providers/healthy-living-clinic",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 26,
@@ -5820,7 +5994,13 @@
         "source_url": "https://www.mangorx.com/products/trt",
         "trtcompare_page": "https://trtcompare.co/providers/mangorx",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 27,
@@ -5848,7 +6028,13 @@
         "source_url": "https://stackmdhealth.com/product/testosterone-replacement-therapy-trt/",
         "trtcompare_page": "https://trtcompare.co/providers/stackmd",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 28,
@@ -5876,7 +6062,13 @@
         "source_url": "https://prescribedrx.com/testosterone/",
         "trtcompare_page": "https://trtcompare.co/providers/prescribedrx",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 29,
@@ -5904,7 +6096,13 @@
         "source_url": "https://www.harleymeds.com/product/trt",
         "trtcompare_page": "https://trtcompare.co/providers/harley-meds",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 30,
@@ -5932,7 +6130,13 @@
         "source_url": "https://taurusmeds.com/shop/testosterone-cypionate.html",
         "trtcompare_page": "https://trtcompare.co/providers/taurus-meds",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 31,
@@ -5960,7 +6164,13 @@
         "source_url": "https://galaglp1.com/lp/trt",
         "trtcompare_page": "https://trtcompare.co/providers/gala",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 32,
@@ -5988,7 +6198,13 @@
         "source_url": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/blokes",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 33,
@@ -6016,7 +6232,13 @@
         "source_url": "https://vevamd.com/trt/cost",
         "trtcompare_page": "https://trtcompare.co/providers/vevamd",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 34,
@@ -6044,7 +6266,13 @@
         "source_url": "https://freedomrxhealth.com/treatments/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/freedom-rx",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 35,
@@ -6072,7 +6300,13 @@
         "source_url": "https://www.gethealthspan.com/treatments/testosterone-injections",
         "trtcompare_page": "https://trtcompare.co/providers/healthspan",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 36,
@@ -6100,7 +6334,13 @@
         "source_url": "https://startverge.com/mens-hormones-product/",
         "trtcompare_page": "https://trtcompare.co/providers/verge",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 37,
@@ -6128,7 +6368,13 @@
         "source_url": "https://www.trtboss.com/",
         "trtcompare_page": "https://trtcompare.co/providers/trtboss",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 38,
@@ -6156,7 +6402,13 @@
         "source_url": "https://honehealth.com/mens/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/hone-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 39,
@@ -6184,7 +6436,13 @@
         "source_url": "https://trt.elevatedhealth.com/",
         "trtcompare_page": "https://trtcompare.co/providers/elevated-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 40,
@@ -6212,7 +6470,13 @@
         "source_url": "https://ionmd.com/treatments/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/ionmd",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 41,
@@ -6240,7 +6504,13 @@
         "source_url": "https://maleexcel.com/treatments/hrt-costs/",
         "trtcompare_page": "https://trtcompare.co/providers/male-excel",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 42,
@@ -6268,7 +6538,13 @@
         "source_url": "https://www.gobymeds.com/treatments/trt",
         "trtcompare_page": "https://trtcompare.co/providers/gobymeds",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 43,
@@ -6296,7 +6572,13 @@
         "source_url": "https://www.lasara.com/product/testosterone-replacement-therapy-injections-restore-vitality-strength-and-confidence/",
         "trtcompare_page": "https://trtcompare.co/providers/lasara",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 44,
@@ -6324,7 +6606,13 @@
         "source_url": "https://coremedicalgrp.com/5-week-trt-program/",
         "trtcompare_page": "https://trtcompare.co/providers/core-medical-group",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 45,
@@ -6352,7 +6640,13 @@
         "source_url": "https://lowtcenter.com/self-testosterone-injections/",
         "trtcompare_page": "https://trtcompare.co/providers/low-t-center",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 46,
@@ -6380,7 +6674,13 @@
         "source_url": "https://royalmedicalcenters.com/product/all-inclusive-testosterone-replacement-therapy-trt/",
         "trtcompare_page": "https://trtcompare.co/providers/royal-medical-center",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 47,
@@ -6408,7 +6708,13 @@
         "source_url": "https://heydaymd.com/faq",
         "trtcompare_page": "https://trtcompare.co/providers/heydaymd",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 48,
@@ -6436,7 +6742,13 @@
         "source_url": "https://healsend.com/trt",
         "trtcompare_page": "https://trtcompare.co/providers/healsend",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 49,
@@ -6464,7 +6776,13 @@
         "source_url": "https://www.forvahealth.com/blog/online-trt-hrt-cost",
         "trtcompare_page": "https://trtcompare.co/providers/forva-health",
         "reader_code": null,
-        "reader_offer": "for TRTcompare.co readers through our link: $25 off the first treatment payment on any men's plan (excludes the $79 lab panel)"
+        "reader_offer": "for TRTcompare.co readers through our link: $25 off the first treatment payment on any men's plan (excludes the $79 lab panel)",
+        "first_365_days_billed_usd": 2701,
+        "plan_initial_usd": 477,
+        "first_renewal_day": 84,
+        "renewal_interval_days": 84,
+        "renewal_usd": 477,
+        "renewals_in_365_days": 4
       },
       {
         "rank": 50,
@@ -6492,7 +6810,13 @@
         "source_url": "https://precisiontelemed.com/testosterone/",
         "trtcompare_page": "https://trtcompare.co/providers/precision-telemed",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 51,
@@ -6520,7 +6844,13 @@
         "source_url": "https://tmates.com/products/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/tmates",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 52,
@@ -6548,7 +6878,13 @@
         "source_url": "https://app.maximustribe.com/testosterone-start?sub_product=top_trt&offer=bogo_v1",
         "trtcompare_page": "https://trtcompare.co/providers/maximus",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 53,
@@ -6576,7 +6912,13 @@
         "source_url": "https://care.feel30.com/f/start-trt",
         "trtcompare_page": "https://trtcompare.co/providers/feel30",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 54,
@@ -6604,7 +6946,13 @@
         "source_url": "https://nuimage.com/testosterone-injection",
         "trtcompare_page": "https://trtcompare.co/providers/nu-image-medical",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 55,
@@ -6632,7 +6980,13 @@
         "source_url": "https://www.tuyohealth.com/testosterone",
         "trtcompare_page": "https://trtcompare.co/providers/tuyo-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 56,
@@ -6660,7 +7014,13 @@
         "source_url": "https://steelcity-trt.com/trt",
         "trtcompare_page": "https://trtcompare.co/providers/steel-city-hrt",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": 2772,
+        "plan_initial_usd": 180,
+        "first_renewal_day": 28,
+        "renewal_interval_days": 28,
+        "renewal_usd": 180,
+        "renewals_in_365_days": 13
       },
       {
         "rank": 57,
@@ -6688,7 +7048,13 @@
         "source_url": "https://www.otmens.com/pricing",
         "trtcompare_page": "https://trtcompare.co/providers/ot-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 58,
@@ -6716,7 +7082,13 @@
         "source_url": "https://euvitahealth.com/pages/memberships",
         "trtcompare_page": "https://trtcompare.co/providers/euvita",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 59,
@@ -6744,7 +7116,13 @@
         "source_url": "https://uvghealth.com/products/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/uvg-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 60,
@@ -6772,7 +7150,13 @@
         "source_url": "https://totalmens.com/services_single/low-testosterone/",
         "trtcompare_page": "https://trtcompare.co/providers/total-mens",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 61,
@@ -6800,7 +7184,13 @@
         "source_url": "https://www.affinitywholehealth.com/columbus-affinity-clinic",
         "trtcompare_page": "https://trtcompare.co/providers/affinity-whole-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 62,
@@ -6828,7 +7218,13 @@
         "source_url": "https://www.rexmd.com/our-medications/testosterone-program/",
         "trtcompare_page": "https://trtcompare.co/providers/rex-md",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 63,
@@ -6856,7 +7252,13 @@
         "source_url": "https://getopt.com/memberships",
         "trtcompare_page": "https://trtcompare.co/providers/opt-health",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 64,
@@ -6884,7 +7286,13 @@
         "source_url": "https://goh4m.com/pricing/",
         "trtcompare_page": "https://trtcompare.co/providers/hormones-for-me",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 65,
@@ -6912,7 +7320,13 @@
         "source_url": "https://www.enhanced.com/live-enhanced/products/testosterone-replacement-therapy-cream",
         "trtcompare_page": "https://trtcompare.co/providers/enhanced",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 66,
@@ -6940,7 +7354,13 @@
         "source_url": "https://yesclinic.com/product/trt/",
         "trtcompare_page": "https://trtcompare.co/providers/yes-clinic",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 67,
@@ -6968,7 +7388,13 @@
         "source_url": "https://matrixreformed.com/testosterone/",
         "trtcompare_page": "https://trtcompare.co/providers/matrix-reformed",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 68,
@@ -6996,7 +7422,13 @@
         "source_url": "https://tonikwellness.com/testosterone-replacement-therapy",
         "trtcompare_page": "https://trtcompare.co/providers/tonik-wellness",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 69,
@@ -7024,7 +7456,13 @@
         "source_url": "https://www.reboost.com/",
         "trtcompare_page": "https://trtcompare.co/providers/reboost",
         "reader_code": "TRTCOMPARE",
-        "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: $50 off a first-time US order"
+        "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: $50 off a first-time US order",
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 70,
@@ -7052,7 +7490,13 @@
         "source_url": "https://arsynl.com/products/trt-cypionate/",
         "trtcompare_page": "https://trtcompare.co/providers/arsynl-rx",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 71,
@@ -7080,7 +7524,13 @@
         "source_url": "https://healthrx.com/products/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/healthrx",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": null,
+        "plan_initial_usd": null,
+        "first_renewal_day": null,
+        "renewal_interval_days": null,
+        "renewal_usd": null,
+        "renewals_in_365_days": null
       },
       {
         "rank": 72,
@@ -7108,7 +7558,13 @@
         "source_url": "https://fountain.net/trt",
         "trtcompare_page": "https://trtcompare.co/providers/fountain-trt",
         "reader_code": null,
-        "reader_offer": null
+        "reader_offer": null,
+        "first_365_days_billed_usd": 2786,
+        "plan_initial_usd": 199,
+        "first_renewal_day": 28,
+        "renewal_interval_days": 28,
+        "renewal_usd": 199,
+        "renewals_in_365_days": 13
       }
     ]
   },

@@ -56,7 +56,7 @@ The lowest complete annual prices among clinics naming both cards are [NRG Clini
 
 [Compare plans by state and card](https://trtcompare.co/prices/hsa-fsa?utm_source=github_pages&utm_medium=benchmark&utm_campaign=trt_cards_2027#hsa-calculator) · [See first payments for injections with an FSA card](https://trtcompare.co/prices/hsa-fsa?card=fsa_card&med=injection&utm_source=github_pages&utm_medium=benchmark&utm_campaign=trt_cards_2027#hsa-results)
 
-- [BiltRx](https://trtcompare.co/providers/biltrx). Possible eligibility. The clinic says "Many patients use HSA or FSA funds toward their plan". $405 to start. First year from $1,230. Left out of that total (follow-up tests, $110 each at a lab). Payment checked Dec 26, 2026.
+- [BiltRx](https://trtcompare.co/providers/biltrx). Possible eligibility. The clinic says "Many patients use HSA or FSA funds toward their plan". From $405 to start. First year from $1,230. Left out of that total (follow-up tests, $110 each at a lab). Payment checked Dec 26, 2026.
 - [NRG Clinic](https://trtcompare.co/providers/nrg-clinic). HSA and FSA cards. $309 to start. First year $1,244. Payment checked Dec 27, 2026.
 - [Vyta](https://trtcompare.co/providers/vyta). Possible eligibility. The clinic says "Most members can use HSA or FSA funds for visits, labs, and medication, and you can request a receipt for reimbursement any time". $109 to start. First year $1,308. Payment checked Nov 30, 2026.
 - [Atlas HRT](https://trtcompare.co/providers/atlas-hrt). Payment stated, card unconfirmed. First payment unconfirmed. First year from $1,353. Left out of that total (no price on its pages for later labs). Payment checked Dec 26, 2026.
@@ -88,7 +88,7 @@ The lowest complete annual prices among clinics naming both cards are [NRG Clini
 - [HealthRX](https://trtcompare.co/providers/healthrx). Possible eligibility. The clinic says "Plans are HSA and FSA eligible". First payment unconfirmed. First year from $2,148. Left out of that total (no price on its pages for labs). Payment checked Dec 26, 2026.
 - [Core Medical Group](https://trtcompare.co/providers/core-medical-group). Payment stated, card unconfirmed. $378 to start. First year from $2,160. Left out of that total (no price on its pages for later labs, how often labs repeat, and the onboarding fee its telehealth page mentions). Payment checked Dec 22, 2026.
 - [HealSend](https://trtcompare.co/providers/healsend). Possible eligibility. The clinic says "FSA/HSA Eligible for Reimbursement". $199 to start. First year $2,388. Payment checked Dec 24, 2026.
-- [Forva Health](https://trtcompare.co/providers/forva-health). HSA and FSA cards. $556 to start. First year $2,389. Payment checked Dec 17, 2026.
+- [Forva Health](https://trtcompare.co/providers/forva-health). HSA and FSA cards. $556 to start. Annualized cost $2,389. Five full orders and labs cost $2,701 in 365 days. Payment checked Dec 17, 2026.
 - [Precision Telemed](https://trtcompare.co/providers/precision-telemed). HSA and FSA cards. $199.99 to start. First year $2,400. Payment checked Dec 12, 2026.
 - [Maximus](https://trtcompare.co/providers/maximus). Possible eligibility. The clinic says "HSA/FSA ELIGIBLE". $279.98 to start. First year $2,460. Payment checked Dec 3, 2026.
 - [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical). Payment stated, card unconfirmed. $696 to start. First year $2,526. Payment checked Dec 17, 2026.
@@ -249,7 +249,7 @@ Complete prices appear first, with 12 months of medication, required membership,
 | [Royal Medical Center](https://trtcompare.co/providers/royal-medical-center?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,340 | $195 | $195/mo | None listed |
 | [HeydayMD](https://trtcompare.co/providers/heydaymd?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,385 | $646 | $149/mo | None listed |
 | [HealSend](https://trtcompare.co/providers/healsend?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,388 | $199 | $199/mo | None listed |
-| [Forva Health](https://trtcompare.co/providers/forva-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,389 | $556 | $159/4 weeks | None listed |
+| [Forva Health](https://trtcompare.co/providers/forva-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,389 annualized | $556 | $477 every 12 weeks | $2,701 billed in 365 days with labs |
 | [Precision Telemed](https://trtcompare.co/providers/precision-telemed?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,400 | $199.99 | $199.99/mo | None listed |
 | [Tmates](https://trtcompare.co/providers/tmates?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,400 | $200 | $200/mo | None listed |
 | [Maximus](https://trtcompare.co/providers/maximus?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | $2,460 | $279.98 | $179.99/mo | None listed |
@@ -263,7 +263,7 @@ Complete prices appear first, with 12 months of medication, required membership,
 | [HormonesForMe](https://trtcompare.co/providers/hormones-for-me?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $940 | Unconfirmed | $78/mo | labs (self-pay) |
 | [Nuform Health](https://trtcompare.co/providers/nuform-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,123 | $710 | $59/mo | later labs |
 | [Enhanced](https://trtcompare.co/providers/enhanced?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,188 | Unconfirmed | from $99/mo | the lab and consultation fee its FAQ names |
-| [BiltRx](https://trtcompare.co/providers/biltrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,230 | $405 | $65/mo + $50 consult and $30 shipping | number of follow-up panels ($110 each at a lab) |
+| [BiltRx](https://trtcompare.co/providers/biltrx?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,230 | from $405 | From $275 per three months with consult and shipping | number of follow-up panels ($110 each at a lab) |
 | [Yes Clinic](https://trtcompare.co/providers/yes-clinic?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,316 | Unconfirmed | $110/mo | labs (self-pay) |
 | [FYRE Body](https://trtcompare.co/providers/fyre-body?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,343 | Unconfirmed | from $99/mo | later labs |
 | [Atlas HRT](https://trtcompare.co/providers/atlas-hrt?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) | from $1,353 | Unconfirmed | from $92/mo | later labs |
@@ -384,7 +384,7 @@ More on DudeMeds: [is it legit](https://trtcompare.co/providers/dudemeds/legit),
 
 ### How much does BiltRx TRT cost per month?
 
-[BiltRx](https://trtcompare.co/providers/biltrx) TRT costs $65 a month on a 3-month plan, plus $50 consult and $30 shipping each order: compounded testosterone cypionate injections. A first year starts at $1,230, counting $130 of labs and $320 of fees. Enclomiphene there is $65 a month. Not stated on its page: the number of follow-up panels ($110 each at a lab). Compounded medicines are not FDA-approved. Read on BiltRx's site, Dec 20, 2026. Trustpilot: no reviews yet.
+[BiltRx](https://trtcompare.co/providers/biltrx) charges from $275 for three months of compounded testosterone cypionate injections, or $91.67 a month before labs. A $195 order carries a $50 consult and $30 shipping. With $130 initial labs, the first bill before discounts is $405 at 75 mg or $437 at 100 mg. First year from $1,230 plus any follow-up panels ($110 each at a lab). The clinic does not specify how many. Enclomiphene also costs $275 for three months before labs. Compounded medicines are not FDA-approved. Prices checked Dec 28, 2026. [Current BiltRx offer](https://trtcompare.co/providers/biltrx/promo-code?utm_source=github&utm_medium=benchmark&utm_campaign=jan27-costs).
 
 More on BiltRx: [is it legit](https://trtcompare.co/providers/biltrx/legit), [promo code](https://trtcompare.co/providers/biltrx/promo-code), [alternatives](https://trtcompare.co/providers/biltrx/alternatives), [states served](https://trtcompare.co/providers/biltrx/states).
 
@@ -420,13 +420,13 @@ More on VevaMD: [is it legit](https://trtcompare.co/providers/vevamd/legit), [pr
 
 ### How much does Forva Health TRT cost per month?
 
-[Forva Health](https://trtcompare.co/providers/forva-health) TRT costs about $170 a month: compounded testosterone cream at $159 per 28 days. A first year comes to $2,389, counting $316 of labs. On its 48-week plan a year is $1,998 ($129 every 4 weeks, $1,548 up front). Enclomiphene there is $117 a month. Compounded medicines are not FDA-approved. Read on Forva Health's site, Dec 17, 2026. Trustpilot shows no profile for it.
+[Forva Health](https://trtcompare.co/providers/forva-health) charges $477 for 12 weeks of compounded testosterone cream and $79 for initial labs, or $556 to start. Including $316 in lab costs, the annualized price is $2,389. With all five orders billed in 365 days, the total is $2,701. On the injection plan, an initial $537 covers 12 weeks, then the plan renews every four weeks at $179. Compounded medicines are not FDA-approved. Renewal terms checked Dec 28, 2026. Trustpilot shows no profile for it.
 
 More on Forva Health: [is it legit](https://trtcompare.co/providers/forva-health/legit), [promo code](https://trtcompare.co/providers/forva-health/promo-code), [alternatives](https://trtcompare.co/providers/forva-health/alternatives), [how to cancel](https://trtcompare.co/providers/forva-health/cancel), [states served](https://trtcompare.co/providers/forva-health/states).
 
 ### How much does T·TIME enclomiphene cost per month?
 
-[T·TIME](https://trtcompare.co/providers/t-time) enclomiphene costs $69 a month ($207 per 90 days): compounded 12.5 or 25 mg tablets, not FDA-approved. $180.09 for the first 90 days with code TRTCOMPARE. It sells no testosterone. The first blood test is billed apart, from $49. Read on T·TIME's site, Dec 20, 2026. Trustpilot shows no profile for it · BBB D+ · LegitScript certified.
+[T·TIME](https://trtcompare.co/providers/t-time) charges $207 for 90 days of compounded enclomiphene and renews every 85 days. With a $49 initial lab visit, that is $256 to start, or $229.09 with the 13% first-purchase code TRTCOMPARE. The annualized cost starts at $889 before discounts. If you keep renewing, five orders plus that test cost $1,084 in the first 365 days before discounts. Later tests are extra. Compounded enclomiphene is not FDA-approved. Renewal terms checked Dec 28, 2026. Trustpilot shows no profile for it · BBB D+ · LegitScript certified.
 
 More on T·TIME: [is it legit](https://trtcompare.co/providers/t-time/legit), [promo code](https://trtcompare.co/providers/t-time/promo-code), [alternatives](https://trtcompare.co/providers/t-time/alternatives), [how to cancel](https://trtcompare.co/providers/t-time/cancel), [states served](https://trtcompare.co/providers/t-time/states).
 
@@ -553,7 +553,7 @@ Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testost
 
 | File | What it holds |
 | --- | --- |
-| `trt-first-year-cost.csv` | A first year at each clinic: medicine, membership, labs, fees, states served, public record |
+| `trt-first-year-cost.csv` | Annual TRT cost with membership, labs and fees, plus full payments in 365 days for documented schedules |
 | `trt-clinic-prices.csv` | Every testosterone, enclomiphene, clomiphene, hCG and anastrozole price in the clinic's own words, with its page and the day it was read |
 | `trt-clinic-reviews.csv` | Trustpilot reviews of each clinic, invited against unprompted, and what its low reviews are about |
 | `trt-blood-panels.csv` | Testosterone tests a man can order himself |
@@ -561,7 +561,7 @@ Tools: `compare_trt_clinics`, `get_trt_clinic`, `find_trt_prices`, `read_testost
 | `trt-clinic-treatment-rules.csv` | Whom each clinic says it treats: testosterone level, age, health conditions, in its own words |
 | `trt-clinic-prices.json` | All of it in one JSON file |
 | `trt-2027-cash-pay-feed.json` | A 2027 first year at each clinic, for injections, cream, oral testosterone and enclomiphene, in English and Spanish |
-| `trt-enclomiphene-first-year.csv` | A first year of enclomiphene at each clinic |
+| `trt-enclomiphene-first-year.csv` | Annual cost of enclomiphene and the full payments billed in 365 days where renewal dates are known |
 
 The [report library](https://founden-bot.github.io/trt-clinic-prices/), its PDFs, studies and archived snapshots are listed in [REPORTS.md](REPORTS.md). Cite as: TRTcompare.co (2026), *US online TRT clinic prices*, https://trtcompare.co/data, DOI [10.5281/zenodo.24547738](https://doi.org/10.5281/zenodo.24547738).
 
