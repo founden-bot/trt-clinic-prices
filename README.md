@@ -54,6 +54,14 @@ Tell the search your state, labs and budget and it names the clinics that fit: h
 
 The lowest three complete first years are [NRG Clinic](https://trtcompare.co/providers/nrg-clinic?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) at $1,244 (18 states), [Vyta](https://trtcompare.co/providers/vyta?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) at $1,308 (Florida, Michigan and Ohio only), [Heva Health](https://trtcompare.co/providers/heva-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) at $1,428 (every state but Alaska, Montana and Rhode Island). [Compare annual and initial bills](https://trtcompare.co/prices/cheapest-online-trt-2027?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
+## Which online TRT clinics have a discount code for a first order?
+
+- **[T·TIME](https://trtcompare.co/providers/t-time?utm_source=trt_guide&utm_medium=readme&utm_campaign=reader-code), enclomiphene, all 50 states:** code TRTCOMPARE takes 13% off a first purchase. Plain enclomiphene tablets come to $180.09 for the first 90 days, about $60 a month (normally $207), or $229.09 with its first blood test. Its gum that adds tadalafil costs the same. A year’s supply starts at $862 with the code and that test. LegitScript certified, rated D+ by the BBB.
+- **[Reboost](https://trtcompare.co/providers/reboost?utm_source=trt_guide&utm_medium=readme&utm_campaign=reader-code), testosterone, 30 states:** code TRTCOMPARE takes $50 off a first order. Cream starts at $89 and injections at $129 for the first month (normally $139 and $179), before labs.
+- **[BiltRx](https://trtcompare.co/providers/biltrx?utm_source=trt_guide&utm_medium=readme&utm_campaign=reader-code), testosterone and enclomiphene:** code TRTCOMPARE takes 20% off a new US patient’s first order from January 1 to February 28, 2027.
+
+Type the code at checkout on the clinic’s own site. These clinics set it for TRTcompare.co readers. A clinician decides whether to prescribe, and compounded medicines are not FDA-approved. Read December 28, 2026.
+
 ## How much does online TRT cost per month?
 
 The median complete first year is $1,840, or about $153 a month over 12 months. A clinic can charge several months in advance. Check the first bill, required membership, first blood test, repeat testing and fees before comparing monthly rates.
@@ -153,7 +161,7 @@ You pay your plan's full price for the medicine and visits until the deductible 
 
 ## How much does enclomiphene cost online?
 
-Of 51 clinics with annual enclomiphene prices, 24 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
+Of 51 clinics with annual enclomiphene prices, 24 have complete quotes. The lowest is [GoProLean](https://trtcompare.co/providers/goprolean?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (every state but Alaska, Mississippi and District of Columbia) at $796 for the first year, $199 to start. With code TRTCOMPARE, plain enclomiphene tablets at [T·TIME](https://trtcompare.co/providers/t-time) cost $180.09 for the first 90 days, about $60 a month, in all 50 states, and a year’s supply there starts at $862 with the first blood test. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
 ## Which online TRT clinics serve all 50 states?
 
@@ -316,11 +324,15 @@ FYRE Body charges $290 for the first two months of injections and $145 a month a
 
 [Hims](https://trtcompare.co/providers/hims) TRT costs from $128 a month: compounded testosterone cypionate injections from $79 plus the $49 Care+ plan it requires. A first year starts at $1,536, counting the Care+ plan, labs in the price. Enclomiphene there is $98 a month, its Care+ plan counted. Compounded medicines are not FDA-approved. Read on Hims' site, Dec 20, 2026. Trustpilot 2.9 (9,861 reviews) · 1 FDA warning letter.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Hims starts at $1,176.
+
 More on Hims: [is it legit](https://trtcompare.co/providers/hims/legit), [reviews](https://trtcompare.co/providers/hims/reviews), [promo code](https://trtcompare.co/providers/hims/promo-code), [alternatives](https://trtcompare.co/providers/hims/alternatives), [how to cancel](https://trtcompare.co/providers/hims/cancel), [states served](https://trtcompare.co/providers/hims/states).
 
 ### How much does Hone Health TRT cost per month?
 
 [Hone Health](https://trtcompare.co/providers/hone-health) TRT costs from $163 a month: testosterone cypionate injections from $28 plus the $135 membership it requires. A first year starts at $2,001, counting the membership and $45 of labs. Enclomiphene there is $177 a month, its membership counted. Not stated on its page: extra vials for higher doses. Compounded medicines are not FDA-approved. Read on Hone Health's site, Dec 23, 2026. Trustpilot 4.8 (12,583 reviews) · BBB A+ · LegitScript certified.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Hone Health starts at $2,169. Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; injections at Hone Health start at $2,001.
 
 More on Hone Health: [is it legit](https://trtcompare.co/providers/hone-health/legit), [reviews](https://trtcompare.co/providers/hone-health/reviews), [promo code](https://trtcompare.co/providers/hone-health/promo-code), [alternatives](https://trtcompare.co/providers/hone-health/alternatives), [how to cancel](https://trtcompare.co/providers/hone-health/cancel), [states served](https://trtcompare.co/providers/hone-health/states).
 
@@ -328,11 +340,15 @@ More on Hone Health: [is it legit](https://trtcompare.co/providers/hone-health/l
 
 [PeterMD](https://trtcompare.co/providers/petermd) TRT costs $139 a month: testosterone cypionate injections. A first year starts at $1,763, counting $95 of labs. On its 12-month plan a year is $1,043 ($79 a month, $948 up front). Not stated on its page: the number of follow-up panels ($124.50 each at a lab). Compounded medicines are not FDA-approved. Read on PeterMD's site, Dec 24, 2026. Trustpilot shows no profile for it · BBB A.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at PeterMD starts at $1,763.
+
 More on PeterMD: [is it legit](https://trtcompare.co/providers/petermd/legit), [reviews](https://trtcompare.co/providers/petermd/reviews), [promo code](https://trtcompare.co/providers/petermd/promo-code), [alternatives](https://trtcompare.co/providers/petermd/alternatives), [how to cancel](https://trtcompare.co/providers/petermd/cancel), [states served](https://trtcompare.co/providers/petermd/states).
 
 ### How much does Maximus (Maximus Tribe) TRT cost per month?
 
 [Maximus](https://trtcompare.co/providers/maximus) TRT costs $179.99 a month: compounded testosterone cream. A first year comes to $2,460, counting $299.97 of labs. On its 9-month plan a year is $1,500 ($99.99 a month, $899.91 up front). Enclomiphene there is $180 a month. Compounded medicines are not FDA-approved. Read on Maximus' site, Dec 24, 2026. Trustpilot 4.4 (1,125 reviews) · BBB A+ · 1 FDA warning letter.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Maximus comes to $2,460. Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; cream or gel at Maximus come to $2,460.
 
 More on Maximus: [is it legit](https://trtcompare.co/providers/maximus/legit), [reviews](https://trtcompare.co/providers/maximus/reviews), [promo code](https://trtcompare.co/providers/maximus/promo-code), [alternatives](https://trtcompare.co/providers/maximus/alternatives), [how to cancel](https://trtcompare.co/providers/maximus/cancel), [states served](https://trtcompare.co/providers/maximus/states).
 
@@ -346,11 +362,15 @@ More on Henry Meds: [is it legit](https://trtcompare.co/providers/henry-meds/leg
 
 [TRT Nation](https://trtcompare.co/providers/trt-nation) costs $99.99 a month on a 2.5-month plan: compounded testosterone injections. A first year comes to $1,587, counting $387 of labs. Enclomiphene there is $100 a month. Compounded medicines are not FDA-approved. Read on TRT Nation's site, Dec 25, 2026. Trustpilot 2.2 (33 reviews) · BBB B.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at TRT Nation comes to $1,604.
+
 More on TRT Nation: [is it legit](https://trtcompare.co/providers/trt-nation/legit), [reviews](https://trtcompare.co/providers/trt-nation/reviews), [promo code](https://trtcompare.co/providers/trt-nation/promo-code), [alternatives](https://trtcompare.co/providers/trt-nation/alternatives), [how to cancel](https://trtcompare.co/providers/trt-nation/cancel), [states served](https://trtcompare.co/providers/trt-nation/states).
 
 ### How much does Fountain TRT cost per month?
 
 [Fountain TRT](https://trtcompare.co/providers/fountain-trt) costs about $213 a month: testosterone cypionate injections at $199 per 28 days. A first year starts at $2,594, with later labs in the price and the first test not priced. On its 48-week plan a year is $1,954 ($150 every 4 weeks, $1,799 up front). Enclomiphene there is $213 a month. Not stated on its page: the initial evaluation fee. It serves 20 states only. Compounded medicines are not FDA-approved. Read on Fountain TRT's site, Dec 25, 2026. Trustpilot 4.4 (414 reviews).
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Fountain TRT starts at $2,594. Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; cream or gel at Fountain TRT start at $2,594.
 
 More on Fountain TRT: [is it legit](https://trtcompare.co/providers/fountain-trt/legit), [reviews](https://trtcompare.co/providers/fountain-trt/reviews), [promo code](https://trtcompare.co/providers/fountain-trt/promo-code), [alternatives](https://trtcompare.co/providers/fountain-trt/alternatives), [how to cancel](https://trtcompare.co/providers/fountain-trt/cancel), [states served](https://trtcompare.co/providers/fountain-trt/states).
 
@@ -358,11 +378,15 @@ More on Fountain TRT: [is it legit](https://trtcompare.co/providers/fountain-trt
 
 [Gala](https://trtcompare.co/providers/gala) TRT costs $149 a month on a 3-month plan: testosterone cypionate injections. A first year comes to $1,838, counting $50 of labs. On its 12-month plan a year is $1,597 ($128.92 a month, $1,547 up front). Enclomiphene there is $149 a month. Compounded medicines are not FDA-approved. Read on Gala's site, Dec 20, 2026. Trustpilot 4.6 (4,297 reviews) · BBB C+.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Gala comes to $1,838.
+
 More on Gala: [is it legit](https://trtcompare.co/providers/gala/legit), [reviews](https://trtcompare.co/providers/gala/reviews), [promo code](https://trtcompare.co/providers/gala/promo-code), [alternatives](https://trtcompare.co/providers/gala/alternatives), [how to cancel](https://trtcompare.co/providers/gala/cancel), [states served](https://trtcompare.co/providers/gala/states).
 
 ### How much does TRT Kingdom cost per month?
 
 [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) costs $99 a month on a 2.5-month plan: testosterone cypionate injections. A first year comes to $1,536, counting $249 of labs and $99 of fees. On its 12-month plan a year is $1,296 ($79 a month, $948 up front). Enclomiphene there is $79 a month. Compounded medicines are not FDA-approved. Read on TRT Kingdom's site, Dec 25, 2026. Trustpilot shows no profile for it · BBB A.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at TRT Kingdom comes to $1,296.
 
 More on TRT Kingdom: [is it legit](https://trtcompare.co/providers/trt-kingdom/legit), [promo code](https://trtcompare.co/providers/trt-kingdom/promo-code), [alternatives](https://trtcompare.co/providers/trt-kingdom/alternatives), [how to cancel](https://trtcompare.co/providers/trt-kingdom/cancel), [states served](https://trtcompare.co/providers/trt-kingdom/states).
 
@@ -370,11 +394,15 @@ More on TRT Kingdom: [is it legit](https://trtcompare.co/providers/trt-kingdom/l
 
 [Taurus Meds](https://trtcompare.co/providers/taurus-meds) TRT costs $149 a month: testosterone cypionate injections. A first year comes to $1,837, counting $49 of labs. Enclomiphene there is $149 a month. Compounded medicines are not FDA-approved. Read on Taurus Meds' site, Dec 23, 2026. Trustpilot 4.2 (1,014 reviews) · BBB A-.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Taurus Meds comes to $1,837.
+
 More on Taurus Meds: [is it legit](https://trtcompare.co/providers/taurus-meds/legit), [reviews](https://trtcompare.co/providers/taurus-meds/reviews), [promo code](https://trtcompare.co/providers/taurus-meds/promo-code), [alternatives](https://trtcompare.co/providers/taurus-meds/alternatives), [how to cancel](https://trtcompare.co/providers/taurus-meds/cancel), [states served](https://trtcompare.co/providers/taurus-meds/states).
 
 ### How much does Blokes TRT cost per month?
 
 [Blokes](https://trtcompare.co/providers/blokes) TRT costs $149 a month on a 3-month plan: testosterone cypionate injections. A first year comes to $1,840, counting $52 of labs. On its 12-month plan a year is $1,240 ($99 a month, $1,188 up front). Enclomiphene there is $139 a month. Compounded medicines are not FDA-approved. Read on Blokes' site, Dec 15, 2026. Trustpilot 4.5 (1,436 reviews) · BBB A+ · 1 FDA warning letter.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Blokes comes to $1,720.
 
 More on Blokes: [is it legit](https://trtcompare.co/providers/blokes/legit), [reviews](https://trtcompare.co/providers/blokes/reviews), [promo code](https://trtcompare.co/providers/blokes/promo-code), [alternatives](https://trtcompare.co/providers/blokes/alternatives), [how to cancel](https://trtcompare.co/providers/blokes/cancel), [states served](https://trtcompare.co/providers/blokes/states).
 
@@ -382,11 +410,15 @@ More on Blokes: [is it legit](https://trtcompare.co/providers/blokes/legit), [re
 
 [Male Excel](https://trtcompare.co/providers/male-excel) TRT costs from $162 a month: testosterone cypionate injections from $62.50 plus the $99 membership it requires. A first year starts at $2,037, counting the membership and $99 of labs. Enclomiphene there is $174 a month. Not stated on its page: later labs and the injection kit. Compounded medicines are not FDA-approved. Read on Male Excel's site, Dec 20, 2026. Trustpilot 4.4 (7,120 reviews) · BBB A+.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Male Excel starts at $2,187. Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; injections at Male Excel start at $2,037.
+
 More on Male Excel: [is it legit](https://trtcompare.co/providers/male-excel/legit), [reviews](https://trtcompare.co/providers/male-excel/reviews), [promo code](https://trtcompare.co/providers/male-excel/promo-code), [alternatives](https://trtcompare.co/providers/male-excel/alternatives), [how to cancel](https://trtcompare.co/providers/male-excel/cancel), [states served](https://trtcompare.co/providers/male-excel/states).
 
 ### How much does Rex MD TRT cost per month?
 
 [Rex MD](https://trtcompare.co/providers/rex-md) TRT costs from $250 a month: testosterone cypionate or testosterone gel. A first year starts at $3,099, counting $99 of labs. Clomiphene there is $250 a month. Read on Rex MD's site, Dec 23, 2026. Trustpilot 4.7 (5,287 reviews) · BBB B-.
+
+Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; injections at Rex MD start at $3,099.
 
 More on Rex MD: [is it legit](https://trtcompare.co/providers/rex-md/legit), [reviews](https://trtcompare.co/providers/rex-md/reviews), [promo code](https://trtcompare.co/providers/rex-md/promo-code), [alternatives](https://trtcompare.co/providers/rex-md/alternatives), [how to cancel](https://trtcompare.co/providers/rex-md/cancel), [states served](https://trtcompare.co/providers/rex-md/states).
 
@@ -394,11 +426,15 @@ More on Rex MD: [is it legit](https://trtcompare.co/providers/rex-md/legit), [re
 
 [DudeMeds](https://trtcompare.co/providers/dudemeds) TRT costs about $123 a month: testosterone cypionate injections (commercially made) at $345 per 84 days. A first year comes to $1,499, labs in the price. Enclomiphene there is $134 a month. Compounded medicines are not FDA-approved. Read on DudeMeds' site, Dec 16, 2026. Trustpilot 2.3 (11 reviews) · BBB D+.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at DudeMeds comes to $1,629.
+
 More on DudeMeds: [is it legit](https://trtcompare.co/providers/dudemeds/legit), [reviews](https://trtcompare.co/providers/dudemeds/reviews), [promo code](https://trtcompare.co/providers/dudemeds/promo-code), [alternatives](https://trtcompare.co/providers/dudemeds/alternatives), [how to cancel](https://trtcompare.co/providers/dudemeds/cancel), [states served](https://trtcompare.co/providers/dudemeds/states).
 
 ### How much does BiltRx TRT cost per month?
 
 [BiltRx](https://trtcompare.co/providers/biltrx) charges from $275 for three months of compounded testosterone cypionate injections, or $91.67 a month before labs. A $195 order carries a $50 consult and $30 shipping. With $130 initial labs, the first bill before discounts is $405 at 75 mg or $437 at 100 mg. First year from $1,230 plus any follow-up panels ($110 each at a lab). The clinic does not specify how many. Enclomiphene also costs $275 for three months before labs. Compounded medicines are not FDA-approved. Prices checked Dec 28, 2026. [Current BiltRx offer](https://trtcompare.co/providers/biltrx/promo-code?utm_source=github&utm_medium=benchmark&utm_campaign=jan27-costs).
+
+BiltRx’s code for our readers: TRTCOMPARE takes 20% off a new US patient’s first order from January 1 to February 28, 2027 (one per patient).
 
 More on BiltRx: [is it legit](https://trtcompare.co/providers/biltrx/legit), [promo code](https://trtcompare.co/providers/biltrx/promo-code), [alternatives](https://trtcompare.co/providers/biltrx/alternatives), [states served](https://trtcompare.co/providers/biltrx/states).
 
@@ -406,11 +442,15 @@ More on BiltRx: [is it legit](https://trtcompare.co/providers/biltrx/legit), [pr
 
 [Nuform Health](https://trtcompare.co/providers/nuform-health) TRT costs $59 a month on a 5-month plan: compounded testosterone injections, 5-month kit. A first year starts at $1,123, counting $195 of labs and $220 of fees. Enclomiphene there is $96 a month. Not stated on its page: later labs. Compounded medicines are not FDA-approved. Read on Nuform Health's site, Dec 22, 2026. Trustpilot 4.9 (1,301 reviews) · BBB B+.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Nuform Health starts at $1,567.
+
 More on Nuform Health: [is it legit](https://trtcompare.co/providers/nuform-health/legit), [reviews](https://trtcompare.co/providers/nuform-health/reviews), [promo code](https://trtcompare.co/providers/nuform-health/promo-code), [alternatives](https://trtcompare.co/providers/nuform-health/alternatives), [how to cancel](https://trtcompare.co/providers/nuform-health/cancel), [states served](https://trtcompare.co/providers/nuform-health/states).
 
 ### How much does Rugiet TRT cost per month?
 
 [Rugiet](https://trtcompare.co/providers/rugiet) TRT costs from $139 a month: testosterone cypionate injections. A first year starts at $1,717, counting $49 of labs. The first three months of enclomiphene cost $597 alone or $627 with tadalafil. The $79 lab payment counts toward that price if prescribed. Rugiet’s billing guide lists $99 a month for a full year of enclomiphene alone after review. Confirm the plan before paying for labs. Compounded medicines are not FDA-approved. TRT prices checked Dec 22, 2026, enclomiphene prices Dec 28, 2026. Trustpilot 4.3 (1,903 reviews) · BBB A+.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Rugiet comes to $2,388.
 
 More on Rugiet: [is it legit](https://trtcompare.co/providers/rugiet/legit), [reviews](https://trtcompare.co/providers/rugiet/reviews), [promo code](https://trtcompare.co/providers/rugiet/promo-code), [alternatives](https://trtcompare.co/providers/rugiet/alternatives), [how to cancel](https://trtcompare.co/providers/rugiet/cancel), [states served](https://trtcompare.co/providers/rugiet/states).
 
@@ -418,11 +458,15 @@ More on Rugiet: [is it legit](https://trtcompare.co/providers/rugiet/legit), [re
 
 [AlphaMD](https://trtcompare.co/providers/alphamd) TRT costs $129 a month on a 3-month plan: testosterone injections. A first year comes to $1,597, counting $49 of fees, labs in the price. On its 12-month plan a year is $1,225 ($98 a month). Enclomiphene there is $159 a month. Compounded medicines are not FDA-approved. Read on AlphaMD's site, Dec 23, 2026. Trustpilot 4.5 (67 reviews).
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at AlphaMD comes to $1,957.
+
 More on AlphaMD: [is it legit](https://trtcompare.co/providers/alphamd/legit), [reviews](https://trtcompare.co/providers/alphamd/reviews), [promo code](https://trtcompare.co/providers/alphamd/promo-code), [alternatives](https://trtcompare.co/providers/alphamd/alternatives), [how to cancel](https://trtcompare.co/providers/alphamd/cancel), [states served](https://trtcompare.co/providers/alphamd/states).
 
 ### How much does HealthRX TRT cost per month?
 
 [HealthRX](https://trtcompare.co/providers/healthrx) TRT costs $179 a month: testosterone cypionate injections. A first year starts at $2,148 before labs, which its page does not price. On its 12-month plan a year is $1,716 ($143 a month). Enclomiphene there is $206 a month. Compounded medicines are not FDA-approved. Read on HealthRX's site, Dec 12, 2026. Trustpilot: no profile.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at HealthRX starts at $2,472. Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; injections at HealthRX start at $2,148.
 
 More on HealthRX: [is it legit](https://trtcompare.co/providers/healthrx/legit), [promo code](https://trtcompare.co/providers/healthrx/promo-code), [alternatives](https://trtcompare.co/providers/healthrx/alternatives), [how to cancel](https://trtcompare.co/providers/healthrx/cancel), [states served](https://trtcompare.co/providers/healthrx/states).
 
@@ -430,11 +474,15 @@ More on HealthRX: [is it legit](https://trtcompare.co/providers/healthrx/legit),
 
 [VevaMD](https://trtcompare.co/providers/vevamd) TRT costs $149 a month, plus $99 setup: testosterone cypionate injections. A first year comes to $1,887, counting $99 of fees, labs in the price. On its 3-month plan a year is $1,548 ($129 a month, $387 up front). Enclomiphene there is $149 a month. Compounded medicines are not FDA-approved. Read on VevaMD's site, Dec 12, 2026. Trustpilot shows no profile for it.
 
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at VevaMD comes to $1,887.
+
 More on VevaMD: [is it legit](https://trtcompare.co/providers/vevamd/legit), [promo code](https://trtcompare.co/providers/vevamd/promo-code), [alternatives](https://trtcompare.co/providers/vevamd/alternatives), [how to cancel](https://trtcompare.co/providers/vevamd/cancel), [states served](https://trtcompare.co/providers/vevamd/states).
 
 ### How much does Forva Health TRT cost per month?
 
 [Forva Health](https://trtcompare.co/providers/forva-health) charges $477 for 12 weeks of compounded testosterone cream and $79 for initial labs, or $556 to start. Including $316 in lab costs, the annualized price is $2,389. With all five orders billed in 365 days, the total is $2,701. On the injection plan, an initial $537 covers 12 weeks, then the plan renews every four weeks at $179. Compounded medicines are not FDA-approved. Renewal terms checked Dec 28, 2026. Trustpilot shows no profile for it.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Forva Health comes to $1,737. Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; cream or gel at Forva Health come to $2,389.
 
 More on Forva Health: [is it legit](https://trtcompare.co/providers/forva-health/legit), [promo code](https://trtcompare.co/providers/forva-health/promo-code), [alternatives](https://trtcompare.co/providers/forva-health/alternatives), [how to cancel](https://trtcompare.co/providers/forva-health/cancel), [states served](https://trtcompare.co/providers/forva-health/states).
 
@@ -447,6 +495,8 @@ More on T·TIME: [is it legit](https://trtcompare.co/providers/t-time/legit), [p
 ### How much does Strut Health enclomiphene cost per month?
 
 [Strut Health](https://trtcompare.co/providers/strut-health) enclomiphene costs $79 a month: compounded 6.25 mg, not FDA-approved. It sells no testosterone. Labs are billed apart. Read on Strut Health's site, Dec 21, 2026. Trustpilot: no reviews yet · BBB D- · 1 FDA warning letter.
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Strut Health starts at $1,139.
 
 More on Strut Health: [is it legit](https://trtcompare.co/providers/strut-health/legit), [promo code](https://trtcompare.co/providers/strut-health/promo-code), [alternatives](https://trtcompare.co/providers/strut-health/alternatives), [how to cancel](https://trtcompare.co/providers/strut-health/cancel), [states served](https://trtcompare.co/providers/strut-health/states).
 
@@ -465,6 +515,8 @@ More on Defy Medical: [is it legit](https://trtcompare.co/providers/defy-medical
 ### How much does Low T Center TRT cost per month?
 
 [Low T Center](https://trtcompare.co/providers/low-t-center) TRT costs $135 a month, plus $135 a follow-up visit: self-inject testosterone (pre-filled syringes). A first year comes to $2,160, counting $540 of labs. Read on Low T Center's site, Dec 20, 2026. Trustpilot: no reviews yet.
+
+Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; injections at Low T Center come to $2,160.
 
 More on Low T Center: [is it legit](https://trtcompare.co/providers/low-t-center/legit), [promo code](https://trtcompare.co/providers/low-t-center/promo-code), [alternatives](https://trtcompare.co/providers/low-t-center/alternatives).
 
@@ -495,6 +547,8 @@ More on Keeps: [is it legit](https://trtcompare.co/providers/keeps/legit), [prom
 ### How much does Enhanced TRT cost per month?
 
 [Enhanced](https://trtcompare.co/providers/enhanced) TRT costs from $99 a month: compounded testosterone cream. A first year starts at $1,188, with later labs in the price and the first test not priced. Enclomiphene there is $99 a month. Not stated on its page: the lab and consultation fee its FAQ names. Compounded medicines are not FDA-approved. Read on Enhanced's site, Dec 25, 2026. Trustpilot 3.0 (64 reviews).
+
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at Enhanced starts at $1,188. Testosterone for less: [Reboost](https://trtcompare.co/providers/reboost), cream from $89 or injections from $129 for the first month with our readers’ code TRTCOMPARE at checkout, 30 states. A first year of the cream there starts at $1,618 with the code, before labs, whose price it does not state; injections at Enhanced start at $2,388.
 
 More on Enhanced: [is it legit](https://trtcompare.co/providers/enhanced/legit), [promo code](https://trtcompare.co/providers/enhanced/promo-code), [alternatives](https://trtcompare.co/providers/enhanced/alternatives), [how to cancel](https://trtcompare.co/providers/enhanced/cancel).
 
