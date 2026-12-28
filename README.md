@@ -58,7 +58,6 @@ The lowest three complete first years are [NRG Clinic](https://trtcompare.co/pro
 
 - **[T·TIME](https://trtcompare.co/providers/t-time?utm_source=trt_guide&utm_medium=readme&utm_campaign=reader-code), enclomiphene, all 50 states:** code TRTCOMPARE takes 13% off a first purchase. Plain enclomiphene tablets come to $180.09 for the first 90 days, about $60 a month (normally $207), or $229.09 with its first blood test. Its gum that adds tadalafil costs the same. A year’s supply starts at $862 with the code and that test. LegitScript certified, rated D+ by the BBB.
 - **[Reboost](https://trtcompare.co/providers/reboost?utm_source=trt_guide&utm_medium=readme&utm_campaign=reader-code), testosterone, 30 states:** code TRTCOMPARE takes $50 off a first order. Cream starts at $89 and injections at $129 for the first month (normally $139 and $179), before labs.
-- **[BiltRx](https://trtcompare.co/providers/biltrx?utm_source=trt_guide&utm_medium=readme&utm_campaign=reader-code), testosterone and enclomiphene:** code TRTCOMPARE takes 20% off a new US patient’s first order from January 1 to February 28, 2027.
 
 Type the code at checkout on the clinic’s own site. These clinics set it for TRTcompare.co readers. A clinician decides whether to prescribe, and compounded medicines are not FDA-approved. Read December 28, 2026.
 
@@ -434,7 +433,7 @@ More on DudeMeds: [is it legit](https://trtcompare.co/providers/dudemeds/legit),
 
 [BiltRx](https://trtcompare.co/providers/biltrx) charges from $275 for three months of compounded testosterone cypionate injections, or $91.67 a month before labs. A $195 order carries a $50 consult and $30 shipping. With $130 initial labs, the first bill before discounts is $405 at 75 mg or $437 at 100 mg. First year from $1,230 plus any follow-up panels ($110 each at a lab). The clinic does not specify how many. Enclomiphene also costs $275 for three months before labs. Compounded medicines are not FDA-approved. Prices checked Dec 28, 2026. [Current BiltRx offer](https://trtcompare.co/providers/biltrx/promo-code?utm_source=github&utm_medium=benchmark&utm_campaign=jan27-costs).
 
-BiltRx’s code for our readers: TRTCOMPARE takes 20% off a new US patient’s first order from January 1 to February 28, 2027 (one per patient).
+Enclomiphene for less: [T·TIME](https://trtcompare.co/providers/t-time), plain tablets at $180.09 for the first 90 days (about $60 a month, normally $207 per 90 days) with our readers’ code TRTCOMPARE at checkout, all 50 states. A year’s supply there starts at $862 with the code and the first blood test; a year of enclomiphene at BiltRx starts at $1,230.
 
 More on BiltRx: [is it legit](https://trtcompare.co/providers/biltrx/legit), [promo code](https://trtcompare.co/providers/biltrx/promo-code), [alternatives](https://trtcompare.co/providers/biltrx/alternatives), [states served](https://trtcompare.co/providers/biltrx/states).
 
