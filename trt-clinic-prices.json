@@ -7,7 +7,7 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "TRTcompare.co, US online TRT clinic prices, https://trtcompare.co/data",
-  "date_modified": "2026-12-28",
+  "date_modified": "2026-12-29",
   "interactive_tools": {
     "ai_clinic_search": "https://trtcompare.co/prices",
     "testosterone_level_reader": "https://trtcompare.co/testosterone-levels",
@@ -96,11 +96,16 @@
     {
       "name": "notes",
       "description": "Conditions, fees and caveats from the clinic's terms."
+    },
+    {
+      "name": "plan_url",
+      "description": "Reopen this exact product and compare the earlier charges and offer code with current terms."
     }
   ],
   "quotes": [
     {
       "quote_id": "freedom-rx-compounded-anastrozole-tablets-via-freedom-rx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=freedom-rx-compounded-anastrozole-tablets-via-freedom-rx&bill=v1.VY_NasQwDIRfxQw9OrQJtFBfC70u9FQoPTi20jXYVrCV_m323UuyJHRvM2Lmk3SCt0Iw6O66h6btmu4RGn2IEeYEF0MODgbPhchzUi-v0Khx-oDBcJk15RsaY2E_OYHBE6eRp-zJK5ttlcK_HEmJ7SNJVZ_BqiuaLyvtXxYaA5cEg0sJGomzHCtMqxE8ZQnyAwO3r5rnWcpE82BjpRkaQiugbdamGqPN65XB0Xo6J3XTdve3iZd3bSWYPMWokSj1VOoxjNtkIKqbjrbftbDYuBn-ypt07HeaHYTKlTlswbNGFSsL--1dI7JbaOsD5z8.9Tw9g3e3zoRYcjNzWc_kLlat2hTJHp5yzITXmwifwZQ",
       "clinic": "Freedom RX",
       "product": "Compounded anastrozole tablets via Freedom RX",
       "medicine": "Anastrozole",
@@ -109,11 +114,11 @@
       "fda_approved": "no",
       "price_kind": "medicine",
       "membership_fee": "none",
-      "advertised_price": "from $105/mo",
-      "price_usd": 105,
+      "advertised_price": "from $125/mo",
+      "price_usd": 125,
       "plan_months": 1,
-      "price_terms": "\"Month to month Billed each month. AS LOW AS $105/mo\"; \"2 Month package Billed once for 2 months, as low as $135.\"; \"3 Month package Billed once for 3 months, as low as $165.\"",
-      "checked_on": "2026-12-23",
+      "price_terms": "\"Month to month Billed each month. As low as $125 /mo\"; \"2 Month package Billed once for 2 months, as low as $159.\"; \"3 Month package Billed once for 3 months, as low as $195.\"",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://freedomrxhealth.com/treatments/anastrozole",
       "trtcompare_page": "https://trtcompare.co/providers/freedom-rx",
@@ -123,6 +128,7 @@
     },
     {
       "quote_id": "hone-health-anastrozole-via-hone-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hone-health-anastrozole-via-hone-health&bill=2026-12-28",
       "clinic": "Hone Health",
       "product": "Anastrozole via Hone Health",
       "medicine": "Anastrozole",
@@ -144,7 +150,31 @@
       "notes": "Medication price; it needs Hone's Plus membership ($135 a month) or Premium ($155), charged apart. Anastrozole's use in men on TRT is off-label."
     },
     {
+      "quote_id": "valhalla-vitality-compounded-anastrozole-via-valhalla-vitality",
+      "plan_url": "https://trtcompare.co/prices?quote_id=valhalla-vitality-compounded-anastrozole-via-valhalla-vitality&bill=2026-12-28",
+      "clinic": "Valhalla Vitality",
+      "product": "Compounded anastrozole via Valhalla Vitality",
+      "medicine": "Anastrozole",
+      "form": null,
+      "compounded": "yes",
+      "fda_approved": "no",
+      "price_kind": "not published",
+      "membership_fee": "none",
+      "advertised_price": "Product price not verified",
+      "price_usd": null,
+      "plan_months": null,
+      "price_terms": "\"$58.77 – $79.01\" for \"Provider-Guided Anastrozole for Estrogen Balance\", with no number of days or months beside it",
+      "checked_on": "2026-12-28",
+      "review_status": "current",
+      "source_url": "https://valhallavitality.com/product/anastrazole-any-dose-9ct",
+      "trtcompare_page": "https://trtcompare.co/providers/valhalla-vitality",
+      "reader_code": null,
+      "reader_offer": null,
+      "notes": "$58.77 to $79.01 an order. The listing does not say how long an order lasts. Compounded; not FDA-approved. Anastrozole's use in men on TRT is off-label."
+    },
+    {
       "quote_id": "bodybuilding-health-clomiphene-citrate-25-mg-capsules-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-clomiphene-citrate-25-mg-capsules-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "Clomiphene citrate 25 mg capsules via Bodybuilding Health+",
       "medicine": "Clomiphene",
@@ -167,6 +197,7 @@
     },
     {
       "quote_id": "hone-health-clomiphene-citrate-via-hone-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hone-health-clomiphene-citrate-via-hone-health&bill=2026-12-28",
       "clinic": "Hone Health",
       "product": "Clomiphene citrate via Hone Health",
       "medicine": "Clomiphene",
@@ -189,6 +220,7 @@
     },
     {
       "quote_id": "lifeforce-clomiphene-via-lifeforce",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lifeforce-clomiphene-via-lifeforce&bill=2026-12-28",
       "clinic": "Lifeforce",
       "product": "Clomiphene via Lifeforce",
       "medicine": "Clomiphene",
@@ -211,6 +243,7 @@
     },
     {
       "quote_id": "lifemd-clomid-clomiphene-citrate-tablets-via-lifemd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lifemd-clomid-clomiphene-citrate-tablets-via-lifemd&bill=2026-12-28",
       "clinic": "LifeMD",
       "product": "Clomid (clomiphene citrate) tablets via LifeMD",
       "medicine": "Clomiphene",
@@ -223,7 +256,7 @@
       "price_usd": null,
       "plan_months": null,
       "price_terms": "Its men's health page lists \"Clomid ® (clomiphene citrate) Oral Pill\"; \"Clomid (clomiphene citrate), Rx only, has not been approved by the FDA as safe and effective to help increase testosterone in men. Only a licensed clinician may prescribe Clomid off-label if in their clinical judgment use of it is medically appropriate.\"; \"Pay-as-you-go pricing across visits, prescriptions when clinically appropriate, refills, and ongoing lab monitoring.\"",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://lifemd.com/mens-health/",
       "trtcompare_page": "https://trtcompare.co/providers/lifemd",
@@ -233,6 +266,7 @@
     },
     {
       "quote_id": "opt-health-clomiphene-on-the-optimization-membership-via-opt-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=opt-health-clomiphene-on-the-optimization-membership-via-opt-health&bill=2026-12-28",
       "clinic": "Opt Health",
       "product": "Clomiphene on the Optimization membership via Opt Health",
       "medicine": "Clomiphene",
@@ -255,6 +289,7 @@
     },
     {
       "quote_id": "rex-md-clomid-clomiphene-citrate-tablets-via-rex-md",
+      "plan_url": "https://trtcompare.co/prices?quote_id=rex-md-clomid-clomiphene-citrate-tablets-via-rex-md&bill=2026-12-28",
       "clinic": "Rex MD",
       "product": "Clomid (clomiphene citrate) tablets via Rex MD",
       "medicine": "Clomiphene",
@@ -277,6 +312,7 @@
     },
     {
       "quote_id": "vita-bella-clomiphene-citrate-50-mg-capsules-on-the-membership-via-vita-bella-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=vita-bella-clomiphene-citrate-50-mg-capsules-on-the-membership-via-vita-bella-health&bill=2026-12-28",
       "clinic": "Vita Bella Health",
       "product": "Clomiphene citrate 50 mg capsules on the membership via Vita Bella Health",
       "medicine": "Clomiphene",
@@ -299,6 +335,7 @@
     },
     {
       "quote_id": "affinity-whole-health-compounded-enclomiphene-capsules-via-affinity-whole-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=affinity-whole-health-compounded-enclomiphene-capsules-via-affinity-whole-health&bill=2026-12-28",
       "clinic": "Affinity Whole Health",
       "product": "Compounded enclomiphene capsules via Affinity Whole Health",
       "medicine": "Enclomiphene",
@@ -321,6 +358,7 @@
     },
     {
       "quote_id": "alphamd-compounded-enclomiphene-via-alphamd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=alphamd-compounded-enclomiphene-via-alphamd&bill=2026-12-28",
       "clinic": "AlphaMD",
       "product": "Compounded enclomiphene via AlphaMD",
       "medicine": "Enclomiphene",
@@ -343,6 +381,7 @@
     },
     {
       "quote_id": "arsynl-rx-compounded-enclomiphene-via-arsynl-rx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=arsynl-rx-compounded-enclomiphene-via-arsynl-rx&bill=2026-12-28",
       "clinic": "ARSYNL Rx",
       "product": "Compounded enclomiphene via ARSYNL Rx",
       "medicine": "Enclomiphene",
@@ -355,7 +394,7 @@
       "price_usd": 129,
       "plan_months": 1,
       "price_terms": "\"$129 / month 1-Month Plan Flexible Billed monthly\"; \"$116 / month 3-Month Plan Save $38 $349 billed once\"; \"$93 / month 12-Month Plan Save $429 $1,119 billed once\"",
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://arsynl.com/products/oral-testosterone-therapy-enclomiphene/",
       "trtcompare_page": "https://trtcompare.co/providers/arsynl-rx",
@@ -365,6 +404,7 @@
     },
     {
       "quote_id": "ascend-vitality-compounded-enclomiphene-tablets-oral-trt-via-ascend-vitality",
+      "plan_url": "https://trtcompare.co/prices?quote_id=ascend-vitality-compounded-enclomiphene-tablets-oral-trt-via-ascend-vitality&bill=2026-12-28",
       "clinic": "Ascend Vitality",
       "product": "Compounded enclomiphene tablets (Oral TRT) via Ascend Vitality",
       "medicine": "Enclomiphene",
@@ -387,6 +427,7 @@
     },
     {
       "quote_id": "biltrx-compounded-enclomiphene-capsules-via-biltrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=biltrx-compounded-enclomiphene-capsules-via-biltrx&bill=2026-12-28",
       "clinic": "BiltRx",
       "product": "Compounded enclomiphene capsules via BiltRx",
       "medicine": "Enclomiphene",
@@ -409,6 +450,7 @@
     },
     {
       "quote_id": "blokes-compounded-enclomiphene-via-blokes",
+      "plan_url": "https://trtcompare.co/prices?quote_id=blokes-compounded-enclomiphene-via-blokes&bill=2026-12-28",
       "clinic": "Blokes",
       "product": "Compounded enclomiphene via Blokes",
       "medicine": "Enclomiphene",
@@ -421,7 +463,7 @@
       "price_usd": 139,
       "plan_months": 3,
       "price_terms": "\"The program costs $139 per month, billed quarterly ($417 every 3 months). It includes enclomiphene medication, if prescribed, two labs per year, and two clinician visits per year.\"; \"$52 today is for your lab. If approved, $417 billed & shipped quarterly.\"; \"State availability: Enclomiphene can't be prescribed or shipped to MS.\"",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://joiandblokes.com/shop/men/hormone-health/enclomiphene/",
       "trtcompare_page": "https://trtcompare.co/providers/blokes",
@@ -431,6 +473,7 @@
     },
     {
       "quote_id": "bodybuilding-health-compounded-enclomiphene-12-5-mg-capsules-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-compounded-enclomiphene-12-5-mg-capsules-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "Compounded enclomiphene 12.5 mg capsules via Bodybuilding Health+",
       "medicine": "Enclomiphene",
@@ -453,6 +496,7 @@
     },
     {
       "quote_id": "bodybuilding-health-compounded-enclomiphene-25-mg-capsules-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-compounded-enclomiphene-25-mg-capsules-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "Compounded enclomiphene 25 mg capsules via Bodybuilding Health+",
       "medicine": "Enclomiphene",
@@ -474,7 +518,54 @@
       "notes": "Higher-strength 25 mg compounded enclomiphene (not FDA-approved), month-to-month ($99/mo) or 3-month supply ($249). Consultation and shipping included; labs billed apart ($100 initial at a partner lab, $89 follow-up)."
     },
     {
+      "quote_id": "bowery-clinic-compounded-enclomiphene-capsules-doctor-visits-and-shipping-in-the-price-via-bowery-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bowery-clinic-compounded-enclomiphene-capsules-doctor-visits-and-shipping-in-the-price-via-bowery-clinic&bill=v1.XVDLasMwEPwVMfTQgkxjHwrWsYFe-wGlB1lax0v1MJKcEOL8e7FT93Wb2cfM7lxgdSEoNLvmqaqbqmkh0bFzUBcYx4ENFJ7jidJZ7G9cIrvpAIVuLVdmK48p2skUKOyjH-MULFlBwbjoeRwokDB6zJOjLO5tNCUmceTMJQsdrMgDjyOHg-AgykBiTGzoQRxZi__-Nq3-v6Uh0cfkofDlAQkfQxkyVC3BlkLhcl7637fN81zSRHOvXaYZEoVWhbpaN8XodFjfYrNkdFe37aOPizAH9pOHWjclOp0Jqm5bCU--o7T8ArWT6InyCpzuMlSYnJMosWi3kXgKGzTR0oZ1Xyj9Ia8_g55z5rBE8MIpF-F0d4tLTOEjLIpXiVx0Wczf3iVcNIvjeu71Ew.M3riXICg209ZGGhxVtBgqzmhPDK8NzaH887zUKRicrY",
+      "clinic": "Bowery Clinic",
+      "product": "Compounded enclomiphene capsules (doctor visits and shipping in the price) via Bowery Clinic",
+      "medicine": "Enclomiphene",
+      "form": "capsule",
+      "compounded": "yes",
+      "fda_approved": "no",
+      "price_kind": "medicine",
+      "membership_fee": "none",
+      "advertised_price": "$199/mo",
+      "price_usd": 199,
+      "plan_months": 1,
+      "price_terms": "\"Enclomiphene 8mg - 50mg Capsule Lasts approximately 30 days $199\"; \"There are no additional subscription or shipping fees.\"; \"Unlimited Doctor Visits\"; \"Complimentary consultations with continuous support along the way.\"",
+      "checked_on": "2026-12-29",
+      "review_status": "current",
+      "source_url": "https://boweryclinic.com/enclomiphene",
+      "trtcompare_page": "https://trtcompare.co/providers/bowery-clinic",
+      "reader_code": null,
+      "reader_offer": null,
+      "notes": "One price for 8 mg to 50 mg, for about 30 days of capsules. Doctor visits and shipping are in it. It asks for lab monitoring and gives no price for it. All sales are final. Enclomiphene has no FDA-approved product: it is compounded."
+    },
+    {
+      "quote_id": "doctoradam-compounded-enclomiphene-12-5-mg-tablets-via-doctoradam",
+      "plan_url": "https://trtcompare.co/prices?quote_id=doctoradam-compounded-enclomiphene-12-5-mg-tablets-via-doctoradam&bill=2026-12-28",
+      "clinic": "DoctorAdam",
+      "product": "Compounded enclomiphene 12.5 mg tablets via DoctorAdam",
+      "medicine": "Enclomiphene",
+      "form": "tablet",
+      "compounded": "yes",
+      "fda_approved": "no",
+      "price_kind": "medicine; membership billed apart",
+      "membership_fee": "separate",
+      "advertised_price": "$40/mo + $75 prescription fee and $10 shipping",
+      "price_usd": 40,
+      "plan_months": 3,
+      "price_terms": "\"30 a month is $40, or $120 for 3 months.\"; DoctorAdam by email, 28 Dec 2026: its checkout adds a $75 prescription fee and $10 standard shipping, before tax",
+      "checked_on": "2026-12-28",
+      "review_status": "current",
+      "source_url": "https://doctoradam.com/products/enclomiphene-tablets",
+      "trtcompare_page": "https://trtcompare.co/providers/doctoradam",
+      "reader_code": "TRTCOMPARE",
+      "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: 10% off the medication on a first order",
+      "notes": "One 12.5 mg tablet a day, compounded and not FDA-approved. The product page shows the medicine's price alone and says the review is included. Checkout adds $75 for the prescription, good for 3 months, and $10 shipping, so 90 tablets come to $205 before tax. A first order of 30 is $125. Ninety 25 mg tablets come to $217, or $203.80 on a first order with code TRTCOMPARE. No blood test is required to order."
+    },
+    {
       "quote_id": "dudemeds-compounded-enclomiphene-via-dudemeds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=dudemeds-compounded-enclomiphene-via-dudemeds&bill=2026-12-28",
       "clinic": "DudeMeds",
       "product": "Compounded enclomiphene via DudeMeds",
       "medicine": "Enclomiphene",
@@ -497,6 +588,7 @@
     },
     {
       "quote_id": "enhanced-compounded-enclomiphene-tablets-via-enhanced",
+      "plan_url": "https://trtcompare.co/prices?quote_id=enhanced-compounded-enclomiphene-tablets-via-enhanced&bill=2026-12-28",
       "clinic": "Enhanced",
       "product": "Compounded enclomiphene tablets via Enhanced",
       "medicine": "Enclomiphene",
@@ -519,6 +611,7 @@
     },
     {
       "quote_id": "euvita-enclomiphene-capsules-via-euvita",
+      "plan_url": "https://trtcompare.co/prices?quote_id=euvita-enclomiphene-capsules-via-euvita&bill=2026-12-28",
       "clinic": "eūvita",
       "product": "Enclomiphene capsules via eūvita",
       "medicine": "Enclomiphene",
@@ -541,6 +634,7 @@
     },
     {
       "quote_id": "feel30-compounded-enclomiphene-tablets-via-feel30",
+      "plan_url": "https://trtcompare.co/prices?quote_id=feel30-compounded-enclomiphene-tablets-via-feel30&bill=2026-12-28",
       "clinic": "FEEL30",
       "product": "Compounded enclomiphene tablets via FEEL30",
       "medicine": "Enclomiphene",
@@ -563,6 +657,7 @@
     },
     {
       "quote_id": "forva-health-compounded-enclomiphene-capsules-via-forva-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=forva-health-compounded-enclomiphene-capsules-via-forva-health&bill=2026-12-28",
       "clinic": "Forva Health",
       "product": "Compounded enclomiphene capsules via Forva Health",
       "medicine": "Enclomiphene",
@@ -585,6 +680,7 @@
     },
     {
       "quote_id": "fountain-trt-compounded-enclomiphene-via-fountain-trt",
+      "plan_url": "https://trtcompare.co/prices?quote_id=fountain-trt-compounded-enclomiphene-via-fountain-trt&bill=2026-12-28",
       "clinic": "Fountain TRT",
       "product": "Compounded enclomiphene via Fountain TRT",
       "medicine": "Enclomiphene",
@@ -607,6 +703,7 @@
     },
     {
       "quote_id": "freedom-rx-compounded-enclomiphene-tablets-via-freedom-rx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=freedom-rx-compounded-enclomiphene-tablets-via-freedom-rx&bill=v1.VY9La8MwEIT_ihh6XNPYpKXWNdBroadC6UGW1o1ADyPJfRDnvxcppTS3nWXm29kTjCoMiWE33Hf90A0jCJN1DvIE7WywGhKPidlEL55fQMhufYfEfNl16QuEJUWz6gKJQ_RLXINhIzhoF71djhxYFDU5Lll8WCWucCY13H8zCHNMHhKXFAg-hnLMkD3BGg7Flm9I6L9j27aVtPI2K5d5A6FwA_RdS4rFqdB6Ws2tfPTipt-Ptz5Wug3Wrx6yMgiTygzZ70eCZz9xyke7QO4IM3Nug1NTbbMbCSUW5SCHuwdC_Ay_QR0NQ4bVOYKaC6cr8VR9VZ8JuahSqa9vBBd1ZbUvzj8._B0MYPypFhMNBb7dW2GiZ9kGhCnAH4P2sx81pc3IdZU",
       "clinic": "Freedom RX",
       "product": "Compounded enclomiphene tablets via Freedom RX",
       "medicine": "Enclomiphene",
@@ -615,11 +712,11 @@
       "fda_approved": "no",
       "price_kind": "medicine",
       "membership_fee": "none",
-      "advertised_price": "from $129/mo",
-      "price_usd": 129,
+      "advertised_price": "from $149/mo",
+      "price_usd": 149,
       "plan_months": 1,
-      "price_terms": "\"Month to month Billed each month. AS LOW AS $129/mo\"; \"2 Month package Billed once for 2 months, as low as $179.\"; \"3 Month package Billed once for 3 months, as low as $255.\"; \"Your price depends on the dose your provider prescribes. The exact price shows at checkout, before you pay.\"",
-      "checked_on": "2026-12-23",
+      "price_terms": "\"Month to month Billed each month. As low as $149 /mo\"; \"2 Month package Billed once for 2 months, as low as $209.\"; \"3 Month package Billed once for 3 months, as low as $305.\"; \"Your price depends on the dose your provider prescribes. The exact price shows at checkout, before you pay.\"",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://freedomrxhealth.com/treatments/enclomiphene",
       "trtcompare_page": "https://trtcompare.co/providers/freedom-rx",
@@ -629,6 +726,7 @@
     },
     {
       "quote_id": "fridays-compounded-enclomiphene-via-fridays",
+      "plan_url": "https://trtcompare.co/prices?quote_id=fridays-compounded-enclomiphene-via-fridays&bill=2026-12-28",
       "clinic": "Fridays",
       "product": "Compounded enclomiphene via Fridays",
       "medicine": "Enclomiphene",
@@ -651,6 +749,7 @@
     },
     {
       "quote_id": "fyre-body-compounded-enclomiphene-via-fyre-body",
+      "plan_url": "https://trtcompare.co/prices?quote_id=fyre-body-compounded-enclomiphene-via-fyre-body&bill=2026-12-28",
       "clinic": "FYRE Body",
       "product": "Compounded enclomiphene via FYRE Body",
       "medicine": "Enclomiphene",
@@ -673,6 +772,7 @@
     },
     {
       "quote_id": "gala-compounded-enclomiphene-via-gala",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gala-compounded-enclomiphene-via-gala&bill=2026-12-28",
       "clinic": "Gala",
       "product": "Compounded enclomiphene via Gala",
       "medicine": "Enclomiphene",
@@ -684,8 +784,8 @@
       "advertised_price": "$149/mo",
       "price_usd": 149,
       "plan_months": 3,
-      "price_terms": "\"Choose a 3-, 6- or 12-month plan. Your first payment is your plan plus the $50 lab panel.\"; its sign-up's plan table (read from its checkout's own plan data, 2 Dec and re-verified 20 Dec 2026): 3 months $149/mo ($447), 6 months $129/mo ($774), Annual $128.92/mo ($1,547); \"All included in one payment: your labs, provider visits, medication and care team.\"",
-      "checked_on": "2026-12-20",
+      "price_terms": "\"Choose a 3-, 6- or 12-month plan. Your first payment is your plan plus the $50 lab panel.\"; its sign-up's plan table (read from its checkout's own plan data, 2 Dec and re-verified 28 Dec 2026): 3 months $149/mo ($447), 6 months $129/mo ($774), Annual $128.92/mo ($1,547); \"All included in one payment: your labs, provider visits, medication and care team.\"",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://galaglp1.com/lp/trt",
       "trtcompare_page": "https://trtcompare.co/providers/gala",
@@ -695,6 +795,7 @@
     },
     {
       "quote_id": "gimme-care-compounded-enclomiphene-tablets-that-dissolve-under-the-tongue-via-gimme-care",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gimme-care-compounded-enclomiphene-tablets-that-dissolve-under-the-tongue-via-gimme-care&bill=2026-12-28",
       "clinic": "Gimme Care",
       "product": "Compounded enclomiphene tablets that dissolve under the tongue via Gimme Care",
       "medicine": "Enclomiphene",
@@ -717,6 +818,7 @@
     },
     {
       "quote_id": "gobymeds-compounded-enclomiphene-via-gobymeds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gobymeds-compounded-enclomiphene-via-gobymeds&bill=2026-12-28",
       "clinic": "GobyMeds",
       "product": "Compounded enclomiphene via GobyMeds",
       "medicine": "Enclomiphene",
@@ -738,29 +840,8 @@
       "notes": "A one-time purchase of a 3 or 6-month supply, with no recurring billing. Compounded; not FDA-approved."
     },
     {
-      "quote_id": "goprolean-compounded-enclomiphene-via-goprolean",
-      "clinic": "GoProLean",
-      "product": "Compounded enclomiphene via GoProLean",
-      "medicine": "Enclomiphene",
-      "form": "capsule",
-      "compounded": "yes",
-      "fda_approved": "no",
-      "price_kind": "medicine",
-      "membership_fee": "none",
-      "advertised_price": "$199 per 3 months",
-      "price_usd": 66.33,
-      "plan_months": 3,
-      "price_terms": "\"Enclomiphene (Oral TRT)\"; \"Price $199.00 / per 3 months\"; \"Nothing renews automatically. Request each refill in your member portal. Bloodwork is required before treatment and is included in the price.\"; \"Enclomiphene is compounded and is not an FDA-approved medication.\"; \"HSA / FSA eligible\"",
-      "checked_on": "2026-12-26",
-      "review_status": "current",
-      "source_url": "https://goprolean.com/product/oral-trt",
-      "trtcompare_page": "https://trtcompare.co/providers/goprolean",
-      "reader_code": null,
-      "reader_offer": null,
-      "notes": "Billed as $199 per 3-month supply (~$66/month) with required bloodwork, physician review and shipping included, no membership fee and no automatic renewal. Compounded enclomiphene is not FDA-approved. Full refund if a physician does not prescribe."
-    },
-    {
       "quote_id": "harley-meds-compounded-enclomiphene-ongoing-labs-and-visits-in-the-price-via-harley-meds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=harley-meds-compounded-enclomiphene-ongoing-labs-and-visits-in-the-price-via-harley-meds&bill=2026-12-28",
       "clinic": "Harley Meds",
       "product": "Compounded enclomiphene (ongoing labs and visits in the price) via Harley Meds",
       "medicine": "Enclomiphene",
@@ -783,6 +864,7 @@
     },
     {
       "quote_id": "healsend-compounded-enclomiphene-via-healsend",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healsend-compounded-enclomiphene-via-healsend&bill=2026-12-28",
       "clinic": "HealSend",
       "product": "Compounded enclomiphene via HealSend",
       "medicine": "Enclomiphene",
@@ -805,6 +887,7 @@
     },
     {
       "quote_id": "healthrx-compounded-enclomiphene-via-healthrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthrx-compounded-enclomiphene-via-healthrx&bill=2026-12-28",
       "clinic": "HealthRX",
       "product": "Compounded enclomiphene via HealthRX",
       "medicine": "Enclomiphene",
@@ -827,6 +910,7 @@
     },
     {
       "quote_id": "healthspan-compounded-enclomiphene-capsules-via-healthspan",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthspan-compounded-enclomiphene-capsules-via-healthspan&bill=2026-12-28",
       "clinic": "Healthspan",
       "product": "Compounded enclomiphene capsules via Healthspan",
       "medicine": "Enclomiphene",
@@ -849,6 +933,7 @@
     },
     {
       "quote_id": "healthymale-compounded-enclomiphene-flex-dose-dissolvable-tablets-via-healthymale",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthymale-compounded-enclomiphene-flex-dose-dissolvable-tablets-via-healthymale&bill=2026-12-28",
       "clinic": "HealthyMale",
       "product": "Compounded enclomiphene Flex Dose dissolvable tablets via HealthyMale",
       "medicine": "Enclomiphene",
@@ -871,6 +956,7 @@
     },
     {
       "quote_id": "heva-health-enclomiphene-via-heva-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=heva-health-enclomiphene-via-heva-health&bill=2026-12-28",
       "clinic": "Heva Health",
       "product": "Enclomiphene via Heva Health",
       "medicine": "Enclomiphene",
@@ -893,6 +979,7 @@
     },
     {
       "quote_id": "hims-testosterone-rx-compounded-enclomiphene-with-tadalafil-and-supplements-via-hims",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hims-testosterone-rx-compounded-enclomiphene-with-tadalafil-and-supplements-via-hims&bill=2026-12-28",
       "clinic": "Hims",
       "product": "Testosterone Rx+ (compounded enclomiphene with tadalafil and supplements) via Hims",
       "medicine": "Enclomiphene",
@@ -915,6 +1002,7 @@
     },
     {
       "quote_id": "hone-health-compounded-enclomiphene-capsules-via-hone-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hone-health-compounded-enclomiphene-capsules-via-hone-health&bill=2026-12-28",
       "clinic": "Hone Health",
       "product": "Compounded enclomiphene capsules via Hone Health",
       "medicine": "Enclomiphene",
@@ -937,6 +1025,7 @@
     },
     {
       "quote_id": "invigor-medical-compounded-enclomiphene-via-invigor-medical",
+      "plan_url": "https://trtcompare.co/prices?quote_id=invigor-medical-compounded-enclomiphene-via-invigor-medical&bill=2026-12-28",
       "clinic": "Invigor Medical",
       "product": "Compounded enclomiphene via Invigor Medical",
       "medicine": "Enclomiphene",
@@ -959,6 +1048,7 @@
     },
     {
       "quote_id": "ionmd-compounded-enclomiphene-capsules-via-ionmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=ionmd-compounded-enclomiphene-capsules-via-ionmd&bill=v1.TZBPTwIxEMW_SvOit6JbMCK9GfTggWAIN-OhtLPSpH82bRdCWL672YrG20xm3nu_mTOMKgSJaTN9nIjpZLoAx846B3mGdjZYDYm3GFYv4Miu_4KEjcEbcHQpml4XSCyj72IfDBlGQbvobbenQEyrLveOMjtYxX5dTKou_xfB0cbkIXFVgMPHUPYZUnBYQ6HYchrnf0nDMJTU09Aql2kAR6HqICZVyTqnQoW0erzwRsyaex9HYxus7z1kVXLsVCZIMWs4PPkdpby3HWTD0RLlWji1y5CP4u5hzlFiUQ5SLH7aeAxXtY5mTNputsv16v1583qFyiNVc8ti2zI6UDqxmAwlzhIFOiqXmQqGdYk6ZU3lzswG7XpD45tVWyhBivlTzavtuoaK-YUjF1VGzI9PDhf1iFYPu3wD.FTtlKvG7IbKg2s1VVTw9_lk94fxr3I1IoHPYgkYe1Wg",
       "clinic": "IonMD",
       "product": "Compounded enclomiphene capsules via IonMD",
       "medicine": "Enclomiphene",
@@ -971,16 +1061,17 @@
       "price_usd": 130,
       "plan_months": 1,
       "price_terms": "\"Monthly Billed every month. Cancel anytime. $130 per month\"; \"Licensed clinician review Care team messaging Medication prepared by a licensed pharmacy Discreet tracked shipping Dosing instructions\"",
-      "checked_on": "2026-12-24",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://ionmd.com/treatments/enclomiphene",
       "trtcompare_page": "https://trtcompare.co/providers/ionmd",
-      "reader_code": null,
-      "reader_offer": null,
+      "reader_code": "TRTCOMPARE",
+      "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: 10% off every order",
       "notes": "Sold month to month only. A blood test comes first. Enclomiphene has no FDA-approved product: it is compounded."
     },
     {
       "quote_id": "keeps-compounded-enclomiphene-dissolving-tablets-odt-via-keeps",
+      "plan_url": "https://trtcompare.co/prices?quote_id=keeps-compounded-enclomiphene-dissolving-tablets-odt-via-keeps&bill=2026-12-28",
       "clinic": "Keeps",
       "product": "Compounded enclomiphene dissolving tablets (ODT) via Keeps",
       "medicine": "Enclomiphene",
@@ -1003,6 +1094,7 @@
     },
     {
       "quote_id": "lasara-compounded-enclomiphene-capsules-via-lasara-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lasara-compounded-enclomiphene-capsules-via-lasara-medical-group&bill=2026-12-28",
       "clinic": "LaSara Medical Group",
       "product": "Compounded enclomiphene capsules via LaSara Medical Group",
       "medicine": "Enclomiphene",
@@ -1025,6 +1117,7 @@
     },
     {
       "quote_id": "limitless-male-enclomiphene-tablets-via-limitless-male",
+      "plan_url": "https://trtcompare.co/prices?quote_id=limitless-male-enclomiphene-tablets-via-limitless-male&bill=2026-12-28",
       "clinic": "Limitless Male",
       "product": "Enclomiphene tablets via Limitless Male",
       "medicine": "Enclomiphene",
@@ -1047,6 +1140,7 @@
     },
     {
       "quote_id": "male-excel-compounded-enclomiphene-citrate-via-male-excel",
+      "plan_url": "https://trtcompare.co/prices?quote_id=male-excel-compounded-enclomiphene-citrate-via-male-excel&bill=2026-12-28",
       "clinic": "Male Excel",
       "product": "Compounded enclomiphene citrate via Male Excel",
       "medicine": "Enclomiphene",
@@ -1069,6 +1163,7 @@
     },
     {
       "quote_id": "matrix-reformed-compounded-enclomiphene-25-mg-via-matrix-reformed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=matrix-reformed-compounded-enclomiphene-25-mg-via-matrix-reformed&bill=2026-12-28",
       "clinic": "Matrix Reformed",
       "product": "Compounded enclomiphene 25 mg via Matrix Reformed",
       "medicine": "Enclomiphene",
@@ -1091,6 +1186,7 @@
     },
     {
       "quote_id": "maximus-compounded-enclomiphene-via-maximus",
+      "plan_url": "https://trtcompare.co/prices?quote_id=maximus-compounded-enclomiphene-via-maximus&bill=2026-12-28",
       "clinic": "Maximus",
       "product": "Compounded enclomiphene via Maximus",
       "medicine": "Enclomiphene",
@@ -1113,6 +1209,7 @@
     },
     {
       "quote_id": "nrg-clinic-compounded-enclomiphene-capsules-via-nrg-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nrg-clinic-compounded-enclomiphene-capsules-via-nrg-clinic&bill=2026-12-28",
       "clinic": "NRG Clinic",
       "product": "Compounded enclomiphene capsules via NRG Clinic",
       "medicine": "Enclomiphene",
@@ -1135,6 +1232,7 @@
     },
     {
       "quote_id": "nu-image-medical-compounded-enclomiphene-rdt-via-nu-image-medical",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nu-image-medical-compounded-enclomiphene-rdt-via-nu-image-medical&bill=2026-12-28",
       "clinic": "Nu Image Medical",
       "product": "Compounded enclomiphene RDT via Nu Image Medical",
       "medicine": "Enclomiphene",
@@ -1157,6 +1255,7 @@
     },
     {
       "quote_id": "nuform-health-compounded-enclomiphene-3-month-kit-via-nuform-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nuform-health-compounded-enclomiphene-3-month-kit-via-nuform-health&bill=2026-12-28",
       "clinic": "Nuform Health",
       "product": "Compounded enclomiphene, 3-month kit via Nuform Health",
       "medicine": "Enclomiphene",
@@ -1179,6 +1278,7 @@
     },
     {
       "quote_id": "ot-health-compounded-enclomiphene-without-a-membership-via-ot-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=ot-health-compounded-enclomiphene-without-a-membership-via-ot-health&bill=2026-12-28",
       "clinic": "OT Health",
       "product": "Compounded enclomiphene without a membership via OT Health",
       "medicine": "Enclomiphene",
@@ -1201,6 +1301,7 @@
     },
     {
       "quote_id": "petermd-compounded-enclomiphene-12-5-mg-via-petermd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=petermd-compounded-enclomiphene-12-5-mg-via-petermd&bill=2026-12-28",
       "clinic": "PeterMD",
       "product": "Compounded enclomiphene 12.5 mg via PeterMD",
       "medicine": "Enclomiphene",
@@ -1223,6 +1324,7 @@
     },
     {
       "quote_id": "prescribedrx-compounded-enclomiphene-tablets-via-prescribedrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=prescribedrx-compounded-enclomiphene-tablets-via-prescribedrx&bill=2026-12-28",
       "clinic": "PrescribedRx",
       "product": "Compounded enclomiphene tablets via PrescribedRx",
       "medicine": "Enclomiphene",
@@ -1245,6 +1347,7 @@
     },
     {
       "quote_id": "respondwell-compounded-enclomiphene-dissolving-tablets-via-respondwell",
+      "plan_url": "https://trtcompare.co/prices?quote_id=respondwell-compounded-enclomiphene-dissolving-tablets-via-respondwell&bill=2026-12-28",
       "clinic": "RespondWell",
       "product": "Compounded enclomiphene dissolving tablets via RespondWell",
       "medicine": "Enclomiphene",
@@ -1267,6 +1370,7 @@
     },
     {
       "quote_id": "rugiet-testosterone-rx-compounded-enclomiphene-via-rugiet",
+      "plan_url": "https://trtcompare.co/prices?quote_id=rugiet-testosterone-rx-compounded-enclomiphene-via-rugiet&bill=2026-12-28",
       "clinic": "Rugiet",
       "product": "Testosterone Rx (compounded enclomiphene) via Rugiet",
       "medicine": "Enclomiphene",
@@ -1289,6 +1393,7 @@
     },
     {
       "quote_id": "rugiet-testosterone-rx-tadalafil-compounded-enclomiphene-with-tadalafil-via-rugiet",
+      "plan_url": "https://trtcompare.co/prices?quote_id=rugiet-testosterone-rx-tadalafil-compounded-enclomiphene-with-tadalafil-via-rugiet&bill=2026-12-28",
       "clinic": "Rugiet",
       "product": "Testosterone Rx + Tadalafil (compounded enclomiphene with tadalafil) via Rugiet",
       "medicine": "Enclomiphene",
@@ -1311,6 +1416,7 @@
     },
     {
       "quote_id": "stackmd-compounded-enclomiphene-capsules-via-stackmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=stackmd-compounded-enclomiphene-capsules-via-stackmd&bill=2026-12-28",
       "clinic": "StackMD",
       "product": "Compounded enclomiphene capsules via StackMD",
       "medicine": "Enclomiphene",
@@ -1333,6 +1439,7 @@
     },
     {
       "quote_id": "strut-health-compounded-enclomiphene-6-25-mg-via-strut-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=strut-health-compounded-enclomiphene-6-25-mg-via-strut-health&bill=2026-12-28",
       "clinic": "Strut Health",
       "product": "Compounded enclomiphene 6.25 mg via Strut Health",
       "medicine": "Enclomiphene",
@@ -1355,6 +1462,7 @@
     },
     {
       "quote_id": "t-time-compounded-enclomiphene-12-5-or-25-mg-tablets-via-t-time",
+      "plan_url": "https://trtcompare.co/prices?quote_id=t-time-compounded-enclomiphene-12-5-or-25-mg-tablets-via-t-time&bill=v1.TZDNahwxEIRfpSmSm9bMarO2R7ewGJKA42D2EkwOWk2PR6CfQdLYDF4_V-55siDFJLk0rYaqr0ovGHRhKMhOXm62ciN7CJysc1AvMM4Ga6Bw_PXz-Pn2BgLZLY9QKJtiPUNgTnFYTIHCIfo5LmHggTgYF72dJw5MW3mxp5hI7sk_UtEnxyXTk9X0z3VIzfV_HQTGmHxlNQkEfAxlylA7ATtwKLasUDB_uefzuaSFz6N2mc99B4HCzWK3aVqanQ4ttDW19DvZXdHMifqOBr3myrDB-sVDNROBk84MJbsrAc_-xClPdobqBEbm3BanTxnqQy9QYtEOSu4vBeJzeNOZOFTY8f54uLv99vH-5i1XhsJ2957iOJKm0aZcaF6SmSpSQI-FE5SU_UXXvz3vqun2umuXxIGfK-_PlkkXao34idNK1_vWicYUPc2TTl6blUwMo01eFxsDLaFYR2tcyOhg2AlibSbS1HebQa-Ul3l2K14FctGl1n3A4QiBr5_q-FLHd_wQcNHUIO3PXn8D.McpJxu_8kBau-5PZ9D7YmBn5vKMURuu3mNlqDEzYKug",
       "clinic": "T·TIME",
       "product": "Compounded enclomiphene 12.5 or 25 mg tablets via T·TIME",
       "medicine": "Enclomiphene",
@@ -1377,6 +1485,7 @@
     },
     {
       "quote_id": "talon-wellness-compounded-enclomiphene-12-5-mg-30-day-supply-via-talon-wellness",
+      "plan_url": "https://trtcompare.co/prices?quote_id=talon-wellness-compounded-enclomiphene-12-5-mg-30-day-supply-via-talon-wellness&bill=2026-12-28",
       "clinic": "Talon Wellness",
       "product": "Compounded enclomiphene 12.5 mg (30-day supply) via Talon Wellness",
       "medicine": "Enclomiphene",
@@ -1389,7 +1498,7 @@
       "price_usd": 73.5,
       "plan_months": 1,
       "price_terms": "\"Enclomiphene $73.50\"; \"Enclomiphene 12.5 mg · 30-day supply (30 count)\" ($73.50); 25 mg 30-day supply $85.50; 12.5 mg 90-day supply $189; 25 mg 90-day supply $211.50; \"No membership. No subscription.\"; \"Shipping: $15 flat per order.\"; \"Shipping restriction: We cannot ship Enclomiphene to Alabama (AL), Louisiana (LA) or Mississippi (MS).\"",
-      "checked_on": "2026-12-26",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://try-talon-wellness.com/product-details/product/6abac38ce96852ce362a0eca",
       "trtcompare_page": "https://trtcompare.co/providers/talon-wellness",
@@ -1399,6 +1508,7 @@
     },
     {
       "quote_id": "taurus-meds-compounded-enclomiphene-via-taurus-meds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=taurus-meds-compounded-enclomiphene-via-taurus-meds&bill=2026-12-28",
       "clinic": "Taurus Meds",
       "product": "Compounded enclomiphene via Taurus Meds",
       "medicine": "Enclomiphene",
@@ -1421,6 +1531,7 @@
     },
     {
       "quote_id": "testdepot-compounded-enclomiphene-capsules-via-testdepot",
+      "plan_url": "https://trtcompare.co/prices?quote_id=testdepot-compounded-enclomiphene-capsules-via-testdepot&bill=2026-12-28",
       "clinic": "TestDepot",
       "product": "Compounded enclomiphene capsules via TestDepot",
       "medicine": "Enclomiphene",
@@ -1443,6 +1554,7 @@
     },
     {
       "quote_id": "trt-kingdom-compounded-enclomiphene-via-trt-kingdom",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trt-kingdom-compounded-enclomiphene-via-trt-kingdom&bill=2026-12-28",
       "clinic": "TRT Kingdom",
       "product": "Compounded enclomiphene via TRT Kingdom",
       "medicine": "Enclomiphene",
@@ -1465,6 +1577,7 @@
     },
     {
       "quote_id": "trt-nation-compounded-enclomiphene-capsules-via-trt-nation",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trt-nation-compounded-enclomiphene-capsules-via-trt-nation&bill=2026-12-28",
       "clinic": "TRT Nation",
       "product": "Compounded enclomiphene capsules via TRT Nation",
       "medicine": "Enclomiphene",
@@ -1477,7 +1590,7 @@
       "price_usd": 99.99,
       "plan_months": 1,
       "price_terms": "\"Enclomiphene ... $99.99/mo\"; \"*Includes 30 day supply (30ct | 25mg capsules)\"; checkout: \"$99.99 1 Month Minimum\", \"Provider consultation included, Ongoing support, Free shipping to your door\"",
-      "checked_on": "2026-12-25",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://trtnation.com/testosterone-therapy/",
       "trtcompare_page": "https://trtcompare.co/providers/trt-nation",
@@ -1487,6 +1600,7 @@
     },
     {
       "quote_id": "tuyo-health-compounded-enclomiphene-via-tuyo-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=tuyo-health-compounded-enclomiphene-via-tuyo-health&bill=2026-12-28",
       "clinic": "Tuyo Health",
       "product": "Compounded enclomiphene via Tuyo Health",
       "medicine": "Enclomiphene",
@@ -1509,6 +1623,7 @@
     },
     {
       "quote_id": "uvg-health-compounded-enclomiphene-25-mg-capsules-3-month-supply-via-uvg-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=uvg-health-compounded-enclomiphene-25-mg-capsules-3-month-supply-via-uvg-health&bill=2026-12-28",
       "clinic": "UVG Health",
       "product": "Compounded enclomiphene 25 mg capsules, 3-month supply, via UVG Health",
       "medicine": "Enclomiphene",
@@ -1531,6 +1646,7 @@
     },
     {
       "quote_id": "valhalla-vitality-compounded-enclomiphene-via-valhalla-vitality",
+      "plan_url": "https://trtcompare.co/prices?quote_id=valhalla-vitality-compounded-enclomiphene-via-valhalla-vitality&bill=2026-12-28",
       "clinic": "Valhalla Vitality",
       "product": "Compounded enclomiphene via Valhalla Vitality",
       "medicine": "Enclomiphene",
@@ -1543,16 +1659,17 @@
       "price_usd": null,
       "plan_months": null,
       "price_terms": "\"$169.90 – $604.61\" for enclomiphene in its shop, with no number of days or months beside it",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-28",
       "review_status": "current",
-      "source_url": "https://valhallavitality.com/product-category/hormone-therapies",
+      "source_url": "https://valhallavitality.com/product/enclomiphene-therapy",
       "trtcompare_page": "https://trtcompare.co/providers/valhalla-vitality",
       "reader_code": null,
       "reader_offer": null,
-      "notes": "$169.90 to $604.61 an order. The listing does not say how long an order lasts. Enclomiphene has no FDA-approved product: it is compounded."
+      "notes": "$169.90 to $604.61 an order. Capsules of 6.25, 12.5 or 25 mg. The listing does not say how long an order lasts, and the price of each dose shows once you make a free account. Enclomiphene has no FDA-approved product: it is compounded."
     },
     {
       "quote_id": "vevamd-compounded-enclomiphene-via-vevamd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=vevamd-compounded-enclomiphene-via-vevamd&bill=2026-12-28",
       "clinic": "VevaMD",
       "product": "Compounded enclomiphene via VevaMD",
       "medicine": "Enclomiphene",
@@ -1575,6 +1692,7 @@
     },
     {
       "quote_id": "vita-bella-compounded-enclomiphene-capsules-on-the-membership-via-vita-bella-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=vita-bella-compounded-enclomiphene-capsules-on-the-membership-via-vita-bella-health&bill=2026-12-28",
       "clinic": "Vita Bella Health",
       "product": "Compounded enclomiphene capsules on the membership via Vita Bella Health",
       "medicine": "Enclomiphene",
@@ -1597,6 +1715,7 @@
     },
     {
       "quote_id": "alphamd-hcg-10-000-iu-order-via-alphamd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=alphamd-hcg-10-000-iu-order-via-alphamd&bill=2026-12-28",
       "clinic": "AlphaMD",
       "product": "hCG 10,000 IU order via AlphaMD",
       "medicine": "hCG",
@@ -1619,6 +1738,7 @@
     },
     {
       "quote_id": "atlas-hrt-hcg-fda-approved-within-trt-care-via-atlas-hrt",
+      "plan_url": "https://trtcompare.co/prices?quote_id=atlas-hrt-hcg-fda-approved-within-trt-care-via-atlas-hrt&bill=2026-12-28",
       "clinic": "Atlas HRT",
       "product": "hCG (FDA-approved) within TRT care via Atlas HRT",
       "medicine": "hCG",
@@ -1641,6 +1761,7 @@
     },
     {
       "quote_id": "bodybuilding-health-hcg-1-000-iu-add-on-injections-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-hcg-1-000-iu-add-on-injections-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "hCG 1,000 IU add-on injections via Bodybuilding Health+",
       "medicine": "hCG",
@@ -1663,6 +1784,7 @@
     },
     {
       "quote_id": "dudemeds-pregnyl-hcg-10-000-iu-via-dudemeds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=dudemeds-pregnyl-hcg-10-000-iu-via-dudemeds&bill=2026-12-28",
       "clinic": "DudeMeds",
       "product": "Pregnyl (hCG) 10,000 IU via DudeMeds",
       "medicine": "hCG",
@@ -1685,6 +1807,7 @@
     },
     {
       "quote_id": "evolve-telemed-pregnyl-hcg-via-evolve-telemed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=evolve-telemed-pregnyl-hcg-via-evolve-telemed&bill=2026-12-28",
       "clinic": "Evolve Telemed",
       "product": "Pregnyl (hCG) via Evolve Telemed",
       "medicine": "hCG",
@@ -1707,6 +1830,7 @@
     },
     {
       "quote_id": "lasara-pregnyl-hcg-via-lasara-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lasara-pregnyl-hcg-via-lasara-medical-group&bill=2026-12-28",
       "clinic": "LaSara Medical Group",
       "product": "Pregnyl (hCG) via LaSara Medical Group",
       "medicine": "hCG",
@@ -1729,6 +1853,7 @@
     },
     {
       "quote_id": "petermd-hcg-10-000-iu-vial-via-petermd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=petermd-hcg-10-000-iu-vial-via-petermd&bill=2026-12-28",
       "clinic": "PeterMD",
       "product": "hCG 10,000 IU vial via PeterMD",
       "medicine": "hCG",
@@ -1751,6 +1876,7 @@
     },
     {
       "quote_id": "petermd-hcg-5-000-iu-vial-via-petermd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=petermd-hcg-5-000-iu-vial-via-petermd&bill=2026-12-28",
       "clinic": "PeterMD",
       "product": "hCG 5,000 IU vial via PeterMD",
       "medicine": "hCG",
@@ -1773,6 +1899,7 @@
     },
     {
       "quote_id": "reboost-compounded-hcg-injections-via-reboost",
+      "plan_url": "https://trtcompare.co/prices?quote_id=reboost-compounded-hcg-injections-via-reboost&bill=2026-12-28",
       "clinic": "Reboost",
       "product": "Compounded HCG injections via Reboost",
       "medicine": "hCG",
@@ -1785,7 +1912,7 @@
       "price_usd": 329,
       "plan_months": 1,
       "price_terms": "\"HCG Injection\"; \"From $329/month\"; \"Cancel anytime or buy once\"; \"Plan price, including medication if prescribed. Plans have no extra fees. A one-time order adds a $35 visit fee ($50 for testosterone). You only pay if they prescribe.\"; \"Compounded medications are prepared by a state-licensed pharmacy and are not FDA-approved.\"",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://www.reboost.com/",
       "trtcompare_page": "https://trtcompare.co/providers/reboost",
@@ -1795,6 +1922,7 @@
     },
     {
       "quote_id": "stackmd-hcg-10-000-iu-vial-fresenius-kabi-via-stackmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=stackmd-hcg-10-000-iu-vial-fresenius-kabi-via-stackmd&bill=2026-12-28",
       "clinic": "StackMD",
       "product": "hCG 10,000 IU vial (Fresenius Kabi) via StackMD",
       "medicine": "hCG",
@@ -1817,6 +1945,7 @@
     },
     {
       "quote_id": "testdepot-hcg-10-000-iu-vial-via-testdepot",
+      "plan_url": "https://trtcompare.co/prices?quote_id=testdepot-hcg-10-000-iu-vial-via-testdepot&bill=2026-12-28",
       "clinic": "TestDepot",
       "product": "hCG 10,000 IU vial via TestDepot",
       "medicine": "hCG",
@@ -1839,6 +1968,7 @@
     },
     {
       "quote_id": "trt-kingdom-hcg-10-000-iu-commercial-vial-trt-add-on-via-trt-kingdom",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trt-kingdom-hcg-10-000-iu-commercial-vial-trt-add-on-via-trt-kingdom&bill=2026-12-28",
       "clinic": "TRT Kingdom",
       "product": "hCG (10,000 IU commercial vial / TRT add-on) via TRT Kingdom",
       "medicine": "hCG",
@@ -1851,7 +1981,7 @@
       "price_usd": null,
       "plan_months": null,
       "price_terms": "Its hCG product page: \"Human Chorionic Gonadotropin (HCG)\", \"$299 10,000 IU Commercial Vial\" (no supply length stated); its TRT page: \"HCG ... Add HCG to your testosterone therapy plan to maintain testicular function and support fertility alongside TRT ... $79 / mo 3-month plan\".",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://trtkingdom.com/products/hormone-therapy-human-chorionic-gonadotropin-hcg",
       "trtcompare_page": "https://trtcompare.co/providers/trt-kingdom",
@@ -1861,6 +1991,7 @@
     },
     {
       "quote_id": "trt-nation-hcg-6-000-iu-2-5-month-supply-via-trt-nation",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trt-nation-hcg-6-000-iu-2-5-month-supply-via-trt-nation&bill=2026-12-28",
       "clinic": "TRT Nation",
       "product": "hCG 6,000 IU (2.5-month supply) via TRT Nation",
       "medicine": "hCG",
@@ -1872,17 +2003,18 @@
       "advertised_price": "Product price not verified",
       "price_usd": null,
       "plan_months": null,
-      "price_terms": "Its public testosterone page no longer lists its earlier TRT + HCG ($180/mo) bundle and /hcg-therapy/ redirects to /sexual-health/; its new-patient order form still carries a Hidden HCG Therapy field: \"$80/mo *2.5 months minimum purchase = $199 Includes 2.5 months supply of HCG-6000iu, Syringes, Shipping, Free and Unlimited Consultations.\"",
-      "checked_on": "2026-12-20",
+      "price_terms": "Its public testosterone page no longer lists its earlier TRT + HCG ($180/mo) bundle and /hcg-therapy/ redirects to /sexual-health/; its order form of 28 Dec 2026 shows testosterone and enclomiphene only, with hCG in the form's code but not on the page (\"HCG Therapy (2.5 Month Supply)\", $199). Its earlier form read: \"$80/mo *2.5 months minimum purchase = $199 Includes 2.5 months supply of HCG-6000iu, Syringes, Shipping, Free and Unlimited Consultations.\"",
+      "checked_on": "2026-12-28",
       "review_status": "current",
-      "source_url": "https://trtnation.com/pay/new-patient/",
+      "source_url": "https://trtnation.com/new-patients/",
       "trtcompare_page": "https://trtcompare.co/providers/trt-nation",
       "reader_code": null,
       "reader_offer": null,
-      "notes": "Because HCG Therapy is marked Hidden on TRT Nation's new-patient checkout and is no longer listed on its public testosterone page, it is not ranked as an active standalone offer; confirm current hCG availability and pricing with TRT Nation during intake."
+      "notes": "TRT Nation's order form showed no hCG on 28 Dec 2026, and its testosterone page no longer lists it. Ask TRT Nation before you order if you want hCG beside testosterone."
     },
     {
       "quote_id": "trtboss-hcg-fda-approved-commercial-grade-via-trtboss",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trtboss-hcg-fda-approved-commercial-grade-via-trtboss&bill=2026-12-28",
       "clinic": "TRTBOSS",
       "product": "hCG (FDA-approved commercial grade) via TRTBOSS",
       "medicine": "hCG",
@@ -1904,29 +2036,31 @@
       "notes": "Its page also lists TRT with hCG at $299 a month."
     },
     {
-      "quote_id": "valhalla-vitality-pregnyl-hcg-10-000-iu-via-valhalla-vitality",
+      "quote_id": "valhalla-vitality-hcg-10-000-iu-vial-via-valhalla-vitality",
+      "plan_url": "https://trtcompare.co/prices?quote_id=valhalla-vitality-hcg-10-000-iu-vial-via-valhalla-vitality&bill=2026-12-28",
       "clinic": "Valhalla Vitality",
-      "product": "Pregnyl (hCG) 10,000 IU via Valhalla Vitality",
+      "product": "hCG 10,000 IU vial via Valhalla Vitality",
       "medicine": "hCG",
       "form": "injection",
-      "compounded": "no",
-      "fda_approved": "yes",
+      "compounded": "yes",
+      "fda_approved": "no",
       "price_kind": "medicine",
       "membership_fee": "none",
       "advertised_price": "from $398.35 per 10,000 IU vial",
       "price_usd": 398.35,
       "plan_months": null,
-      "price_terms": "\"Pregnyl (hCG) 10,000 IU / 10 ml Injectable\", \"From $398.35\", with no number of days beside it",
-      "checked_on": "2026-12-23",
+      "price_terms": "\"Compounded\", \"hCG 10,000 IU / 10 ml Injectable Therapy\", \"Pregnyl (hCG) 10,000 IU / 10 ml Injectable\", \"From $398.35\", with no number of days beside it",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://valhallavitality.com/product/pregnyl-10000-iu-10-ml-injectable-treatment",
       "trtcompare_page": "https://trtcompare.co/providers/valhalla-vitality",
       "reader_code": null,
       "reader_offer": null,
-      "notes": "The brand Pregnyl, one 10,000 IU vial an order. Its page does not say how long it lasts, so we count the 60 days its label allows once mixed."
+      "notes": "One 10,000 IU vial an order. Its page labels the vial compounded and not FDA-approved, and in the same place calls it Pregnyl, which is an FDA-approved brand, so ask which one you would get. It does not say how long the vial lasts; we count 60 days, as for every vial."
     },
     {
       "quote_id": "vita-bella-compounded-hcg-injections-via-vita-bella-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=vita-bella-compounded-hcg-injections-via-vita-bella-health&bill=2026-12-28",
       "clinic": "Vita Bella Health",
       "product": "Compounded hCG injections via Vita Bella Health",
       "medicine": "hCG",
@@ -1949,6 +2083,7 @@
     },
     {
       "quote_id": "wittmer-rejuvenation-clinic-pregnyl-hcg-via-wittmer-rejuvenation-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=wittmer-rejuvenation-clinic-pregnyl-hcg-via-wittmer-rejuvenation-clinic&bill=2026-12-28",
       "clinic": "Wittmer Rejuvenation Clinic",
       "product": "Pregnyl (hCG) via Wittmer Rejuvenation Clinic",
       "medicine": "hCG",
@@ -1971,6 +2106,7 @@
     },
     {
       "quote_id": "99-trt-club-compounded-testosterone-cypionate-injections-with-enclomiphene-and-anastrozole-via-99-trt-club",
+      "plan_url": "https://trtcompare.co/prices?quote_id=99-trt-club-compounded-testosterone-cypionate-injections-with-enclomiphene-and-anastrozole-via-99-trt-club&bill=2026-12-28",
       "clinic": "$99 TRT Club",
       "product": "Compounded testosterone cypionate injections with enclomiphene and anastrozole via $99 TRT Club",
       "medicine": "Testosterone",
@@ -1993,6 +2129,7 @@
     },
     {
       "quote_id": "affinity-whole-health-testosterone-injection-program-follow-up-labs-and-visits-in-the-price-via-affinity-whole-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=affinity-whole-health-testosterone-injection-program-follow-up-labs-and-visits-in-the-price-via-affinity-whole-health&bill=2026-12-28",
       "clinic": "Affinity Whole Health",
       "product": "Testosterone injection program (follow-up labs and visits in the price) via Affinity Whole Health",
       "medicine": "Testosterone",
@@ -2015,6 +2152,7 @@
     },
     {
       "quote_id": "alphamd-testosterone-injections-via-alphamd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=alphamd-testosterone-injections-via-alphamd&bill=2026-12-28",
       "clinic": "AlphaMD",
       "product": "Testosterone injections via AlphaMD",
       "medicine": "Testosterone",
@@ -2037,6 +2175,7 @@
     },
     {
       "quote_id": "arsynl-rx-testosterone-cypionate-injections-via-arsynl-rx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=arsynl-rx-testosterone-cypionate-injections-via-arsynl-rx&bill=2026-12-28",
       "clinic": "ARSYNL Rx",
       "product": "Testosterone cypionate injections via ARSYNL Rx",
       "medicine": "Testosterone",
@@ -2049,7 +2188,7 @@
       "price_usd": 169,
       "plan_months": 1,
       "price_terms": "\"$169 / month 1-Month Plan Flexible Billed monthly\"; \"$133 / month 12-Month Plan Save $429 $1,599 billed once\"; \"Supplies, guidance and follow-up labs included\"",
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://arsynl.com/products/trt-cypionate/",
       "trtcompare_page": "https://trtcompare.co/providers/arsynl-rx",
@@ -2059,6 +2198,7 @@
     },
     {
       "quote_id": "arsynl-rx-testosterone-hypospray-needle-free-spray-via-arsynl-rx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=arsynl-rx-testosterone-hypospray-needle-free-spray-via-arsynl-rx&bill=2026-12-28",
       "clinic": "ARSYNL Rx",
       "product": "Testosterone HypoSpray needle-free spray via ARSYNL Rx",
       "medicine": "Testosterone",
@@ -2071,7 +2211,7 @@
       "price_usd": 239,
       "plan_months": 1,
       "price_terms": "\"$239 / month 1-Month Plan Flexible Billed monthly\"; \"$219 / month 3-Month Plan Save $60 $657 billed once\"; \"$179 / month 12-Month Plan Save $720 $2,148 billed once\"",
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://arsynl.com/products/testosterone-hypospray-therapy",
       "trtcompare_page": "https://trtcompare.co/providers/arsynl-rx",
@@ -2081,6 +2221,7 @@
     },
     {
       "quote_id": "atlas-hrt-testosterone-cypionate-injections-via-atlas-hrt",
+      "plan_url": "https://trtcompare.co/prices?quote_id=atlas-hrt-testosterone-cypionate-injections-via-atlas-hrt&bill=2026-12-28",
       "clinic": "Atlas HRT",
       "product": "Testosterone cypionate injections via Atlas HRT",
       "medicine": "Testosterone",
@@ -2103,6 +2244,7 @@
     },
     {
       "quote_id": "beyondmd-testosterone-hypospray-needle-free-spray-via-beyondmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=beyondmd-testosterone-hypospray-needle-free-spray-via-beyondmd&bill=2026-12-28",
       "clinic": "beyondMD",
       "product": "Testosterone HypoSpray needle-free spray via beyondMD",
       "medicine": "Testosterone",
@@ -2125,6 +2267,7 @@
     },
     {
       "quote_id": "beyondmd-testosterone-injections-at-the-lowest-dose-via-beyondmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=beyondmd-testosterone-injections-at-the-lowest-dose-via-beyondmd&bill=2026-12-28",
       "clinic": "beyondMD",
       "product": "Testosterone injections at the lowest dose via beyondMD",
       "medicine": "Testosterone",
@@ -2147,6 +2290,7 @@
     },
     {
       "quote_id": "biltrx-compounded-testosterone-cream-via-biltrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=biltrx-compounded-testosterone-cream-via-biltrx&bill=2026-12-28",
       "clinic": "BiltRx",
       "product": "Compounded testosterone cream via BiltRx",
       "medicine": "Testosterone",
@@ -2169,6 +2313,7 @@
     },
     {
       "quote_id": "biltrx-compounded-testosterone-cypionate-injections-via-biltrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=biltrx-compounded-testosterone-cypionate-injections-via-biltrx&bill=2026-12-28",
       "clinic": "BiltRx",
       "product": "Compounded testosterone cypionate injections via BiltRx",
       "medicine": "Testosterone",
@@ -2191,6 +2336,7 @@
     },
     {
       "quote_id": "blokes-testosterone-cypionate-injections-via-blokes",
+      "plan_url": "https://trtcompare.co/prices?quote_id=blokes-testosterone-cypionate-injections-via-blokes&bill=2026-12-28",
       "clinic": "Blokes",
       "product": "Testosterone cypionate injections via Blokes",
       "medicine": "Testosterone",
@@ -2203,7 +2349,7 @@
       "price_usd": 149,
       "plan_months": 3,
       "price_terms": "\"TRT plans are available at $149/month (billed $447 every 3 months), $129/month (billed $774 every 6 months), or $99/month (billed $1,188 every 12 months). All plans are billed upfront based on the selected term and include testosterone medication, if prescribed, two labs per year, and two clinician visits per year.\"; \"$52 due today for initial lab testing.\"",
-      "checked_on": "2026-12-15",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
       "trtcompare_page": "https://trtcompare.co/providers/blokes",
@@ -2213,6 +2359,7 @@
     },
     {
       "quote_id": "bodybuilding-health-kyzatrex-oral-testosterone-undecanoate-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-kyzatrex-oral-testosterone-undecanoate-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "Kyzatrex (oral testosterone undecanoate) via Bodybuilding Health+",
       "medicine": "Testosterone",
@@ -2235,6 +2382,7 @@
     },
     {
       "quote_id": "bodybuilding-health-testosterone-cream-200-mg-g-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-testosterone-cream-200-mg-g-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "Testosterone cream 200 mg/g via Bodybuilding Health+",
       "medicine": "Testosterone",
@@ -2257,6 +2405,7 @@
     },
     {
       "quote_id": "bodybuilding-health-testosterone-cypionate-200-mg-ml-injections-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-testosterone-cypionate-200-mg-ml-injections-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "Testosterone cypionate 200 mg/mL injections via Bodybuilding Health+",
       "medicine": "Testosterone",
@@ -2279,6 +2428,7 @@
     },
     {
       "quote_id": "bodybuilding-health-testosterone-enanthate-200-mg-ml-injections-via-bodybuilding-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-testosterone-enanthate-200-mg-ml-injections-via-bodybuilding-health&bill=2026-12-28",
       "clinic": "Bodybuilding Health+",
       "product": "Testosterone enanthate 200 mg/mL injections via Bodybuilding Health+",
       "medicine": "Testosterone",
@@ -2301,6 +2451,7 @@
     },
     {
       "quote_id": "bodylogicmd-advantage-membership-member-prices-on-panels-and-treatment-via-bodylogicmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=bodylogicmd-advantage-membership-member-prices-on-panels-and-treatment-via-bodylogicmd&bill=2026-12-28",
       "clinic": "BodyLogicMD",
       "product": "Advantage membership (member prices on panels and treatment) via BodyLogicMD",
       "medicine": "Testosterone",
@@ -2323,6 +2474,7 @@
     },
     {
       "quote_id": "brightmeds-trt-for-men-injections-capsules-or-cream-via-brightmeds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=brightmeds-trt-for-men-injections-capsules-or-cream-via-brightmeds&bill=2026-12-28",
       "clinic": "BrightMeds",
       "product": "TRT for Men (injections, capsules or cream) via BrightMeds",
       "medicine": "Testosterone",
@@ -2345,6 +2497,7 @@
     },
     {
       "quote_id": "core-medical-group-5-week-trt-program-testosterone-anastrozole-enclomiphene-needles-via-core-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=core-medical-group-5-week-trt-program-testosterone-anastrozole-enclomiphene-needles-via-core-medical-group&bill=2026-12-28",
       "clinic": "Core Medical Group",
       "product": "5-week TRT program (testosterone, anastrozole, enclomiphene, needles) via Core Medical Group",
       "medicine": "Testosterone",
@@ -2367,6 +2520,7 @@
     },
     {
       "quote_id": "defy-medical-trt-care-plan-via-defy-medical",
+      "plan_url": "https://trtcompare.co/prices?quote_id=defy-medical-trt-care-plan-via-defy-medical&bill=2026-12-28",
       "clinic": "Defy Medical",
       "product": "TRT care plan via Defy Medical",
       "medicine": "Testosterone",
@@ -2389,6 +2543,7 @@
     },
     {
       "quote_id": "dudemeds-testosterone-cypionate-injections-commercially-made-via-dudemeds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=dudemeds-testosterone-cypionate-injections-commercially-made-via-dudemeds&bill=2026-12-28",
       "clinic": "DudeMeds",
       "product": "Testosterone cypionate injections (commercially made) via DudeMeds",
       "medicine": "Testosterone",
@@ -2411,6 +2566,7 @@
     },
     {
       "quote_id": "elevated-health-compounded-testosterone-injections-via-elevated-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=elevated-health-compounded-testosterone-injections-via-elevated-health&bill=2026-12-28",
       "clinic": "Elevated Health",
       "product": "Compounded testosterone injections via Elevated Health",
       "medicine": "Testosterone",
@@ -2433,6 +2589,7 @@
     },
     {
       "quote_id": "enhanced-compounded-testosterone-cream-via-enhanced",
+      "plan_url": "https://trtcompare.co/prices?quote_id=enhanced-compounded-testosterone-cream-via-enhanced&bill=2026-12-28",
       "clinic": "Enhanced",
       "product": "Compounded testosterone cream via Enhanced",
       "medicine": "Testosterone",
@@ -2455,6 +2612,7 @@
     },
     {
       "quote_id": "enhanced-compounded-testosterone-cypionate-injections-via-enhanced",
+      "plan_url": "https://trtcompare.co/prices?quote_id=enhanced-compounded-testosterone-cypionate-injections-via-enhanced&bill=2026-12-28",
       "clinic": "Enhanced",
       "product": "Compounded testosterone cypionate injections via Enhanced",
       "medicine": "Testosterone",
@@ -2477,6 +2635,7 @@
     },
     {
       "quote_id": "euvita-testosterone-injections-on-the-hormone-protocol-membership-via-euvita",
+      "plan_url": "https://trtcompare.co/prices?quote_id=euvita-testosterone-injections-on-the-hormone-protocol-membership-via-euvita&bill=2026-12-28",
       "clinic": "eūvita",
       "product": "Testosterone injections on the Hormone Protocol membership via eūvita",
       "medicine": "Testosterone",
@@ -2499,6 +2658,7 @@
     },
     {
       "quote_id": "evolve-telemed-testosterone-cypionate-injections-itemized-via-evolve-telemed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=evolve-telemed-testosterone-cypionate-injections-itemized-via-evolve-telemed&bill=2026-12-28",
       "clinic": "Evolve Telemed",
       "product": "Testosterone cypionate injections (itemized) via Evolve Telemed",
       "medicine": "Testosterone",
@@ -2521,6 +2681,7 @@
     },
     {
       "quote_id": "feel30-testosterone-cypionate-injections-via-feel30",
+      "plan_url": "https://trtcompare.co/prices?quote_id=feel30-testosterone-cypionate-injections-via-feel30&bill=2026-12-28",
       "clinic": "FEEL30",
       "product": "Testosterone cypionate injections via FEEL30",
       "medicine": "Testosterone",
@@ -2543,6 +2704,7 @@
     },
     {
       "quote_id": "forva-health-compounded-testosterone-cream-via-forva-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=forva-health-compounded-testosterone-cream-via-forva-health&bill=2026-12-28",
       "clinic": "Forva Health",
       "product": "Compounded testosterone cream via Forva Health",
       "medicine": "Testosterone",
@@ -2565,6 +2727,7 @@
     },
     {
       "quote_id": "forva-health-compounded-testosterone-cypionate-injections-via-forva-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=forva-health-compounded-testosterone-cypionate-injections-via-forva-health&bill=2026-12-28",
       "clinic": "Forva Health",
       "product": "Compounded testosterone cypionate injections via Forva Health",
       "medicine": "Testosterone",
@@ -2587,6 +2750,7 @@
     },
     {
       "quote_id": "fountain-trt-testosterone-cream-via-fountain-trt",
+      "plan_url": "https://trtcompare.co/prices?quote_id=fountain-trt-testosterone-cream-via-fountain-trt&bill=2026-12-28",
       "clinic": "Fountain TRT",
       "product": "Testosterone cream via Fountain TRT",
       "medicine": "Testosterone",
@@ -2609,6 +2773,7 @@
     },
     {
       "quote_id": "fountain-trt-testosterone-cypionate-injections-via-fountain-trt",
+      "plan_url": "https://trtcompare.co/prices?quote_id=fountain-trt-testosterone-cypionate-injections-via-fountain-trt&bill=2026-12-28",
       "clinic": "Fountain TRT",
       "product": "Testosterone cypionate injections via Fountain TRT",
       "medicine": "Testosterone",
@@ -2631,6 +2796,7 @@
     },
     {
       "quote_id": "freedom-rx-compounded-testosterone-injections-via-freedom-rx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=freedom-rx-compounded-testosterone-injections-via-freedom-rx&bill=2026-12-28",
       "clinic": "Freedom RX",
       "product": "Compounded testosterone injections via Freedom RX",
       "medicine": "Testosterone",
@@ -2643,7 +2809,7 @@
       "price_usd": 149,
       "plan_months": 1,
       "price_terms": "\"Monthly Flexible. Billed each month. Regular price $249 Sale price $149/mo\"; \"10-week plan 10 weeks of treatment. Billed once. Regular price $599 Sale price $345\"; \"No membership fees\"",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://freedomrxhealth.com/treatments/testosterone-cypionate",
       "trtcompare_page": "https://trtcompare.co/providers/freedom-rx",
@@ -2653,6 +2819,7 @@
     },
     {
       "quote_id": "freedom-rx-compounded-testosterone-troches-dissolve-in-the-cheek-via-freedom-rx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=freedom-rx-compounded-testosterone-troches-dissolve-in-the-cheek-via-freedom-rx&bill=2026-12-28",
       "clinic": "Freedom RX",
       "product": "Compounded testosterone troches (dissolve in the cheek) via Freedom RX",
       "medicine": "Testosterone",
@@ -2665,7 +2832,7 @@
       "price_usd": 249,
       "plan_months": 1,
       "price_terms": "\"4-week supply 4 weeks of treatment. Billed once. $249\"; \"10-week supply 10 weeks of treatment. Billed once. $445\"; \"No membership fees\"",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://freedomrxhealth.com/treatments/testosterone-troche",
       "trtcompare_page": "https://trtcompare.co/providers/freedom-rx",
@@ -2675,6 +2842,7 @@
     },
     {
       "quote_id": "fridays-testosterone-cypionate-injections-via-fridays",
+      "plan_url": "https://trtcompare.co/prices?quote_id=fridays-testosterone-cypionate-injections-via-fridays&bill=2026-12-28",
       "clinic": "Fridays",
       "product": "Testosterone cypionate injections via Fridays",
       "medicine": "Testosterone",
@@ -2697,6 +2865,7 @@
     },
     {
       "quote_id": "fyre-body-testosterone-injections-trt-plus-via-fyre-body",
+      "plan_url": "https://trtcompare.co/prices?quote_id=fyre-body-testosterone-injections-trt-plus-via-fyre-body&bill=2026-12-28",
       "clinic": "FYRE Body",
       "product": "Testosterone injections (TRT plus) via FYRE Body",
       "medicine": "Testosterone",
@@ -2719,6 +2888,7 @@
     },
     {
       "quote_id": "gala-testosterone-cypionate-gel-via-gala",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gala-testosterone-cypionate-gel-via-gala&bill=2026-12-28",
       "clinic": "Gala",
       "product": "Testosterone cypionate gel via Gala",
       "medicine": "Testosterone",
@@ -2730,8 +2900,8 @@
       "advertised_price": "$149/mo",
       "price_usd": 149,
       "plan_months": 3,
-      "price_terms": "\"Choose a 3-, 6- or 12-month plan. Your first payment is your plan plus the $50 lab panel.\"; its sign-up's plan table (read from its checkout's own plan data, 2 Dec and re-verified 20 Dec 2026): 3 months $149/mo ($447), 6 months $129/mo ($774), Annual $128.92/mo ($1,547); \"All included in one payment: your labs, provider visits, medication and care team.\"",
-      "checked_on": "2026-12-20",
+      "price_terms": "\"Choose a 3-, 6- or 12-month plan. Your first payment is your plan plus the $50 lab panel.\"; its sign-up's plan table (read from its checkout's own plan data, 2 Dec and re-verified 28 Dec 2026): 3 months $149/mo ($447), 6 months $129/mo ($774), Annual $128.92/mo ($1,547); \"All included in one payment: your labs, provider visits, medication and care team.\"",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://galaglp1.com/lp/trt",
       "trtcompare_page": "https://trtcompare.co/providers/gala",
@@ -2741,6 +2911,7 @@
     },
     {
       "quote_id": "gala-testosterone-cypionate-injections-via-gala",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gala-testosterone-cypionate-injections-via-gala&bill=2026-12-28",
       "clinic": "Gala",
       "product": "Testosterone cypionate injections via Gala",
       "medicine": "Testosterone",
@@ -2752,8 +2923,8 @@
       "advertised_price": "$149/mo",
       "price_usd": 149,
       "plan_months": 3,
-      "price_terms": "\"Choose a 3-, 6- or 12-month plan. Your first payment is your plan plus the $50 lab panel.\"; its sign-up's plan table (read from its checkout's own plan data, 2 Dec and re-verified 20 Dec 2026): 3 months $149/mo ($447), 6 months $129/mo ($774), Annual $128.92/mo ($1,547); \"All included in one payment: your labs, provider visits, medication and care team.\"",
-      "checked_on": "2026-12-20",
+      "price_terms": "\"Choose a 3-, 6- or 12-month plan. Your first payment is your plan plus the $50 lab panel.\"; its sign-up's plan table (read from its checkout's own plan data, 2 Dec and re-verified 28 Dec 2026): 3 months $149/mo ($447), 6 months $129/mo ($774), Annual $128.92/mo ($1,547); \"All included in one payment: your labs, provider visits, medication and care team.\"",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://galaglp1.com/lp/trt",
       "trtcompare_page": "https://trtcompare.co/providers/gala",
@@ -2763,6 +2934,7 @@
     },
     {
       "quote_id": "gameday-mens-health-testosterone-therapy-injections-kyzatrex-clomiphene-or-enclomiphene-pellets-via-gameday-men-s-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gameday-mens-health-testosterone-therapy-injections-kyzatrex-clomiphene-or-enclomiphene-pellets-via-gameday-men-s-health&bill=2026-12-28",
       "clinic": "Gameday Men's Health",
       "product": "Testosterone therapy (injections, Kyzatrex, clomiphene or enclomiphene, pellets) via Gameday Men's Health",
       "medicine": "Testosterone",
@@ -2785,6 +2957,7 @@
     },
     {
       "quote_id": "gobymeds-testosterone-cream-via-gobymeds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gobymeds-testosterone-cream-via-gobymeds&bill=2026-12-28",
       "clinic": "GobyMeds",
       "product": "Testosterone cream via GobyMeds",
       "medicine": "Testosterone",
@@ -2807,6 +2980,7 @@
     },
     {
       "quote_id": "gobymeds-testosterone-cypionate-injections-via-gobymeds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=gobymeds-testosterone-cypionate-injections-via-gobymeds&bill=2026-12-28",
       "clinic": "GobyMeds",
       "product": "Testosterone cypionate injections via GobyMeds",
       "medicine": "Testosterone",
@@ -2829,6 +3003,7 @@
     },
     {
       "quote_id": "goodlife-health-hormone-optimization-membership-clinician-care-and-quarterly-labs-via-goodlife-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=goodlife-health-hormone-optimization-membership-clinician-care-and-quarterly-labs-via-goodlife-health&bill=2026-12-28",
       "clinic": "GoodLife Health",
       "product": "Hormone Optimization Membership (clinician care and quarterly labs) via GoodLife Health",
       "medicine": "Testosterone",
@@ -2850,29 +3025,31 @@
       "notes": "The pharmacy bills the medicine apart with no clinic markup: approximately $40 to $80 a month for hormone therapy, by the clinic's own estimate. The $299 a month covers clinician visits and four Quest Diagnostics lab panels a year. The first two months, $598, are held at signup and charged only once you are accepted into care; after that it runs month to month."
     },
     {
-      "quote_id": "goprolean-testosterone-cypionate-injections-via-goprolean",
+      "quote_id": "goprolean-testosterone-cypionate-injections-via-goprolean-orders-closed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=goprolean-testosterone-cypionate-injections-via-goprolean-orders-closed&bill=v1.VY9Ba8MwDIX_inmnDVzYchjMf2CXwXrYbezg2ErjoVjBVjpK2_8-ki5huwi9h_Tp6YzoleDQPDRPu8dm1zzDok3McGcETjkFOLzIvsgr-QyLytMBDgcZi_DNGovEKSgc3qmqVKUimUw4jUmyVzIpf1HQJLmaY_Jmw5k7KZFKNYGlUryHRSwLXv-AYNFJGeCwcWAxSNa-wuWJ2SJFypr0tKwy9eRZ-8vl0nmu9FuXpCnM7-5vic2iTRY1RyqpSxTn932llTvQ0FKpfRpXpyParrJvt15FPa9CvvPaBokbzXdK5Z94WwevFlW9zuyPTwuWMNOW4Ncf.VHcTQwmDRxlMS0w2jZ5XnrHf1TXU5vGOiWQvtpwJWwE",
       "clinic": "GoProLean",
-      "product": "Testosterone cypionate injections via GoProLean",
+      "product": "Testosterone cypionate injections via GoProLean (orders closed)",
       "medicine": "Testosterone",
       "form": "injection",
       "compounded": "no",
       "fda_approved": "not stated",
-      "price_kind": "medicine",
-      "membership_fee": "none",
-      "advertised_price": "$129/mo",
-      "price_usd": 129,
-      "plan_months": 1,
-      "price_terms": "\"Testosterone Cypionate (Injectable TRT)\"; \"Price $129.00 / per month\"; \"Nothing renews automatically. Request each refill in your member portal. Bloodwork is required before treatment and is included in the price.\"; \"Testosterone cypionate 200 mg/mL ... Your shipment includes the vial and every supply needed to administer it: syringes, needles, alcohol swabs and a sharps container.\"; \"HSA / FSA eligible\"",
-      "checked_on": "2026-12-26",
+      "price_kind": "not published",
+      "membership_fee": "not stated",
+      "advertised_price": "Product price not verified",
+      "price_usd": null,
+      "plan_months": null,
+      "price_terms": "\"3 month plan $599.00\"; \"Enrollment will be available soon.\"; \"Covers a 3-month supply. One-time charge of $599.00 at checkout. Does not renew.\"; \"Walk-in lab ... +$70.00 lab fee · $669.00 total\"; \"At-home draw ... +$170.00 lab fee · $769.00 total\"",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://goprolean.com/product/trt-injectable",
       "trtcompare_page": "https://trtcompare.co/providers/goprolean",
       "reader_code": null,
       "reader_offer": null,
-      "notes": "Includes testosterone cypionate 200 mg/mL, injection supplies, required bloodwork, physician review and shipping with no membership fee and no automatic renewal (refills are requested in the member portal). Full refund if a physician does not prescribe."
+      "notes": "Its page shows $599 for a 3-month supply, but the checkout is switched off with the words \"Enrollment will be available soon.\" The blood test would be apart: $70 at a walk-in lab, $170 drawn at home, or your own recent results."
     },
     {
       "quote_id": "harley-meds-testosterone-injections-ongoing-labs-and-visits-in-the-price-via-harley-meds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=harley-meds-testosterone-injections-ongoing-labs-and-visits-in-the-price-via-harley-meds&bill=2026-12-28",
       "clinic": "Harley Meds",
       "product": "Testosterone injections (ongoing labs and visits in the price) via Harley Meds",
       "medicine": "Testosterone",
@@ -2895,6 +3072,7 @@
     },
     {
       "quote_id": "healsend-testosterone-cypionate-injections-via-healsend",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healsend-testosterone-cypionate-injections-via-healsend&bill=2026-12-28",
       "clinic": "HealSend",
       "product": "Testosterone cypionate injections via HealSend",
       "medicine": "Testosterone",
@@ -2917,6 +3095,7 @@
     },
     {
       "quote_id": "healthrx-testosterone-cream-via-healthrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthrx-testosterone-cream-via-healthrx&bill=2026-12-28",
       "clinic": "HealthRX",
       "product": "Testosterone cream via HealthRX",
       "medicine": "Testosterone",
@@ -2939,6 +3118,7 @@
     },
     {
       "quote_id": "healthrx-testosterone-cypionate-injections-via-healthrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthrx-testosterone-cypionate-injections-via-healthrx&bill=2026-12-28",
       "clinic": "HealthRX",
       "product": "Testosterone cypionate injections via HealthRX",
       "medicine": "Testosterone",
@@ -2961,6 +3141,7 @@
     },
     {
       "quote_id": "healthspan-compounded-testosterone-cypionate-injections-via-healthspan",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthspan-compounded-testosterone-cypionate-injections-via-healthspan&bill=2026-12-28",
       "clinic": "Healthspan",
       "product": "Compounded testosterone cypionate injections via Healthspan",
       "medicine": "Testosterone",
@@ -2983,6 +3164,7 @@
     },
     {
       "quote_id": "healthspan-compounded-testosterone-gel-via-healthspan",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthspan-compounded-testosterone-gel-via-healthspan&bill=2026-12-28",
       "clinic": "Healthspan",
       "product": "Compounded testosterone gel via Healthspan",
       "medicine": "Testosterone",
@@ -3005,6 +3187,7 @@
     },
     {
       "quote_id": "healthy-living-clinic-compounded-testosterone-cypionate-injections-via-healthy-living-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=healthy-living-clinic-compounded-testosterone-cypionate-injections-via-healthy-living-clinic&bill=2026-12-28",
       "clinic": "Healthy Living Clinic",
       "product": "Compounded testosterone cypionate injections via Healthy Living Clinic",
       "medicine": "Testosterone",
@@ -3027,6 +3210,7 @@
     },
     {
       "quote_id": "henry-meds-kyzatrex-oral-testosterone-undecanoate-via-henry-meds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=henry-meds-kyzatrex-oral-testosterone-undecanoate-via-henry-meds&bill=2026-12-28",
       "clinic": "Henry Meds",
       "product": "Kyzatrex (oral testosterone undecanoate) via Henry Meds",
       "medicine": "Testosterone",
@@ -3049,6 +3233,7 @@
     },
     {
       "quote_id": "henry-meds-testosterone-cypionate-injections-cream-or-enclomiphene-via-henry-meds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=henry-meds-testosterone-cypionate-injections-cream-or-enclomiphene-via-henry-meds&bill=2026-12-28",
       "clinic": "Henry Meds",
       "product": "Testosterone cypionate injections, cream or enclomiphene via Henry Meds",
       "medicine": "Testosterone",
@@ -3071,6 +3256,7 @@
     },
     {
       "quote_id": "heva-health-testosterone-trt-program-via-heva-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=heva-health-testosterone-trt-program-via-heva-health&bill=2026-12-28",
       "clinic": "Heva Health",
       "product": "Testosterone (TRT program) via Heva Health",
       "medicine": "Testosterone",
@@ -3093,6 +3279,7 @@
     },
     {
       "quote_id": "heva-health-testosterone-cream-trt-program-via-heva-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=heva-health-testosterone-cream-trt-program-via-heva-health&bill=2026-12-28",
       "clinic": "Heva Health",
       "product": "Testosterone cream (TRT program) via Heva Health",
       "medicine": "Testosterone",
@@ -3115,6 +3302,7 @@
     },
     {
       "quote_id": "heydaymd-generic-testosterone-cypionate-injections-via-heydaymd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=heydaymd-generic-testosterone-cypionate-injections-via-heydaymd&bill=2026-12-28",
       "clinic": "HeydayMD",
       "product": "Generic testosterone cypionate injections via HeydayMD",
       "medicine": "Testosterone",
@@ -3137,6 +3325,7 @@
     },
     {
       "quote_id": "hims-compounded-testosterone-cypionate-injections-via-hims",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hims-compounded-testosterone-cypionate-injections-via-hims&bill=2026-12-28",
       "clinic": "Hims",
       "product": "Compounded testosterone cypionate injections via Hims",
       "medicine": "Testosterone",
@@ -3149,7 +3338,7 @@
       "price_usd": 79,
       "plan_months": null,
       "price_terms": "\"Injectable TRT, Compounded testosterone cypionate, From $79/mo\"; \"Price includes medication only, if prescribed. An active Care+ plan (auto-renews at $49/month) is required to receive medication. Care+ and medication plans are billed separately\"",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://www.hims.com/testosterone",
       "trtcompare_page": "https://trtcompare.co/providers/hims",
@@ -3159,6 +3348,7 @@
     },
     {
       "quote_id": "hims-generic-testosterone-cypionate-injections-via-hims",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hims-generic-testosterone-cypionate-injections-via-hims&bill=2026-12-28",
       "clinic": "Hims",
       "product": "Generic testosterone cypionate injections via Hims",
       "medicine": "Testosterone",
@@ -3171,7 +3361,7 @@
       "price_usd": 159,
       "plan_months": null,
       "price_terms": "\"Generic Testosterone Cypionate, Injectable TRT, From $159/mo\"; \"Testosterone cypionate is FDA-approved for clinically confirmed low testosterone (hypogonadism)\"; \"Price includes medication only, if prescribed. An active Care+ plan (auto-renews at $49/month) is required to receive medication. Care+ and medication plans are billed separately\"",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://www.hims.com/testosterone",
       "trtcompare_page": "https://trtcompare.co/providers/hims",
@@ -3181,6 +3371,7 @@
     },
     {
       "quote_id": "hims-kyzatrex-oral-testosterone-undecanoate-via-hims",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hims-kyzatrex-oral-testosterone-undecanoate-via-hims&bill=2026-12-28",
       "clinic": "Hims",
       "product": "Kyzatrex (oral testosterone undecanoate) via Hims",
       "medicine": "Testosterone",
@@ -3193,7 +3384,7 @@
       "price_usd": 179,
       "plan_months": null,
       "price_terms": "\"Oral TRT, Kyzatrex, From $179/mo\"; \"Price includes medication only, if prescribed. An active Care+ plan (auto-renews at $49/month) is required to receive medication. Care+ and medication plans are billed separately\"",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://www.hims.com/testosterone",
       "trtcompare_page": "https://trtcompare.co/providers/hims",
@@ -3203,6 +3394,7 @@
     },
     {
       "quote_id": "hone-health-compounded-testosterone-cream-via-hone-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hone-health-compounded-testosterone-cream-via-hone-health&bill=2026-12-28",
       "clinic": "Hone Health",
       "product": "Compounded testosterone cream via Hone Health",
       "medicine": "Testosterone",
@@ -3225,6 +3417,7 @@
     },
     {
       "quote_id": "hone-health-testosterone-cypionate-injections-via-hone-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hone-health-testosterone-cypionate-injections-via-hone-health&bill=2026-12-28",
       "clinic": "Hone Health",
       "product": "Testosterone cypionate injections via Hone Health",
       "medicine": "Testosterone",
@@ -3247,6 +3440,7 @@
     },
     {
       "quote_id": "hormones-for-me-testosterone-protocol-h4m-custom-via-hormonesforme",
+      "plan_url": "https://trtcompare.co/prices?quote_id=hormones-for-me-testosterone-protocol-h4m-custom-via-hormonesforme&bill=2026-12-28",
       "clinic": "HormonesForMe",
       "product": "Testosterone protocol (H4M Custom) via HormonesForMe",
       "medicine": "Testosterone",
@@ -3269,6 +3463,7 @@
     },
     {
       "quote_id": "invigor-medical-testosterone-injections-via-invigor-medical-paused",
+      "plan_url": "https://trtcompare.co/prices?quote_id=invigor-medical-testosterone-injections-via-invigor-medical-paused&bill=2026-12-28",
       "clinic": "Invigor Medical",
       "product": "Testosterone injections via Invigor Medical (paused)",
       "medicine": "Testosterone",
@@ -3291,6 +3486,7 @@
     },
     {
       "quote_id": "ionmd-compounded-testosterone-cypionate-injections-via-ionmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=ionmd-compounded-testosterone-cypionate-injections-via-ionmd&bill=v1.TZBBbxMxEIX_ivUEN2fJbkJCfEOFA4eqqOoNcXDsWWpke1b2bKuo2_-O1rSU21ia771v_ARvhWAwbIfDph82wwka5xAjzBNcDDk4GHzjfP0FGjXOv2AQOCcPjamwn53A4IrTxHP25JVQFa5ChTMpd5kCZyukQv5NTgLnqh6CVa-JvrTE_yFojFzS2vPKQCNxlvsK02sET1mCXGDg_vUuyyJlpmW0sdICDaGW0W8aqaZoc1MObr33XX_Yd7vdh8RrdsghzQmmwRpnWwnm74ZGonSmUu_DBLPVGIlqG6I9V5hD3-2PGsJiI8wwfOw-afBjfuMd-7Xx7vbu6ub6--fbry9ydbXbvlc8jooeqFwUF09Fq0KZHm2symavpkKTDb75VxWyi7On9fPtKFRghu2p2x1fnjetd3_sTs8aVaysqj9-akR2q1677_kP.F2AVgANZaQnXHV9QIIijCjbjxXSj9GTHcf0wnE8k7qI",
       "clinic": "IonMD",
       "product": "Compounded testosterone cypionate injections via IonMD",
       "medicine": "Testosterone",
@@ -3303,16 +3499,17 @@
       "price_usd": 164.33,
       "plan_months": 1,
       "price_terms": "\"Monthly Billed every month. Cancel anytime. $164.33 per month\"; \"3 months prepaid SAVE 20% $394.39 billed every 3 months $131.46 per month\"; \"6 months prepaid SAVE 20% $788.78 billed every 6 months $131.46 per month\"; \"12 months prepaid SAVE 20% $1577.57 billed every 12 months $131.46 per month\"; \"Licensed clinician review Care team messaging Medication, compounded for you Syringes and alcohol pads Insulated cold-chain shipping\"",
-      "checked_on": "2026-12-24",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://ionmd.com/treatments/testosterone-cypionate",
       "trtcompare_page": "https://trtcompare.co/providers/ionmd",
-      "reader_code": null,
-      "reader_offer": null,
+      "reader_code": "TRTCOMPARE",
+      "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: 10% off every order",
       "notes": "A live video visit and a blood test come before a prescription. Paying 3, 6 or 12 months at once ($394.39, $788.78 or $1,577.57) brings it to $131.46 a month. The page calls it a manufactured injection in one line and compounded in others; its pharmacy is a compounding one. IonMD also prices a testosterone cream from $49 a month and a spray from $109, but on 24 December 2026 the sign-up button on both pages opened this injection plan, so ask before you order either."
     },
     {
       "quote_id": "keeps-compounded-testosterone-cypionate-injections-via-keeps",
+      "plan_url": "https://trtcompare.co/prices?quote_id=keeps-compounded-testosterone-cypionate-injections-via-keeps&bill=2026-12-28",
       "clinic": "Keeps",
       "product": "Compounded testosterone cypionate injections via Keeps",
       "medicine": "Testosterone",
@@ -3335,6 +3532,7 @@
     },
     {
       "quote_id": "keeps-compounded-testosterone-dissolving-tablets-odt-via-keeps",
+      "plan_url": "https://trtcompare.co/prices?quote_id=keeps-compounded-testosterone-dissolving-tablets-odt-via-keeps&bill=2026-12-28",
       "clinic": "Keeps",
       "product": "Compounded testosterone dissolving tablets (ODT) via Keeps",
       "medicine": "Testosterone",
@@ -3357,6 +3555,7 @@
     },
     {
       "quote_id": "lasara-compounded-testosterone-cream-via-lasara-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lasara-compounded-testosterone-cream-via-lasara-medical-group&bill=2026-12-28",
       "clinic": "LaSara Medical Group",
       "product": "Compounded testosterone cream via LaSara Medical Group",
       "medicine": "Testosterone",
@@ -3379,6 +3578,7 @@
     },
     {
       "quote_id": "lasara-compounded-testosterone-injections-via-lasara-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lasara-compounded-testosterone-injections-via-lasara-medical-group&bill=2026-12-28",
       "clinic": "LaSara Medical Group",
       "product": "Compounded testosterone injections via LaSara Medical Group",
       "medicine": "Testosterone",
@@ -3401,6 +3601,7 @@
     },
     {
       "quote_id": "lasara-compounded-testosterone-injections-with-hcg-via-lasara-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lasara-compounded-testosterone-injections-with-hcg-via-lasara-medical-group&bill=2026-12-28",
       "clinic": "LaSara Medical Group",
       "product": "Compounded testosterone injections with hCG via LaSara Medical Group",
       "medicine": "Testosterone",
@@ -3423,6 +3624,7 @@
     },
     {
       "quote_id": "lasara-kyzatrex-oral-testosterone-undecanoate-via-lasara-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lasara-kyzatrex-oral-testosterone-undecanoate-via-lasara-medical-group&bill=2026-12-28",
       "clinic": "LaSara Medical Group",
       "product": "Kyzatrex (oral testosterone undecanoate) via LaSara Medical Group",
       "medicine": "Testosterone",
@@ -3445,6 +3647,7 @@
     },
     {
       "quote_id": "lasara-testosterone-hypospray-needle-free-spray-via-lasara-medical-group",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lasara-testosterone-hypospray-needle-free-spray-via-lasara-medical-group&bill=2026-12-28",
       "clinic": "LaSara Medical Group",
       "product": "Testosterone HypoSpray needle-free spray via LaSara Medical Group",
       "medicine": "Testosterone",
@@ -3467,6 +3670,7 @@
     },
     {
       "quote_id": "lifeforce-testosterone-program-membership-labs-and-clinician-sessions-via-lifeforce",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lifeforce-testosterone-program-membership-labs-and-clinician-sessions-via-lifeforce&bill=2026-12-28",
       "clinic": "Lifeforce",
       "product": "Testosterone program membership (labs and clinician sessions) via Lifeforce",
       "medicine": "Testosterone",
@@ -3489,6 +3693,7 @@
     },
     {
       "quote_id": "lifemd-fda-approved-testosterone-xyosted-cypionate-injections-or-gel-via-lifemd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=lifemd-fda-approved-testosterone-xyosted-cypionate-injections-or-gel-via-lifemd&bill=2026-12-28",
       "clinic": "LifeMD",
       "product": "FDA-approved testosterone (Xyosted, cypionate injections or gel) via LifeMD",
       "medicine": "Testosterone",
@@ -3501,7 +3706,7 @@
       "price_usd": null,
       "plan_months": null,
       "price_terms": "\"Get evaluated by a licensed provider and, if clinically appropriate, start FDA-approved testosterone replacement therapy from home through LifeMD.\"; \"Pay-as-you-go pricing across visits, prescriptions when clinically appropriate, refills, and ongoing lab monitoring.\"; its FAQ: \"Video appointments cost $49 without insurance, while message-based consultations are $19.\"",
-      "checked_on": "2026-12-22",
+      "checked_on": "2026-12-29",
       "review_status": "current",
       "source_url": "https://lifemd.com/mens-health/",
       "trtcompare_page": "https://trtcompare.co/providers/lifemd",
@@ -3511,6 +3716,7 @@
     },
     {
       "quote_id": "limitless-male-testosterone-injections-given-in-clinic-via-limitless-male",
+      "plan_url": "https://trtcompare.co/prices?quote_id=limitless-male-testosterone-injections-given-in-clinic-via-limitless-male&bill=2026-12-28",
       "clinic": "Limitless Male",
       "product": "Testosterone injections, given in clinic, via Limitless Male",
       "medicine": "Testosterone",
@@ -3533,6 +3739,7 @@
     },
     {
       "quote_id": "low-t-center-self-inject-testosterone-pre-filled-syringes-via-low-t-center",
+      "plan_url": "https://trtcompare.co/prices?quote_id=low-t-center-self-inject-testosterone-pre-filled-syringes-via-low-t-center&bill=2026-12-28",
       "clinic": "Low T Center",
       "product": "Self-inject testosterone (pre-filled syringes) via Low T Center",
       "medicine": "Testosterone",
@@ -3555,6 +3762,7 @@
     },
     {
       "quote_id": "male-excel-compounded-testosterone-cream-or-gel-via-male-excel",
+      "plan_url": "https://trtcompare.co/prices?quote_id=male-excel-compounded-testosterone-cream-or-gel-via-male-excel&bill=2026-12-28",
       "clinic": "Male Excel",
       "product": "Compounded testosterone cream or gel via Male Excel",
       "medicine": "Testosterone",
@@ -3577,6 +3785,7 @@
     },
     {
       "quote_id": "male-excel-testosterone-cypionate-injections-via-male-excel",
+      "plan_url": "https://trtcompare.co/prices?quote_id=male-excel-testosterone-cypionate-injections-via-male-excel&bill=2026-12-28",
       "clinic": "Male Excel",
       "product": "Testosterone cypionate injections via Male Excel",
       "medicine": "Testosterone",
@@ -3599,6 +3808,7 @@
     },
     {
       "quote_id": "mangorx-compounded-testosterone-via-mangorx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=mangorx-compounded-testosterone-via-mangorx&bill=2026-12-28",
       "clinic": "MangoRx",
       "product": "Compounded testosterone via MangoRx",
       "medicine": "Testosterone",
@@ -3621,6 +3831,7 @@
     },
     {
       "quote_id": "marek-health-trt-program-via-marek-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=marek-health-trt-program-via-marek-health&bill=2026-12-28",
       "clinic": "Marek Health",
       "product": "TRT program via Marek Health",
       "medicine": "Testosterone",
@@ -3643,6 +3854,7 @@
     },
     {
       "quote_id": "matrix-reformed-compounded-testosterone-cream-via-matrix-reformed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=matrix-reformed-compounded-testosterone-cream-via-matrix-reformed&bill=2026-12-28",
       "clinic": "Matrix Reformed",
       "product": "Compounded testosterone cream via Matrix Reformed",
       "medicine": "Testosterone",
@@ -3665,6 +3877,7 @@
     },
     {
       "quote_id": "matrix-reformed-compounded-testosterone-cypionate-injections-via-matrix-reformed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=matrix-reformed-compounded-testosterone-cypionate-injections-via-matrix-reformed&bill=2026-12-28",
       "clinic": "Matrix Reformed",
       "product": "Compounded testosterone cypionate injections via Matrix Reformed",
       "medicine": "Testosterone",
@@ -3687,6 +3900,7 @@
     },
     {
       "quote_id": "matrix-reformed-compounded-testosterone-injections-with-pregnyl-hcg-via-matrix-reformed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=matrix-reformed-compounded-testosterone-injections-with-pregnyl-hcg-via-matrix-reformed&bill=2026-12-28",
       "clinic": "Matrix Reformed",
       "product": "Compounded testosterone injections with Pregnyl (hCG) via Matrix Reformed",
       "medicine": "Testosterone",
@@ -3709,6 +3923,7 @@
     },
     {
       "quote_id": "matrix-reformed-kyzatrex-oral-testosterone-undecanoate-via-matrix-reformed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=matrix-reformed-kyzatrex-oral-testosterone-undecanoate-via-matrix-reformed&bill=2026-12-28",
       "clinic": "Matrix Reformed",
       "product": "Kyzatrex (oral testosterone undecanoate) via Matrix Reformed",
       "medicine": "Testosterone",
@@ -3731,6 +3946,7 @@
     },
     {
       "quote_id": "maximus-compounded-oral-testosterone-capsules-via-maximus",
+      "plan_url": "https://trtcompare.co/prices?quote_id=maximus-compounded-oral-testosterone-capsules-via-maximus&bill=2026-12-28",
       "clinic": "Maximus",
       "product": "Compounded oral testosterone capsules via Maximus",
       "medicine": "Testosterone",
@@ -3753,6 +3969,7 @@
     },
     {
       "quote_id": "maximus-compounded-testosterone-cream-via-maximus",
+      "plan_url": "https://trtcompare.co/prices?quote_id=maximus-compounded-testosterone-cream-via-maximus&bill=2026-12-28",
       "clinic": "Maximus",
       "product": "Compounded testosterone cream via Maximus",
       "medicine": "Testosterone",
@@ -3775,6 +3992,7 @@
     },
     {
       "quote_id": "maximus-compounded-testosterone-injections-via-maximus",
+      "plan_url": "https://trtcompare.co/prices?quote_id=maximus-compounded-testosterone-injections-via-maximus&bill=2026-12-28",
       "clinic": "Maximus",
       "product": "Compounded testosterone injections via Maximus",
       "medicine": "Testosterone",
@@ -3797,6 +4015,7 @@
     },
     {
       "quote_id": "maximus-compounded-testosterone-injections-with-hcg-via-maximus",
+      "plan_url": "https://trtcompare.co/prices?quote_id=maximus-compounded-testosterone-injections-with-hcg-via-maximus&bill=2026-12-28",
       "clinic": "Maximus",
       "product": "Compounded testosterone injections with hCG via Maximus",
       "medicine": "Testosterone",
@@ -3819,6 +4038,7 @@
     },
     {
       "quote_id": "nrg-clinic-compounded-testosterone-cream-on-total-care-labs-and-visits-in-the-price-via-nrg-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nrg-clinic-compounded-testosterone-cream-on-total-care-labs-and-visits-in-the-price-via-nrg-clinic&bill=2026-12-28",
       "clinic": "NRG Clinic",
       "product": "Compounded testosterone cream on Total Care (labs and visits in the price) via NRG Clinic",
       "medicine": "Testosterone",
@@ -3841,6 +4061,7 @@
     },
     {
       "quote_id": "nrg-clinic-compounded-testosterone-injections-on-total-care-labs-and-visits-in-the-price-via-nrg-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nrg-clinic-compounded-testosterone-injections-on-total-care-labs-and-visits-in-the-price-via-nrg-clinic&bill=2026-12-28",
       "clinic": "NRG Clinic",
       "product": "Compounded testosterone injections on Total Care (labs and visits in the price) via NRG Clinic",
       "medicine": "Testosterone",
@@ -3863,6 +4084,7 @@
     },
     {
       "quote_id": "nrg-clinic-compounded-testosterone-injections-10-ml-vial-pay-as-you-go-via-nrg-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nrg-clinic-compounded-testosterone-injections-10-ml-vial-pay-as-you-go-via-nrg-clinic&bill=2026-12-28",
       "clinic": "NRG Clinic",
       "product": "Compounded testosterone injections, 10 mL vial pay as you go via NRG Clinic",
       "medicine": "Testosterone",
@@ -3885,6 +4107,7 @@
     },
     {
       "quote_id": "nrg-clinic-oral-testosterone-undecanoate-capsules-via-nrg-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nrg-clinic-oral-testosterone-undecanoate-capsules-via-nrg-clinic&bill=2026-12-28",
       "clinic": "NRG Clinic",
       "product": "Oral testosterone undecanoate capsules via NRG Clinic",
       "medicine": "Testosterone",
@@ -3907,6 +4130,7 @@
     },
     {
       "quote_id": "nu-image-medical-testosterone-cypionate-injections-via-nu-image-medical",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nu-image-medical-testosterone-cypionate-injections-via-nu-image-medical&bill=2026-12-28",
       "clinic": "Nu Image Medical",
       "product": "Testosterone cypionate injections via Nu Image Medical",
       "medicine": "Testosterone",
@@ -3929,6 +4153,7 @@
     },
     {
       "quote_id": "nu-image-medical-testosterone-gel-topi-click-via-nu-image-medical",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nu-image-medical-testosterone-gel-topi-click-via-nu-image-medical&bill=2026-12-28",
       "clinic": "Nu Image Medical",
       "product": "Testosterone gel (Topi-CLICK) via Nu Image Medical",
       "medicine": "Testosterone",
@@ -3951,6 +4176,7 @@
     },
     {
       "quote_id": "nuform-health-compounded-testosterone-injections-5-month-kit-via-nuform-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=nuform-health-compounded-testosterone-injections-5-month-kit-via-nuform-health&bill=2026-12-28",
       "clinic": "Nuform Health",
       "product": "Compounded testosterone injections, 5-month kit via Nuform Health",
       "medicine": "Testosterone",
@@ -3973,6 +4199,7 @@
     },
     {
       "quote_id": "opt-health-foundation-membership-labs-and-doctor-visits-via-opt-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=opt-health-foundation-membership-labs-and-doctor-visits-via-opt-health&bill=2026-12-28",
       "clinic": "Opt Health",
       "product": "Foundation membership (labs and doctor visits) via Opt Health",
       "medicine": "Testosterone",
@@ -3995,6 +4222,7 @@
     },
     {
       "quote_id": "opt-health-optimization-membership-up-to-2-prescriptions-labs-and-doctor-visits-via-opt-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=opt-health-optimization-membership-up-to-2-prescriptions-labs-and-doctor-visits-via-opt-health&bill=2026-12-28",
       "clinic": "Opt Health",
       "product": "Optimization membership (up to 2 prescriptions, labs and doctor visits) via Opt Health",
       "medicine": "Testosterone",
@@ -4017,6 +4245,7 @@
     },
     {
       "quote_id": "ot-health-testosterone-cypionate-injections-without-a-membership-via-ot-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=ot-health-testosterone-cypionate-injections-without-a-membership-via-ot-health&bill=2026-12-28",
       "clinic": "OT Health",
       "product": "Testosterone cypionate injections without a membership via OT Health",
       "medicine": "Testosterone",
@@ -4039,6 +4268,7 @@
     },
     {
       "quote_id": "petermd-testosterone-cypionate-injections-via-petermd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=petermd-testosterone-cypionate-injections-via-petermd&bill=2026-12-28",
       "clinic": "PeterMD",
       "product": "Testosterone cypionate injections via PeterMD",
       "medicine": "Testosterone",
@@ -4061,6 +4291,7 @@
     },
     {
       "quote_id": "precision-telemed-compounded-testosterone-injections-with-anastrozole-via-precision-telemed",
+      "plan_url": "https://trtcompare.co/prices?quote_id=precision-telemed-compounded-testosterone-injections-with-anastrozole-via-precision-telemed&bill=2026-12-28",
       "clinic": "Precision Telemed",
       "product": "Compounded testosterone injections with anastrozole via Precision Telemed",
       "medicine": "Testosterone",
@@ -4083,6 +4314,7 @@
     },
     {
       "quote_id": "prescribedrx-compounded-testosterone-cream-via-prescribedrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=prescribedrx-compounded-testosterone-cream-via-prescribedrx&bill=2026-12-28",
       "clinic": "PrescribedRx",
       "product": "Compounded testosterone cream via PrescribedRx",
       "medicine": "Testosterone",
@@ -4105,6 +4337,7 @@
     },
     {
       "quote_id": "prescribedrx-testosterone-cypionate-injections-via-prescribedrx",
+      "plan_url": "https://trtcompare.co/prices?quote_id=prescribedrx-testosterone-cypionate-injections-via-prescribedrx&bill=2026-12-28",
       "clinic": "PrescribedRx",
       "product": "Testosterone cypionate injections via PrescribedRx",
       "medicine": "Testosterone",
@@ -4127,6 +4360,7 @@
     },
     {
       "quote_id": "reboost-compounded-testosterone-cream-via-reboost",
+      "plan_url": "https://trtcompare.co/prices?quote_id=reboost-compounded-testosterone-cream-via-reboost&bill=2026-12-28",
       "clinic": "Reboost",
       "product": "Compounded testosterone cream via Reboost",
       "medicine": "Testosterone",
@@ -4139,7 +4373,7 @@
       "price_usd": 139,
       "plan_months": 1,
       "price_terms": "\"Testosterone Cream\"; \"From $139/month\"; \"Cancel anytime or buy once\"; \"Plan price, including medication if prescribed. Plans have no extra fees. A one-time order adds a $35 visit fee ($50 for testosterone). You only pay if they prescribe.\"; \"Compounded medications are prepared by a state-licensed pharmacy and are not FDA-approved.\"",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://www.reboost.com/",
       "trtcompare_page": "https://trtcompare.co/providers/reboost",
@@ -4149,6 +4383,7 @@
     },
     {
       "quote_id": "reboost-compounded-testosterone-cypionate-injections-via-reboost",
+      "plan_url": "https://trtcompare.co/prices?quote_id=reboost-compounded-testosterone-cypionate-injections-via-reboost&bill=2026-12-28",
       "clinic": "Reboost",
       "product": "Compounded testosterone cypionate injections via Reboost",
       "medicine": "Testosterone",
@@ -4161,7 +4396,7 @@
       "price_usd": 179,
       "plan_months": 1,
       "price_terms": "\"Testosterone Cypionate Injection\"; \"From $179/month\"; \"Cancel anytime or buy once\"; \"Plan price, including medication if prescribed. Plans have no extra fees. A one-time order adds a $35 visit fee ($50 for testosterone). You only pay if they prescribe.\"; \"Compounded medications are prepared by a state-licensed pharmacy and are not FDA-approved.\"",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://www.reboost.com/",
       "trtcompare_page": "https://trtcompare.co/providers/reboost",
@@ -4171,6 +4406,7 @@
     },
     {
       "quote_id": "reboost-compounded-testosterone-spray-via-reboost",
+      "plan_url": "https://trtcompare.co/prices?quote_id=reboost-compounded-testosterone-spray-via-reboost&bill=2026-12-28",
       "clinic": "Reboost",
       "product": "Compounded testosterone spray via Reboost",
       "medicine": "Testosterone",
@@ -4183,7 +4419,7 @@
       "price_usd": 189,
       "plan_months": 1,
       "price_terms": "\"Testosterone Spray\"; \"From $189/month\"; \"Cancel anytime or buy once\"; \"Plan price, including medication if prescribed. Plans have no extra fees. A one-time order adds a $35 visit fee ($50 for testosterone). You only pay if they prescribe.\"; \"Compounded medications are prepared by a state-licensed pharmacy and are not FDA-approved.\"",
-      "checked_on": "2026-12-13",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://www.reboost.com/",
       "trtcompare_page": "https://trtcompare.co/providers/reboost",
@@ -4193,6 +4429,7 @@
     },
     {
       "quote_id": "reform-hrt-testosterone-therapy-cypionate-injections-or-cream-via-reform-hrt",
+      "plan_url": "https://trtcompare.co/prices?quote_id=reform-hrt-testosterone-therapy-cypionate-injections-or-cream-via-reform-hrt&bill=2026-12-28",
       "clinic": "Reform HRT",
       "product": "Testosterone therapy (cypionate injections or cream) via Reform HRT",
       "medicine": "Testosterone",
@@ -4215,6 +4452,7 @@
     },
     {
       "quote_id": "regenics-membership-visits-and-access-to-treatment-medicine-billed-apart-via-regenics",
+      "plan_url": "https://trtcompare.co/prices?quote_id=regenics-membership-visits-and-access-to-treatment-medicine-billed-apart-via-regenics&bill=2026-12-28",
       "clinic": "Regenics",
       "product": "Membership (visits and access to treatment; medicine billed apart) via Regenics",
       "medicine": "Testosterone",
@@ -4237,6 +4475,7 @@
     },
     {
       "quote_id": "respondwell-compounded-testosterone-cream-or-gel-with-gonadorelin-via-respondwell",
+      "plan_url": "https://trtcompare.co/prices?quote_id=respondwell-compounded-testosterone-cream-or-gel-with-gonadorelin-via-respondwell&bill=2026-12-28",
       "clinic": "RespondWell",
       "product": "Compounded testosterone cream or gel with gonadorelin via RespondWell",
       "medicine": "Testosterone",
@@ -4259,6 +4498,7 @@
     },
     {
       "quote_id": "respondwell-testosterone-cypionate-injections-with-gonadorelin-via-respondwell",
+      "plan_url": "https://trtcompare.co/prices?quote_id=respondwell-testosterone-cypionate-injections-with-gonadorelin-via-respondwell&bill=2026-12-28",
       "clinic": "RespondWell",
       "product": "Testosterone cypionate injections with gonadorelin via RespondWell",
       "medicine": "Testosterone",
@@ -4281,6 +4521,7 @@
     },
     {
       "quote_id": "rex-md-testosterone-cypionate-or-testosterone-gel-via-rex-md",
+      "plan_url": "https://trtcompare.co/prices?quote_id=rex-md-testosterone-cypionate-or-testosterone-gel-via-rex-md&bill=2026-12-28",
       "clinic": "Rex MD",
       "product": "Testosterone cypionate or testosterone gel via Rex MD",
       "medicine": "Testosterone",
@@ -4303,6 +4544,7 @@
     },
     {
       "quote_id": "royal-medical-center-all-inclusive-trt-testosterone-injections-via-royal-medical-center",
+      "plan_url": "https://trtcompare.co/prices?quote_id=royal-medical-center-all-inclusive-trt-testosterone-injections-via-royal-medical-center&bill=2026-12-28",
       "clinic": "Royal Medical Center",
       "product": "All-Inclusive TRT (testosterone injections) via Royal Medical Center",
       "medicine": "Testosterone",
@@ -4325,6 +4567,7 @@
     },
     {
       "quote_id": "rugiet-compounded-oral-testosterone-capsules-via-rugiet",
+      "plan_url": "https://trtcompare.co/prices?quote_id=rugiet-compounded-oral-testosterone-capsules-via-rugiet&bill=2026-12-28",
       "clinic": "Rugiet",
       "product": "Compounded oral testosterone capsules via Rugiet",
       "medicine": "Testosterone",
@@ -4347,6 +4590,7 @@
     },
     {
       "quote_id": "rugiet-compounded-testosterone-cream-via-rugiet",
+      "plan_url": "https://trtcompare.co/prices?quote_id=rugiet-compounded-testosterone-cream-via-rugiet&bill=2026-12-28",
       "clinic": "Rugiet",
       "product": "Compounded testosterone cream via Rugiet",
       "medicine": "Testosterone",
@@ -4369,6 +4613,7 @@
     },
     {
       "quote_id": "rugiet-testosterone-cypionate-injections-via-rugiet",
+      "plan_url": "https://trtcompare.co/prices?quote_id=rugiet-testosterone-cypionate-injections-via-rugiet&bill=2026-12-28",
       "clinic": "Rugiet",
       "product": "Testosterone cypionate injections via Rugiet",
       "medicine": "Testosterone",
@@ -4391,6 +4636,7 @@
     },
     {
       "quote_id": "stackmd-testosterone-cypionate-subcutaneous-injections-via-stackmd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=stackmd-testosterone-cypionate-subcutaneous-injections-via-stackmd&bill=2026-12-28",
       "clinic": "StackMD",
       "product": "Testosterone cypionate subcutaneous injections via StackMD",
       "medicine": "Testosterone",
@@ -4413,6 +4659,7 @@
     },
     {
       "quote_id": "steel-city-hrt-compounded-injectable-testosterone-via-steel-city-hrt-weight-loss",
+      "plan_url": "https://trtcompare.co/prices?quote_id=steel-city-hrt-compounded-injectable-testosterone-via-steel-city-hrt-weight-loss&bill=2026-12-28",
       "clinic": "Steel City HRT & Weight Loss",
       "product": "Compounded injectable testosterone via Steel City HRT & Weight Loss",
       "medicine": "Testosterone",
@@ -4435,6 +4682,7 @@
     },
     {
       "quote_id": "steel-city-hrt-compounded-testosterone-cream-via-steel-city-hrt-weight-loss",
+      "plan_url": "https://trtcompare.co/prices?quote_id=steel-city-hrt-compounded-testosterone-cream-via-steel-city-hrt-weight-loss&bill=2026-12-28",
       "clinic": "Steel City HRT & Weight Loss",
       "product": "Compounded testosterone cream via Steel City HRT & Weight Loss",
       "medicine": "Testosterone",
@@ -4457,6 +4705,7 @@
     },
     {
       "quote_id": "superior-genetix-testosterone-cypionate-200-mg-ml-with-injection-supplies-via-superior-genetix",
+      "plan_url": "https://trtcompare.co/prices?quote_id=superior-genetix-testosterone-cypionate-200-mg-ml-with-injection-supplies-via-superior-genetix&bill=2026-12-28",
       "clinic": "Superior Genetix",
       "product": "Testosterone cypionate 200 mg/mL with injection supplies via Superior Genetix",
       "medicine": "Testosterone",
@@ -4479,6 +4728,7 @@
     },
     {
       "quote_id": "talon-wellness-testosterone-cypionate-injections-per-vial-via-talon-wellness",
+      "plan_url": "https://trtcompare.co/prices?quote_id=talon-wellness-testosterone-cypionate-injections-per-vial-via-talon-wellness&bill=2026-12-28",
       "clinic": "Talon Wellness",
       "product": "Testosterone cypionate injections (per vial) via Talon Wellness",
       "medicine": "Testosterone",
@@ -4501,6 +4751,7 @@
     },
     {
       "quote_id": "taurus-meds-testosterone-cypionate-injections-via-taurus-meds",
+      "plan_url": "https://trtcompare.co/prices?quote_id=taurus-meds-testosterone-cypionate-injections-via-taurus-meds&bill=2026-12-28",
       "clinic": "Taurus Meds",
       "product": "Testosterone cypionate injections via Taurus Meds",
       "medicine": "Testosterone",
@@ -4523,6 +4774,7 @@
     },
     {
       "quote_id": "testdepot-compounded-testosterone-cypionate-injections-in-mct-oil-via-testdepot",
+      "plan_url": "https://trtcompare.co/prices?quote_id=testdepot-compounded-testosterone-cypionate-injections-in-mct-oil-via-testdepot&bill=2026-12-28",
       "clinic": "TestDepot",
       "product": "Compounded testosterone cypionate injections in MCT oil via TestDepot",
       "medicine": "Testosterone",
@@ -4545,6 +4797,7 @@
     },
     {
       "quote_id": "testdepot-kyzatrex-oral-testosterone-undecanoate-via-testdepot",
+      "plan_url": "https://trtcompare.co/prices?quote_id=testdepot-kyzatrex-oral-testosterone-undecanoate-via-testdepot&bill=2026-12-28",
       "clinic": "TestDepot",
       "product": "Kyzatrex (oral testosterone undecanoate) via TestDepot",
       "medicine": "Testosterone",
@@ -4567,6 +4820,7 @@
     },
     {
       "quote_id": "titan-medical-center-testosterone-therapy-via-titan-medical-center",
+      "plan_url": "https://trtcompare.co/prices?quote_id=titan-medical-center-testosterone-therapy-via-titan-medical-center&bill=2026-12-28",
       "clinic": "Titan Medical Center",
       "product": "Testosterone therapy via Titan Medical Center",
       "medicine": "Testosterone",
@@ -4589,6 +4843,7 @@
     },
     {
       "quote_id": "tmates-compounded-testosterone-cypionate-injections-via-tmates",
+      "plan_url": "https://trtcompare.co/prices?quote_id=tmates-compounded-testosterone-cypionate-injections-via-tmates&bill=2026-12-28",
       "clinic": "Tmates",
       "product": "Compounded testosterone cypionate injections via Tmates",
       "medicine": "Testosterone",
@@ -4611,6 +4866,7 @@
     },
     {
       "quote_id": "tonik-wellness-testosterone-cypionate-injections-via-tonik-wellness",
+      "plan_url": "https://trtcompare.co/prices?quote_id=tonik-wellness-testosterone-cypionate-injections-via-tonik-wellness&bill=2026-12-28",
       "clinic": "Tonik Wellness",
       "product": "Testosterone cypionate injections via Tonik Wellness",
       "medicine": "Testosterone",
@@ -4633,6 +4889,7 @@
     },
     {
       "quote_id": "total-mens-testosterone-injection-program-given-in-clinic-via-total-men-s-primary-care",
+      "plan_url": "https://trtcompare.co/prices?quote_id=total-mens-testosterone-injection-program-given-in-clinic-via-total-men-s-primary-care&bill=2026-12-28",
       "clinic": "Total Men's Primary Care",
       "product": "Testosterone injection program, given in clinic, via Total Men's Primary Care",
       "medicine": "Testosterone",
@@ -4655,6 +4912,7 @@
     },
     {
       "quote_id": "trt-kingdom-testosterone-cypionate-injections-via-trt-kingdom",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trt-kingdom-testosterone-cypionate-injections-via-trt-kingdom&bill=2026-12-28",
       "clinic": "TRT Kingdom",
       "product": "Testosterone cypionate injections via TRT Kingdom",
       "medicine": "Testosterone",
@@ -4677,6 +4935,7 @@
     },
     {
       "quote_id": "trt-nation-compounded-testosterone-injections-via-trt-nation",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trt-nation-compounded-testosterone-injections-via-trt-nation&bill=2026-12-28",
       "clinic": "TRT Nation",
       "product": "Compounded testosterone injections via TRT Nation",
       "medicine": "Testosterone",
@@ -4689,7 +4948,7 @@
       "price_usd": 99.99,
       "plan_months": 2.5,
       "price_terms": "\"Testosterone ... $99.99/mo\"; \"*2.5 months minimum purchase *California pricing may vary\" (its checkout also lists a $130/mo 2.5-month minimum option alongside $99.99/mo); \"Includes the following: Testosterone Cypionate, Anastrozole, Standard Shipping and IM Syringes\"; FAQ: \"All medications prescribed through TRT Nation are sourced from licensed U.S. compounding pharmacies.\"",
-      "checked_on": "2026-12-25",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://trtnation.com/testosterone-therapy/",
       "trtcompare_page": "https://trtcompare.co/providers/trt-nation",
@@ -4699,6 +4958,7 @@
     },
     {
       "quote_id": "trtboss-testosterone-injections-via-trtboss",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trtboss-testosterone-injections-via-trtboss&bill=2026-12-28",
       "clinic": "TRTBOSS",
       "product": "Testosterone injections via TRTBOSS",
       "medicine": "Testosterone",
@@ -4721,6 +4981,7 @@
     },
     {
       "quote_id": "trtboss-testosterone-injections-with-hcg-via-trtboss",
+      "plan_url": "https://trtcompare.co/prices?quote_id=trtboss-testosterone-injections-with-hcg-via-trtboss&bill=2026-12-28",
       "clinic": "TRTBOSS",
       "product": "Testosterone injections with hCG via TRTBOSS",
       "medicine": "Testosterone",
@@ -4743,6 +5004,7 @@
     },
     {
       "quote_id": "tuyo-health-testosterone-injections-via-tuyo-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=tuyo-health-testosterone-injections-via-tuyo-health&bill=2026-12-28",
       "clinic": "Tuyo Health",
       "product": "Testosterone injections via Tuyo Health",
       "medicine": "Testosterone",
@@ -4765,6 +5027,7 @@
     },
     {
       "quote_id": "uvg-health-compounded-testosterone-cypionate-injections-12-week-supply-via-uvg-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=uvg-health-compounded-testosterone-cypionate-injections-12-week-supply-via-uvg-health&bill=2026-12-28",
       "clinic": "UVG Health",
       "product": "Compounded testosterone cypionate injections, 12-week supply, via UVG Health",
       "medicine": "Testosterone",
@@ -4786,29 +5049,54 @@
       "notes": "The same price for 120, 160 or 200 mg a week, bought 12 weeks at a time with nothing that renews. A blood test is $120 on top, or your own from the last 3 months. The figure the page gives search engines is an older $249; the one you see and pay is $199."
     },
     {
-      "quote_id": "valhalla-vitality-testosterone-replacement-therapy-injection-tablet-or-cream-via-valhalla-vitality",
+      "quote_id": "valhalla-vitality-compounded-testosterone-injection-tablet-or-cream-via-valhalla-vitality",
+      "plan_url": "https://trtcompare.co/prices?quote_id=valhalla-vitality-compounded-testosterone-injection-tablet-or-cream-via-valhalla-vitality&bill=2026-12-28",
       "clinic": "Valhalla Vitality",
-      "product": "Testosterone replacement therapy (injection, tablet or cream) via Valhalla Vitality",
+      "product": "Compounded testosterone (injection, tablet or cream) via Valhalla Vitality",
       "medicine": "Testosterone",
       "form": null,
-      "compounded": "no",
-      "fda_approved": "not stated",
+      "compounded": "yes",
+      "fda_approved": "no",
       "price_kind": "not published",
       "membership_fee": "none",
       "advertised_price": "Product price not verified",
       "price_usd": null,
       "plan_months": null,
-      "price_terms": "\"$109 – $289\" for testosterone replacement therapy in its shop, with no number of days or months beside it; \"Insurance is not required, and there is no membership fee.\"",
-      "checked_on": "2026-12-22",
+      "price_terms": "\"$109 – $289\" for testosterone replacement therapy in its shop, with no number of days or months beside it; \"Insurance is not required, and there is no membership fee.\"; its product page: \"Compounded medications are not FDA-approved\", \"Create a free account to see pricing, dosing, and the full details\"",
+      "checked_on": "2026-12-28",
       "review_status": "current",
-      "source_url": "https://valhallavitality.com/product-category/hormone-therapies",
+      "source_url": "https://valhallavitality.com/product/testosterone-replacement-therapy",
       "trtcompare_page": "https://trtcompare.co/providers/valhalla-vitality",
       "reader_code": null,
       "reader_offer": null,
-      "notes": "$109 to $289 an order, by form and size. The listing does not say how long an order lasts, so check the supply before you compare it with a monthly price."
+      "notes": "$109 to $289 an order, by form and size. The listing does not say how long an order lasts, so check the supply before you compare it with a monthly price. The price of each dose shows once you make a free account. Compounded; not FDA-approved."
+    },
+    {
+      "quote_id": "valhalla-vitality-kyzatrex-oral-testosterone-undecanoate-via-valhalla-vitality",
+      "plan_url": "https://trtcompare.co/prices?quote_id=valhalla-vitality-kyzatrex-oral-testosterone-undecanoate-via-valhalla-vitality&bill=2026-12-28",
+      "clinic": "Valhalla Vitality",
+      "product": "Kyzatrex (oral testosterone undecanoate) via Valhalla Vitality",
+      "medicine": "Testosterone",
+      "form": "capsule",
+      "compounded": "no",
+      "fda_approved": "yes",
+      "price_kind": "not published",
+      "membership_fee": "none",
+      "advertised_price": "Product price not verified",
+      "price_usd": null,
+      "plan_months": null,
+      "price_terms": "\"$399.99 – $1,559.96\" for \"Kyzatrex: Oral Testosterone Replacement Therapy\", with no number of days or months beside it",
+      "checked_on": "2026-12-28",
+      "review_status": "current",
+      "source_url": "https://valhallavitality.com/product/kyzatrex-oral-testosterone-replacement-therapy",
+      "trtcompare_page": "https://trtcompare.co/providers/valhalla-vitality",
+      "reader_code": null,
+      "reader_offer": null,
+      "notes": "$399.99 to $1,559.96 an order. The listing does not say how long an order lasts, and the price of each dose shows once you make a free account."
     },
     {
       "quote_id": "verge-compounded-testosterone-cypionate-injections-via-verge",
+      "plan_url": "https://trtcompare.co/prices?quote_id=verge-compounded-testosterone-cypionate-injections-via-verge&bill=2026-12-28",
       "clinic": "Verge",
       "product": "Compounded testosterone cypionate injections via Verge",
       "medicine": "Testosterone",
@@ -4821,7 +5109,7 @@
       "price_usd": 160,
       "plan_months": 3,
       "price_terms": "\"Compounded Testosterone Cypionate Program From $160 /mo\"; \"3 Month Plan: $160/mo ($480 billed up front - no subscription, no auto-renewal)\"; \"No insurance required. No hidden fees. Free expedited shipping. No membership fees.\"; \"Hormone optimization plans with lab monitoring, online consult and licensed provider oversight, medication and injection supplies shipped to you.\"",
-      "checked_on": "2026-12-20",
+      "checked_on": "2026-12-28",
       "review_status": "current",
       "source_url": "https://startverge.com/mens-hormones-product/",
       "trtcompare_page": "https://trtcompare.co/providers/verge",
@@ -4831,6 +5119,7 @@
     },
     {
       "quote_id": "vevamd-testosterone-cypionate-injections-via-vevamd",
+      "plan_url": "https://trtcompare.co/prices?quote_id=vevamd-testosterone-cypionate-injections-via-vevamd&bill=2026-12-28",
       "clinic": "VevaMD",
       "product": "Testosterone cypionate injections via VevaMD",
       "medicine": "Testosterone",
@@ -4853,6 +5142,7 @@
     },
     {
       "quote_id": "viking-alternative-medicine-trt-care-plan-via-viking-alternative-medicine",
+      "plan_url": "https://trtcompare.co/prices?quote_id=viking-alternative-medicine-trt-care-plan-via-viking-alternative-medicine&bill=2026-12-28",
       "clinic": "Viking Alternative Medicine",
       "product": "TRT care plan via Viking Alternative Medicine",
       "medicine": "Testosterone",
@@ -4875,6 +5165,7 @@
     },
     {
       "quote_id": "vita-bella-testosterone-cypionate-injections-on-the-membership-via-vita-bella-health",
+      "plan_url": "https://trtcompare.co/prices?quote_id=vita-bella-testosterone-cypionate-injections-on-the-membership-via-vita-bella-health&bill=2026-12-28",
       "clinic": "Vita Bella Health",
       "product": "Testosterone cypionate injections on the membership via Vita Bella Health",
       "medicine": "Testosterone",
@@ -4897,6 +5188,7 @@
     },
     {
       "quote_id": "vyta-compounded-testosterone-cypionate-injections-home-delivery-via-vyta",
+      "plan_url": "https://trtcompare.co/prices?quote_id=vyta-compounded-testosterone-cypionate-injections-home-delivery-via-vyta&bill=2026-12-28",
       "clinic": "Vyta",
       "product": "Compounded testosterone cypionate injections (home delivery) via Vyta",
       "medicine": "Testosterone",
@@ -4919,6 +5211,7 @@
     },
     {
       "quote_id": "ways2well-core-care-plan-labs-and-consults-via-ways2well",
+      "plan_url": "https://trtcompare.co/prices?quote_id=ways2well-core-care-plan-labs-and-consults-via-ways2well&bill=2026-12-28",
       "clinic": "Ways2Well",
       "product": "Core care plan (labs and consults) via Ways2Well",
       "medicine": "Testosterone",
@@ -4941,6 +5234,7 @@
     },
     {
       "quote_id": "wittmer-rejuvenation-clinic-testosterone-injections-all-inclusive-monthly-plan-via-wittmer-rejuvenation-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=wittmer-rejuvenation-clinic-testosterone-injections-all-inclusive-monthly-plan-via-wittmer-rejuvenation-clinic&bill=2026-12-28",
       "clinic": "Wittmer Rejuvenation Clinic",
       "product": "Testosterone injections, all-inclusive monthly plan via Wittmer Rejuvenation Clinic",
       "medicine": "Testosterone",
@@ -4963,6 +5257,7 @@
     },
     {
       "quote_id": "yes-clinic-compounded-testosterone-cypionate-3-month-supply-via-yes-clinic",
+      "plan_url": "https://trtcompare.co/prices?quote_id=yes-clinic-compounded-testosterone-cypionate-3-month-supply-via-yes-clinic&bill=2026-12-28",
       "clinic": "Yes Clinic",
       "product": "Compounded testosterone cypionate (3-month supply) via Yes Clinic",
       "medicine": "Testosterone",
@@ -5149,6 +5444,10 @@
         "description": "States with a different medication or panel price and the first bill there before discounts. National figures use standard rates."
       },
       {
+        "name": "plan_url",
+        "description": "Reopen the exact plan, including local charges where a state was selected, and check its first bill."
+      },
+      {
         "name": "state",
         "description": "US postal abbreviation for a local file, blank at standard national rates. Use ?state=CA for California, for example."
       },
@@ -5191,6 +5490,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=nuform-health-compounded-testosterone-injections-5-month-kit-via-nuform-health&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 710,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5235,6 +5535,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=biltrx-compounded-testosterone-cypionate-injections-via-biltrx&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 405,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5279,6 +5580,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=nrg-clinic-compounded-testosterone-injections-on-total-care-labs-and-visits-in-the-price-via-nrg-clinic&bill=2026-12-28",
         "complete_year_rank": 1,
         "cost_to_start_usd": 309,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5323,6 +5625,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=vyta-compounded-testosterone-cypionate-injections-home-delivery-via-vyta&bill=2026-12-28",
         "complete_year_rank": 2,
         "cost_to_start_usd": 109,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5367,6 +5670,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=atlas-hrt-testosterone-cypionate-injections-via-atlas-hrt&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5411,6 +5715,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=heva-health-testosterone-trt-program-via-heva-health&bill=2026-12-28",
         "complete_year_rank": 3,
         "cost_to_start_usd": 119,
         "cost_to_start_with_accepted_labs_usd": 119,
@@ -5455,6 +5760,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=beyondmd-testosterone-injections-at-the-lowest-dose-via-beyondmd&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5499,6 +5805,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=dudemeds-testosterone-cypionate-injections-commercially-made-via-dudemeds&bill=2026-12-28",
         "complete_year_rank": 4,
         "cost_to_start_usd": 345,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5543,6 +5850,7 @@
         "renewal_interval_days": 70,
         "renewal_usd": 250,
         "renewals_in_365_days": 5,
+        "plan_url": "https://trtcompare.co/prices?quote_id=99-trt-club-compounded-testosterone-cypionate-injections-with-enclomiphene-and-anastrozole-via-99-trt-club&bill=2026-12-28",
         "complete_year_rank": 5,
         "cost_to_start_usd": 349,
         "cost_to_start_with_accepted_labs_usd": 250,
@@ -5576,7 +5884,7 @@
         "bbb_rating": "NR",
         "fda_warning_letters": 1,
         "clean_public_record": "no",
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-28",
         "source_url": "https://www.hims.com/testosterone",
         "trtcompare_page": "https://trtcompare.co/providers/hims",
         "reader_code": null,
@@ -5587,6 +5895,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=hims-compounded-testosterone-cypionate-injections-via-hims&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5631,6 +5940,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=trt-kingdom-testosterone-cypionate-injections-via-trt-kingdom&bill=2026-12-28",
         "complete_year_rank": 6,
         "cost_to_start_usd": 446.5,
         "cost_to_start_with_accepted_labs_usd": 346.5,
@@ -5675,6 +5985,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=bodybuilding-health-testosterone-cream-200-mg-g-via-bodybuilding-health&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 220,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5688,50 +5999,6 @@
       },
       {
         "rank": 13,
-        "clinic": "GoProLean",
-        "first_year_cost_usd": 1548,
-        "starting_price": "no",
-        "testosterone_product": "Testosterone cypionate injections via GoProLean",
-        "advertised_price": "$129/mo",
-        "plan": "12 months at $129 a month (month to month)",
-        "medicine_usd": 1548,
-        "membership_usd": 0,
-        "labs_usd": 0,
-        "fees_usd": 0,
-        "made_up_of": "12 months at $129 a month (month to month); labs in the price",
-        "not_priced": null,
-        "prepaid_first_year_usd": null,
-        "prepaid_plan": null,
-        "states_served": "every state but Alaska, Mississippi and District of Columbia",
-        "trustpilot_score": null,
-        "trustpilot_reviews": null,
-        "bbb_rating": null,
-        "fda_warning_letters": 0,
-        "clean_public_record": "no",
-        "checked_on": "2026-12-26",
-        "source_url": "https://goprolean.com/product/trt-injectable",
-        "trtcompare_page": "https://trtcompare.co/providers/goprolean",
-        "reader_code": null,
-        "reader_offer": null,
-        "first_365_days_billed_usd": null,
-        "plan_initial_usd": null,
-        "first_renewal_day": null,
-        "renewal_interval_days": null,
-        "renewal_usd": null,
-        "renewals_in_365_days": null,
-        "complete_year_rank": 7,
-        "cost_to_start_usd": 129,
-        "cost_to_start_with_accepted_labs_usd": null,
-        "start_is_minimum": false,
-        "start_unconfirmed": null,
-        "estimated_start_min_usd": null,
-        "estimated_start_max_usd": null,
-        "state_start_terms": null,
-        "state": null,
-        "prepaid_first_365_days_billed_usd": null
-      },
-      {
-        "rank": 14,
         "clinic": "Henry Meds",
         "first_year_cost_usd": 1548,
         "starting_price": "no",
@@ -5763,7 +6030,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 8,
+        "plan_url": "https://trtcompare.co/prices?quote_id=henry-meds-testosterone-cypionate-injections-cream-or-enclomiphene-via-henry-meds&bill=2026-12-28",
+        "complete_year_rank": 7,
         "cost_to_start_usd": 129,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -5775,7 +6043,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 15,
+        "rank": 14,
         "clinic": "TRT Nation",
         "first_year_cost_usd": 1587,
         "starting_price": "no",
@@ -5790,13 +6058,13 @@
         "not_priced": null,
         "prepaid_first_year_usd": null,
         "prepaid_plan": null,
-        "states_served": "states it does not list",
+        "states_served": "all but 9 states",
         "trustpilot_score": 2.2,
         "trustpilot_reviews": 33,
         "bbb_rating": "B",
         "fda_warning_letters": 0,
         "clean_public_record": "no",
-        "checked_on": "2026-12-25",
+        "checked_on": "2026-12-28",
         "source_url": "https://trtnation.com/testosterone-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/trt-nation",
         "reader_code": null,
@@ -5807,7 +6075,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 9,
+        "plan_url": "https://trtcompare.co/prices?quote_id=trt-nation-compounded-testosterone-injections-via-trt-nation&bill=2026-12-28",
+        "complete_year_rank": 8,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": null,
@@ -5819,7 +6088,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 16,
+        "rank": 15,
         "clinic": "AlphaMD",
         "first_year_cost_usd": 1597,
         "starting_price": "no",
@@ -5851,7 +6120,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 10,
+        "plan_url": "https://trtcompare.co/prices?quote_id=alphamd-testosterone-injections-via-alphamd&bill=2026-12-28",
+        "complete_year_rank": 9,
         "cost_to_start_usd": 178,
         "cost_to_start_with_accepted_labs_usd": 178,
         "start_is_minimum": false,
@@ -5863,7 +6133,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 17,
+        "rank": 16,
         "clinic": "Wittmer Rejuvenation Clinic",
         "first_year_cost_usd": 1713,
         "starting_price": "no",
@@ -5895,7 +6165,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 11,
+        "plan_url": "https://trtcompare.co/prices?quote_id=wittmer-rejuvenation-clinic-testosterone-injections-all-inclusive-monthly-plan-via-wittmer-rejuvenation-clinic&bill=2026-12-28",
+        "complete_year_rank": 10,
         "cost_to_start_usd": 414.97,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -5907,7 +6178,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 18,
+        "rank": 17,
         "clinic": "Rugiet",
         "first_year_cost_usd": 1717,
         "starting_price": "yes",
@@ -5939,6 +6210,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=rugiet-testosterone-cypionate-injections-via-rugiet&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -5951,7 +6223,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 19,
+        "rank": 18,
         "clinic": "RespondWell",
         "first_year_cost_usd": 1718,
         "starting_price": "no",
@@ -5983,7 +6255,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 12,
+        "plan_url": "https://trtcompare.co/prices?quote_id=respondwell-testosterone-cypionate-injections-with-gonadorelin-via-respondwell&bill=2026-12-28",
+        "complete_year_rank": 11,
         "cost_to_start_usd": 467,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -5995,7 +6268,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 20,
+        "rank": 19,
         "clinic": "Vita Bella Health",
         "first_year_cost_usd": 1736,
         "starting_price": "yes",
@@ -6027,6 +6300,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=vita-bella-testosterone-cypionate-injections-on-the-membership-via-vita-bella-health&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 317,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -6039,7 +6313,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 21,
+        "rank": 20,
         "clinic": "Superior Genetix",
         "first_year_cost_usd": 1754,
         "starting_price": "no",
@@ -6071,7 +6345,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 13,
+        "plan_url": "https://trtcompare.co/prices?quote_id=superior-genetix-testosterone-cypionate-200-mg-ml-with-injection-supplies-via-superior-genetix&bill=2026-12-28",
+        "complete_year_rank": 12,
         "cost_to_start_usd": 550,
         "cost_to_start_with_accepted_labs_usd": 450,
         "start_is_minimum": false,
@@ -6083,7 +6358,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 22,
+        "rank": 21,
         "clinic": "PeterMD",
         "first_year_cost_usd": 1763,
         "starting_price": "yes",
@@ -6115,6 +6390,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=petermd-testosterone-cypionate-injections-via-petermd&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 234,
         "cost_to_start_with_accepted_labs_usd": 139,
@@ -6127,7 +6403,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 23,
+        "rank": 22,
         "clinic": "TestDepot",
         "first_year_cost_usd": 1787,
         "starting_price": "no",
@@ -6159,7 +6435,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 14,
+        "plan_url": "https://trtcompare.co/prices?quote_id=testdepot-compounded-testosterone-cypionate-injections-in-mct-oil-via-testdepot&bill=2026-12-28",
+        "complete_year_rank": 13,
         "cost_to_start_usd": 258,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -6171,7 +6448,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 24,
+        "rank": 23,
         "clinic": "Healthy Living Clinic",
         "first_year_cost_usd": 1788,
         "starting_price": "no",
@@ -6203,7 +6480,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 15,
+        "plan_url": "https://trtcompare.co/prices?quote_id=healthy-living-clinic-compounded-testosterone-cypionate-injections-via-healthy-living-clinic&bill=2026-12-28",
+        "complete_year_rank": 14,
         "cost_to_start_usd": 149,
         "cost_to_start_with_accepted_labs_usd": 149,
         "start_is_minimum": false,
@@ -6215,7 +6493,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 25,
+        "rank": 24,
         "clinic": "MangoRx",
         "first_year_cost_usd": 1788,
         "starting_price": "no",
@@ -6247,7 +6525,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 16,
+        "plan_url": "https://trtcompare.co/prices?quote_id=mangorx-compounded-testosterone-via-mangorx&bill=2026-12-28",
+        "complete_year_rank": 15,
         "cost_to_start_usd": 149,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -6259,7 +6538,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 26,
+        "rank": 25,
         "clinic": "StackMD",
         "first_year_cost_usd": 1788,
         "starting_price": "no",
@@ -6291,7 +6570,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 17,
+        "plan_url": "https://trtcompare.co/prices?quote_id=stackmd-testosterone-cypionate-subcutaneous-injections-via-stackmd&bill=2026-12-28",
+        "complete_year_rank": 16,
         "cost_to_start_usd": 447,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -6303,7 +6583,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 27,
+        "rank": 26,
         "clinic": "PrescribedRx",
         "first_year_cost_usd": 1824,
         "starting_price": "no",
@@ -6335,7 +6615,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 18,
+        "plan_url": "https://trtcompare.co/prices?quote_id=prescribedrx-testosterone-cypionate-injections-via-prescribedrx&bill=2026-12-28",
+        "complete_year_rank": 17,
         "cost_to_start_usd": 456,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -6347,7 +6628,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 28,
+        "rank": 27,
         "clinic": "Harley Meds",
         "first_year_cost_usd": 1837,
         "starting_price": "yes",
@@ -6379,6 +6660,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=harley-meds-testosterone-injections-ongoing-labs-and-visits-in-the-price-via-harley-meds&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 198,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -6391,7 +6673,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 29,
+        "rank": 28,
         "clinic": "Taurus Meds",
         "first_year_cost_usd": 1837,
         "starting_price": "no",
@@ -6423,7 +6705,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 19,
+        "plan_url": "https://trtcompare.co/prices?quote_id=taurus-meds-testosterone-cypionate-injections-via-taurus-meds&bill=2026-12-28",
+        "complete_year_rank": 18,
         "cost_to_start_usd": 198,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -6435,7 +6718,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 30,
+        "rank": 29,
         "clinic": "Gala",
         "first_year_cost_usd": 1838,
         "starting_price": "no",
@@ -6456,7 +6739,7 @@
         "bbb_rating": "C+",
         "fda_warning_letters": 0,
         "clean_public_record": "yes",
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-28",
         "source_url": "https://galaglp1.com/lp/trt",
         "trtcompare_page": "https://trtcompare.co/providers/gala",
         "reader_code": null,
@@ -6467,7 +6750,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 20,
+        "plan_url": "https://trtcompare.co/prices?quote_id=gala-testosterone-cypionate-injections-via-gala&bill=2026-12-28",
+        "complete_year_rank": 19,
         "cost_to_start_usd": 497,
         "cost_to_start_with_accepted_labs_usd": 497,
         "start_is_minimum": false,
@@ -6479,7 +6763,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 31,
+        "rank": 30,
         "clinic": "Blokes",
         "first_year_cost_usd": 1840,
         "starting_price": "no",
@@ -6500,7 +6784,7 @@
         "bbb_rating": "A+",
         "fda_warning_letters": 1,
         "clean_public_record": "no",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-29",
         "source_url": "https://joiandblokes.com/shop/men/hormone-health/testosterone-replacement-therapy/",
         "trtcompare_page": "https://trtcompare.co/providers/blokes",
         "reader_code": null,
@@ -6511,7 +6795,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 21,
+        "plan_url": "https://trtcompare.co/prices?quote_id=blokes-testosterone-cypionate-injections-via-blokes&bill=2026-12-28",
+        "complete_year_rank": 20,
         "cost_to_start_usd": 499,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -6523,7 +6808,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 32,
+        "rank": 31,
         "clinic": "VevaMD",
         "first_year_cost_usd": 1887,
         "starting_price": "no",
@@ -6555,7 +6840,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 22,
+        "plan_url": "https://trtcompare.co/prices?quote_id=vevamd-testosterone-cypionate-injections-via-vevamd&bill=2026-12-28",
+        "complete_year_rank": 21,
         "cost_to_start_usd": 248,
         "cost_to_start_with_accepted_labs_usd": 248,
         "start_is_minimum": false,
@@ -6567,7 +6853,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 33,
+        "rank": 32,
         "clinic": "Freedom RX",
         "first_year_cost_usd": 1897,
         "starting_price": "yes",
@@ -6588,7 +6874,7 @@
         "bbb_rating": null,
         "fda_warning_letters": 0,
         "clean_public_record": "no",
-        "checked_on": "2026-12-23",
+        "checked_on": "2026-12-29",
         "source_url": "https://freedomrxhealth.com/treatments/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/freedom-rx",
         "reader_code": null,
@@ -6599,6 +6885,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=freedom-rx-compounded-testosterone-injections-via-freedom-rx&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 258,
         "cost_to_start_with_accepted_labs_usd": 149,
@@ -6611,7 +6898,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 34,
+        "rank": 33,
         "clinic": "Healthspan",
         "first_year_cost_usd": 1908,
         "starting_price": "no",
@@ -6643,7 +6930,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 23,
+        "plan_url": "https://trtcompare.co/prices?quote_id=healthspan-compounded-testosterone-cypionate-injections-via-healthspan&bill=2026-12-28",
+        "complete_year_rank": 22,
         "cost_to_start_usd": 477,
         "cost_to_start_with_accepted_labs_usd": 477,
         "start_is_minimum": false,
@@ -6655,7 +6943,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 35,
+        "rank": 34,
         "clinic": "Verge",
         "first_year_cost_usd": 1920,
         "starting_price": "no",
@@ -6676,7 +6964,7 @@
         "bbb_rating": null,
         "fda_warning_letters": 0,
         "clean_public_record": "no",
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-28",
         "source_url": "https://startverge.com/mens-hormones-product/",
         "trtcompare_page": "https://trtcompare.co/providers/verge",
         "reader_code": null,
@@ -6687,7 +6975,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 24,
+        "plan_url": "https://trtcompare.co/prices?quote_id=verge-compounded-testosterone-cypionate-injections-via-verge&bill=2026-12-28",
+        "complete_year_rank": 23,
         "cost_to_start_usd": 480,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -6699,7 +6988,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 36,
+        "rank": 35,
         "clinic": "TRTBOSS",
         "first_year_cost_usd": 1937,
         "starting_price": "yes",
@@ -6731,6 +7020,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=trtboss-testosterone-injections-via-trtboss&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -6743,7 +7033,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 37,
+        "rank": 36,
         "clinic": "Hone Health",
         "first_year_cost_usd": 2001,
         "starting_price": "yes",
@@ -6775,6 +7065,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=hone-health-testosterone-cypionate-injections-via-hone-health&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 208,
         "cost_to_start_with_accepted_labs_usd": 208,
@@ -6787,7 +7078,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 38,
+        "rank": 37,
         "clinic": "Elevated Health",
         "first_year_cost_usd": 2028,
         "starting_price": "no",
@@ -6819,7 +7110,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 25,
+        "plan_url": "https://trtcompare.co/prices?quote_id=elevated-health-compounded-testosterone-injections-via-elevated-health&bill=2026-12-28",
+        "complete_year_rank": 24,
         "cost_to_start_usd": 169,
         "cost_to_start_with_accepted_labs_usd": 169,
         "start_is_minimum": false,
@@ -6831,7 +7123,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 39,
+        "rank": 38,
         "clinic": "IonMD",
         "first_year_cost_usd": 2033,
         "starting_price": "yes",
@@ -6852,17 +7144,18 @@
         "bbb_rating": null,
         "fda_warning_letters": 0,
         "clean_public_record": "no",
-        "checked_on": "2026-12-24",
+        "checked_on": "2026-12-29",
         "source_url": "https://ionmd.com/treatments/testosterone-cypionate",
         "trtcompare_page": "https://trtcompare.co/providers/ionmd",
-        "reader_code": null,
-        "reader_offer": null,
+        "reader_code": "TRTCOMPARE",
+        "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: 10% off every order",
         "first_365_days_billed_usd": null,
         "plan_initial_usd": null,
         "first_renewal_day": null,
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=ionmd-compounded-testosterone-cypionate-injections-via-ionmd&bill=v1.TZBBbxMxEIX_ivUEN2fJbkJCfEOFA4eqqOoNcXDsWWpke1b2bKuo2_-O1rSU21ia771v_ARvhWAwbIfDph82wwka5xAjzBNcDDk4GHzjfP0FGjXOv2AQOCcPjamwn53A4IrTxHP25JVQFa5ChTMpd5kCZyukQv5NTgLnqh6CVa-JvrTE_yFojFzS2vPKQCNxlvsK02sET1mCXGDg_vUuyyJlpmW0sdICDaGW0W8aqaZoc1MObr33XX_Yd7vdh8RrdsghzQmmwRpnWwnm74ZGonSmUu_DBLPVGIlqG6I9V5hD3-2PGsJiI8wwfOw-afBjfuMd-7Xx7vbu6ub6--fbry9ydbXbvlc8jooeqFwUF09Fq0KZHm2symavpkKTDb75VxWyi7On9fPtKFRghu2p2x1fnjetd3_sTs8aVaysqj9-akR2q1677_kP.F2AVgANZaQnXHV9QIIijCjbjxXSj9GTHcf0wnE8k7qI",
         "complete_year_rank": null,
         "cost_to_start_usd": 225.8,
         "cost_to_start_with_accepted_labs_usd": 164.33,
@@ -6875,7 +7168,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 40,
+        "rank": 39,
         "clinic": "Male Excel",
         "first_year_cost_usd": 2037,
         "starting_price": "yes",
@@ -6907,6 +7200,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=male-excel-testosterone-cypionate-injections-via-male-excel&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -6919,7 +7213,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 41,
+        "rank": 40,
         "clinic": "GobyMeds",
         "first_year_cost_usd": 2056,
         "starting_price": "yes",
@@ -6951,6 +7245,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=gobymeds-testosterone-cypionate-injections-via-gobymeds&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 514,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -6963,7 +7258,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 42,
+        "rank": 41,
         "clinic": "LaSara Medical Group",
         "first_year_cost_usd": 2097,
         "starting_price": "no",
@@ -6995,7 +7290,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 26,
+        "plan_url": "https://trtcompare.co/prices?quote_id=lasara-compounded-testosterone-injections-via-lasara-medical-group&bill=2026-12-28",
+        "complete_year_rank": 25,
         "cost_to_start_usd": 238,
         "cost_to_start_with_accepted_labs_usd": 169,
         "start_is_minimum": false,
@@ -7007,7 +7303,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 43,
+        "rank": 42,
         "clinic": "Core Medical Group",
         "first_year_cost_usd": 2160,
         "starting_price": "yes",
@@ -7039,6 +7335,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=core-medical-group-5-week-trt-program-testosterone-anastrozole-enclomiphene-needles-via-core-medical-group&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 378,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -7051,7 +7348,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 44,
+        "rank": 43,
         "clinic": "Low T Center",
         "first_year_cost_usd": 2160,
         "starting_price": "no",
@@ -7083,7 +7380,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 27,
+        "plan_url": "https://trtcompare.co/prices?quote_id=low-t-center-self-inject-testosterone-pre-filled-syringes-via-low-t-center&bill=2026-12-28",
+        "complete_year_rank": 26,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": null,
@@ -7095,7 +7393,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 45,
+        "rank": 44,
         "clinic": "Royal Medical Center",
         "first_year_cost_usd": 2340,
         "starting_price": "no",
@@ -7127,7 +7425,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 28,
+        "plan_url": "https://trtcompare.co/prices?quote_id=royal-medical-center-all-inclusive-trt-testosterone-injections-via-royal-medical-center&bill=2026-12-28",
+        "complete_year_rank": 27,
         "cost_to_start_usd": 195,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -7139,7 +7438,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 46,
+        "rank": 45,
         "clinic": "HeydayMD",
         "first_year_cost_usd": 2385,
         "starting_price": "no",
@@ -7171,7 +7470,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 29,
+        "plan_url": "https://trtcompare.co/prices?quote_id=heydaymd-generic-testosterone-cypionate-injections-via-heydaymd&bill=2026-12-28",
+        "complete_year_rank": 28,
         "cost_to_start_usd": 646,
         "cost_to_start_with_accepted_labs_usd": 646,
         "start_is_minimum": false,
@@ -7183,7 +7483,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 47,
+        "rank": 46,
         "clinic": "HealSend",
         "first_year_cost_usd": 2388,
         "starting_price": "no",
@@ -7215,7 +7515,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 30,
+        "plan_url": "https://trtcompare.co/prices?quote_id=healsend-testosterone-cypionate-injections-via-healsend&bill=2026-12-28",
+        "complete_year_rank": 29,
         "cost_to_start_usd": 199,
         "cost_to_start_with_accepted_labs_usd": 199,
         "start_is_minimum": false,
@@ -7227,7 +7528,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 48,
+        "rank": 47,
         "clinic": "Forva Health",
         "first_year_cost_usd": 2389,
         "starting_price": "no",
@@ -7259,7 +7560,8 @@
         "renewal_interval_days": 84,
         "renewal_usd": 477,
         "renewals_in_365_days": 4,
-        "complete_year_rank": 31,
+        "plan_url": "https://trtcompare.co/prices?quote_id=forva-health-compounded-testosterone-cream-via-forva-health&bill=2026-12-28",
+        "complete_year_rank": 30,
         "cost_to_start_usd": 556,
         "cost_to_start_with_accepted_labs_usd": 477,
         "start_is_minimum": false,
@@ -7271,7 +7573,7 @@
         "prepaid_first_365_days_billed_usd": 2251
       },
       {
-        "rank": 49,
+        "rank": 48,
         "clinic": "Precision Telemed",
         "first_year_cost_usd": 2400,
         "starting_price": "no",
@@ -7303,7 +7605,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 32,
+        "plan_url": "https://trtcompare.co/prices?quote_id=precision-telemed-compounded-testosterone-injections-with-anastrozole-via-precision-telemed&bill=2026-12-28",
+        "complete_year_rank": 31,
         "cost_to_start_usd": 199.99,
         "cost_to_start_with_accepted_labs_usd": 149.99,
         "start_is_minimum": false,
@@ -7315,7 +7618,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 50,
+        "rank": 49,
         "clinic": "Tmates",
         "first_year_cost_usd": 2400,
         "starting_price": "no",
@@ -7347,7 +7650,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 33,
+        "plan_url": "https://trtcompare.co/prices?quote_id=tmates-compounded-testosterone-cypionate-injections-via-tmates&bill=2026-12-28",
+        "complete_year_rank": 32,
         "cost_to_start_usd": 200,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -7359,7 +7663,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 51,
+        "rank": 50,
         "clinic": "Maximus",
         "first_year_cost_usd": 2460,
         "starting_price": "no",
@@ -7391,7 +7695,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 34,
+        "plan_url": "https://trtcompare.co/prices?quote_id=maximus-compounded-testosterone-cream-via-maximus&bill=2026-12-28",
+        "complete_year_rank": 33,
         "cost_to_start_usd": 279.98,
         "cost_to_start_with_accepted_labs_usd": 179.99,
         "start_is_minimum": false,
@@ -7403,7 +7708,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 52,
+        "rank": 51,
         "clinic": "FEEL30",
         "first_year_cost_usd": 2487,
         "starting_price": "no",
@@ -7435,7 +7740,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 35,
+        "plan_url": "https://trtcompare.co/prices?quote_id=feel30-testosterone-cypionate-injections-via-feel30&bill=2026-12-28",
+        "complete_year_rank": 34,
         "cost_to_start_usd": 298,
         "cost_to_start_with_accepted_labs_usd": 248,
         "start_is_minimum": false,
@@ -7447,7 +7753,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 53,
+        "rank": 52,
         "clinic": "Nu Image Medical",
         "first_year_cost_usd": 2526,
         "starting_price": "no",
@@ -7479,7 +7785,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 36,
+        "plan_url": "https://trtcompare.co/prices?quote_id=nu-image-medical-testosterone-cypionate-injections-via-nu-image-medical&bill=2026-12-28",
+        "complete_year_rank": 35,
         "cost_to_start_usd": 696,
         "cost_to_start_with_accepted_labs_usd": 567,
         "start_is_minimum": false,
@@ -7491,7 +7798,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 54,
+        "rank": 53,
         "clinic": "Tuyo Health",
         "first_year_cost_usd": 2544,
         "starting_price": "no",
@@ -7523,7 +7830,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 37,
+        "plan_url": "https://trtcompare.co/prices?quote_id=tuyo-health-testosterone-injections-via-tuyo-health&bill=2026-12-28",
+        "complete_year_rank": 36,
         "cost_to_start_usd": 278,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -7535,7 +7843,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 55,
+        "rank": 54,
         "clinic": "Steel City HRT & Weight Loss",
         "first_year_cost_usd": 2598,
         "starting_price": "no",
@@ -7567,7 +7875,8 @@
         "renewal_interval_days": 28,
         "renewal_usd": 180,
         "renewals_in_365_days": 13,
-        "complete_year_rank": 38,
+        "plan_url": "https://trtcompare.co/prices?quote_id=steel-city-hrt-compounded-injectable-testosterone-via-steel-city-hrt-weight-loss&bill=2026-12-28",
+        "complete_year_rank": 37,
         "cost_to_start_usd": 279,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -7579,7 +7888,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 56,
+        "rank": 55,
         "clinic": "OT Health",
         "first_year_cost_usd": 2687,
         "starting_price": "yes",
@@ -7611,6 +7920,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=ot-health-testosterone-cypionate-injections-without-a-membership-via-ot-health&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 498,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -7623,7 +7933,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 57,
+        "rank": 56,
         "clinic": "eūvita",
         "first_year_cost_usd": 2794,
         "starting_price": "no",
@@ -7655,7 +7965,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 39,
+        "plan_url": "https://trtcompare.co/prices?quote_id=euvita-testosterone-injections-on-the-hormone-protocol-membership-via-euvita&bill=2026-12-28",
+        "complete_year_rank": 38,
         "cost_to_start_usd": 399,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -7667,7 +7978,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 58,
+        "rank": 57,
         "clinic": "UVG Health",
         "first_year_cost_usd": 2868,
         "starting_price": "no",
@@ -7699,7 +8010,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 40,
+        "plan_url": "https://trtcompare.co/prices?quote_id=uvg-health-compounded-testosterone-cypionate-injections-12-week-supply-via-uvg-health&bill=2026-12-28",
+        "complete_year_rank": 39,
         "cost_to_start_usd": 717,
         "cost_to_start_with_accepted_labs_usd": 597,
         "start_is_minimum": false,
@@ -7711,7 +8023,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 59,
+        "rank": 58,
         "clinic": "Total Men's Primary Care",
         "first_year_cost_usd": 3008,
         "starting_price": "yes",
@@ -7743,6 +8055,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=total-mens-testosterone-injection-program-given-in-clinic-via-total-men-s-primary-care&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": 268.99,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -7755,7 +8068,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 60,
+        "rank": 59,
         "clinic": "Affinity Whole Health",
         "first_year_cost_usd": 3087,
         "starting_price": "yes",
@@ -7787,6 +8100,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=affinity-whole-health-testosterone-injection-program-follow-up-labs-and-visits-in-the-price-via-affinity-whole-health&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -7799,7 +8113,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 61,
+        "rank": 60,
         "clinic": "Rex MD",
         "first_year_cost_usd": 3099,
         "starting_price": "yes",
@@ -7831,6 +8145,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=rex-md-testosterone-cypionate-or-testosterone-gel-via-rex-md&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -7843,7 +8158,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 62,
+        "rank": 61,
         "clinic": "Opt Health",
         "first_year_cost_usd": 3135,
         "starting_price": "no",
@@ -7875,7 +8190,8 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
-        "complete_year_rank": 41,
+        "plan_url": "https://trtcompare.co/prices?quote_id=opt-health-optimization-membership-up-to-2-prescriptions-labs-and-doctor-visits-via-opt-health&bill=2026-12-28",
+        "complete_year_rank": 40,
         "cost_to_start_usd": 440,
         "cost_to_start_with_accepted_labs_usd": null,
         "start_is_minimum": false,
@@ -7887,7 +8203,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 63,
+        "rank": 62,
         "clinic": "HormonesForMe",
         "first_year_cost_usd": 940,
         "starting_price": "yes",
@@ -7919,6 +8235,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=hormones-for-me-testosterone-protocol-h4m-custom-via-hormonesforme&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": 235,
@@ -7931,7 +8248,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 64,
+        "rank": 63,
         "clinic": "Enhanced",
         "first_year_cost_usd": 1188,
         "starting_price": "yes",
@@ -7963,6 +8280,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=enhanced-compounded-testosterone-cream-via-enhanced&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -7975,7 +8293,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 65,
+        "rank": 64,
         "clinic": "Yes Clinic",
         "first_year_cost_usd": 1316,
         "starting_price": "yes",
@@ -8007,6 +8325,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=yes-clinic-compounded-testosterone-cypionate-3-month-supply-via-yes-clinic&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": 329,
@@ -8019,7 +8338,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 66,
+        "rank": 65,
         "clinic": "Matrix Reformed",
         "first_year_cost_usd": 1440,
         "starting_price": "yes",
@@ -8051,6 +8370,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=matrix-reformed-compounded-testosterone-cypionate-injections-via-matrix-reformed&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -8063,7 +8383,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 67,
+        "rank": 66,
         "clinic": "Tonik Wellness",
         "first_year_cost_usd": 1548,
         "starting_price": "yes",
@@ -8095,6 +8415,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=tonik-wellness-testosterone-cypionate-injections-via-tonik-wellness&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -8107,7 +8428,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 68,
+        "rank": 67,
         "clinic": "Reboost",
         "first_year_cost_usd": 1668,
         "starting_price": "yes",
@@ -8128,7 +8449,7 @@
         "bbb_rating": null,
         "fda_warning_letters": 0,
         "clean_public_record": "no",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-28",
         "source_url": "https://www.reboost.com/",
         "trtcompare_page": "https://trtcompare.co/providers/reboost",
         "reader_code": "TRTCOMPARE",
@@ -8139,6 +8460,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=reboost-compounded-testosterone-cream-via-reboost&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": 139,
@@ -8151,7 +8473,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 69,
+        "rank": 68,
         "clinic": "FYRE Body",
         "first_year_cost_usd": 1740,
         "starting_price": "yes",
@@ -8183,6 +8505,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=fyre-body-testosterone-injections-trt-plus-via-fyre-body&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": 290,
@@ -8195,7 +8518,7 @@
         "prepaid_first_365_days_billed_usd": 1485
       },
       {
-        "rank": 70,
+        "rank": 69,
         "clinic": "ARSYNL Rx",
         "first_year_cost_usd": 2028,
         "starting_price": "yes",
@@ -8216,7 +8539,7 @@
         "bbb_rating": null,
         "fda_warning_letters": 0,
         "clean_public_record": "no",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-29",
         "source_url": "https://arsynl.com/products/trt-cypionate/",
         "trtcompare_page": "https://trtcompare.co/providers/arsynl-rx",
         "reader_code": null,
@@ -8227,6 +8550,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=arsynl-rx-testosterone-cypionate-injections-via-arsynl-rx&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": 169,
@@ -8239,7 +8563,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 71,
+        "rank": 70,
         "clinic": "HealthRX",
         "first_year_cost_usd": 2148,
         "starting_price": "yes",
@@ -8271,6 +8595,7 @@
         "renewal_interval_days": null,
         "renewal_usd": null,
         "renewals_in_365_days": null,
+        "plan_url": "https://trtcompare.co/prices?quote_id=healthrx-testosterone-cypionate-injections-via-healthrx&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -8283,7 +8608,7 @@
         "prepaid_first_365_days_billed_usd": null
       },
       {
-        "rank": 72,
+        "rank": 71,
         "clinic": "Fountain TRT",
         "first_year_cost_usd": 2594,
         "starting_price": "yes",
@@ -8315,6 +8640,7 @@
         "renewal_interval_days": 28,
         "renewal_usd": 199,
         "renewals_in_365_days": 13,
+        "plan_url": "https://trtcompare.co/prices?quote_id=fountain-trt-testosterone-cypionate-injections-via-fountain-trt&bill=2026-12-28",
         "complete_year_rank": null,
         "cost_to_start_usd": null,
         "cost_to_start_with_accepted_labs_usd": null,
@@ -8394,7 +8720,7 @@
         "excluded_states": "NY; NJ; RI",
         "reader_code": "RICHARD436",
         "reader_discount": "15% off list price",
-        "checked_on": "2026-12-25",
+        "checked_on": "2026-12-29",
         "source_url": "https://www.privatemdlabs.com/tests/testosterone",
         "trtcompare_page": "https://trtcompare.co/testosterone-test-online"
       },
