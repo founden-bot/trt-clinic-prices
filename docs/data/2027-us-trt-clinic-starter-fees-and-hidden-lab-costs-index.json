@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/cheapest/online-trt-clinics",
   "generated_on": "2026-12-24",
-  "row_count": 65,
+  "row_count": 64,
   "rows": [
     {
       "clinic": "Hone Health",
@@ -605,19 +605,6 @@
       "trtcompare_page": "https://trtcompare.co/providers/dudemeds"
     },
     {
-      "clinic": "GoProLean",
-      "advertised_price": "$129/mo",
-      "first_year_cost_usd": 1548,
-      "medicine_usd": 1548,
-      "membership_usd": 0,
-      "labs_usd": 0,
-      "fees_usd": 0,
-      "non_med_overhead_usd": 0,
-      "overhead_pct": 0.0,
-      "not_priced": "None stated",
-      "trtcompare_page": "https://trtcompare.co/providers/goprolean"
-    },
-    {
       "clinic": "Henry Meds",
       "advertised_price": "$129/mo",
       "first_year_cost_usd": 1548,
@@ -852,5 +839,6 @@
       "trtcompare_page": "https://trtcompare.co/providers/fountain-trt"
     }
   ],
-  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too.",
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. Its row was taken out; the others are as read on the day beside them."
 }

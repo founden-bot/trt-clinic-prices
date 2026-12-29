@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/prices/testosterone-cypionate",
   "generated_on": "2026-12-13",
-  "row_count": 48,
+  "row_count": 47,
   "rows": [
     {
       "quote_id": "hone-health-testosterone-cypionate-injections-via-hone-health",
@@ -217,7 +217,7 @@
       "advertised_price": "$119/mo",
       "price_usd": 119,
       "plan_months": 3,
-      "price_terms": "\"Heva TRT Complete ... $119 /mo \u00b7 all-inclusive\"; \"Billed monthly with a 3-month minimum. If you cancel early, the remaining installments stay on their original billing dates and care continues through the paid commitment.\"; \"Covered options are testosterone cypionate injections up to 200 mg per week, testosterone cream (200 mg/g) up to 100 mg per day, anastrozole when indicated by labs up to 0.5 mg twice a week, and enclomiphene up to 25 mg per day.\"; \"Every required lab panel at a lab location near you\"",
+      "price_terms": "\"Heva TRT Complete ... $119 /mo · all-inclusive\"; \"Billed monthly with a 3-month minimum. If you cancel early, the remaining installments stay on their original billing dates and care continues through the paid commitment.\"; \"Covered options are testosterone cypionate injections up to 200 mg per week, testosterone cream (200 mg/g) up to 100 mg per day, anastrozole when indicated by labs up to 0.5 mg twice a week, and enclomiphene up to 25 mg per day.\"; \"Every required lab panel at a lab location near you\"",
       "checked_on": "2026-12-12",
       "review_status": "current",
       "source_url": "https://www.hevahealth.com/mens-hormones",
@@ -239,7 +239,7 @@
       "advertised_price": "$120/mo",
       "price_usd": 120,
       "plan_months": 1,
-      "price_terms": "\"$99/mo (Annual) | $110/mo (6-Mo) | $120/mo (Monthly)\"; \"No Membership Fees\"; \"Ongoing Monitoring \u2713 Regular bloodwork included\"; in CT, ME, MA, NY and VT: \"Lab work is self-pay in your state. State law doesn't allow us to bill labs through your plan.\"",
+      "price_terms": "\"$99/mo (Annual) | $110/mo (6-Mo) | $120/mo (Monthly)\"; \"No Membership Fees\"; \"Ongoing Monitoring ✓ Regular bloodwork included\"; in CT, ME, MA, NY and VT: \"Lab work is self-pay in your state. State law doesn't allow us to bill labs through your plan.\"",
       "checked_on": "2026-12-07",
       "review_status": "current",
       "source_url": "https://matrixreformed.com/testosterone/",
@@ -291,28 +291,6 @@
       "reader_code": null,
       "reader_offer": null,
       "notes": "The page does not state a plan length. Its page says it is not available in all 50 states."
-    },
-    {
-      "quote_id": "goprolean-testosterone-cypionate-injections-via-goprolean",
-      "clinic": "GoProLean",
-      "product": "Testosterone cypionate injections via GoProLean",
-      "medicine": "Testosterone",
-      "form": "injection",
-      "compounded": "no",
-      "fda_approved": "not stated",
-      "price_kind": "medicine",
-      "membership_fee": "none",
-      "advertised_price": "$129/mo",
-      "price_usd": 129,
-      "plan_months": 1,
-      "price_terms": "\"Testosterone Cypionate (Injectable TRT)\"; \"Price $129.00 / per month\"; \"Nothing renews automatically. Request each refill in your member portal. Bloodwork is required before treatment and is included in the price.\"; \"Testosterone cypionate 200 mg/mL ... Your shipment includes the vial and every supply needed to administer it: syringes, needles, alcohol swabs and a sharps container.\"; \"HSA / FSA eligible\"",
-      "checked_on": "2026-12-12",
-      "review_status": "current",
-      "source_url": "https://goprolean.com/product/trt-injectable",
-      "trtcompare_page": "https://trtcompare.co/providers/goprolean",
-      "reader_code": null,
-      "reader_offer": null,
-      "notes": "Includes testosterone cypionate 200 mg/mL, injection supplies, required bloodwork, physician review and shipping with no membership fee and no automatic renewal (refills are requested in the member portal). Full refund if a physician does not prescribe."
     },
     {
       "quote_id": "henry-meds-testosterone-cypionate-injections-cream-or-enclomiphene-via-henry-meds",
@@ -1062,5 +1040,6 @@
       "reader_offer": null,
       "notes": "Includes a biomarker assessment, supplies, testosterone cypionate, an estrogen inhibitor, shipping, monitoring and tele-visit follow-ups."
     }
-  ]
+  ],
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. Its row was taken out; the others are as read on the day beside them."
 }

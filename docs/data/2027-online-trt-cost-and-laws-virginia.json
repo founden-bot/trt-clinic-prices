@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/prices/states/virginia",
   "generated_on": "2026-12-24",
-  "row_count": 61,
+  "row_count": 60,
   "rows": [
     {
       "state": "VA",
@@ -138,22 +138,6 @@
       "state": "VA",
       "state_name": "Virginia",
       "rank_in_state": 9,
-      "clinic": "GoProLean",
-      "first_year_cost_usd": 1548,
-      "medicine_usd": 1548,
-      "membership_usd": 0,
-      "labs_usd": 0,
-      "fees_usd": 0,
-      "prepaid_first_year_usd": "",
-      "advertised_price": "$129/mo",
-      "state_coverage": "Confirmed (every state but Alaska, Mississippi and District of Columbia)",
-      "checked_on": "2026-12-12",
-      "trtcompare_page": "https://trtcompare.co/providers/goprolean"
-    },
-    {
-      "state": "VA",
-      "state_name": "Virginia",
-      "rank_in_state": 10,
       "clinic": "Henry Meds",
       "first_year_cost_usd": 1548,
       "medicine_usd": 1548,
@@ -169,7 +153,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 11,
+      "rank_in_state": 10,
       "clinic": "TRT Nation",
       "first_year_cost_usd": 1587,
       "medicine_usd": 1200,
@@ -185,7 +169,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 12,
+      "rank_in_state": 11,
       "clinic": "AlphaMD",
       "first_year_cost_usd": 1597,
       "medicine_usd": 1548,
@@ -201,7 +185,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 13,
+      "rank_in_state": 12,
       "clinic": "Wittmer Rejuvenation Clinic",
       "first_year_cost_usd": 1713,
       "medicine_usd": 1416,
@@ -217,7 +201,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 14,
+      "rank_in_state": 13,
       "clinic": "Rugiet",
       "first_year_cost_usd": 1717,
       "medicine_usd": 1668,
@@ -233,7 +217,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 15,
+      "rank_in_state": 14,
       "clinic": "RespondWell",
       "first_year_cost_usd": 1718,
       "medicine_usd": 1668,
@@ -249,7 +233,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 16,
+      "rank_in_state": 15,
       "clinic": "Vita Bella Health",
       "first_year_cost_usd": 1736,
       "medicine_usd": 1548,
@@ -265,7 +249,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 17,
+      "rank_in_state": 16,
       "clinic": "Superior Genetix",
       "first_year_cost_usd": 1754,
       "medicine_usd": 1304,
@@ -281,7 +265,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 18,
+      "rank_in_state": 17,
       "clinic": "PeterMD",
       "first_year_cost_usd": 1763,
       "medicine_usd": 1668,
@@ -297,7 +281,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 19,
+      "rank_in_state": 18,
       "clinic": "Healthy Living Clinic",
       "first_year_cost_usd": 1788,
       "medicine_usd": 1788,
@@ -313,7 +297,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 20,
+      "rank_in_state": 19,
       "clinic": "MangoRx",
       "first_year_cost_usd": 1788,
       "medicine_usd": 1788,
@@ -329,7 +313,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 21,
+      "rank_in_state": 20,
       "clinic": "PrescribedRx",
       "first_year_cost_usd": 1824,
       "medicine_usd": 1548,
@@ -345,7 +329,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 22,
+      "rank_in_state": 21,
       "clinic": "Harley Meds",
       "first_year_cost_usd": 1837,
       "medicine_usd": 1788,
@@ -361,7 +345,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 23,
+      "rank_in_state": 22,
       "clinic": "Taurus Meds",
       "first_year_cost_usd": 1837,
       "medicine_usd": 1788,
@@ -377,7 +361,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 24,
+      "rank_in_state": 23,
       "clinic": "Gala",
       "first_year_cost_usd": 1838,
       "medicine_usd": 1788,
@@ -393,7 +377,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 25,
+      "rank_in_state": 24,
       "clinic": "Blokes",
       "first_year_cost_usd": 1840,
       "medicine_usd": 1788,
@@ -409,7 +393,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 26,
+      "rank_in_state": 25,
       "clinic": "VevaMD",
       "first_year_cost_usd": 1887,
       "medicine_usd": 1788,
@@ -425,7 +409,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 27,
+      "rank_in_state": 26,
       "clinic": "Freedom RX",
       "first_year_cost_usd": 1897,
       "medicine_usd": 1788,
@@ -441,7 +425,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 28,
+      "rank_in_state": 27,
       "clinic": "Verge",
       "first_year_cost_usd": 1920,
       "medicine_usd": 1920,
@@ -457,7 +441,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 29,
+      "rank_in_state": 28,
       "clinic": "TRTBOSS",
       "first_year_cost_usd": 1937,
       "medicine_usd": 1788,
@@ -473,7 +457,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 30,
+      "rank_in_state": 29,
       "clinic": "Hone Health",
       "first_year_cost_usd": 2001,
       "medicine_usd": 336,
@@ -489,7 +473,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 31,
+      "rank_in_state": 30,
       "clinic": "Elevated Health",
       "first_year_cost_usd": 2028,
       "medicine_usd": 2028,
@@ -505,7 +489,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 32,
+      "rank_in_state": 31,
       "clinic": "IonMD",
       "first_year_cost_usd": 2033,
       "medicine_usd": 1972,
@@ -521,7 +505,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 33,
+      "rank_in_state": 32,
       "clinic": "Male Excel",
       "first_year_cost_usd": 2037,
       "medicine_usd": 750,
@@ -537,7 +521,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 34,
+      "rank_in_state": 33,
       "clinic": "GobyMeds",
       "first_year_cost_usd": 2056,
       "medicine_usd": 1596,
@@ -553,7 +537,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 35,
+      "rank_in_state": 34,
       "clinic": "Core Medical Group",
       "first_year_cost_usd": 2160,
       "medicine_usd": 1971,
@@ -569,7 +553,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 36,
+      "rank_in_state": 35,
       "clinic": "Low T Center",
       "first_year_cost_usd": 2160,
       "medicine_usd": 1620,
@@ -585,7 +569,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 37,
+      "rank_in_state": 36,
       "clinic": "Healthspan",
       "first_year_cost_usd": 2209,
       "medicine_usd": 1021,
@@ -601,7 +585,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 38,
+      "rank_in_state": 37,
       "clinic": "Royal Medical Center",
       "first_year_cost_usd": 2340,
       "medicine_usd": 2340,
@@ -617,7 +601,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 39,
+      "rank_in_state": 38,
       "clinic": "HeydayMD",
       "first_year_cost_usd": 2385,
       "medicine_usd": 1788,
@@ -633,7 +617,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 40,
+      "rank_in_state": 39,
       "clinic": "HealSend",
       "first_year_cost_usd": 2388,
       "medicine_usd": 2388,
@@ -649,7 +633,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 41,
+      "rank_in_state": 40,
       "clinic": "Forva Health",
       "first_year_cost_usd": 2389,
       "medicine_usd": 2073,
@@ -665,7 +649,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 42,
+      "rank_in_state": 41,
       "clinic": "Precision Telemed",
       "first_year_cost_usd": 2400,
       "medicine_usd": 2400,
@@ -681,7 +665,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 43,
+      "rank_in_state": 42,
       "clinic": "Tmates",
       "first_year_cost_usd": 2400,
       "medicine_usd": 2400,
@@ -697,7 +681,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 44,
+      "rank_in_state": 43,
       "clinic": "Maximus",
       "first_year_cost_usd": 2460,
       "medicine_usd": 2160,
@@ -713,7 +697,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 45,
+      "rank_in_state": 44,
       "clinic": "FEEL30",
       "first_year_cost_usd": 2487,
       "medicine_usd": 2388,
@@ -729,7 +713,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 46,
+      "rank_in_state": 45,
       "clinic": "Nu Image Medical",
       "first_year_cost_usd": 2526,
       "medicine_usd": 2268,
@@ -745,7 +729,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 47,
+      "rank_in_state": 46,
       "clinic": "Tuyo Health",
       "first_year_cost_usd": 2544,
       "medicine_usd": 2148,
@@ -761,7 +745,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 48,
+      "rank_in_state": 47,
       "clinic": "eūvita",
       "first_year_cost_usd": 2794,
       "medicine_usd": 2594,
@@ -777,7 +761,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 49,
+      "rank_in_state": 48,
       "clinic": "UVG Health",
       "first_year_cost_usd": 2868,
       "medicine_usd": 2388,
@@ -793,7 +777,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 50,
+      "rank_in_state": 49,
       "clinic": "Rex MD",
       "first_year_cost_usd": 3099,
       "medicine_usd": 3000,
@@ -809,7 +793,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 51,
+      "rank_in_state": 50,
       "clinic": "Opt Health",
       "first_year_cost_usd": 3135,
       "medicine_usd": 2940,
@@ -825,7 +809,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 52,
+      "rank_in_state": 51,
       "clinic": "HormonesForMe",
       "first_year_cost_usd": 940,
       "medicine_usd": 940,
@@ -841,7 +825,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 53,
+      "rank_in_state": 52,
       "clinic": "Enhanced",
       "first_year_cost_usd": 1188,
       "medicine_usd": 1188,
@@ -857,7 +841,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 54,
+      "rank_in_state": 53,
       "clinic": "Yes Clinic",
       "first_year_cost_usd": 1320,
       "medicine_usd": 1320,
@@ -873,7 +857,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 55,
+      "rank_in_state": 54,
       "clinic": "Matrix Reformed",
       "first_year_cost_usd": 1440,
       "medicine_usd": 1440,
@@ -889,7 +873,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 56,
+      "rank_in_state": 55,
       "clinic": "Hims",
       "first_year_cost_usd": 1536,
       "medicine_usd": 948,
@@ -905,7 +889,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 57,
+      "rank_in_state": 56,
       "clinic": "Tonik Wellness",
       "first_year_cost_usd": 1548,
       "medicine_usd": 1548,
@@ -921,7 +905,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 58,
+      "rank_in_state": 57,
       "clinic": "Reboost",
       "first_year_cost_usd": 1668,
       "medicine_usd": 1668,
@@ -937,7 +921,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 59,
+      "rank_in_state": 58,
       "clinic": "ARSYNL Rx",
       "first_year_cost_usd": 2028,
       "medicine_usd": 2028,
@@ -953,7 +937,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 60,
+      "rank_in_state": 59,
       "clinic": "HealthRX",
       "first_year_cost_usd": 2148,
       "medicine_usd": 2148,
@@ -969,7 +953,7 @@
     {
       "state": "VA",
       "state_name": "Virginia",
-      "rank_in_state": 61,
+      "rank_in_state": 60,
       "clinic": "Fountain TRT",
       "first_year_cost_usd": 2594,
       "medicine_usd": 2594,
@@ -983,5 +967,6 @@
       "trtcompare_page": "https://trtcompare.co/providers/fountain-trt"
     }
   ],
-  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too.",
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. Its row was taken out; the others are as read on the day beside them."
 }

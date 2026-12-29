@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/prices/enclomiphene",
   "generated_on": "2026-12-13",
-  "row_count": 32,
+  "row_count": 31,
   "rows": [
     {
       "quote_id": "hone-health-compounded-enclomiphene-capsules-via-hone-health",
@@ -73,28 +73,6 @@
       "notes": "Enclomiphene has no FDA-approved product: it is compounded. BiltRx prices it in the options table of its testosterone pages; every order adds a $50 consult fee and $30 shipping, and labs are paid apart."
     },
     {
-      "quote_id": "goprolean-compounded-enclomiphene-via-goprolean",
-      "clinic": "GoProLean",
-      "product": "Compounded enclomiphene via GoProLean",
-      "medicine": "Enclomiphene",
-      "form": "capsule",
-      "compounded": "yes",
-      "fda_approved": "no",
-      "price_kind": "medicine",
-      "membership_fee": "none",
-      "advertised_price": "$199 per 3 months",
-      "price_usd": 66.33,
-      "plan_months": 3,
-      "price_terms": "\"Enclomiphene (Oral TRT)\"; \"Price $199.00 / per 3 months\"; \"Nothing renews automatically. Request each refill in your member portal. Bloodwork is required before treatment and is included in the price.\"; \"Enclomiphene is compounded and is not an FDA-approved medication.\"; \"HSA / FSA eligible\"",
-      "checked_on": "2026-12-12",
-      "review_status": "current",
-      "source_url": "https://goprolean.com/product/oral-trt",
-      "trtcompare_page": "https://trtcompare.co/providers/goprolean",
-      "reader_code": null,
-      "reader_offer": null,
-      "notes": "Billed as $199 per 3-month supply (~$66/month) with required bloodwork, physician review and shipping included, no membership fee and no automatic renewal. Compounded enclomiphene is not FDA-approved. Full refund if a physician does not prescribe."
-    },
-    {
       "quote_id": "talon-wellness-compounded-enclomiphene-12-5-mg-30-day-supply-via-talon-wellness",
       "clinic": "Talon Wellness",
       "product": "Compounded enclomiphene 12.5 mg (30-day supply) via Talon Wellness",
@@ -107,7 +85,7 @@
       "advertised_price": "$73.50 per 30 days",
       "price_usd": 73.5,
       "plan_months": 1,
-      "price_terms": "\"Enclomiphene $73.50\"; \"Enclomiphene 12.5 mg \u00b7 30-day supply (30 count)\" ($73.50); 25 mg 30-day supply $85.50; 12.5 mg 90-day supply $189; 25 mg 90-day supply $211.50; \"No membership. No subscription.\"; \"Shipping: $15 flat per order.\"; \"Shipping restriction: We cannot ship Enclomiphene to Alabama (AL), Louisiana (LA) or Mississippi (MS).\"",
+      "price_terms": "\"Enclomiphene $73.50\"; \"Enclomiphene 12.5 mg · 30-day supply (30 count)\" ($73.50); 25 mg 30-day supply $85.50; 12.5 mg 90-day supply $189; 25 mg 90-day supply $211.50; \"No membership. No subscription.\"; \"Shipping: $15 flat per order.\"; \"Shipping restriction: We cannot ship Enclomiphene to Alabama (AL), Louisiana (LA) or Mississippi (MS).\"",
       "checked_on": "2026-12-12",
       "review_status": "current",
       "source_url": "https://try-talon-wellness.com/product-details/product/6abac38ce96852ce362a0eca",
@@ -327,7 +305,7 @@
       "advertised_price": "$119/mo",
       "price_usd": 119,
       "plan_months": 3,
-      "price_terms": "\"Heva TRT Complete ... $119 /mo \u00b7 all-inclusive\": \"Covered options are testosterone cypionate injections up to 200 mg per week, testosterone cream (200 mg/g) up to 100 mg per day, anastrozole when indicated by labs up to 0.5 mg twice a week, and enclomiphene up to 25 mg per day.\"; \"Billed monthly with a 3-month minimum.\"",
+      "price_terms": "\"Heva TRT Complete ... $119 /mo · all-inclusive\": \"Covered options are testosterone cypionate injections up to 200 mg per week, testosterone cream (200 mg/g) up to 100 mg per day, anastrozole when indicated by labs up to 0.5 mg twice a week, and enclomiphene up to 25 mg per day.\"; \"Billed monthly with a 3-month minimum.\"",
       "checked_on": "2026-12-12",
       "review_status": "current",
       "source_url": "https://www.hevahealth.com/mens-hormones",
@@ -393,7 +371,7 @@
       "advertised_price": "from $149/mo",
       "price_usd": 149,
       "plan_months": 12,
-      "price_terms": "\"$149.00 /mo billed annually\" (was $299.99); \"Monthly Oral TRT Medication Supply\", \"Oral tablets once a day\"; \"In-Clinic Lab Test or At-Home Nurse Visits\", \"24-48 Hour Express Shipping \u2014 always free\"; initial lab panel \"$99\" (or \"$49 if you already have labs\"); \"We offer enclomiphene and ED treatments in all 50 states.\"",
+      "price_terms": "\"$149.00 /mo billed annually\" (was $299.99); \"Monthly Oral TRT Medication Supply\", \"Oral tablets once a day\"; \"In-Clinic Lab Test or At-Home Nurse Visits\", \"24-48 Hour Express Shipping — always free\"; initial lab panel \"$99\" (or \"$49 if you already have labs\"); \"We offer enclomiphene and ED treatments in all 50 states.\"",
       "checked_on": "2026-12-10",
       "review_status": "current",
       "source_url": "https://feel30.com/product/enclomiphene",
@@ -668,8 +646,8 @@
     },
     {
       "quote_id": "t-time-compounded-enclomiphene-12-5-or-25-mg-tablets-via-t-time",
-      "clinic": "T\u00b7TIME",
-      "product": "Compounded enclomiphene 12.5 or 25 mg tablets via T\u00b7TIME",
+      "clinic": "T·TIME",
+      "product": "Compounded enclomiphene 12.5 or 25 mg tablets via T·TIME",
       "medicine": "Enclomiphene",
       "form": "tablet",
       "compounded": "yes",
@@ -679,7 +657,7 @@
       "advertised_price": "$207 per 90 days",
       "price_usd": 207,
       "plan_months": 3,
-      "price_terms": "\"Compounded enclomiphene 12.5 / 25 mg, as prescribed.\" \"Enclomiphene Pills 90-day supply delivered to your door quarterly.\" \"$69 /month Monthly equivalent on a 90-day plan. Required labs are separate.\"; \"The 90-day plan is $69 per month and renews automatically every 85 days to allow time for delivery. Both strengths cost the same within your plan. Cancel future renewals anytime.\"; its own 90-day table: \"T\u00b7TIME 25 mg $207\"; \"Incl.: MD Review, Rx & Meds\"; \"Upload your own labs. Free.\" \"Need a test? Choose Quest ($49) or a home kit ($79) during intake.\"",
+      "price_terms": "\"Compounded enclomiphene 12.5 / 25 mg, as prescribed.\" \"Enclomiphene Pills 90-day supply delivered to your door quarterly.\" \"$69 /month Monthly equivalent on a 90-day plan. Required labs are separate.\"; \"The 90-day plan is $69 per month and renews automatically every 85 days to allow time for delivery. Both strengths cost the same within your plan. Cancel future renewals anytime.\"; its own 90-day table: \"T·TIME 25 mg $207\"; \"Incl.: MD Review, Rx & Meds\"; \"Upload your own labs. Free.\" \"Need a test? Choose Quest ($49) or a home kit ($79) during intake.\"",
       "checked_on": "2026-12-07",
       "review_status": "current",
       "source_url": "https://ttime.men/enclomiphene",
@@ -710,5 +688,6 @@
       "reader_offer": null,
       "notes": "A 12-week prepaid supply with a lab panel included. Enclomiphene has no FDA-approved product: it is compounded."
     }
-  ]
+  ],
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. Its row was taken out; the others are as read on the day beside them."
 }

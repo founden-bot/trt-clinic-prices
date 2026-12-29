@@ -6,9 +6,11 @@ How much do testosterone injections (cypionate or enanthate) cost per month from
 
 ## Summary
 
-Testosterone injections, a month with any membership the clinic requires: 42 quotes, lowest $78, 25th percentile $129, median $154, 75th percentile $198, highest $395. 44 clinics quote it. The lowest is HormonesForMe at $78.33 a month (3-month plan). 7 more quotes (BiltRx, Atlas HRT, TRT Kingdom, AlphaMD, GobyMeds, Low T Center, Tuyo Health) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month. Compounded quotes have a median of $165 a month against $159 for FDA-approved or brand products.
+Testosterone injections, a month with any membership the clinic requires: 41 quotes, lowest $78, 25th percentile $129, median $160, 75th percentile $199, highest $395. 43 clinics quote it. The lowest is HormonesForMe at $78.33 a month (3-month plan). 7 more quotes (BiltRx, Atlas HRT, TRT Kingdom, AlphaMD, GobyMeds, Low T Center, Tuyo Health) leave out labs, visits, consults or shipping billed beside the price and are not ranked; the first-year benchmark adds those fees. The medicine alone has a median of $149 a month. Compounded quotes have a median of $165 a month against $159 for FDA-approved or brand products.
 
 Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership. Its help center names the $135 Plus plan for men's hormone therapy, so they count that plan now. The other rows are as read on the day beside them.
+
+Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. It left this list; the other rows are as read on the day beside them.
 
 ## The benchmark
 
@@ -22,40 +24,39 @@ Corrected 24 December 2026: Hone Health's rows counted its $25 Basic membership.
 | 6 | Matrix Reformed | Compounded testosterone cypionate injections via Matrix Reformed | $120/mo | $120 | $120 | month to month | yes | 2026-12-07 |
 | 7 | DudeMeds | Testosterone cypionate injections (commercially made) via DudeMeds | $345 per 84 days | $123.21 | $123.21 | 84-day supply | no | 2026-12-02 |
 | 8 | Hims | Compounded testosterone cypionate injections via Hims | from $79/mo + Care+ | $128 | $79 | plan length not stated | yes | 2026-12-10 |
-| 9 | GoProLean | Testosterone cypionate injections via GoProLean | $129/mo | $129 | $129 | month to month | no | 2026-12-12 |
-| 10 | Henry Meds | Testosterone cypionate injections, cream or enclomiphene via Henry Meds | $129/mo | $129 | $129 | month to month | no | 2026-12-07 |
-| 11 | Tonik Wellness | Testosterone cypionate injections via Tonik Wellness | $129/mo | $129 | $129 | month to month | no | 2026-12-07 |
-| 12 | Fridays | Testosterone cypionate injections via Fridays | from $129/mo | $129 | $129 | plan length not stated | no | 2026-12-07 |
-| 13 | Bodybuilding Health+ | Testosterone cypionate 200 mg/mL injections via Bodybuilding Health+ | $139/mo | $139 | $139 | month to month | no | 2026-12-08 |
-| 14 | PeterMD | Testosterone cypionate injections via PeterMD | $139/mo | $139 | $139 | month to month | no | 2026-12-05 |
-| 15 | Bodybuilding Health+ | Testosterone enanthate 200 mg/mL injections via Bodybuilding Health+ | $139.99/mo | $139.99 | $139.99 | month to month | no | 2026-12-08 |
-| 16 | Blokes | Testosterone cypionate injections via Blokes | $149/mo | $149 | $149 | 3-month plan | no | 2026-12-03 |
-| 17 | FEEL30 | Testosterone cypionate injections via FEEL30 | from $149/mo | $149 | $149 | 12-month plan | no | 2026-12-10 |
-| 18 | Gala | Testosterone cypionate injections via Gala | $149/mo | $149 | $149 | 3-month plan | no | 2026-12-10 |
-| 19 | Taurus Meds | Testosterone cypionate injections via Taurus Meds | $149/mo | $149 | $149 | month to month | no | 2026-12-07 |
-| 20 | TRTBOSS | Testosterone injections via TRTBOSS | from $149/mo | $149 | $149 | plan length not stated | no | 2026-12-10 |
-| 21 | VevaMD | Testosterone cypionate injections via VevaMD | $149/mo + $99 setup | $149 | $149 | month to month | no | 2026-12-12 |
-| 22 | Verge | Compounded testosterone cypionate injections via Verge | $160/mo | $160 | $160 | 3-month plan | yes | 2026-12-12 |
-| 23 | Male Excel | Testosterone cypionate injections via Male Excel | from $161.50/mo | $161.50 | $62.50 | month to month | no | 2026-12-05 |
-| 24 | Hone Health | Testosterone cypionate injections via Hone Health | from $28/mo + membership | $163 | $28 | month to month | no | 2026-12-05 |
-| 25 | ARSYNL Rx | Testosterone cypionate injections via ARSYNL Rx | $169/mo | $169 | $169 | month to month | no | 2026-12-02 |
-| 26 | Elevated Health | Compounded testosterone injections via Elevated Health | $169/mo | $169 | $169 | month to month | yes | 2026-12-04 |
-| 27 | HealthRX | Testosterone cypionate injections via HealthRX | $179/mo | $179 | $179 | month to month | no | 2026-12-12 |
-| 28 | Reboost | Compounded testosterone cypionate injections via Reboost | from $179/mo | $179 | $179 | month to month | yes | 2026-12-13 |
-| 29 | Healthspan | Compounded testosterone cypionate injections via Healthspan | $184.07/mo | $184.07 | $85.07 | 3-month plan | yes | 2026-12-07 |
-| 30 | Nu Image Medical | Testosterone cypionate injections via Nu Image Medical | $189/mo | $189 | $189 | 3-month plan | no | 2026-12-03 |
-| 31 | Royal Medical Center | All-Inclusive TRT (testosterone injections) via Royal Medical Center | $195/mo | $195 | $195 | month to month | no | 2026-12-04 |
-| 32 | Enhanced | Compounded testosterone cypionate injections via Enhanced | $199/mo | $199 | $199 | month to month | yes | 2026-12-11 |
-| 33 | Maximus | Compounded testosterone injections via Maximus | $199.99/mo | $199.99 | $199.99 | month to month | yes | 2026-12-02 |
-| 34 | Precision Telemed | Compounded testosterone injections with anastrozole via Precision Telemed | $199.99/mo | $199.99 | $199.99 | month to month | yes | 2026-12-12 |
-| 35 | Tmates | Compounded testosterone cypionate injections via Tmates | $200/mo | $200 | $200 | month to month | yes | 2026-12-01 |
-| 36 | Hims | Generic testosterone cypionate injections via Hims | from $159/mo + Care+ | $208 | $159 | plan length not stated | no | 2026-12-10 |
-| 37 | Fountain TRT | Testosterone cypionate injections via Fountain TRT | $199/28 days | $213.21 | $213.21 | 28-day supply | no | 2026-12-11 |
-| 38 | Rex MD | Testosterone cypionate, testosterone gel or clomiphene via Rex MD | from $250/mo | $250 | $250 | plan length not stated | no | 2026-12-07 |
-| 39 | Matrix Reformed | Compounded testosterone injections with Pregnyl (hCG) via Matrix Reformed | $255/mo | $255 | $255 | month to month | yes | 2026-12-07 |
-| 40 | TRTBOSS | Testosterone injections with hCG via TRTBOSS | $299/mo | $299 | $299 | plan length not stated | no | 2026-12-10 |
-| 41 | Maximus | Compounded testosterone injections with hCG via Maximus | $299.99/mo on its 10-month plan | $299.99 | $299.99 | 10-month plan | yes | 2026-12-02 |
-| 42 | Hendrx Health | Testosterone cypionate (all-inclusive membership) via Hendrx Health | $395/mo | $395 | $395 | month to month | no | 2026-12-07 |
+| 9 | Henry Meds | Testosterone cypionate injections, cream or enclomiphene via Henry Meds | $129/mo | $129 | $129 | month to month | no | 2026-12-07 |
+| 10 | Tonik Wellness | Testosterone cypionate injections via Tonik Wellness | $129/mo | $129 | $129 | month to month | no | 2026-12-07 |
+| 11 | Fridays | Testosterone cypionate injections via Fridays | from $129/mo | $129 | $129 | plan length not stated | no | 2026-12-07 |
+| 12 | Bodybuilding Health+ | Testosterone cypionate 200 mg/mL injections via Bodybuilding Health+ | $139/mo | $139 | $139 | month to month | no | 2026-12-08 |
+| 13 | PeterMD | Testosterone cypionate injections via PeterMD | $139/mo | $139 | $139 | month to month | no | 2026-12-05 |
+| 14 | Bodybuilding Health+ | Testosterone enanthate 200 mg/mL injections via Bodybuilding Health+ | $139.99/mo | $139.99 | $139.99 | month to month | no | 2026-12-08 |
+| 15 | Blokes | Testosterone cypionate injections via Blokes | $149/mo | $149 | $149 | 3-month plan | no | 2026-12-03 |
+| 16 | FEEL30 | Testosterone cypionate injections via FEEL30 | from $149/mo | $149 | $149 | 12-month plan | no | 2026-12-10 |
+| 17 | Gala | Testosterone cypionate injections via Gala | $149/mo | $149 | $149 | 3-month plan | no | 2026-12-10 |
+| 18 | Taurus Meds | Testosterone cypionate injections via Taurus Meds | $149/mo | $149 | $149 | month to month | no | 2026-12-07 |
+| 19 | TRTBOSS | Testosterone injections via TRTBOSS | from $149/mo | $149 | $149 | plan length not stated | no | 2026-12-10 |
+| 20 | VevaMD | Testosterone cypionate injections via VevaMD | $149/mo + $99 setup | $149 | $149 | month to month | no | 2026-12-12 |
+| 21 | Verge | Compounded testosterone cypionate injections via Verge | $160/mo | $160 | $160 | 3-month plan | yes | 2026-12-12 |
+| 22 | Male Excel | Testosterone cypionate injections via Male Excel | from $161.50/mo | $161.50 | $62.50 | month to month | no | 2026-12-05 |
+| 23 | Hone Health | Testosterone cypionate injections via Hone Health | from $28/mo + membership | $163 | $28 | month to month | no | 2026-12-05 |
+| 24 | ARSYNL Rx | Testosterone cypionate injections via ARSYNL Rx | $169/mo | $169 | $169 | month to month | no | 2026-12-02 |
+| 25 | Elevated Health | Compounded testosterone injections via Elevated Health | $169/mo | $169 | $169 | month to month | yes | 2026-12-04 |
+| 26 | HealthRX | Testosterone cypionate injections via HealthRX | $179/mo | $179 | $179 | month to month | no | 2026-12-12 |
+| 27 | Reboost | Compounded testosterone cypionate injections via Reboost | from $179/mo | $179 | $179 | month to month | yes | 2026-12-13 |
+| 28 | Healthspan | Compounded testosterone cypionate injections via Healthspan | $184.07/mo | $184.07 | $85.07 | 3-month plan | yes | 2026-12-07 |
+| 29 | Nu Image Medical | Testosterone cypionate injections via Nu Image Medical | $189/mo | $189 | $189 | 3-month plan | no | 2026-12-03 |
+| 30 | Royal Medical Center | All-Inclusive TRT (testosterone injections) via Royal Medical Center | $195/mo | $195 | $195 | month to month | no | 2026-12-04 |
+| 31 | Enhanced | Compounded testosterone cypionate injections via Enhanced | $199/mo | $199 | $199 | month to month | yes | 2026-12-11 |
+| 32 | Maximus | Compounded testosterone injections via Maximus | $199.99/mo | $199.99 | $199.99 | month to month | yes | 2026-12-02 |
+| 33 | Precision Telemed | Compounded testosterone injections with anastrozole via Precision Telemed | $199.99/mo | $199.99 | $199.99 | month to month | yes | 2026-12-12 |
+| 34 | Tmates | Compounded testosterone cypionate injections via Tmates | $200/mo | $200 | $200 | month to month | yes | 2026-12-01 |
+| 35 | Hims | Generic testosterone cypionate injections via Hims | from $159/mo + Care+ | $208 | $159 | plan length not stated | no | 2026-12-10 |
+| 36 | Fountain TRT | Testosterone cypionate injections via Fountain TRT | $199/28 days | $213.21 | $213.21 | 28-day supply | no | 2026-12-11 |
+| 37 | Rex MD | Testosterone cypionate, testosterone gel or clomiphene via Rex MD | from $250/mo | $250 | $250 | plan length not stated | no | 2026-12-07 |
+| 38 | Matrix Reformed | Compounded testosterone injections with Pregnyl (hCG) via Matrix Reformed | $255/mo | $255 | $255 | month to month | yes | 2026-12-07 |
+| 39 | TRTBOSS | Testosterone injections with hCG via TRTBOSS | $299/mo | $299 | $299 | plan length not stated | no | 2026-12-10 |
+| 40 | Maximus | Compounded testosterone injections with hCG via Maximus | $299.99/mo on its 10-month plan | $299.99 | $299.99 | 10-month plan | yes | 2026-12-02 |
+| 41 | Hendrx Health | Testosterone cypionate (all-inclusive membership) via Hendrx Health | $395/mo | $395 | $395 | month to month | no | 2026-12-07 |
 | not ranked | BiltRx | Compounded testosterone cypionate injections via BiltRx | $65/mo + $80 consult and shipping an order | not known: fees billed beside it | $65 | 3-month plan | yes | 2026-12-06 |
 | not ranked | Atlas HRT | Testosterone cypionate injections via Atlas HRT | from $92/mo | not known: fees billed beside it | $92 | plan length not stated | no | 2026-12-07 |
 | not ranked | TRT Kingdom | Testosterone cypionate injections via TRT Kingdom | $99/mo | not known: fees billed beside it | $99 | 2.5-month plan | no | 2026-12-11 |

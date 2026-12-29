@@ -10,6 +10,8 @@ How many online TRT clinics charge a membership on top of the medicine, and how 
 
 Corrected 24 December 2026: an earlier version gave Hone Health's $25 Basic membership, which leaves hormone therapy out. Its help center names the $135 Plus plan for men's hormone therapy.
 
+Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. The figures here are from before that day.
+
 ## The benchmark
 
 | Clinic | Required membership a month | In the clinic's words |

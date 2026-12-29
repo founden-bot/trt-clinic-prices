@@ -8,6 +8,8 @@ Which online TRT clinics publish their prices, lab policy, membership, cancellat
 
 Scored on six things a buyer needs before paying, read on each clinic's own pages: 4 of 57 clinics publish all six and the median clinic publishes 4. Only 9 wrote anything about how their prescribing continues after the DEA's telemedicine rules change on 1 January 2027.
 
+Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. The figures here are from before that day.
+
 ## The benchmark
 
 | Clinic | Score (of 6) | Current price published | Lab policy stated | Membership stated | Cancellation terms | States served | Says what happens in 2027 |

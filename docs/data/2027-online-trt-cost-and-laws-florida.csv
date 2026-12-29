@@ -9,56 +9,55 @@ FL,Florida,7,Heva Health,1428,1428,0,0,0,,$119/mo,"Confirmed (every state but Al
 FL,Florida,8,DudeMeds,1499,1499,0,0,0,,$345 per 84 days,"Confirmed (all 50 states, District of Columbia)",2026-12-16,https://trtcompare.co/providers/dudemeds
 FL,Florida,9,TRT Kingdom,1536,1188,0,249,99,1296,$99/mo,Confirmed (all 50 states),2026-12-11,https://trtcompare.co/providers/trt-kingdom
 FL,Florida,10,Bodybuilding Health+,1540,1440,0,100,0,1376,$120/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/bodybuilding-health
-FL,Florida,11,GoProLean,1548,1548,0,0,0,,$129/mo,"Confirmed (every state but Alaska, Mississippi and District of Columbia)",2026-12-12,https://trtcompare.co/providers/goprolean
-FL,Florida,12,Henry Meds,1548,1548,0,0,0,,$129/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/henry-meds
-FL,Florida,13,TRT Nation,1587,1200,0,387,0,,$99.99/mo,Check at intake,2026-12-11,https://trtcompare.co/providers/trt-nation
-FL,Florida,14,AlphaMD,1597,1548,0,0,49,1225,$129/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/alphamd
-FL,Florida,15,Wittmer Rejuvenation Clinic,1713,1416,0,297,0,,$117.97/mo,"Confirmed (every state but Massachusetts, Maryland, New Jersey, New York and Rhode Island)",2026-12-23,https://trtcompare.co/providers/wittmer-rejuvenation-clinic
-FL,Florida,16,Rugiet,1717,1668,0,49,0,,from $139/mo,Confirmed (all but 14 states),2026-12-22,https://trtcompare.co/providers/rugiet
-FL,Florida,17,RespondWell,1718,1668,0,50,0,1238,$139/mo,Confirmed (all but 16 states),2026-12-23,https://trtcompare.co/providers/respondwell
-FL,Florida,18,Vita Bella Health,1736,1548,0,89,99,1587,$129/mo,"Confirmed (every state but Alabama, Arkansas and Kansas)",2026-12-22,https://trtcompare.co/providers/vita-bella
-FL,Florida,19,Superior Genetix,1754,1304,0,250,200,,$250 per 70 days,Confirmed (39 states with confirmed coverage),2026-12-24,https://trtcompare.co/providers/superior-genetix
-FL,Florida,20,PeterMD,1763,1668,0,95,0,1043,$139/mo,Confirmed (every state but Alabama and Idaho),2026-12-24,https://trtcompare.co/providers/petermd
-FL,Florida,21,TestDepot,1787,1668,0,119,0,1307,$139/mo,Confirmed (Florida only),2026-12-23,https://trtcompare.co/providers/testdepot
-FL,Florida,22,Healthy Living Clinic,1788,1788,0,0,0,,$149/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/healthy-living-clinic
-FL,Florida,23,MangoRx,1788,1788,0,0,0,,$149/mo,"Confirmed (every state but Alabama, Alaska, Arkansas and Mississippi)",2026-12-23,https://trtcompare.co/providers/mangorx
-FL,Florida,24,PrescribedRx,1824,1548,0,276,0,,$129/mo,Confirmed (all but 8 states),2026-12-22,https://trtcompare.co/providers/prescribedrx
-FL,Florida,25,Harley Meds,1837,1788,0,49,0,,from $149/mo,Check at intake,2026-12-22,https://trtcompare.co/providers/harley-meds
-FL,Florida,26,Taurus Meds,1837,1788,0,49,0,,$149/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/taurus-meds
-FL,Florida,27,Gala,1838,1788,0,50,0,1597,$149/mo,Confirmed (all but 15 states),2026-12-20,https://trtcompare.co/providers/gala
-FL,Florida,28,Blokes,1840,1788,0,52,0,1240,$149/mo,Confirmed (all but 16 states),2026-12-15,https://trtcompare.co/providers/blokes
-FL,Florida,29,VevaMD,1887,1788,0,0,99,1548,$149/mo + $99 setup,Confirmed (30 states),2026-12-12,https://trtcompare.co/providers/vevamd
-FL,Florida,30,Freedom RX,1897,1788,0,109,0,,$149/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/freedom-rx
-FL,Florida,31,Verge,1920,1920,0,0,0,,$160/mo,Confirmed (all 50 states),2026-12-20,https://trtcompare.co/providers/verge
-FL,Florida,32,TRTBOSS,1937,1788,0,149,0,,from $149/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/trtboss
-FL,Florida,33,Hone Health,2001,336,1620,45,0,,from $28/mo + membership,Confirmed (37 states),2026-12-23,https://trtcompare.co/providers/hone-health
-FL,Florida,34,Elevated Health,2028,2028,0,0,0,,$169/mo,Confirmed (all but 8 states),2026-12-17,https://trtcompare.co/providers/elevated-health
-FL,Florida,35,IonMD,2033,1972,0,61,0,1639,$164.33/mo,Confirmed (all but 20 states),2026-12-24,https://trtcompare.co/providers/ionmd
-FL,Florida,36,Male Excel,2037,750,1188,99,0,,from $161.50/mo,Confirmed (all but 11 states),2026-12-20,https://trtcompare.co/providers/male-excel
-FL,Florida,37,GobyMeds,2056,1596,0,460,0,,from $133/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/gobymeds
-FL,Florida,38,Core Medical Group,2160,1971,0,189,0,,$189 per 35 days,Check at intake,2026-12-22,https://trtcompare.co/providers/core-medical-group
-FL,Florida,39,Low T Center,2160,1620,0,540,0,,$135/mo + $135 a follow-up visit,Check at intake,2026-12-20,https://trtcompare.co/providers/low-t-center
-FL,Florida,40,Healthspan,2209,1021,1188,0,0,,$184.07/mo,"Confirmed (every state but New York, New Jersey and Rhode Island)",2026-12-23,https://trtcompare.co/providers/healthspan
-FL,Florida,41,Royal Medical Center,2340,2340,0,0,0,,$195/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/royal-medical-center
-FL,Florida,42,HeydayMD,2385,1788,0,597,0,1785,$149/mo,Confirmed (all but 8 states),2026-12-21,https://trtcompare.co/providers/heydaymd
-FL,Florida,43,HealSend,2388,2388,0,0,0,1308,$199/mo,Confirmed (all 50 states),2026-12-24,https://trtcompare.co/providers/healsend
-FL,Florida,44,Forva Health,2389,2073,0,316,0,1998,$159/4 weeks,Confirmed (all but 8 states),2026-12-17,https://trtcompare.co/providers/forva-health
-FL,Florida,45,Precision Telemed,2400,2400,0,0,0,1400,$199.99/mo,Check at intake,2026-12-12,https://trtcompare.co/providers/precision-telemed
-FL,Florida,46,Tmates,2400,2400,0,0,0,1000,$200/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/tmates
-FL,Florida,47,Maximus,2460,2160,0,300,0,1500,$179.99/mo,Confirmed (every state but Connecticut),2026-12-24,https://trtcompare.co/providers/maximus
-FL,Florida,48,FEEL30,2487,2388,0,99,0,1887,$199/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/feel30
-FL,Florida,49,Nu Image Medical,2526,2268,0,258,0,1926,$189/mo,Confirmed (all 50 states),2026-12-17,https://trtcompare.co/providers/nu-image-medical
-FL,Florida,50,Tuyo Health,2544,2148,0,396,0,1584,$179/mo,Confirmed (20 states),2026-12-23,https://trtcompare.co/providers/tuyo-health
-FL,Florida,51,eūvita,2794,2594,0,200,0,,$199/4 weeks,Check at intake,2026-12-22,https://trtcompare.co/providers/euvita
-FL,Florida,52,Rex MD,3099,3000,0,99,0,,from $250/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/rex-md
-FL,Florida,53,Opt Health,3135,2940,0,195,0,,$245/mo,Check at intake,2026-12-22,https://trtcompare.co/providers/opt-health
-FL,Florida,54,HormonesForMe,940,940,0,0,0,,$78/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/hormones-for-me
-FL,Florida,55,Enhanced,1188,1188,0,0,0,,from $99/mo,Check at intake,2026-12-11,https://trtcompare.co/providers/enhanced
-FL,Florida,56,Yes Clinic,1320,1320,0,0,0,1258,$110/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/yes-clinic
-FL,Florida,57,Matrix Reformed,1440,1440,0,0,0,1188,$120/mo,Confirmed (all but 12 states),2026-12-23,https://trtcompare.co/providers/matrix-reformed
-FL,Florida,58,Hims,1536,948,588,0,0,,from $79/mo + Care+,Check at intake,2026-12-20,https://trtcompare.co/providers/hims
-FL,Florida,59,Tonik Wellness,1548,1548,0,0,0,1020,$129/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/tonik-wellness
-FL,Florida,60,Reboost,1668,1668,0,0,0,,from $139/mo,Confirmed (30 states),2026-12-13,https://trtcompare.co/providers/reboost
-FL,Florida,61,ARSYNL Rx,2028,2028,0,0,0,1599,$169/mo,Confirmed (all 50 states),2026-12-16,https://trtcompare.co/providers/arsynl-rx
-FL,Florida,62,HealthRX,2148,2148,0,0,0,1716,$179/mo,Check at intake,2026-12-12,https://trtcompare.co/providers/healthrx
-FL,Florida,63,Fountain TRT,2594,2594,0,0,0,1954,$199/28 days,Confirmed (20 states),2026-12-11,https://trtcompare.co/providers/fountain-trt
+FL,Florida,11,Henry Meds,1548,1548,0,0,0,,$129/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/henry-meds
+FL,Florida,12,TRT Nation,1587,1200,0,387,0,,$99.99/mo,Check at intake,2026-12-11,https://trtcompare.co/providers/trt-nation
+FL,Florida,13,AlphaMD,1597,1548,0,0,49,1225,$129/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/alphamd
+FL,Florida,14,Wittmer Rejuvenation Clinic,1713,1416,0,297,0,,$117.97/mo,"Confirmed (every state but Massachusetts, Maryland, New Jersey, New York and Rhode Island)",2026-12-23,https://trtcompare.co/providers/wittmer-rejuvenation-clinic
+FL,Florida,15,Rugiet,1717,1668,0,49,0,,from $139/mo,Confirmed (all but 14 states),2026-12-22,https://trtcompare.co/providers/rugiet
+FL,Florida,16,RespondWell,1718,1668,0,50,0,1238,$139/mo,Confirmed (all but 16 states),2026-12-23,https://trtcompare.co/providers/respondwell
+FL,Florida,17,Vita Bella Health,1736,1548,0,89,99,1587,$129/mo,"Confirmed (every state but Alabama, Arkansas and Kansas)",2026-12-22,https://trtcompare.co/providers/vita-bella
+FL,Florida,18,Superior Genetix,1754,1304,0,250,200,,$250 per 70 days,Confirmed (39 states with confirmed coverage),2026-12-24,https://trtcompare.co/providers/superior-genetix
+FL,Florida,19,PeterMD,1763,1668,0,95,0,1043,$139/mo,Confirmed (every state but Alabama and Idaho),2026-12-24,https://trtcompare.co/providers/petermd
+FL,Florida,20,TestDepot,1787,1668,0,119,0,1307,$139/mo,Confirmed (Florida only),2026-12-23,https://trtcompare.co/providers/testdepot
+FL,Florida,21,Healthy Living Clinic,1788,1788,0,0,0,,$149/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/healthy-living-clinic
+FL,Florida,22,MangoRx,1788,1788,0,0,0,,$149/mo,"Confirmed (every state but Alabama, Alaska, Arkansas and Mississippi)",2026-12-23,https://trtcompare.co/providers/mangorx
+FL,Florida,23,PrescribedRx,1824,1548,0,276,0,,$129/mo,Confirmed (all but 8 states),2026-12-22,https://trtcompare.co/providers/prescribedrx
+FL,Florida,24,Harley Meds,1837,1788,0,49,0,,from $149/mo,Check at intake,2026-12-22,https://trtcompare.co/providers/harley-meds
+FL,Florida,25,Taurus Meds,1837,1788,0,49,0,,$149/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/taurus-meds
+FL,Florida,26,Gala,1838,1788,0,50,0,1597,$149/mo,Confirmed (all but 15 states),2026-12-20,https://trtcompare.co/providers/gala
+FL,Florida,27,Blokes,1840,1788,0,52,0,1240,$149/mo,Confirmed (all but 16 states),2026-12-15,https://trtcompare.co/providers/blokes
+FL,Florida,28,VevaMD,1887,1788,0,0,99,1548,$149/mo + $99 setup,Confirmed (30 states),2026-12-12,https://trtcompare.co/providers/vevamd
+FL,Florida,29,Freedom RX,1897,1788,0,109,0,,$149/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/freedom-rx
+FL,Florida,30,Verge,1920,1920,0,0,0,,$160/mo,Confirmed (all 50 states),2026-12-20,https://trtcompare.co/providers/verge
+FL,Florida,31,TRTBOSS,1937,1788,0,149,0,,from $149/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/trtboss
+FL,Florida,32,Hone Health,2001,336,1620,45,0,,from $28/mo + membership,Confirmed (37 states),2026-12-23,https://trtcompare.co/providers/hone-health
+FL,Florida,33,Elevated Health,2028,2028,0,0,0,,$169/mo,Confirmed (all but 8 states),2026-12-17,https://trtcompare.co/providers/elevated-health
+FL,Florida,34,IonMD,2033,1972,0,61,0,1639,$164.33/mo,Confirmed (all but 20 states),2026-12-24,https://trtcompare.co/providers/ionmd
+FL,Florida,35,Male Excel,2037,750,1188,99,0,,from $161.50/mo,Confirmed (all but 11 states),2026-12-20,https://trtcompare.co/providers/male-excel
+FL,Florida,36,GobyMeds,2056,1596,0,460,0,,from $133/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/gobymeds
+FL,Florida,37,Core Medical Group,2160,1971,0,189,0,,$189 per 35 days,Check at intake,2026-12-22,https://trtcompare.co/providers/core-medical-group
+FL,Florida,38,Low T Center,2160,1620,0,540,0,,$135/mo + $135 a follow-up visit,Check at intake,2026-12-20,https://trtcompare.co/providers/low-t-center
+FL,Florida,39,Healthspan,2209,1021,1188,0,0,,$184.07/mo,"Confirmed (every state but New York, New Jersey and Rhode Island)",2026-12-23,https://trtcompare.co/providers/healthspan
+FL,Florida,40,Royal Medical Center,2340,2340,0,0,0,,$195/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/royal-medical-center
+FL,Florida,41,HeydayMD,2385,1788,0,597,0,1785,$149/mo,Confirmed (all but 8 states),2026-12-21,https://trtcompare.co/providers/heydaymd
+FL,Florida,42,HealSend,2388,2388,0,0,0,1308,$199/mo,Confirmed (all 50 states),2026-12-24,https://trtcompare.co/providers/healsend
+FL,Florida,43,Forva Health,2389,2073,0,316,0,1998,$159/4 weeks,Confirmed (all but 8 states),2026-12-17,https://trtcompare.co/providers/forva-health
+FL,Florida,44,Precision Telemed,2400,2400,0,0,0,1400,$199.99/mo,Check at intake,2026-12-12,https://trtcompare.co/providers/precision-telemed
+FL,Florida,45,Tmates,2400,2400,0,0,0,1000,$200/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/tmates
+FL,Florida,46,Maximus,2460,2160,0,300,0,1500,$179.99/mo,Confirmed (every state but Connecticut),2026-12-24,https://trtcompare.co/providers/maximus
+FL,Florida,47,FEEL30,2487,2388,0,99,0,1887,$199/mo,Check at intake,2026-12-24,https://trtcompare.co/providers/feel30
+FL,Florida,48,Nu Image Medical,2526,2268,0,258,0,1926,$189/mo,Confirmed (all 50 states),2026-12-17,https://trtcompare.co/providers/nu-image-medical
+FL,Florida,49,Tuyo Health,2544,2148,0,396,0,1584,$179/mo,Confirmed (20 states),2026-12-23,https://trtcompare.co/providers/tuyo-health
+FL,Florida,50,eūvita,2794,2594,0,200,0,,$199/4 weeks,Check at intake,2026-12-22,https://trtcompare.co/providers/euvita
+FL,Florida,51,Rex MD,3099,3000,0,99,0,,from $250/mo,Confirmed (all 50 states),2026-12-23,https://trtcompare.co/providers/rex-md
+FL,Florida,52,Opt Health,3135,2940,0,195,0,,$245/mo,Check at intake,2026-12-22,https://trtcompare.co/providers/opt-health
+FL,Florida,53,HormonesForMe,940,940,0,0,0,,$78/mo,Check at intake,2026-12-17,https://trtcompare.co/providers/hormones-for-me
+FL,Florida,54,Enhanced,1188,1188,0,0,0,,from $99/mo,Check at intake,2026-12-11,https://trtcompare.co/providers/enhanced
+FL,Florida,55,Yes Clinic,1320,1320,0,0,0,1258,$110/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/yes-clinic
+FL,Florida,56,Matrix Reformed,1440,1440,0,0,0,1188,$120/mo,Confirmed (all but 12 states),2026-12-23,https://trtcompare.co/providers/matrix-reformed
+FL,Florida,57,Hims,1536,948,588,0,0,,from $79/mo + Care+,Check at intake,2026-12-20,https://trtcompare.co/providers/hims
+FL,Florida,58,Tonik Wellness,1548,1548,0,0,0,1020,$129/mo,Check at intake,2026-12-23,https://trtcompare.co/providers/tonik-wellness
+FL,Florida,59,Reboost,1668,1668,0,0,0,,from $139/mo,Confirmed (30 states),2026-12-13,https://trtcompare.co/providers/reboost
+FL,Florida,60,ARSYNL Rx,2028,2028,0,0,0,1599,$169/mo,Confirmed (all 50 states),2026-12-16,https://trtcompare.co/providers/arsynl-rx
+FL,Florida,61,HealthRX,2148,2148,0,0,0,1716,$179/mo,Check at intake,2026-12-12,https://trtcompare.co/providers/healthrx
+FL,Florida,62,Fountain TRT,2594,2594,0,0,0,1954,$199/28 days,Confirmed (20 states),2026-12-11,https://trtcompare.co/providers/fountain-trt

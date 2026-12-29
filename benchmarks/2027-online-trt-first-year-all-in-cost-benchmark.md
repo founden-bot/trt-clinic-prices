@@ -12,6 +12,8 @@ Archived totals including minimums, 65 clinics. Lowest incomplete quote $1,123 (
 
 Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too.
 
+Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. The figures here are from before that day.
+
 ## The benchmark
 
 | Rank | Clinic | First year | Medicine | Membership | Labs | Fees | Not priced by the clinic | Read on |

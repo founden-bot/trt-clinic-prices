@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/trt-labs",
   "generated_on": "2026-12-13",
-  "row_count": 47,
+  "row_count": 46,
   "rows": [
     {
       "type": "direct_lab",
@@ -149,14 +149,6 @@
       "details": "12 months at $129 a month (its page names no plan length); labs in the price",
       "notes": "later labs",
       "checked_on": "2026-12-07"
-    },
-    {
-      "type": "trt_clinic",
-      "name": "GoProLean",
-      "price_usd": 0,
-      "details": "12 months at $129 a month (month to month); labs in the price",
-      "notes": null,
-      "checked_on": "2026-12-12"
     },
     {
       "type": "trt_clinic",
@@ -382,5 +374,6 @@
       "notes": null,
       "checked_on": "2026-12-07"
     }
-  ]
+  ],
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. Its row was taken out; the others are as read on the day beside them."
 }

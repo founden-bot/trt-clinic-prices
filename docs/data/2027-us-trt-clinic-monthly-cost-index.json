@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/trt-cost",
   "generated_on": "2026-12-24",
-  "row_count": 65,
+  "row_count": 64,
   "rows": [
     {
       "rank": 1,
@@ -288,34 +288,6 @@
     },
     {
       "rank": 11,
-      "clinic": "GoProLean",
-      "first_year_cost_usd": 1548,
-      "starting_price": "no",
-      "testosterone_product": "Testosterone cypionate injections via GoProLean",
-      "advertised_price": "$129/mo",
-      "plan": "12 months at $129 a month (month to month)",
-      "medicine_usd": 1548,
-      "membership_usd": 0,
-      "labs_usd": 0,
-      "fees_usd": 0,
-      "made_up_of": "12 months at $129 a month (month to month); labs in the price",
-      "not_priced": null,
-      "prepaid_first_year_usd": null,
-      "prepaid_plan": null,
-      "states_served": "every state but Alaska, Mississippi and District of Columbia",
-      "trustpilot_score": null,
-      "trustpilot_reviews": null,
-      "bbb_rating": null,
-      "fda_warning_letters": 0,
-      "clean_public_record": "no",
-      "checked_on": "2026-12-12",
-      "source_url": "https://goprolean.com/product/trt-injectable",
-      "trtcompare_page": "https://trtcompare.co/providers/goprolean",
-      "reader_code": null,
-      "reader_offer": null
-    },
-    {
-      "rank": 12,
       "clinic": "Henry Meds",
       "first_year_cost_usd": 1548,
       "starting_price": "no",
@@ -343,7 +315,7 @@
       "reader_offer": null
     },
     {
-      "rank": 13,
+      "rank": 12,
       "clinic": "TRT Nation",
       "first_year_cost_usd": 1587,
       "starting_price": "no",
@@ -371,7 +343,7 @@
       "reader_offer": null
     },
     {
-      "rank": 14,
+      "rank": 13,
       "clinic": "AlphaMD",
       "first_year_cost_usd": 1597,
       "starting_price": "no",
@@ -399,7 +371,7 @@
       "reader_offer": null
     },
     {
-      "rank": 15,
+      "rank": 14,
       "clinic": "Wittmer Rejuvenation Clinic",
       "first_year_cost_usd": 1713,
       "starting_price": "no",
@@ -427,7 +399,7 @@
       "reader_offer": null
     },
     {
-      "rank": 16,
+      "rank": 15,
       "clinic": "Rugiet",
       "first_year_cost_usd": 1717,
       "starting_price": "yes",
@@ -455,7 +427,7 @@
       "reader_offer": null
     },
     {
-      "rank": 17,
+      "rank": 16,
       "clinic": "RespondWell",
       "first_year_cost_usd": 1718,
       "starting_price": "no",
@@ -483,7 +455,7 @@
       "reader_offer": null
     },
     {
-      "rank": 18,
+      "rank": 17,
       "clinic": "Vita Bella Health",
       "first_year_cost_usd": 1736,
       "starting_price": "no",
@@ -511,7 +483,7 @@
       "reader_offer": null
     },
     {
-      "rank": 19,
+      "rank": 18,
       "clinic": "Superior Genetix",
       "first_year_cost_usd": 1754,
       "starting_price": "no",
@@ -539,7 +511,7 @@
       "reader_offer": null
     },
     {
-      "rank": 20,
+      "rank": 19,
       "clinic": "PeterMD",
       "first_year_cost_usd": 1763,
       "starting_price": "no",
@@ -567,7 +539,7 @@
       "reader_offer": null
     },
     {
-      "rank": 21,
+      "rank": 20,
       "clinic": "TestDepot",
       "first_year_cost_usd": 1787,
       "starting_price": "no",
@@ -595,7 +567,7 @@
       "reader_offer": null
     },
     {
-      "rank": 22,
+      "rank": 21,
       "clinic": "Healthy Living Clinic",
       "first_year_cost_usd": 1788,
       "starting_price": "no",
@@ -623,7 +595,7 @@
       "reader_offer": null
     },
     {
-      "rank": 23,
+      "rank": 22,
       "clinic": "MangoRx",
       "first_year_cost_usd": 1788,
       "starting_price": "no",
@@ -651,7 +623,7 @@
       "reader_offer": null
     },
     {
-      "rank": 24,
+      "rank": 23,
       "clinic": "PrescribedRx",
       "first_year_cost_usd": 1824,
       "starting_price": "no",
@@ -679,7 +651,7 @@
       "reader_offer": null
     },
     {
-      "rank": 25,
+      "rank": 24,
       "clinic": "Harley Meds",
       "first_year_cost_usd": 1837,
       "starting_price": "yes",
@@ -707,7 +679,7 @@
       "reader_offer": null
     },
     {
-      "rank": 26,
+      "rank": 25,
       "clinic": "Taurus Meds",
       "first_year_cost_usd": 1837,
       "starting_price": "no",
@@ -735,7 +707,7 @@
       "reader_offer": null
     },
     {
-      "rank": 27,
+      "rank": 26,
       "clinic": "Gala",
       "first_year_cost_usd": 1838,
       "starting_price": "no",
@@ -763,7 +735,7 @@
       "reader_offer": null
     },
     {
-      "rank": 28,
+      "rank": 27,
       "clinic": "Blokes",
       "first_year_cost_usd": 1840,
       "starting_price": "no",
@@ -791,7 +763,7 @@
       "reader_offer": null
     },
     {
-      "rank": 29,
+      "rank": 28,
       "clinic": "VevaMD",
       "first_year_cost_usd": 1887,
       "starting_price": "no",
@@ -819,7 +791,7 @@
       "reader_offer": null
     },
     {
-      "rank": 30,
+      "rank": 29,
       "clinic": "Freedom RX",
       "first_year_cost_usd": 1897,
       "starting_price": "no",
@@ -847,7 +819,7 @@
       "reader_offer": null
     },
     {
-      "rank": 31,
+      "rank": 30,
       "clinic": "Verge",
       "first_year_cost_usd": 1920,
       "starting_price": "no",
@@ -875,7 +847,7 @@
       "reader_offer": null
     },
     {
-      "rank": 32,
+      "rank": 31,
       "clinic": "TRTBOSS",
       "first_year_cost_usd": 1937,
       "starting_price": "yes",
@@ -903,7 +875,7 @@
       "reader_offer": null
     },
     {
-      "rank": 33,
+      "rank": 32,
       "clinic": "Hone Health",
       "first_year_cost_usd": 2001,
       "starting_price": "yes",
@@ -931,7 +903,7 @@
       "reader_offer": null
     },
     {
-      "rank": 34,
+      "rank": 33,
       "clinic": "Elevated Health",
       "first_year_cost_usd": 2028,
       "starting_price": "no",
@@ -959,7 +931,7 @@
       "reader_offer": null
     },
     {
-      "rank": 35,
+      "rank": 34,
       "clinic": "IonMD",
       "first_year_cost_usd": 2033,
       "starting_price": "no",
@@ -987,7 +959,7 @@
       "reader_offer": null
     },
     {
-      "rank": 36,
+      "rank": 35,
       "clinic": "Male Excel",
       "first_year_cost_usd": 2037,
       "starting_price": "yes",
@@ -1015,7 +987,7 @@
       "reader_offer": null
     },
     {
-      "rank": 37,
+      "rank": 36,
       "clinic": "GobyMeds",
       "first_year_cost_usd": 2056,
       "starting_price": "yes",
@@ -1043,7 +1015,7 @@
       "reader_offer": null
     },
     {
-      "rank": 38,
+      "rank": 37,
       "clinic": "Core Medical Group",
       "first_year_cost_usd": 2160,
       "starting_price": "no",
@@ -1071,7 +1043,7 @@
       "reader_offer": null
     },
     {
-      "rank": 39,
+      "rank": 38,
       "clinic": "Low T Center",
       "first_year_cost_usd": 2160,
       "starting_price": "no",
@@ -1099,7 +1071,7 @@
       "reader_offer": null
     },
     {
-      "rank": 40,
+      "rank": 39,
       "clinic": "Healthspan",
       "first_year_cost_usd": 2209,
       "starting_price": "no",
@@ -1127,7 +1099,7 @@
       "reader_offer": null
     },
     {
-      "rank": 41,
+      "rank": 40,
       "clinic": "Royal Medical Center",
       "first_year_cost_usd": 2340,
       "starting_price": "no",
@@ -1155,7 +1127,7 @@
       "reader_offer": null
     },
     {
-      "rank": 42,
+      "rank": 41,
       "clinic": "HeydayMD",
       "first_year_cost_usd": 2385,
       "starting_price": "no",
@@ -1183,7 +1155,7 @@
       "reader_offer": null
     },
     {
-      "rank": 43,
+      "rank": 42,
       "clinic": "HealSend",
       "first_year_cost_usd": 2388,
       "starting_price": "no",
@@ -1211,7 +1183,7 @@
       "reader_offer": null
     },
     {
-      "rank": 44,
+      "rank": 43,
       "clinic": "Forva Health",
       "first_year_cost_usd": 2389,
       "starting_price": "no",
@@ -1239,7 +1211,7 @@
       "reader_offer": "for TRTcompare.co readers through our link: $25 off the first treatment payment on any men's plan (excludes the $79 lab panel)"
     },
     {
-      "rank": 45,
+      "rank": 44,
       "clinic": "Precision Telemed",
       "first_year_cost_usd": 2400,
       "starting_price": "no",
@@ -1267,7 +1239,7 @@
       "reader_offer": null
     },
     {
-      "rank": 46,
+      "rank": 45,
       "clinic": "Tmates",
       "first_year_cost_usd": 2400,
       "starting_price": "no",
@@ -1295,7 +1267,7 @@
       "reader_offer": null
     },
     {
-      "rank": 47,
+      "rank": 46,
       "clinic": "Maximus",
       "first_year_cost_usd": 2460,
       "starting_price": "no",
@@ -1323,7 +1295,7 @@
       "reader_offer": null
     },
     {
-      "rank": 48,
+      "rank": 47,
       "clinic": "FEEL30",
       "first_year_cost_usd": 2487,
       "starting_price": "no",
@@ -1351,7 +1323,7 @@
       "reader_offer": null
     },
     {
-      "rank": 49,
+      "rank": 48,
       "clinic": "Nu Image Medical",
       "first_year_cost_usd": 2526,
       "starting_price": "no",
@@ -1379,7 +1351,7 @@
       "reader_offer": null
     },
     {
-      "rank": 50,
+      "rank": 49,
       "clinic": "Tuyo Health",
       "first_year_cost_usd": 2544,
       "starting_price": "no",
@@ -1407,7 +1379,7 @@
       "reader_offer": null
     },
     {
-      "rank": 51,
+      "rank": 50,
       "clinic": "eūvita",
       "first_year_cost_usd": 2794,
       "starting_price": "no",
@@ -1435,7 +1407,7 @@
       "reader_offer": null
     },
     {
-      "rank": 52,
+      "rank": 51,
       "clinic": "UVG Health",
       "first_year_cost_usd": 2868,
       "starting_price": "no",
@@ -1463,7 +1435,7 @@
       "reader_offer": null
     },
     {
-      "rank": 53,
+      "rank": 52,
       "clinic": "Total Men's Primary Care",
       "first_year_cost_usd": 3008,
       "starting_price": "no",
@@ -1491,7 +1463,7 @@
       "reader_offer": null
     },
     {
-      "rank": 54,
+      "rank": 53,
       "clinic": "Rex MD",
       "first_year_cost_usd": 3099,
       "starting_price": "yes",
@@ -1519,7 +1491,7 @@
       "reader_offer": null
     },
     {
-      "rank": 55,
+      "rank": 54,
       "clinic": "Opt Health",
       "first_year_cost_usd": 3135,
       "starting_price": "no",
@@ -1547,7 +1519,7 @@
       "reader_offer": null
     },
     {
-      "rank": 56,
+      "rank": 55,
       "clinic": "HormonesForMe",
       "first_year_cost_usd": 940,
       "starting_price": "no",
@@ -1575,7 +1547,7 @@
       "reader_offer": null
     },
     {
-      "rank": 57,
+      "rank": 56,
       "clinic": "Enhanced",
       "first_year_cost_usd": 1188,
       "starting_price": "yes",
@@ -1603,7 +1575,7 @@
       "reader_offer": null
     },
     {
-      "rank": 58,
+      "rank": 57,
       "clinic": "Yes Clinic",
       "first_year_cost_usd": 1320,
       "starting_price": "no",
@@ -1631,7 +1603,7 @@
       "reader_offer": null
     },
     {
-      "rank": 59,
+      "rank": 58,
       "clinic": "Matrix Reformed",
       "first_year_cost_usd": 1440,
       "starting_price": "no",
@@ -1659,7 +1631,7 @@
       "reader_offer": null
     },
     {
-      "rank": 60,
+      "rank": 59,
       "clinic": "Hims",
       "first_year_cost_usd": 1536,
       "starting_price": "yes",
@@ -1687,7 +1659,7 @@
       "reader_offer": null
     },
     {
-      "rank": 61,
+      "rank": 60,
       "clinic": "Tonik Wellness",
       "first_year_cost_usd": 1548,
       "starting_price": "no",
@@ -1715,7 +1687,7 @@
       "reader_offer": null
     },
     {
-      "rank": 62,
+      "rank": 61,
       "clinic": "Reboost",
       "first_year_cost_usd": 1668,
       "starting_price": "yes",
@@ -1743,7 +1715,7 @@
       "reader_offer": "code TRTCOMPARE for TRTcompare.co readers: $50 off a first-time US order"
     },
     {
-      "rank": 63,
+      "rank": 62,
       "clinic": "ARSYNL Rx",
       "first_year_cost_usd": 2028,
       "starting_price": "no",
@@ -1771,7 +1743,7 @@
       "reader_offer": null
     },
     {
-      "rank": 64,
+      "rank": 63,
       "clinic": "HealthRX",
       "first_year_cost_usd": 2148,
       "starting_price": "no",
@@ -1799,7 +1771,7 @@
       "reader_offer": null
     },
     {
-      "rank": 65,
+      "rank": 64,
       "clinic": "Fountain TRT",
       "first_year_cost_usd": 2594,
       "starting_price": "no",
@@ -1827,5 +1799,6 @@
       "reader_offer": null
     }
   ],
-  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too.",
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. Its row was taken out; the others are as read on the day beside them."
 }

@@ -311,5 +311,6 @@
     "Read from each clinic's own pricing and terms pages; a membership counts only where the clinic says the medicine needs it.",
     "Prices are cash, before insurance or codes."
   ],
-  "corrected": "Corrected 24 December 2026: an earlier version gave Hone Health's $25 Basic membership, which leaves hormone therapy out. Its help center names the $135 Plus plan for men's hormone therapy."
+  "corrected": "Corrected 24 December 2026: an earlier version gave Hone Health's $25 Basic membership, which leaves hormone therapy out. Its help center names the $135 Plus plan for men's hormone therapy.",
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. The figures here are from before that day."
 }

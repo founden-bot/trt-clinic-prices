@@ -10,6 +10,8 @@ Of 57 clinics, 30 include labs in their price or plan, 20 bill them apart and 7 
 
 Corrected 24 December 2026: Hone Health's first blood test and video consult cost $45 on the $135 Plus plan its help center names for men's hormone therapy ($65 on Premium), and later labs are in that membership.
 
+Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. The figures here are from before that day.
+
 ## The benchmark
 
 | Clinic | Labs | First labs | What the first payment covers | Later panels | Your own labs | How blood is drawn | Labs in a first year |

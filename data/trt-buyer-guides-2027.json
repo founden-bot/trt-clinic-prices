@@ -123,14 +123,6 @@
           "col5": "Dec 11, 2026"
         },
         {
-          "slug": "goprolean",
-          "label": "GoProLean",
-          "col2": "Possible eligibility (treatment)",
-          "col3": "$129",
-          "col4": "$1,548",
-          "col5": "Dec 12, 2026"
-        },
-        {
           "slug": "tonik-wellness",
           "label": "Tonik Wellness",
           "col2": "HSA and FSA cards (treatment)",

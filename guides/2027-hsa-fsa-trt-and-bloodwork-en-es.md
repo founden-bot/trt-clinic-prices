@@ -28,7 +28,7 @@ The health FSA salary reduction limit is $3,500 (IRS Rev. Proc. 2026-35). Your f
 | [Atlas HRT](https://trtcompare.co/providers/atlas-hrt) | Payment stated, card unconfirmed (treatment) | First payment unconfirmed | from $1,353 | Dec 26, 2026 |
 | [Heva Health](https://trtcompare.co/providers/heva-health) | Possible eligibility (treatment) | $119 | $1,428 | Dec 12, 2026 |
 | [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) | Payment stated, card unconfirmed (treatment) | $446.50 | $1,536 | Dec 11, 2026 |
-| [GoProLean](https://trtcompare.co/providers/goprolean) | Possible eligibility (treatment) | $129 | $1,548 | Dec 12, 2026 |
+| [GoProLean](https://trtcompare.co/providers/goprolean) | Possible eligibility (treatment) | Takes no new testosterone orders | Not orderable | Dec 29, 2026 |
 | [Tonik Wellness](https://trtcompare.co/providers/tonik-wellness) | HSA and FSA cards (treatment) | First lab price unknown | from $1,548 | Dec 26, 2026 |
 | [AlphaMD](https://trtcompare.co/providers/alphamd) | Possible eligibility (treatment) | $178 | $1,597 | Dec 26, 2026 |
 | [Reboost](https://trtcompare.co/providers/reboost) | Possible eligibility (treatment) | Kit priced at checkout | from $1,668 | Dec 26, 2026 |

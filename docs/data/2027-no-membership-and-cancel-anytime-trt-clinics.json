@@ -4,7 +4,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "canonical_url": "https://trtcompare.co/prices/cancel-anytime",
   "generated_on": "2026-12-24",
-  "row_count": 42,
+  "row_count": 41,
   "rows": [
     {
       "clinic": "Hone Health",
@@ -145,16 +145,6 @@
       "notice_days": 2,
       "cancel_quote": "You may cancel your subscription at any time. To avoid being charged for the next billing period, you must can",
       "checked_on": "2026-12-08"
-    },
-    {
-      "clinic": "GoProLean",
-      "membership_usd": 0,
-      "first_year_cost_usd": 1548,
-      "plan": "12 months at $129 a month (month to month)",
-      "cancel_where": "email",
-      "notice_days": null,
-      "cancel_quote": "Nothing renews automatically: each refill is requested in your member portal and paid for then, so nothing shi",
-      "checked_on": "2026-12-12"
     },
     {
       "clinic": "Tonik Wellness",
@@ -427,5 +417,6 @@
       "checked_on": "2026-11-22"
     }
   ],
-  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too."
+  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001. The other clinics' rows are today's reading too.",
+  "update": "Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. Its row was taken out; the others are as read on the day beside them."
 }

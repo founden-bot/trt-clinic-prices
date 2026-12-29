@@ -8,6 +8,8 @@ What share of online TRT prices are month to month, and how many need a 3, 6 or 
 
 56 of 112 current quotes (50%) are month to month; the rest commit to a supply of days or a plan of several months, or do not say.
 
+Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. The figures here are from before that day.
+
 ## The benchmark
 
 | Plan | Quotes | Share | Clinics | Clinics (first 8) |

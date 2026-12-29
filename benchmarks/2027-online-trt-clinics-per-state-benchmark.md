@@ -8,6 +8,8 @@ In which states do the fewest online TRT clinics serve patients, and which clini
 
 Of the 34 clinics whose own pages state where they serve, the fewest serve AR (22), AL (23), MS (23), and the most serve TN (32), VA (32), FL (34).
 
+Update of 29 December 2026: GoProLean has stopped selling enclomiphene and takes no new testosterone orders. The figures here are from before that day.
+
 ## The benchmark
 
 | State | Clinics that serve it | Clinics that leave it out |
