@@ -1,6 +1,6 @@
 # US online TRT prices for 2027, including labs and fees
 
-Of 71 US online TRT clinics, 40 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,864. The other 31 are minimums because charges are unpriced or the price can vary. Of 50 enclomiphene clinics, 23 have complete first-year prices. UVG Health has the lowest at $1,196 and serves 30 states. GoProLean, the lowest until December 29, 2026, has stopped selling enclomiphene and takes no new testosterone orders. The 35 clinics with known initial bills are a separate comparison.
+Of 71 US online TRT clinics, 40 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,864. The other 31 are minimums because charges are unpriced or the price can vary. Of 52 enclomiphene clinics, 23 have complete first-year prices. UVG Health has the lowest at $1,196 and serves 30 states. GoProLean, the lowest until December 29, 2026, has stopped selling enclomiphene and takes no new testosterone orders. The 36 clinics with known initial bills are a separate comparison.
 
 [Compare first bills and annual prices by state](docs/data/trt-state-first-year-2027.csv) or [open the state directory](https://trtcompare.co/prices/states?utm_source=github&utm_medium=benchmark&utm_campaign=state-bills-2027). On December 28, 2026, 1,176 of 1,846 state and clinic price quotes included a full year of costs. The other 670 leave a cost open or give only a starting price.
 
@@ -167,7 +167,7 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 
 ## How much does enclomiphene cost online?
 
-Of 50 clinics with annual enclomiphene prices, 23 have complete quotes. The lowest is [UVG Health](https://trtcompare.co/providers/uvg-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (30 states) at $1,196 for the first year, $299 to start. With code TRTCOMPARE, plain enclomiphene tablets at [T·TIME](https://trtcompare.co/providers/t-time) cost $180.09 for the first 90 days, about $60 a month, in all 50 states, and a year’s supply there starts at $862 with the first blood test. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
+Of 52 clinics with annual enclomiphene prices, 23 have complete quotes. The lowest is [UVG Health](https://trtcompare.co/providers/uvg-health?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees) (30 states) at $1,196 for the first year, $299 to start. With code TRTCOMPARE, plain enclomiphene tablets at [T·TIME](https://trtcompare.co/providers/t-time) cost $180.09 for the first 90 days, about $60 a month, in all 50 states, and a year’s supply there starts at $862 with the first blood test. [Compare quotes and lab charges](https://trtcompare.co/prices/enclomiphene?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
 ## Which online TRT clinics serve all 50 states?
 
@@ -697,7 +697,7 @@ Short 2-minute spoken summaries of our 2027 US TRT clinic price audit, January 1
 
 ## 2027 Machine-Readable CSV Datasets (Verified Dec 26, 2026)
 
-- [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) ,  35 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
+- [`data/enclomiphene-upfront-2027.csv`](data/enclomiphene-upfront-2027.csv) ,  36 US online enclomiphene clinics ranked by real Day-1 upfront cost with initial labs vs own-labs upload ([live interactive table](https://trtcompare.co/prices/low-upfront-cost?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
 - [TRT prices in all 50 states and DC](docs/data/trt-state-first-year-2027.csv). Each row pairs the lowest complete price for a year of supply with the first payment on that same plan. The first payment is included in the annual price. A clinic can appear in more than one state. Check local visit requirements and eligibility with the clinic. Each row links to the full local table and CSV.
 - [Annual TRT prices and initial payments](data/trt-first-year-2027.csv) for 71 clinics. The 40 complete years are ordered by annual cost, followed by 31 minimums.
 - [Audio Briefings Podcast RSS](https://trtcompare.co/podcast.xml) ,  3 concise spoken 2027 TRT & HSA/FSA price briefings ([episode index](https://trtcompare.co/podcast?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
