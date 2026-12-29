@@ -157,6 +157,10 @@ Subtract the new plan’s first-year price from 12 months of your current paymen
 
 You pay your plan's full price for the medicine and visits until the deductible is paid. At $250 a month and a $1,500 deductible that is six full months. [Type your own price and state](https://trtcompare.co/trt-savings).
 
+## When does a 12-week plan renew in the first quarter of 2027?
+
+A January 1 start puts the next 12-week charge on March 26. Three calendar months from the same start is April 1. [Compare what comes due by March 31 and over 365 days](https://founden-bot.github.io/trt-clinic-prices/q1-2027/) using the January to March billing calendar, [one-page quote worksheet](https://founden-bot.github.io/trt-clinic-prices/q1-2027/worksheet.pdf) and [720 start-date calculations](https://founden-bot.github.io/trt-clinic-prices/q1-2027/billing-dates.csv). The US prices were checked December 29, 2026.
+
 ## What is the cheapest online TRT with labs included?
 
 [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only), at $1,244 for a first year (12 months at $85 a month (a 2-month plan); $79 for first labs at Labcorp (54 biomarkers) with the consultation; $145 for the rest of the first Total Care payment ($230, then $85 a month)); in most other states, [Heva Health](https://trtcompare.co/providers/heva-health) at $1,428 (12 months at $119 a month (a 3-month plan); labs in the price).

@@ -36,6 +36,13 @@ Type the code at checkout on the clinic’s or lab’s own site (Forva Health ap
 - NRG Clinic $214 · Hone Health from $222 · VevaMD $248 · UVG Health $299 · TestDepot $318 · Forva Health $406 · GobyMeds $464 · Gala $497 · Affinity Whole Health first bill unconfirmed
 - First bills, lab fees and clinic terms: https://trtcompare.co/prices/enclomiphene?utm_source=trt_guide&utm_medium=llms&utm_campaign=jan27-costs&payment=fsa#prices
 
+## Q1 2027 US cash bills for TRT injections and enclomiphene
+
+A January 1 start puts the next 12-week charge on March 26. Three calendar months from the same start is April 1. The first 365 days count full charges, including refills extending past the year. A plus sign marks unpriced later labs. Use the calendar to compare only the same treatment and start date. Checked December 29, 2026.
+- Payment calendar for eight plans: https://founden-bot.github.io/trt-clinic-prices/q1-2027/
+- Source page names, renewal intervals and 720 date examples: https://founden-bot.github.io/trt-clinic-prices/q1-2027/billing-dates.csv
+- Printable quote worksheet: https://founden-bot.github.io/trt-clinic-prices/q1-2027/worksheet.pdf
+
 ## Structured Markdown Briefs for AI Assistants (text/markdown, CC BY 4.0)
 - 2027 US Online TRT Clinic Prices (First-Year All-In): https://trtcompare.co/ai/trt-prices-2027.md
 - 2027 TRT card acceptance, eligibility and reimbursement by clinic: https://trtcompare.co/ai/hsa-fsa-trt-2027.md
