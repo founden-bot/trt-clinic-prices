@@ -179,11 +179,119 @@ TRT raises testosterone more; losing weight raises it too, and European urologis
 
 ## Which online clinic does both TRT and semaglutide, and what do both cost?
 
-The lowest first years for testosterone and compounded semaglutide at one clinic that states the whole price, with blood tests, memberships and fees counted: [Gala](https://trtcompare.co/providers/gala) $2,725, about $223 a month; [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) $2,829, about $227 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,034, about $249 a month; [Heva Health](https://trtcompare.co/providers/heva-health) $3,216, about $268 a month; [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) $3,324, about $248 a month. The figures at Gala and Bodybuilding Health+ need a 12-month semaglutide plan.
+The lowest first years at one clinic that states the whole price, with blood tests, memberships and fees counted: [Gala](https://trtcompare.co/providers/gala) $2,725, about $223 a month; [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) $2,829, about $227 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,034, about $249 a month; [Heva Health](https://trtcompare.co/providers/heva-health) $3,216, about $268 a month; [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) $3,324, about $248 a month. Gala and Bodybuilding Health+ need a 12-month semaglutide plan for that. Starting prices only: [Nuform Health](https://trtcompare.co/providers/nuform-health) (from $188 a month), [Vita Bella Health](https://trtcompare.co/providers/vita-bella) (from $238 a month), [GobyMeds](https://trtcompare.co/providers/gobymeds) (from $232 a month), and [BiltRx](https://trtcompare.co/providers/biltrx) (from $238 a month). These are cash prices for compounded semaglutide.
 
 Comparing TRT alongside another treatment? Check the separate cost of follow-up labs before adding the two prices. [Compare the fees for TRT and weight loss care](https://trtcompare.co/trt-and-weight-loss?utm_source=github&utm_medium=benchmark&utm_campaign=trt_2027_fees).
 
-39 online TRT clinics price both. TRT and a GLP-1 side by side: https://trtcompare.co/trt-and-weight-loss
+38 online TRT clinics price both. TRT and a GLP-1 side by side: https://trtcompare.co/trt-and-weight-loss
+
+## Which online clinic prescribes both testosterone and tirzepatide, and what do both cost?
+
+28 of the TRT clinics we list price tirzepatide too. The lowest first years for the two at a clinic that states the whole price: [Gala](https://trtcompare.co/providers/gala) $3,368, about $277 a month; [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical) $3,594, about $278 a month; [Blokes](https://trtcompare.co/providers/blokes) $3,868, about $318 a month; [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) $3,924, about $298 a month; [PrescribedRx](https://trtcompare.co/providers/prescribedrx) $4,212, about $328 a month. Gala and Nu Image Medical need a 12-month tirzepatide plan for that. Starting prices only: [BiltRx](https://trtcompare.co/providers/biltrx) (from $222 a month), [RespondWell](https://trtcompare.co/providers/respondwell) (from $255 a month), [Nuform Health](https://trtcompare.co/providers/nuform-health) (from $259 a month), and [Vita Bella Health](https://trtcompare.co/providers/vita-bella) (from $288 a month). The tirzepatide is compounded.
+
+Every clinic with both, by first year: https://trtcompare.co/trt-and-weight-loss
+
+## Is it cheaper to get TRT and a GLP-1 from one clinic or two?
+
+Two, at today's prices. [Nuform Health](https://trtcompare.co/providers/nuform-health)'s testosterone with Embody's semaglutide comes to about $108 a month, $1,711 for a first year with blood tests and fees. With Collective's tirzepatide it is about $145 a month, $2,150 for the year, its yearly membership counted. The lowest at one clinic is $2,725, at [Gala](https://trtcompare.co/providers/gala). One clinic means one prescriber who sees both medicines; with two, tell each about the other.
+
+Add your own TRT bill to any GLP-1 plan: https://trtcompare.co/trt-and-weight-loss
+
+## How much do TRT and sermorelin cost together per month?
+
+The lowest first years at one clinic that states the whole price, with blood tests, memberships and fees counted: [AlphaMD](https://trtcompare.co/providers/alphamd) $2,780, about $228 a month; [Taurus Meds](https://trtcompare.co/providers/taurus-meds) $2,785, about $228 a month; [Blokes](https://trtcompare.co/providers/blokes) $2,980, about $244 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,016, about $247 a month; [Nuform Health](https://trtcompare.co/providers/nuform-health) $3,043, about $219 a month; [PrescribedRx](https://trtcompare.co/providers/prescribedrx) $3,300, about $252 a month. Starting prices only: [BiltRx](https://trtcompare.co/providers/biltrx) (from $211 a month), [Vita Bella Health](https://trtcompare.co/providers/vita-bella) (from $261 a month), [Rugiet](https://trtcompare.co/providers/rugiet) (from $288 a month), and [StackMD](https://trtcompare.co/providers/stackmd) (from $294 a month). These are cash prices, and every sermorelin in them is compounded.
+
+40 online TRT clinics price both. TRT and sermorelin side by side: https://trtcompare.co/trt-and-sermorelin
+
+## Is it cheaper to get TRT and sermorelin from one clinic or two?
+
+Two, at today's prices. [Nuform Health](https://trtcompare.co/providers/nuform-health)'s testosterone with [T·TIME](https://trtcompare.co/providers/t-time)'s sermorelin dissolving tablets comes to about $128 a month, $1,951 for a first year with blood tests and fees, 13% off a first order with code TRTCOMPARE for TRTcompare.co readers. With bmiMD's sermorelin injections on a 12-month plan it is about $138 a month, $2,071 for the year. The lowest at one clinic is $2,780, at [AlphaMD](https://trtcompare.co/providers/alphamd). One clinic means one prescriber who sees both medicines; with two, tell each about the other.
+
+Every sermorelin price: https://trtcompare.co/trt-and-sermorelin
+
+## What does sermorelin cost online on its own?
+
+The lowest monthly costs for injections: bmiMD at $79/mo on 12-month plan ($119/mo monthly); ProvnRx at $90/mo on 12-month plan ($129/mo monthly); CoreAge Rx at $99/mo flat; Embody at $49 first month, then $99/mo. Without a needle: dissolving tablets from [T·TIME](https://trtcompare.co/providers/t-time) at $207 per 90 days, 13% off a first order with code TRTCOMPARE for TRTcompare.co readers; lozenges from [Strut Health](https://trtcompare.co/providers/strut-health) at $99 per 6 weeks; dissolving tablets from [Reboost](https://trtcompare.co/providers/reboost) from $119/mo, $50 off a first-time US order with code TRTCOMPARE for TRTcompare.co readers. Read on the sellers' own pages by Dec 27, 2026.
+
+What it does beside testosterone: https://trtcompare.co/trt-and-sermorelin
+
+## Does enclomiphene help you lose weight?
+
+Not in the one trial that tested it. Men on 12.5 mg lost 10 lb in 48 weeks, men on 25 mg 14 lb, and men on a dummy pill 32 lb, all with the same diet plan and a trainer three times a week. The gap was larger than chance explains. But only 40 men finished and the groups were not alike at the start, so it does not prove the pill holds weight on. It does show nothing to pay for if weight is your goal.
+
+The trial's figures: https://trtcompare.co/enclomiphene-and-weight-loss
+
+## Which online clinic prescribes both enclomiphene and semaglutide, and what do both cost?
+
+21 that we list sell both in most states and price the first blood test. The lowest first years at those that state the whole price: [Gala](https://trtcompare.co/providers/gala) $2,725, about $227 a month; [RespondWell](https://trtcompare.co/providers/respondwell) $3,034, about $253 a month; [TRT Kingdom](https://trtcompare.co/providers/trt-kingdom) $3,084, about $257 a month; [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical) $3,114, about $260 a month. Gala and Nu Image Medical need a 12-month semaglutide plan for that. Starting prices, with something their pages leave open: [Enhanced](https://trtcompare.co/providers/enhanced) (from $188 a month), [Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health) (from $195 a month), and [Strut Health](https://trtcompare.co/providers/strut-health) (from $244 a month).
+
+Enclomiphene with semaglutide or tirzepatide, by cost: https://trtcompare.co/enclomiphene-and-weight-loss
+
+## Is it cheaper to get enclomiphene and a GLP-1 from two clinics?
+
+Yes, today. Embody's compounded semaglutide and enclomiphene from another clinic: with [DoctorAdam](https://trtcompare.co/providers/doctoradam)'s, about $117 a month (the enclomiphene alone is $820 for a first year); with [T·TIME](https://trtcompare.co/providers/t-time)'s, about $123 a month (the enclomiphene alone is $889 for a first year, or $180.09 for the first 90 days with code TRTCOMPARE). Fees and the first blood test, where the clinic prices one, are spread over the year. Collective's compounded tirzepatide with DoctorAdam's enclomiphene is about $154, its yearly membership counted. The lowest whole price at one clinic is about $227, at [Gala](https://trtcompare.co/providers/gala). With tirzepatide from one clinic it is about $260, at [Nu Image Medical](https://trtcompare.co/providers/nu-image-medical). With two clinics, tell each what the other prescribes.
+
+Both bills added up: https://trtcompare.co/enclomiphene-and-weight-loss
+
+## Which is better for low testosterone, Clomid or enclomiphene?
+
+Nobody has shown it by a fair test: we found no trial that gave men one or the other by lot. The closest is a Houston clinic's look back at 66 men who took Clomid first and enclomiphene after. Testosterone went up on both. A side effect was noted in 47% of them on Clomid and in 14% on enclomiphene. But men who do well on Clomid have little reason to change, and these men took it for longer, about 19 months against 9. So the true gap may be smaller. Clomid has one clear advantage: it is an approved drug, for women, that any pharmacy can fill.
+
+The same 66 men on each pill, and today's prices: https://trtcompare.co/compare/enclomiphene-vs-clomiphene
+
+## What changes when you switch from Clomid to enclomiphene?
+
+In those men the middle testosterone level was 306 ng/dL before any pill, 436 on Clomid and 499 on enclomiphene. Estradiol, a form of estrogen, rose on Clomid and fell a little after the change. They went straight from one pill to the other. Clomid's label says its other half can still be found in the blood after more than a month, so an early blood test shows some of both.
+
+Switching, and how much of one is in the other: https://trtcompare.co/compare/enclomiphene-vs-clomiphene
+
+## What dose of Clomid do men take for low testosterone?
+
+In studies, 25 mg is the usual start. In one that followed 86 men, they took it every other day and went to 50 mg every other day if their level stayed low. Seven in ten stayed on 25 mg. Another study gave 25 mg every day. The common tablet is 50 mg, so 25 mg is half of one. Your clinician sets yours from your blood test.
+
+Clomid for men: clinics, prices, side effects: https://trtcompare.co/drugs/clomiphene
+
+## Is Clomid or TRT better for low testosterone?
+
+By the number alone, it depends on the kind of TRT. An analysis from 2026 pooled 11 studies with 1,512 men. Clomid raised testosterone as much as a gel did. Injections raised it more, by about 290 ng/dL, though only one study of 62 men measured that. Men on TRT reported more sex drive. The authors call the evidence preliminary. TRT is FDA-approved for men and lowers sperm counts; Clomid is off-label and is offered to men who want children.
+
+Clomid and TRT side by side: https://trtcompare.co/compare/clomiphene-vs-testosterone
+
+## Does Kyzatrex work?
+
+For most men, by its FDA trial. After 90 days, 88% of 139 men had a normal average testosterone level (222 to 800 ng/dL in that trial). They started on 200 mg twice a day with food, and a blood test changed the dose up to twice. About one man in eight did not get there. The trial had no group on another treatment, and its main result was the level, not how men felt. Jatenzo reached 87% of 166 men and Tlando 80% of 95 in their own trials. Men who stayed on Jatenzo for a second year reported more sexual desire and activity than before they started.
+
+Kyzatrex, Jatenzo and Tlando: trials, side effects, prices: https://trtcompare.co/compare/kyzatrex-vs-jatenzo-vs-tlando
+
+## What are the side effects of Kyzatrex?
+
+Mostly higher blood pressure. In its six-month trial of 155 men it was the only side effect seen in 2% or more: 4 men. The upper number rose by 1.7 points on average, and by 3.4 in men already treated for high blood pressure. In their own trials it rose by 4.9 on Jatenzo and 4.3 on Tlando. All three labels say they are not for men whose high blood pressure is not under control. Like every testosterone, the pills can thicken the blood and lower sperm counts, so a clinic repeats blood tests.
+
+Testosterone pill prices at every online clinic: https://trtcompare.co/prices/oral-testosterone
+
+## Do testosterone pills work as well as injections?
+
+For the level in the blood, most men get there on either. In each brand's own FDA trial, 88% of men reached a normal level on Kyzatrex, 87% on Jatenzo and 80% on Tlando, against 90% on Xyosted, a weekly injection. Those were separate trials with different men, so a few points between them mean little. One trial did draw lots, between Jatenzo and a testosterone solution for the skin: 87% reached a normal level on both. We found none that drew lots between pills and injections.
+
+Each form's own FDA trial, side by side: https://trtcompare.co/compare/testosterone-injections-vs-pills-vs-cream
+
+## Is testosterone cream better than injections?
+
+Nobody has shown it: we found no trial that drew lots between a cream or gel and weekly injections. Two looks back at records favor the skin on safety. In 178 men followed for up to three years, the blood got too thick in 67% on injections and 13% on a gel. Among 544,115 men who started testosterone, heart attack, chest pain that needed care or stroke came 26% more often in the first year on injections than on a gel. Those men were not picked by lot, and the ones on injections may have differed from the start. A cream or gel can rub off on a child or partner; an injection cannot.
+
+Cream, injections and pills: cost and side effects: https://trtcompare.co/compare/testosterone-injections-vs-pills-vs-cream
+
+## Which form of testosterone has the fewest side effects?
+
+No form is free of the main ones: higher blood pressure, thicker blood and fewer sperm. In each brand's own trial the upper blood pressure number rose by 1.7 points on Kyzatrex pills, 2.7 on Testim gel, 3.9 on Xyosted injections, 4.3 on Tlando pills and 4.9 on Jatenzo pills. In 29 trials put together, the hematocrit rose about 3 points on a gel, 4 on injections and 4.3 on pills, gaps too small to be sure of. How many red cells are in the blood is called the hematocrit; too many makes it thick, and a blood test finds it. What does differ: a gel can rub off on a child, an injection can bruise, and a pill needs food twice a day.
+
+Each form's own FDA trial, side by side: https://trtcompare.co/compare/testosterone-injections-vs-pills-vs-cream
+
+## Can testosterone cream go on the scrotum?
+
+Some clinics prescribe it that way: [Male Excel](https://trtcompare.co/providers/male-excel) and [Maximus](https://trtcompare.co/providers/maximus) both name it on their own pages. No FDA label does. Testim gel's label says "Do not apply TESTIM to the genitals or to the abdomen." The skin there is thin and lets far more through. In a 2017 study of healthy men, one 25 mg dose of cream there held a normal level for 16 hours, much less than other skin needs. It also raised DHT, a stronger form of testosterone that is tied to hair loss. The study gave single doses, so it says nothing about years of use. Put a cream only where your prescriber wrote: the same amount moved to the scrotum could raise your level far too high.
+
+Testosterone cream and gel compared: https://trtcompare.co/compare/testosterone-cream-vs-gel
 
 ## Can I treat low testosterone and ED online for under $200 a month?
 
