@@ -61,6 +61,14 @@ a:hover,button:hover{background:var(--wash)}
 <p class="small">TRTcompare.co · Based on the Goodlabs and CalaDX test listings and reader discount as checked on December 30, 2026. A clinic can include blood work in its price or require a different panel.</p>
 </main>
 <script>
+// Keep the distribution source and none of the reader's query values.
+if(new URLSearchParams(location.search).get('utm_source')==='flipboard'){
+  for(const a of document.querySelectorAll('a[href^="https://trtcompare.co/"]')){
+    const target=new URL(a.href);
+    target.searchParams.set('utm_source','flipboard_lab');
+    a.href=target.href;
+  }
+}
 const $=id=>document.getElementById(id);
 const fmt=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
 const dollars=cents=>fmt.format(cents/100);
