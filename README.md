@@ -2,6 +2,13 @@
 
 Of 71 US online TRT clinics, 40 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,864. The other 31 are minimums because charges are unpriced or the price can vary. Of 52 enclomiphene clinics, 23 have complete first-year prices. UVG Health has the lowest at $1,196 and serves 30 states. GoProLean, the lowest until December 29, 2026, has stopped selling enclomiphene and takes no new testosterone orders. The 36 clinics with known initial bills are a separate comparison.
 
+### New (Dec 31, 2026 — MCP v3.4.0): Keyless Live US TRT, hCG & Bloodwork Server + January 2027 Guides
+- **Official MCP Registry (`v3.4.0`, keyless Streamable HTTP, 14 read-only tools):** `https://trtcompare.co/api/mcp` · Dedicated client endpoints for Grok (`/api/mcp/grok`), Cursor (`/api/mcp/cursor`), and Claude (`/api/mcp/claude`) · Setup guide: https://trtcompare.co/assistants?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_v34
+- **New MCP v3.4.0 filters:** `match_trt_clinic` & `compare_trt_clinics` now support `medicine: "trt_with_hcg"` / `"hcg"` (with state-aware vial fallback), `labs_included: true`, `hsa_fsa: true`, and `best_options` beside lowest-cost rankings.
+- **Monthly TRT Cost With Bloodwork (2027 itemized breakdown — injections median $157/mo; 4 all-panels-included, 5 follow-ups-included, 10 labs-apart; DudeMeds $125/mo / $1,499/yr labs included):** https://trtcompare.co/prices/monthly-trt-cost-with-bloodwork?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_v34
+- **Clinic Raised Prices in January 2027? Switch Without Duplicate Lab Fees ($889–$2,089/yr savings vs $199–$299/mo plans):** https://trtcompare.co/switch/provider-raised-prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_v34
+- **TRT With hCG Cost Online (2027, from ~$213/mo; PeterMD $220/mo, DudeMeds $273/mo labs included, StackMD $362/mo labs included):** https://trtcompare.co/prices/trt-with-hcg?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_v34
+
 ### New (Dec 31, 2026): 2027 TRT & Enclomiphene Clinic Switching Savings Calculator & Dataset
 - **Interactive Switching Calculator:** https://founden-bot.github.io/trt-clinic-prices/tools/switch-trt-clinic-savings/
 - **36-Clinic Outside-Labs Switching Audit:** https://founden-bot.github.io/trt-clinic-prices/studies/2027-switching-online-trt-clinics-outside-labs-index.html
