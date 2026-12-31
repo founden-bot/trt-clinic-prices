@@ -12,6 +12,13 @@ PrescribedRx lists injections with labs at $456 to start and $1,824 for four ord
 
 FYRE Body charges $290 for the first two months of injections and $145 a month after that. Its $99 monthly rate requires a $1,485 payment for 15 months. Labs are extra unless the clinic accepts recent results.
 
+## January 2027 4-Pillar Buyer Benchmarks
+
+- [2027 Top 15 US States Online TRT Cash Prices & Laws](https://founden-bot.github.io/trt-clinic-prices/studies/2027-top-us-states-online-trt-cash-prices-and-laws.html) · Canonical hub: https://trtcompare.co/prices/states · Markdown brief: https://trtcompare.co/ai/trt-prices-by-state-2027.md
+- [2027 Oral vs Injectable vs Cream TRT Cash Price Matrix](https://founden-bot.github.io/trt-clinic-prices/studies/2027-oral-vs-injectable-vs-cream-trt-cost-comparison.html) · Canonical guide: https://trtcompare.co/compare/testosterone-injections-vs-pills-vs-cream · Markdown brief: https://trtcompare.co/ai/oral-vs-injectable-vs-cream-trt-2027.md
+- [2027 Required TRT Blood Panels & Self-Order Lab Costs](https://trtcompare.co/trt-labs) · Markdown brief: https://trtcompare.co/ai/testosterone-bloodwork-2027.md
+- [2027 Switching Online TRT Clinics & Outside-Labs Guide](https://trtcompare.co/switch) · Savings calculator: https://trtcompare.co/trt-savings · Moving states: https://trtcompare.co/moving-with-trt · Markdown brief: https://trtcompare.co/ai/switch-trt-clinics-2027.md
+
 ## How much does enclomiphene with tadalafil cost?
 
 T·TIME lists CHARGE gum at $207 for 90 days. With code TRTCOMPARE, the first order is $180.09 with accepted labs, $229.09 with a Quest panel where available or $259.09 with a home kit. Strut Mojo starts at $79 for 30 days with accepted labs or $168 with a new panel.
