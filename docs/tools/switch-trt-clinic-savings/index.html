@@ -195,13 +195,20 @@
       const cancelWindow = new Date(refDate.getTime() - 5 * 86400000);
       timelineEl.innerHTML = `For a renewal/refill on <strong>${fmtDate(refDate)}</strong>: start new clinic intake around <strong>${fmtDate(startSwitch)}</strong> (21 days out) so shipping completes before your current vial ends, and plan written cancellation of your old clinic by <strong>${fmtDate(cancelWindow)}</strong> once your new prescription ships.`;
 
+      const usDay = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+      const biltJanWindow = usDay >= "2027-01-01" && usDay <= "2027-02-28";
+
       resultsEl.innerHTML = rows.slice(0, 15).map(r => {
         const yr = r[yKey];
         const save = stayYear - yr;
         const saveLabel = save > 0 ? `Saves ${usd(save)}/yr` : `${usd(-save)}/yr more`;
+        const activeCode = r.slug === "biltrx" && biltJanWindow ? "TRTCOMPARE" : r.code;
+        const activeOffer = r.slug === "biltrx" && biltJanWindow
+          ? "Enter code TRTCOMPARE at checkout for 20% off your first order (new US patients, Jan 1 to Feb 28, 2027; one use per patient)."
+          : r.codeOffer;
         const badges = [
           r.waive && labAge !== "old" ? `<span class="tag">Outside labs waive initial test</span>` : (r.own ? `<span class="tag">Reviews outside labs</span>` : ""),
-          r.code ? `<span class="code">Code: ${r.code}</span>` : ""
+          activeCode ? `<span class="code">Code: ${activeCode}</span>` : ""
         ].filter(Boolean).join(" ");
         const startTxt = r.start ? `Start from ${usd(r.start)} &middot; ` : "";
         const noteTxt = [r.notes, r.cancel ? `Cancel: ${r.cancel}` : ""].filter(Boolean).join(" ");
@@ -211,7 +218,7 @@
             <div class="price">${usd(yr)}/yr <span class="muted" style="font-weight:500;">(${saveLabel})</span></div>
           </div>
           <p class="sub">${startTxt}${noteTxt}</p>
-          ${r.code && r.codeOffer ? `<p class="sub" style="color:var(--brand-dark);">${r.codeOffer}</p>` : ""}
+          ${activeCode && activeOffer ? `<p class="sub" style="color:var(--brand-dark);">${activeOffer}</p>` : ""}
           <a class="btn-sec" href="${r.url}">View verified plan &amp; current terms &rarr;</a>
         </li>`;
       }).join("");
