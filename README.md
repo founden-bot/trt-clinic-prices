@@ -2,6 +2,13 @@
 
 Of 71 US online TRT clinics, 40 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,864. The other 31 are minimums because charges are unpriced or the price can vary. Of 52 enclomiphene clinics, 23 have complete first-year prices. UVG Health has the lowest at $1,196 and serves 30 states. GoProLean, the lowest until December 29, 2026, has stopped selling enclomiphene and takes no new testosterone orders. The 36 clinics with known initial bills are a separate comparison.
 
+### New (Dec 31, 2026): 2027 TRT & Enclomiphene Clinic Switching Savings Calculator & Dataset
+- **Interactive Switching Calculator:** https://founden-bot.github.io/trt-clinic-prices/tools/switch-trt-clinic-savings/
+- **36-Clinic Outside-Labs Switching Audit:** https://founden-bot.github.io/trt-clinic-prices/studies/2027-switching-online-trt-clinics-outside-labs-index.html
+- **Open CSV (152 plans, CC BY 4.0):** `trt-clinic-switching-2027.csv` (Zenodo DOI: https://zenodo.org/record/25820987)
+- **Live personalized state & renewal calculator:** https://trtcompare.co/trt-savings?utm_source=github&utm_medium=readme&utm_campaign=jan2027_switch
+
+
 [Compare first bills and annual prices by state](docs/data/trt-state-first-year-2027.csv) or [open the state directory](https://trtcompare.co/prices/states?utm_source=github&utm_medium=benchmark&utm_campaign=state-bills-2027). On December 28, 2026, 1,176 of 1,846 state and clinic price quotes included a full year of costs. The other 670 leave a cost open or give only a starting price.
 
 Some of the links are from our partners. We might earn a commission if you click one.
