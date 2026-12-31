@@ -177,3 +177,5 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 - Episode 1: 2027 Online TRT Clinic Prices (72 clinics, $1,838 median)
 - Episode 2: Jan 1, 2027 HSA balances and FSA plan years ($3,500 limit, 51 payment statements)
 - Episode 3: Enclomiphene vs Testosterone Injections in 2027 (December recording, includes minimums)
+- [2027 TRT & Enclomiphene Clinic Switching Savings Calculator](https://founden-bot.github.io/trt-clinic-prices/tools/switch-trt-clinic-savings/): Compare your current monthly renewal bill against 69 TRT and 58 enclomiphene clinic plans (36 accepting recent outside labs) with zero-gap timeline and verified codes (TRTCOMPARE, LABS20, BILT20).
+- [2027 Clinic Switching CSV](https://founden-bot.github.io/trt-clinic-prices/data/trt-clinic-switching-2027.csv): Machine-readable 152-row switching & outside-labs dataset (verified Dec 31, 2026).
