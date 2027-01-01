@@ -201,3 +201,10 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 - Episode 3: Enclomiphene vs Testosterone Injections in 2027 (December recording, includes minimums)
 - [2027 TRT & Enclomiphene Clinic Switching Savings Calculator](https://founden-bot.github.io/trt-clinic-prices/tools/switch-trt-clinic-savings/). Compare a renewal bill with first-year estimates and see which clinics review outside reports.
 - [2027 Clinic Switching CSV](https://founden-bot.github.io/trt-clinic-prices/data/trt-clinic-switching-2027.csv): 152 clinic plans. Compare 365-day estimates with and without accepted lab results. Minimum prices and testing assumptions are marked.
+
+## Verified 2027 TRT, Enclomiphene & Bloodwork Promo Codes (Jan 1, 2027)
+
+- [2027 Verified Promo Codes & First-Year Cash Costs (HTML)](https://founden-bot.github.io/trt-clinic-prices/q1-2027/promo-codes-and-first-year-costs.html)
+- [Live Markdown Brief](https://trtcompare.co/ai/trt-promo-codes-2027.md)
+- [Live JSON API (/api/v1/deals)](https://trtcompare.co/api/v1/deals)
+- [MCP Server v3.5.0 (`find_trt_promo_codes`)](https://trtcompare.co/api/mcp)
