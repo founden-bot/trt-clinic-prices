@@ -96,8 +96,8 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 - Technical & MCP walkthrough (Dev.to): https://dev.to/trtcompare/building-an-open-json-csv-mcp-price-index-for-81-us-cash-pay-trt-clinics-2027-data-1epp
 - Live TRT clinic price comparison: https://trtcompare.co/prices
 - Online TRT cost per month & year (2027): https://trtcompare.co/trt-cost
-- Online TRT clinics with lab work included (30 clinics, 2027): https://trtcompare.co/prices/labs-included (Benchmark: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-labs-included-and-clinic-comparisons.html)
-- TRT bloodwork costs across all 58 clinics: https://trtcompare.co/trt-labs
+- Online TRT clinics with follow-up lab work included (40 clinics on January 1, 2027, including 27 with a complete annual price): https://trtcompare.co/prices/labs-included (Benchmark: https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-labs-included-and-clinic-comparisons.html)
+- Compare TRT bloodwork costs: https://trtcompare.co/trt-labs
 - Side-by-side TRT clinic comparisons (206+ matchups): https://trtcompare.co/providers/compare
 - Best online TRT clinics (Trustpilot, BBB & FDA): https://trtcompare.co/best/online-trt-clinics
 - Cheapest US online TRT clinics (Year 1 ranked): https://trtcompare.co/cheapest/online-trt-clinics
@@ -171,7 +171,7 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 ## Added 2026-12-19 Benchmarks
 - [2027 Self-Ordered Testosterone Blood Test Without a Doctor](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-self-ordered-testosterone-blood-test-without-doctor.html) (canonical: https://trtcompare.co/testosterone-test-online)
 - [2027 New Year Online TRT Deals & First-Year Savings](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-january-new-year-trt-deals-and-first-year-savings.html) (canonical: https://trtcompare.co/prices/deals/new-year)
-- [30 Labs-Included TRT Clinics CSV](https://raw.githubusercontent.com/founden-bot/trt-clinic-prices/main/data/trt-labs-included-clinics.csv) (canonical: https://trtcompare.co/prices/labs-included)
+- [17 annual quotes including labs without a separate first test fee, CSV](https://raw.githubusercontent.com/founden-bot/trt-clinic-prices/main/data/trt-labs-included-clinics.csv) (canonical: https://trtcompare.co/prices/labs-included)
 
 ## Added 2026-12-26 Benchmarks, HSA/FSA (EN & ES), TRT+GLP-1 & Second-Payer Matchups
 - [2027 HSA/FSA Online TRT and blood test prices](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-hsa-fsa-trt-and-bloodwork.html) (canonical: https://trtcompare.co/prices/hsa-fsa | Spanish US guide: https://trtcompare.co/es/precios/hsa-fsa)
