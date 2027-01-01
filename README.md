@@ -8,6 +8,11 @@ Already have a test list from your clinician? [Price the complete order privatel
 
 
 
+### New (Jan 1, 2027): True Ongoing Monthly TRT Cost Switcher (Plan + Labs + Supplies + Shipping)
+- **Live Side-by-Side Monthly Switcher (69 injection & 58 enclomiphene clinics, median $163/mo):** https://trtcompare.co/switch/monthly-cost?utm_source=github&utm_medium=readme&utm_campaign=jan2027_monthly_switch
+- **Standalone Ongoing Monthly Breakdown & 5-Step Transfer Guide:** https://founden-bot.github.io/trt-clinic-prices/studies/2027-trt-ongoing-monthly-cost-labs-supplies-shipping.html
+- **Open CSV (161 rows, CC BY 4.0):** `trt-ongoing-monthly-cost-2027.csv` (also in `docs/data/trt-ongoing-monthly-cost-2027.csv`)
+
 ### New (Dec 31, 2026 — MCP v3.4.0): Keyless Live US TRT, hCG & Bloodwork Server + January 2027 Guides
 - **Official MCP Registry (`v3.4.0`, keyless Streamable HTTP, 14 read-only tools):** `https://trtcompare.co/api/mcp` · Dedicated client endpoints for Grok (`/api/mcp/grok`), Cursor (`/api/mcp/cursor`), and Claude (`/api/mcp/claude`) · Setup guide: https://trtcompare.co/assistants?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_v34
 - **New MCP v3.4.0 filters:** `match_trt_clinic` & `compare_trt_clinics` now support `medicine: "trt_with_hcg"` / `"hcg"` (with state-aware vial fallback), `labs_included: true`, `hsa_fsa: true`, and `best_options` beside lowest-cost rankings.
