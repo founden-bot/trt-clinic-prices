@@ -1,65 +1,43 @@
 {
-  "title": "HealthRX vs Hims (2027): 12-Month TRT & Sermorelin Pricing Audited",
-  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of HealthRX and Hims from live US clinic pages.",
-  "published": "2026-12-14",
+  "title": "HealthRX vs Hims for TRT",
+  "subtitle": "Compare the first payment and a year of testosterone injections. A price marked “from” can rise with the dose or extra tests.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/providers/compare/healthrx-vs-hims",
-  "summary": "Hims costs less in Year 1 ($1,536 vs $2,148, a $612 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-healthrx-vs-hims-trt-cost-audit.html",
+  "summary": "HealthRX (injections) costs from $2,148 in the first year. Hims (injections) costs from $1,536 in the first year.",
   "headers": [
     "Clinic",
-    "Starting Monthly Quote",
-    "Membership Fee",
-    "Lab Work",
-    "Year 1 All-In Total",
-    "Trustpilot",
-    "Cancel Terms"
+    "Testosterone form",
+    "First payment",
+    "First payment breakdown",
+    "First year before discounts",
+    "What can change",
+    "Minimum year",
+    "Checked",
+    "Clinic details"
   ],
   "rows": [
     [
       "HealthRX",
-      "$179/mo (testosterone)",
-      "Included / $0",
-      "Extra / unstated",
-      "$2,148/yr ($179/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Injections",
+      "unconfirmed",
+      "First lab price unknown",
+      "from $2,148",
+      "The estimate covers medication at $179 per month. Ask what the required blood work costs and when you pay for it.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/healthrx?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ],
     [
       "Hims",
-      "$49/mo (enclomiphene)",
-      "$49/mo separate",
-      "Included",
-      "$1,536/yr ($128/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Injections",
+      "unconfirmed",
+      "First payment unconfirmed",
+      "from $1,536",
+      "The $79 monthly price also requires Care+ at $49 per month. That brings the monthly minimum to $128 with labs. Confirm how many months you pay for at once.",
+      "yes",
+      "2026-12-28",
+      "https://trtcompare.co/providers/hims?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ]
-  ],
-  "notes": [
-    "HealthRX lab model: Its plans include \"Medication and supplies\" and the \"Provider visit and unlimited follow-ups\"; its enclomiphene FAQ says \"Lab tests are not listed as part of the plan, so confirm with the care team how your baseline and follow-up labs will be handled.\"",
-    "Hims lab model: \"An active Care+ plan (auto-renews at $49/month) is required to receive medication\"; Care+ includes two lab tests a year, provider review of results and dose adjustments. Its page does not price the first at-home test.",
-    "2027 DEA telemedicine status: HealthRX (no post-rule statement found on site as of 2026-12-12); Hims (Thanks to this new rule, qualified clinicians can now prescribe testosterone through telehealth consultations, with clear and...).",
-    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "HealthRX vs Hims live interactive comparison",
-      "url": "https://trtcompare.co/providers/compare/healthrx-vs-hims"
-    },
-    {
-      "label": "HealthRX 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/healthrx"
-    },
-    {
-      "label": "Hims 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/hims"
-    },
-    {
-      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    },
-    {
-      "label": "2027 Online TRT Hidden Fees Audit",
-      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
-    }
   ]
 }

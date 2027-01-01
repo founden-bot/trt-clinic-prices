@@ -1,66 +1,43 @@
 {
-  "title": "Reboost vs Hone Health (2027): First-Year Cash Total, Labs & Cancellation Terms",
-  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of Reboost and Hone Health from live US clinic pages.",
-  "published": "2026-12-14",
+  "title": "Reboost vs Hone Health for TRT",
+  "subtitle": "The starting plans use different forms of testosterone. Compare the fees separately and confirm the exact product on your prescription.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/providers/compare/reboost-vs-hone-health",
-  "summary": "Reboost costs less in Year 1 ($1,668 vs $2,001 at Hone Health, a $333 difference counting medication, mandatory memberships, and stated lab fees). Reboost bills the blood test apart when you have no recent results, and its page does not state that price. Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-reboost-vs-hone-health-trt-cost-audit.html",
+  "summary": "Reboost (cream) costs from $1,668 in the first year. Hone Health (injections) costs from $2,001 in the first year.",
   "headers": [
     "Clinic",
-    "Starting Monthly Quote",
-    "Membership Fee",
-    "Lab Work",
-    "Year 1 All-In Total",
-    "Trustpilot",
-    "Cancel Terms"
+    "Testosterone form",
+    "First payment",
+    "First payment breakdown",
+    "First year before discounts",
+    "What can change",
+    "Minimum year",
+    "Checked",
+    "Clinic details"
   ],
   "rows": [
     [
       "Reboost",
-      "$139/mo (testosterone)",
-      "Included / $0",
-      "Extra / unstated",
-      "$1,668/yr ($139/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Cream",
+      "unconfirmed",
+      "Kit priced at checkout",
+      "from $1,668",
+      "The estimate covers 12 months of cream at $139 per month. Add the kit price shown at checkout if you need new results. Ask about the cost of quarterly follow-up tests.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/reboost?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ],
     [
       "Hone Health",
-      "$28/mo (testosterone)",
-      "$135/mo separate (Plus plan)",
-      "$45 first test and consult, later labs in the membership",
-      "$2,001/yr ($166.75/mo all-in)",
-      "4.8 (12,583 reviews) / BBB A+",
-      "See clinic terms"
+      "Injections",
+      "from $208",
+      "$28 medicine + $135 membership + $45 initial labs",
+      "from $2,001",
+      "The starting price includes the $28 medicine, a required $135 Plus membership and $45 for the initial test and consultation. Higher doses can cost more.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/hone-health?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ]
-  ],
-  "notes": [
-    "Reboost lab model: \"Treatment needs recent blood test results.\"; \"I have recent blood test results\" / \"I need a blood test\"; \"Eligible at-home TRT and TRT follow-up laboratory testing is available nationwide through our laboratory partner.\"; \"Plan price, including medication if prescribed.\"",
-    "Hone Health lab model: \"Initial Blood Test $45\", then \"Activate Your Membership $135/month\"; \"Follow-up labs and consults are included in the monthly membership\". Its TRT page names a $25 Basic plan; its help center says Basic \"does not include: Hormone replacement therapy\". Premium is $155 a month with a $65 first test, and the only plan sold in New York and New Jersey.",
-    "2027 DEA telemedicine status: Reboost (no post-rule statement found on site as of 2026-12-12); Hone Health (no post-rule statement found on site as of 2026-12-12).",
-    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "Reboost vs Hone Health live interactive comparison",
-      "url": "https://trtcompare.co/providers/compare/reboost-vs-hone-health"
-    },
-    {
-      "label": "Reboost 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/reboost"
-    },
-    {
-      "label": "Hone Health 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/hone-health"
-    },
-    {
-      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    },
-    {
-      "label": "2027 Online TRT Hidden Fees Audit",
-      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
-    }
-  ],
-  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001."
+  ]
 }

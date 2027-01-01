@@ -1,66 +1,43 @@
 {
-  "title": "Healthspan vs Hone Health (2027): Membership Fees, Enclomiphene & Trustpilot Review Audit",
-  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of Healthspan and Hone Health from live US clinic pages.",
-  "published": "2026-12-14",
+  "title": "Healthspan vs Hone Health for TRT",
+  "subtitle": "Compare the first payment and a year of testosterone injections. A price marked “from” can rise with the dose or extra tests.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/providers/compare/healthspan-vs-hone-health",
-  "summary": "Hone Health costs less in Year 1 ($2,001 vs $2,209 at Healthspan, a $208 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-healthspan-vs-hone-health-trt-cost-audit.html",
+  "summary": "Healthspan (injections) costs $1,908 in the first year. Hone Health (injections) costs from $2,001 in the first year.",
   "headers": [
     "Clinic",
-    "Starting Monthly Quote",
-    "Membership Fee",
-    "Lab Work",
-    "Year 1 All-In Total",
-    "Trustpilot",
-    "Cancel Terms"
+    "Testosterone form",
+    "First payment",
+    "First payment breakdown",
+    "First year before discounts",
+    "What can change",
+    "Minimum year",
+    "Checked",
+    "Clinic details"
   ],
   "rows": [
     [
       "Healthspan",
-      "$159/mo (enclomiphene)",
-      "$99/mo separate",
-      "Included",
-      "$2,209/yr ($184.07/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Injections",
+      "$477",
+      "$477 plan + no extra intake lab charge",
+      "$1,908",
+      "The clinic charges $477 for a three-month supply, four times over a year. The plan includes labs.",
+      "no",
+      "2026-12-31",
+      "https://trtcompare.co/providers/healthspan?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ],
     [
       "Hone Health",
-      "$28/mo (testosterone)",
-      "$135/mo separate (Plus plan)",
-      "$45 first test and consult, later labs in the membership",
-      "$2,001/yr ($166.75/mo all-in)",
-      "4.8 (12,583 reviews) / BBB A+",
-      "See clinic terms"
+      "Injections",
+      "from $208",
+      "$28 medicine + $135 membership + $45 initial labs",
+      "from $2,001",
+      "The starting price includes the $28 medicine, a required $135 Plus membership and $45 for the initial test and consultation. Higher doses can cost more.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/hone-health?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ]
-  ],
-  "notes": [
-    "Healthspan lab model: \"Membership covers baseline hormone testing, regular follow-up labs, and clinician-guided dose management\"; \"Complete your baseline hormone panel at one of 2,000+ partner labs to ensure safe, precise prescribing.\"; \"We primarily partner with Quest Diagnostics.\" Its checkout bills the membership at $297 every 3 months or $950 a year.",
-    "Hone Health lab model: \"Initial Blood Test $45\", then \"Activate Your Membership $135/month\"; \"Follow-up labs and consults are included in the monthly membership\". Its TRT page names a $25 Basic plan; its help center says Basic \"does not include: Hormone replacement therapy\". Premium is $155 a month with a $65 first test, and the only plan sold in New York and New Jersey.",
-    "2027 DEA telemedicine status: Healthspan (no post-rule statement found on site as of 2026-12-12); Hone Health (no post-rule statement found on site as of 2026-12-12).",
-    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "Healthspan vs Hone Health live interactive comparison",
-      "url": "https://trtcompare.co/providers/compare/healthspan-vs-hone-health"
-    },
-    {
-      "label": "Healthspan 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/healthspan"
-    },
-    {
-      "label": "Hone Health 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/hone-health"
-    },
-    {
-      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    },
-    {
-      "label": "2027 Online TRT Hidden Fees Audit",
-      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
-    }
-  ],
-  "corrected": "Corrected 24 December 2026: an earlier version undercounted Hone Health's first year, using its $25 Basic membership, which leaves hormone therapy out. With the $135 Plus plan its help center names for men's hormone therapy it is $2,001."
+  ]
 }

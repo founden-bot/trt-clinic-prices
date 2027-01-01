@@ -1,65 +1,43 @@
 {
-  "title": "Reboost vs PeterMD (2027): Testosterone Injections, Labs & 12-Month Cost",
-  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of Reboost and PeterMD from live US clinic pages.",
-  "published": "2026-12-14",
+  "title": "Reboost vs PeterMD for TRT",
+  "subtitle": "The starting plans use different forms of testosterone. Compare the fees separately and confirm the exact product on your prescription.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/providers/compare/reboost-vs-petermd",
-  "summary": "Reboost costs less in Year 1 ($1,668 vs $1,763, a $95 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-reboost-vs-petermd-trt-cost-audit.html",
+  "summary": "Reboost (cream) costs from $1,668 in the first year. PeterMD (injections) costs from $1,763 in the first year.",
   "headers": [
     "Clinic",
-    "Starting Monthly Quote",
-    "Membership Fee",
-    "Lab Work",
-    "Year 1 All-In Total",
-    "Trustpilot",
-    "Cancel Terms"
+    "Testosterone form",
+    "First payment",
+    "First payment breakdown",
+    "First year before discounts",
+    "What can change",
+    "Minimum year",
+    "Checked",
+    "Clinic details"
   ],
   "rows": [
     [
       "Reboost",
-      "$139/mo (testosterone)",
-      "Included / $0",
-      "Extra / unstated",
-      "$1,668/yr ($139/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Cream",
+      "unconfirmed",
+      "Kit priced at checkout",
+      "from $1,668",
+      "The estimate covers 12 months of cream at $139 per month. Add the kit price shown at checkout if you need new results. Ask about the cost of quarterly follow-up tests.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/reboost?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ],
     [
       "PeterMD",
-      "$139/mo (testosterone)",
-      "Included / $0",
-      "Extra ($95 initial)",
-      "$1,763/yr ($146.92/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Injections",
+      "$234",
+      "$139 plan + $95 initial labs",
+      "from $1,763",
+      "The first lab panel costs $95 at the quoted rate. Each follow-up panel at a lab adds $124.50. Confirm the number of panels and the current price before paying.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/petermd?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ]
-  ],
-  "notes": [
-    "Reboost lab model: \"Treatment needs recent blood test results.\"; \"I have recent blood test results\" / \"I need a blood test\"; \"Eligible at-home TRT and TRT follow-up laboratory testing is available nationwide through our laboratory partner.\"; \"Plan price, including medication if prescribed.\"",
-    "PeterMD lab model: \"Membership Included\" in its testosterone plans, which show no separate visit fee; its Base Health Panel is $95 (listed at $190), and its labs page says blood work orders are non-refundable.",
-    "2027 DEA telemedicine status: Reboost (no post-rule statement found on site as of 2026-12-12); PeterMD (no post-rule statement found on site as of 2026-12-12).",
-    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "Reboost vs PeterMD live interactive comparison",
-      "url": "https://trtcompare.co/providers/compare/reboost-vs-petermd"
-    },
-    {
-      "label": "Reboost 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/reboost"
-    },
-    {
-      "label": "PeterMD 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/petermd"
-    },
-    {
-      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    },
-    {
-      "label": "2027 Online TRT Hidden Fees Audit",
-      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
-    }
   ]
 }

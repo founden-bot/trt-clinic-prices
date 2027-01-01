@@ -1,65 +1,43 @@
 {
-  "title": "FEEL30 vs Hims (2027): All-Inclusive TRT vs Care+ Membership First-Year Cost",
-  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of FEEL30 and Hims from live US clinic pages.",
-  "published": "2026-12-14",
+  "title": "FEEL30 vs Hims for TRT",
+  "subtitle": "Compare the first payment and a year of testosterone injections. A price marked “from” can rise with the dose or extra tests.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/providers/compare/feel30-vs-hims",
-  "summary": "Hims costs less in Year 1 ($1,536 vs $1,887, a $351 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-feel30-vs-hims-trt-cost-audit.html",
+  "summary": "FEEL30 (injections) costs $2,487 in the first year. Hims (injections) costs from $1,536 in the first year.",
   "headers": [
     "Clinic",
-    "Starting Monthly Quote",
-    "Membership Fee",
-    "Lab Work",
-    "Year 1 All-In Total",
-    "Trustpilot",
-    "Cancel Terms"
+    "Testosterone form",
+    "First payment",
+    "First payment breakdown",
+    "First year before discounts",
+    "What can change",
+    "Minimum year",
+    "Checked",
+    "Clinic details"
   ],
   "rows": [
     [
       "FEEL30",
-      "$149/mo (testosterone)",
-      "Included / $0",
-      "Included after $99 start",
-      "$1,887/yr ($157.25/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Injections",
+      "$298",
+      "$199 plan + $99 initial labs",
+      "$2,487",
+      "Allow $199 a month for medication and $99 for the first lab test. The initial quote includes one month.",
+      "no",
+      "2026-12-31",
+      "https://trtcompare.co/providers/feel30?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ],
     [
       "Hims",
-      "$49/mo (enclomiphene)",
-      "$49/mo separate",
-      "Included",
-      "$1,536/yr ($128/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Injections",
+      "unconfirmed",
+      "First payment unconfirmed",
+      "from $1,536",
+      "The $79 monthly price also requires Care+ at $49 per month. That brings the monthly minimum to $128 with labs. Confirm how many months you pay for at once.",
+      "yes",
+      "2026-12-28",
+      "https://trtcompare.co/providers/hims?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ]
-  ],
-  "notes": [
-    "FEEL30 lab model: \"initial labs (at-home test kit or concierge nurse visit) are $99, or $49 if you already have labs. After that, medication, doctor visits, ongoing labs and shipping are all included from $149/mo.\"",
-    "Hims lab model: \"An active Care+ plan (auto-renews at $49/month) is required to receive medication\"; Care+ includes two lab tests a year, provider review of results and dose adjustments. Its page does not price the first at-home test.",
-    "2027 DEA telemedicine status: FEEL30 (no post-rule statement found on site as of 2026-12-12); Hims (Thanks to this new rule, qualified clinicians can now prescribe testosterone through telehealth consultations, with clear and...).",
-    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "FEEL30 vs Hims live interactive comparison",
-      "url": "https://trtcompare.co/providers/compare/feel30-vs-hims"
-    },
-    {
-      "label": "FEEL30 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/feel30"
-    },
-    {
-      "label": "Hims 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/hims"
-    },
-    {
-      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    },
-    {
-      "label": "2027 Online TRT Hidden Fees Audit",
-      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
-    }
   ]
 }

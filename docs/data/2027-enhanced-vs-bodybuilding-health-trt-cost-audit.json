@@ -1,65 +1,43 @@
 {
-  "title": "Enhanced vs Bodybuilding Health+ (2027): Testosterone Cypionate, Cream & Enclomiphene First-Year Cost",
-  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of Enhanced and Bodybuilding Health+ from live US clinic pages.",
-  "published": "2026-12-14",
+  "title": "Enhanced vs Bodybuilding Health+ for TRT",
+  "subtitle": "Compare the first payment and a year of testosterone cream. A price marked “from” can rise with the dose or extra tests.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/providers/compare/enhanced-vs-bodybuilding-health",
-  "summary": "Enhanced costs less in Year 1 ($1,188 vs $1,540, a $352 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-enhanced-vs-bodybuilding-health-trt-cost-audit.html",
+  "summary": "Enhanced (cream) costs from $1,188 in the first year. Bodybuilding Health+ (cream) costs from $1,540 in the first year.",
   "headers": [
     "Clinic",
-    "Starting Monthly Quote",
-    "Membership Fee",
-    "Lab Work",
-    "Year 1 All-In Total",
-    "Trustpilot",
-    "Cancel Terms"
+    "Testosterone form",
+    "First payment",
+    "First payment breakdown",
+    "First year before discounts",
+    "What can change",
+    "Minimum year",
+    "Checked",
+    "Clinic details"
   ],
   "rows": [
     [
       "Enhanced",
-      "$99/mo (testosterone)",
-      "Included / $0",
-      "Included",
-      "$1,188/yr ($99/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Cream",
+      "unconfirmed",
+      "First payment unconfirmed",
+      "from $1,188",
+      "The advertised price starts at $99 a month. The clinic mentions a separate lab and consultation fee. Get that amount and the payment schedule before comparing it with an inclusive plan.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/enhanced?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ],
     [
       "Bodybuilding Health+",
-      "$79/mo (enclomiphene)",
-      "Included / $0",
-      "Extra ($100 initial)",
-      "$1,540/yr ($128.33/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "Cream",
+      "$220",
+      "$120 plan + $100 initial labs",
+      "from $1,540",
+      "The first partner lab test adds $100. Home collection would cost $179 instead. The clinic charges $89 per repeat test at a lab. The number of repeats can vary.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/bodybuilding-health?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ]
-  ],
-  "notes": [
-    "Enhanced lab model: \"comprehensive blood work, physician consultation, a personalized treatment plan, ongoing monitoring with adjustments, U.S.-compounded medication, and free priority shipping\" (its TRT offer page); \"If a clinician decides not to prescribe after your labs or consultation, you won't be charged for the medication, or it will be refunded, but the lab and consultation fee is non-refundable\" (its FAQ).",
-    "Bodybuilding Health+ lab model: \"Your initial lab panel is $100 at a partner lab, or $179 at home.\"; \"Follow-up lab panels are $89 at a partner lab, or $159 at home.\"; \"Eleven tests: total and free testosterone, SHBG, estradiol, LH, FSH, prolactin, PSA, a complete blood count (CBC, which includes hematocrit), a comprehensive metabolic panel (CMP, which includes the liver enzymes ALT and AST), and vitamin D3.\"",
-    "2027 DEA telemedicine status: Enhanced (no post-rule statement found on site as of 2026-12-12); Bodybuilding Health+ (no post-rule statement found on site as of 2026-12-12).",
-    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "Enhanced vs Bodybuilding Health+ live interactive comparison",
-      "url": "https://trtcompare.co/providers/compare/enhanced-vs-bodybuilding-health"
-    },
-    {
-      "label": "Enhanced 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/enhanced"
-    },
-    {
-      "label": "Bodybuilding Health+ 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/bodybuilding-health"
-    },
-    {
-      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    },
-    {
-      "label": "2027 Online TRT Hidden Fees Audit",
-      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
-    }
   ]
 }
