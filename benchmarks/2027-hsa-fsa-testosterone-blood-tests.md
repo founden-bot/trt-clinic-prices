@@ -22,11 +22,6 @@ Audited on **December 26, 2026** from each seller's live checkout, FAQ, and prod
 | **Everlywell** | At-Home Morning Finger-Prick Total Testosterone Kit | Takes HSA & FSA cards | $69.00 | Direct ($69.00) | NY |
 | **Vitals Vault** | Essential Hormone Panel, Quest Diagnostics | Takes HSA & FSA cards + itemized receipt | $99.00 | Direct ($99.00) | NY, NJ, HI, RI |
 
-## Next Step After Bloodwork: Bring Your Own Labs to an Online TRT Clinic
-- [35 US Online TRT Clinics Accepting Outside Quest/Labcorp Labs](https://trtcompare.co/prices/bring-your-own-labs?utm_source=github&utm_medium=benchmark&utm_campaign=bloodwork-hsa-2027)
-- [51 US Online TRT & Enclomiphene Clinics Accepting HSA/FSA Cards](https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=benchmark&utm_campaign=bloodwork-hsa-2027) — featuring verified 2027 reader offers including **Reboost** (`TRTCOMPARE` for $50 off first US order), [BiltRx (current offer and eligibility)](https://trtcompare.co/providers/biltrx/promo-code?utm_source=github&utm_medium=benchmark&utm_campaign=jan27-costs), **Forva Health** ($25 off first treatment payment via link), **Gala Health**, and **Strut Health**.
-- [Free Bloodwork Checker Tool](https://trtcompare.co/bloodwork?utm_source=github&utm_medium=benchmark&utm_campaign=bloodwork-hsa-2027)
+[Compare the full list from your clinician without uploading your results](https://trtcompare.co/trt-monitoring-labs/price-my-tests?utm_source=github_pages&utm_medium=lab_bills&utm_campaign=repeat_labs). Confirm eligibility and service dates with your plan.
 
-*Data files in this directory: `2027-hsa-fsa-testosterone-blood-tests.csv` and `2027-hsa-fsa-testosterone-blood-tests.json` (CC BY 4.0).*
-
-*Some of the links are from our partners. We might earn a commission if you click one.*
+Some of the links are from our partners. We might earn a commission if you click one.

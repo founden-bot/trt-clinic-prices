@@ -1,18 +1,3 @@
-metric,gala,biltrx,checked_on,canonical_url
-Headline Starting Price,$149/mo,$65/mo + $80 consult and shipping an order,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-All-In Year-1 Cash Cost,"$1,838","$1,230",2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Prepaid Year-1 Option,"$1,597",None / monthly,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Annual Medication Cost,"$1,788",$780,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Annual Membership Fee,$0,$0,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Year-1 Bloodwork / Labs,$50,$130,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Other Year-1 Fees,$0,$320,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Published States Served,all but 15 states,all 50 states,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Trustpilot Score / Count,"4.6 (4,297 reviews)",Not audited / N/A,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-Cancellation Terms,support: You may cancel your Subscription Service at any time for any...,Check clinic terms,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-HSA / FSA Acceptance,Check at checkout,Check at checkout,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-SKU: Gala (Enclomiphene),$149/mo (capsule),-,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-SKU: Gala (Testosterone),$149/mo (topical),-,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-SKU: Gala (Testosterone),$149/mo (injection),-,2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-SKU: BiltRx (Enclomiphene),-,$65/mo + $80 consult and shipping an order (capsule),2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-SKU: BiltRx (Testosterone),-,$97.33/mo + $80 consult and shipping an order (topical),2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
-SKU: BiltRx (Testosterone),-,$65/mo + $80 consult and shipping an order (injection),2026-12-13,https://trtcompare.co/compare/gala-vs-biltrx
+Clinic,First payment,First payment breakdown,First year before discounts,What can change,Minimum year,Checked,Clinic details
+BiltRx,from $405,$195 plan + $80 fees + $130 initial labs,"from $1,230","The $50 consultation and $30 shipping repeat on each three-month order. Allow another $110 per renewal lab visit. Two visits would bring the year to $1,450. The $50 consultation is nonrefundable.",yes,2026-12-31,https://trtcompare.co/providers/biltrx?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs
+Gala,$497,$447 plan + $50 initial labs,"$1,838","The $149 monthly price is billed for three months at once. Four $447 payments and the $50 initial test make $1,838.",no,2026-12-28,https://trtcompare.co/providers/gala?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs

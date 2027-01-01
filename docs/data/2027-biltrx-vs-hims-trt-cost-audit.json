@@ -1,65 +1,40 @@
 {
-  "title": "BiltRx vs Hims (2027): Prepaid Quarterly TRT vs Care+ Membership Cost",
-  "subtitle": "Side-by-side 2027 cash cost, mandatory membership, lab fee, and cancellation audit of BiltRx and Hims from live US clinic pages.",
-  "published": "2026-12-14",
+  "title": "BiltRx vs Hims for testosterone injections",
+  "subtitle": "What you pay for your first order, which fees come back and why the annual price can change.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/providers/compare/biltrx-vs-hims",
-  "summary": "BiltRx costs less in Year 1 ($1,230 vs $1,536, a $306 difference counting medication, mandatory memberships, and stated lab fees). Every figure below is quoted directly from each clinic's own US website (checked through December 2026).",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-biltrx-vs-hims-trt-cost-audit.html",
+  "summary": "BiltRx starts at $405 with initial labs and at least $1,230 over the first year. Renewal lab frequency is unconfirmed.",
   "headers": [
     "Clinic",
-    "Starting Monthly Quote",
-    "Membership Fee",
-    "Lab Work",
-    "Year 1 All-In Total",
-    "Trustpilot",
-    "Cancel Terms"
+    "First payment",
+    "First payment breakdown",
+    "First year before discounts",
+    "What can change",
+    "Minimum year",
+    "Checked",
+    "Clinic details"
   ],
   "rows": [
     [
       "BiltRx",
-      "$65/mo (testosterone)",
-      "Included / $0",
-      "Extra ($130 initial)",
-      "$1,230/yr ($102.50/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "from $405",
+      "$195 plan + $80 fees + $130 initial labs",
+      "from $1,230",
+      "The $50 consultation and $30 shipping repeat on each three-month order. Allow another $110 per renewal lab visit. Two visits would bring the year to $1,450. The $50 consultation is nonrefundable.",
+      "yes",
+      "2026-12-31",
+      "https://trtcompare.co/providers/biltrx?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ],
     [
       "Hims",
-      "$49/mo (enclomiphene)",
-      "$49/mo separate",
-      "Included",
-      "$1,536/yr ($128/mo all-in)",
-      "Under 10 reviews / BBB",
-      "See clinic terms"
+      "unconfirmed",
+      "First payment unconfirmed",
+      "from $1,536",
+      "A $79 monthly quote requires the $49 monthly Care+ plan. That makes at least $128 per month. Confirm the plan length and the amount charged up front.",
+      "yes",
+      "2026-12-28",
+      "https://trtcompare.co/providers/hims?utm_source=github_pages&utm_medium=price_audit&utm_campaign=clinic-pairs"
     ]
-  ],
-  "notes": [
-    "BiltRx lab model: \"One time | Initial labs and consult (lab visit or at-home kit) | $130 / $145\"; \"One time | Renewal labs and consult (lab visit or at-home kit) | $110 / $133\"; \"Plus a $50 consult fee and $30 shipping per order. Labs are billed separately.\"; \"Treatment starts with bloodwork and is adjusted based on your results.\"",
-    "Hims lab model: \"An active Care+ plan (auto-renews at $49/month) is required to receive medication\"; Care+ includes two lab tests a year, provider review of results and dose adjustments. Its page does not price the first at-home test.",
-    "2027 DEA telemedicine status: BiltRx (no post-rule statement found on site as of 2026-12-12); Hims (Thanks to this new rule, qualified clinicians can now prescribe testosterone through telehealth consultations, with clear and...).",
-    "Reader discount codes live on TRTcompare.co: TRTCOMPARE (13% off first order at T-TIME) and RICHARD436 (15% off Quest/Labcorp panels at Private MD Labs outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "BiltRx vs Hims live interactive comparison",
-      "url": "https://trtcompare.co/providers/compare/biltrx-vs-hims"
-    },
-    {
-      "label": "BiltRx 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/biltrx"
-    },
-    {
-      "label": "Hims 2027 TRT pricing & terms",
-      "url": "https://trtcompare.co/providers/hims"
-    },
-    {
-      "label": "All 57 US online TRT clinics ranked by Year 1 cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    },
-    {
-      "label": "2027 Online TRT Hidden Fees Audit",
-      "url": "https://trtcompare.co/blog/online-trt-hidden-fees-2027-membership-labs-consult-breakdown"
-    }
   ]
 }

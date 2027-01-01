@@ -1,24 +1,57 @@
 {
-  "dataset": "TRTcompare.co Verified 2027 US Online TRT, Enclomiphene & Bloodwork Discount Codes",
+  "dataset": "US clinic and blood test offers",
   "license": "CC BY 4.0",
   "source_url": "https://trtcompare.co/codes",
-  "generated_at": "2026-12-09T04:00:00.000Z",
+  "generated_at": "2027-01-01T05:52:35.144793+00:00",
   "disclosure": "Some of the links are from our partners. We might earn a commission if you click one.",
   "lab_codes": [
     {
       "provider": "Private MD Labs",
       "code": "RICHARD436",
-      "discount": "15% off every Quest or Labcorp panel",
-      "product": "Quest & Labcorp Testosterone Blood Panels (Total, Free & Bioavailable LC/MS-MS)",
-      "regular_price_usd": 69,
+      "product": "Total testosterone (male, IA)",
+      "discount": "15% off list price",
+      "regular_price_usd": 69.0,
       "discounted_price_usd": 58.65,
+      "conditions": "Blood draw at Quest or Labcorp",
       "restricted_states": [
         "NY",
         "NJ",
         "RI"
       ],
-      "verified_on": "2026-12-04",
-      "page_url": "https://trtcompare.co/codes"
+      "verified_on": "2026-12-30",
+      "page_url": "https://trtcompare.co/testosterone-test-online?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
+    },
+    {
+      "provider": "Ulta Lab Tests",
+      "code": "TRTCOMPARE20",
+      "product": "Testosterone, Free (Dialysis) & Total (MS)",
+      "discount": "20% off the test, on every order",
+      "regular_price_usd": 67.9,
+      "discounted_price_usd": 56.91,
+      "conditions": "Standard $12.95 Quest draw included and excluded from discount. Fees vary by location.",
+      "restricted_states": [
+        "NY",
+        "NJ",
+        "RI"
+      ],
+      "verified_on": "2026-12-30",
+      "page_url": "https://trtcompare.co/testosterone-test-online?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
+    },
+    {
+      "provider": "CalaDX",
+      "code": "TRTCOMPARE",
+      "product": "Testosterone, total and free (LC/MS)",
+      "discount": "10% off every order",
+      "regular_price_usd": 29.0,
+      "discounted_price_usd": 26.1,
+      "conditions": "Blood draw at Quest Diagnostics ($0 draw fee)",
+      "restricted_states": [
+        "HI",
+        "RI",
+        "PR"
+      ],
+      "verified_on": "2026-12-30",
+      "page_url": "https://trtcompare.co/testosterone-test-online?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
     }
   ],
   "clinic_codes": [
@@ -26,61 +59,51 @@
       "clinic": "T·TIME",
       "slug": "t-time",
       "code": "TRTCOMPARE",
-      "type": "Verified reader code",
-      "offer": "13% off a first order with code TRTCOMPARE",
+      "type": "Clinic offer",
+      "offer": "13% off a first purchase",
       "ends_on": null,
       "verified_on": "2026-12-07",
-      "page_url": "https://trtcompare.co/providers/t-time/promo-code"
+      "page_url": "https://trtcompare.co/providers/t-time/promo-code?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
     },
     {
       "clinic": "Elevated Health",
       "slug": "elevated-health",
       "code": "LABS20",
-      "type": "First-order code",
-      "offer": "20% off month 1 ($135.20) with code LABS20 if uploading recent labs",
+      "type": "Clinic offer",
+      "offer": "Eligible patients get 20% off with LABS20 applied automatically at checkout.",
       "ends_on": null,
-      "verified_on": "2026-12-04",
-      "page_url": "https://trtcompare.co/providers/elevated-health/promo-code"
+      "verified_on": "2026-12-30",
+      "page_url": "https://trtcompare.co/providers/elevated-health/promo-code?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
     },
     {
-      "clinic": "TRT Nation",
-      "slug": "trt-nation",
-      "code": "GIFT20",
-      "type": "Seasonal sale",
-      "offer": "20% off a first order with code GIFT20, to Dec 11",
-      "ends_on": "2026-12-11",
-      "verified_on": "2026-12-08",
-      "page_url": "https://trtcompare.co/providers/trt-nation/promo-code"
+      "clinic": "Forva Health",
+      "slug": "forva-health",
+      "code": null,
+      "type": "Check current terms",
+      "offer": "See the dated offer on the clinic page.",
+      "ends_on": "2027-02-28",
+      "verified_on": "2026-12-22",
+      "page_url": "https://trtcompare.co/providers/forva-health/promo-code?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
     },
     {
-      "clinic": "ARSYNL Rx",
-      "slug": "arsynl-rx",
-      "code": "bestme100",
-      "type": "First-order code",
-      "offer": "$100 off a first order with code bestme100",
-      "ends_on": null,
-      "verified_on": "2026-12-03",
-      "page_url": "https://trtcompare.co/providers/arsynl-rx/promo-code"
+      "clinic": "Reboost",
+      "slug": "reboost",
+      "code": null,
+      "type": "Check current terms",
+      "offer": "See the dated offer on the clinic page.",
+      "ends_on": "2028-04-01",
+      "verified_on": "2026-12-17",
+      "page_url": "https://trtcompare.co/providers/reboost/promo-code?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
     },
     {
-      "clinic": "Blokes",
-      "slug": "blokes",
-      "code": "LABS65",
-      "type": "First-order code",
-      "offer": "65% off a first lab panel with code LABS65",
-      "ends_on": null,
-      "verified_on": "2026-12-03",
-      "page_url": "https://trtcompare.co/providers/blokes/promo-code"
-    },
-    {
-      "clinic": "Tuyo Health",
-      "slug": "tuyo-health",
-      "code": "TRT99",
-      "type": "First-order code",
-      "offer": "labs and first doctor visit $99 (from $170) with code TRT99",
-      "ends_on": null,
-      "verified_on": "2026-12-02",
-      "page_url": "https://trtcompare.co/providers/tuyo-health/promo-code"
+      "clinic": "BiltRx",
+      "slug": "biltrx",
+      "code": null,
+      "type": "Check current terms",
+      "offer": "See the dated offer on the clinic page.",
+      "ends_on": "2027-02-28",
+      "verified_on": "2026-12-26",
+      "page_url": "https://trtcompare.co/providers/biltrx/promo-code?utm_source=github_pages&utm_medium=discount_data&utm_campaign=reader-code"
     }
   ]
 }

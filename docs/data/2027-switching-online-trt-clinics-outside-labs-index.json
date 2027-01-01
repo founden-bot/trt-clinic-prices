@@ -1,154 +1,736 @@
 {
-  "title": "Switching Online TRT Clinics in 2027: 17+ US Clinics Accepting Recent Outside Labs",
-  "subtitle": "Which US online TRT clinics let transferring patients upload recent Quest or Labcorp bloodwork instead of paying for duplicate baseline panels.",
-  "published": "2026-12-14",
+  "title": "Will another clinic accept your lab report?",
+  "subtitle": "36 US clinics say they may review outside results. Whether your bill changes depends on the plan, the date and the tests on your report.",
+  "published": "2027-01-01",
   "license": "CC BY 4.0",
-  "canonicalUrl": "https://trtcompare.co/switch",
-  "summary": "Audited across 57 US online TRT clinics: 17 clinics publish terms allowing patients to upload recent outside lab panels (typically within 90 to 180 days), saving $49 to $199 on starter bloodwork when transferring an existing protocol.",
+  "canonicalUrl": "https://founden-bot.github.io/trt-clinic-prices/studies/2027-switching-online-trt-clinics-outside-labs-index.html",
+  "summary": "31 to 90 day report, estimates before discounts. A clinic must confirm acceptance.",
   "headers": [
     "Clinic",
-    "Lab Model",
-    "Initial Lab Fee",
-    "Own-Labs Policy",
-    "Year 1 All-In"
+    "Treatment",
+    "Outside lab policy for a 31 to 90 day report",
+    "Report changes estimate if accepted",
+    "Start if accepted",
+    "Annual estimate before codes",
+    "Assumptions",
+    "Unknown costs",
+    "Source"
   ],
   "rows": [
     [
-      "ARSYNL Rx",
-      "included",
-      "Not stated; it sells an at-home panel at $149",
-      "If you've had labs in the last 6 months, we may be able to use them.",
-      "$2,028"
-    ],
-    [
-      "AlphaMD",
-      "extra",
-      "$0",
-      "Recent outside labs can be reviewed by a provider at intake; transfer and TRT patients still complete AlphaMD's mandatory $88...",
-      "$1,685"
-    ],
-    [
-      "Atlas HRT",
-      "extra",
-      "$199",
-      "Recent labs of your own replace its $199 panel.",
-      "$1,353"
-    ],
-    [
-      "FEEL30",
-      "included",
-      "$99",
-      "$49 instead of $99 with labs of your own.",
-      "$1,887"
-    ],
-    [
       "Heva Health",
-      "included",
-      "Not stated",
-      "Qualifying lab results from the past six months may be accepted.",
-      "$1,428"
-    ],
-    [
-      "PeterMD",
-      "extra",
-      "$95",
-      "Have labs from the past 6 months? Upload them, and your provider will decide whether new labs are needed.",
-      "$1,763"
-    ],
-    [
-      "Precision Telemed",
-      "included",
-      "Not stated",
-      "$149.99 a month instead of $199.99 with a full lab panel of your own from the last 6 months.",
-      "$2,400"
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "$119",
+      "$1,428",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/heva-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
       "TRT Kingdom",
-      "extra",
-      "$100",
-      "Upload qualifying labs from the last 6 to 9 months (total testosterone, hemoglobin, hematocrit, and PSA if 45+) at no charge, or...",
-      "$1,536"
+      "Testosterone injections",
+      "May review a report up to 9 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$346.50",
+      "$1,436",
+      "If accepted, your report replaces its $100 first test. The clinic charges $149 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/trt-kingdom?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
       "TRT Nation",
-      "extra",
-      "$129",
-      "Upload qualifying outside labs free (no older than 6 months per checkout; typically within 120 days per FAQ; requires Total T...",
-      "$1,458"
+      "Testosterone injections",
+      "May review a report up to 6 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "unconfirmed",
+      "$1,457.88",
+      "If accepted, your report replaces its $129 first test. The clinic charges $258 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/trt-nation?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
       "Yes Clinic",
-      "not-stated",
-      "Not stated",
-      "Upload bloodwork from the last 6 months, or the provider arranges it.",
-      "$1,320"
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "unconfirmed",
+      "$1,573.13",
+      "Its page does not price the first test. A report you order yourself is counted at $85.71. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/yes-clinic?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "AlphaMD",
+      "Testosterone injections",
+      "May review a recent report.",
+      "no",
+      "$178",
+      "$1,597",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/alphamd?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "$99 TRT Club",
+      "Testosterone injections",
+      "May review a report up to 3 months old.",
+      "yes",
+      "$250",
+      "$1,599",
+      "If accepted, your report replaces its $99 first test. The clinic charges $99 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/99-trt-club?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "TestDepot",
+      "Testosterone injections",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$278",
+      "$1,668",
+      "If accepted, your report replaces its $119 first test. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/testdepot?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Wittmer Rejuvenation Clinic",
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "$414.97",
+      "$1,712.64",
+      "It may review your report. No lab discount counted. Its $297 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/wittmer-rejuvenation-clinic?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "RespondWell",
+      "Testosterone injections",
+      "Too old for it: it takes results up to 30 days.",
+      "no",
+      "$467",
+      "$1,718",
+      "It takes reports up to 30 days, so yours is too old there. Its $50 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/respondwell?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Superior Genetix",
+      "Testosterone injections",
+      "Too old for it: it takes results up to 30 days.",
+      "no",
+      "$550",
+      "$1,753.57",
+      "It takes reports up to 30 days, so yours is too old there. Its own tests, $250 in the year, are counted.",
+      "",
+      "https://trtcompare.co/providers/superior-genetix?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Healthy Living Clinic",
+      "Testosterone injections",
+      "May review a recent report.",
+      "no",
+      "$149",
+      "$1,788",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/healthy-living-clinic?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Precision Telemed",
+      "Testosterone injections",
+      "May review a report up to 6 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$149.99",
+      "$1,799.88",
+      "With an accepted report the plan costs $149.99 a month. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/precision-telemed?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
       "Gala",
-      "included",
-      "$50",
-      "If you already have recent results, you can upload them, and your provider decides what is needed.",
-      "$1,838"
+      "Testosterone injections",
+      "May review a recent report.",
+      "no",
+      "$497",
+      "$1,838",
+      "It may review your report. No lab discount counted. Its $50 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/gala?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
       "VevaMD",
-      "included",
-      "Not stated",
-      "You can also upload your own recent panel.",
-      "$1,887"
+      "Testosterone injections",
+      "May review a recent report.",
+      "no",
+      "$248",
+      "$1,887",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/vevamd?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
-      "Nu Image Medical",
-      "extra",
-      "$129",
-      "Upload a lab report from the last 90 days that includes Total Testosterone and Free Testosterone.",
-      "$2,397"
+      "Healthspan",
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "$477",
+      "$1,908",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/healthspan?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "FYRE Body",
+      "Testosterone injections",
+      "May review a recent report.",
+      "yes",
+      "$290",
+      "$1,911.42",
+      "If accepted, your report replaces the first test. The clinic does not quote a fixed price for that test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/fyre-body?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Freedom RX",
+      "Testosterone injections",
+      "May review a report up to 12 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$149",
+      "$1,959.42",
+      "If accepted, your report replaces its $109 first test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/freedom-rx?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "PeterMD",
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "$234",
+      "$2,012",
+      "It may review your report. No lab discount counted. Its $95 first test is counted. Two follow-up tests at its $124.50 each are counted.",
+      "",
+      "https://trtcompare.co/providers/petermd?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
       "Elevated Health",
-      "included",
-      "$0",
-      "If you already have recent testosterone lab results, upload them at checkout for 20% off your first month ($135.20) with code...",
-      "$2,028"
+      "Testosterone injections",
+      "May review a recent report.",
+      "no",
+      "$169",
+      "$2,028",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/elevated-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
-      "HormonesForMe",
-      "extra",
-      "Not stated",
-      "Labs are optional and you choose your own lab source.",
-      "$939.96"
+      "LaSara Medical Group",
+      "Testosterone injections",
+      "May review a report up to 6 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$169",
+      "$2,028",
+      "If accepted, your report replaces its $69 first test. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/lasara?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
-      "T·TIME",
-      "extra",
-      "$49",
-      "Upload your own labs. Free. Already have lab results? If your results include these biomarkers, upload them during intake. No...",
-      "See page"
+      "ARSYNL Rx",
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "unconfirmed",
+      "$2,113.71",
+      "Its page does not price the first test. A report you order yourself is counted at $85.71. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/arsynl-rx?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "IonMD",
+      "Testosterone injections",
+      "May review a report up to 4 months old.",
+      "no",
+      "$225.80",
+      "$2,204.85",
+      "It may review your report. No lab discount counted. Its $61.47 first test is counted. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/ionmd?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "HealSend",
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "$199",
+      "$2,388",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/healsend?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Nu Image Medical",
+      "Testosterone injections",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$567",
+      "$2,397",
+      "If accepted, your report replaces its $129 first test. The clinic charges $129 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/nu-image-medical?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "FEEL30",
+      "Testosterone injections",
+      "May review a recent report.",
+      "yes",
+      "$248",
+      "$2,437",
+      "An accepted report lowers the intake fee from $99 to $49. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/feel30?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Maximus",
+      "Testosterone injections",
+      "May review a report up to 6 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$199.99",
+      "$2,599.86",
+      "If accepted, your report replaces its $99.99 first test. The clinic charges $200 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/maximus?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Forva Health",
+      "Testosterone injections",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$537",
+      "$2,743",
+      "If accepted, your report replaces its $79 first test. The clinic charges $237 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/forva-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "UVG Health",
+      "Testosterone injections",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$597",
+      "$2,748",
+      "If accepted, your report replaces its $120 first test. The clinic charges $360 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/uvg-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Steel City HRT & Weight Loss",
+      "Testosterone injections",
+      "May review a report up to 3 months old.",
+      "no",
+      "$279",
+      "$2,772",
+      "It may review your report. No lab discount counted. Its own tests, $252 in the year, are counted.",
+      "",
+      "https://trtcompare.co/providers/steel-city-hrt?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Atlas HRT",
+      "Testosterone injections",
+      "May review a recent report.",
+      "yes",
+      "unconfirmed",
+      "from $1,325.42",
+      "If accepted, your report replaces its $199 first test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/atlas-hrt?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Vita Bella Health",
+      "Testosterone injections",
+      "May review a report up to 6 months old.",
+      "no",
+      "from $317",
+      "from $1,907.42",
+      "It may review your report. No lab discount counted. Its $89 first test is counted. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "shipping",
+      "https://trtcompare.co/providers/vita-bella?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Hone Health",
+      "Testosterone injections",
+      "May review a report up to 3 months old. You still pay for the clinic’s test. Confirm that your report meets the clinic’s full requirements.",
+      "no",
+      "from $208",
+      "from $2,001",
+      "It may review your report. No lab discount counted. Its $45 first test is counted. Follow-up tests are in the price.",
+      "extra vials for higher doses",
+      "https://trtcompare.co/providers/hone-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ],
     [
       "Reboost",
-      "not-stated",
-      "Not stated on its pages; recent results of your own are accepted",
-      "I have recent blood test results",
-      "$1,668"
+      "Testosterone injections",
+      "May review a report up to 4 months old.",
+      "yes",
+      "from $179",
+      "from $2,405.13",
+      "If accepted, your report replaces the first test. The clinic does not quote a fixed price for that test. Its page does not price follow-up tests: three you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/reboost?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Affinity Whole Health",
+      "Testosterone injections",
+      "May review a recent report.",
+      "no",
+      "unconfirmed",
+      "from $3,087",
+      "It may review your report. No lab discount counted. Its $99 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/affinity-whole-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Heva Health",
+      "Testosterone cream or gel",
+      "May review a report up to 6 months old.",
+      "no",
+      "$119",
+      "$1,428",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/heva-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "RespondWell",
+      "Testosterone cream or gel",
+      "Too old for it: it takes results up to 30 days.",
+      "no",
+      "$467",
+      "$1,718",
+      "It takes reports up to 30 days, so yours is too old there. Its $50 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/respondwell?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Gala",
+      "Testosterone cream or gel",
+      "May review a recent report.",
+      "no",
+      "$497",
+      "$1,838",
+      "It may review your report. No lab discount counted. Its $50 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/gala?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "LaSara Medical Group",
+      "Testosterone cream or gel",
+      "May review a report up to 6 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$169",
+      "$2,028",
+      "If accepted, your report replaces its $69 first test. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/lasara?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Healthspan",
+      "Testosterone cream or gel",
+      "May review a report up to 6 months old.",
+      "no",
+      "$552.20",
+      "$2,208.80",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/healthspan?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Maximus",
+      "Testosterone cream or gel",
+      "May review a report up to 6 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$179.99",
+      "$2,359.86",
+      "If accepted, your report replaces its $99.99 first test. The clinic charges $200 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/maximus?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Nu Image Medical",
+      "Testosterone cream or gel",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$567",
+      "$2,397",
+      "If accepted, your report replaces its $129 first test. The clinic charges $129 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/nu-image-medical?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Forva Health",
+      "Testosterone cream or gel",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$477",
+      "$2,622",
+      "If accepted, your report replaces its $79 first test. The clinic charges $237 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/forva-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Steel City HRT & Weight Loss",
+      "Testosterone cream or gel",
+      "May review a report up to 3 months old.",
+      "no",
+      "$279",
+      "$2,772",
+      "It may review your report. No lab discount counted. Its own tests, $252 in the year, are counted.",
+      "",
+      "https://trtcompare.co/providers/steel-city-hrt?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "ARSYNL Rx",
+      "Testosterone cream or gel",
+      "May review a report up to 6 months old.",
+      "no",
+      "unconfirmed",
+      "$2,953.71",
+      "Its page does not price the first test. A report you order yourself is counted at $85.71. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/arsynl-rx?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Reboost",
+      "Testosterone cream or gel",
+      "May review a report up to 4 months old.",
+      "yes",
+      "from $139",
+      "from $1,925.13",
+      "If accepted, your report replaces the first test. The clinic does not quote a fixed price for that test. Its page does not price follow-up tests: three you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/reboost?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Hone Health",
+      "Testosterone cream or gel",
+      "May review a report up to 3 months old. You still pay for the clinic’s test. Confirm that your report meets the clinic’s full requirements.",
+      "no",
+      "from $240",
+      "from $2,385",
+      "It may review your report. No lab discount counted. Its $45 first test is counted. Follow-up tests are in the price.",
+      "extra vials for higher doses",
+      "https://trtcompare.co/providers/hone-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "T·TIME",
+      "Enclomiphene",
+      "May review a recent report. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$207",
+      "$1,206.42",
+      "If accepted, your report replaces its $49 first test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/t-time?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Heva Health",
+      "Enclomiphene",
+      "May review a report up to 6 months old.",
+      "no",
+      "$119",
+      "$1,428",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/heva-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Atlas HRT",
+      "Enclomiphene",
+      "May review a recent report.",
+      "yes",
+      "$105",
+      "$1,431.42",
+      "If accepted, your report replaces its $179 first test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/atlas-hrt?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Affinity Whole Health",
+      "Enclomiphene",
+      "May review a recent report.",
+      "no",
+      "unconfirmed",
+      "$1,458.42",
+      "It may review your report. No lab discount counted. Its $99 first test is counted. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/affinity-whole-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Yes Clinic",
+      "Enclomiphene",
+      "May review a recent report.",
+      "yes",
+      "$369",
+      "$1,647.42",
+      "If accepted, your report replaces its $129 first test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/yes-clinic?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "RespondWell",
+      "Enclomiphene",
+      "Too old for it: it takes results up to 30 days.",
+      "no",
+      "$467",
+      "$1,718",
+      "It takes reports up to 30 days, so yours is too old there. Its $50 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/respondwell?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "FYRE Body",
+      "Enclomiphene",
+      "May review a recent report.",
+      "yes",
+      "$135",
+      "$1,791.42",
+      "If accepted, your report replaces the first test. The clinic does not quote a fixed price for that test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/fyre-body?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Gala",
+      "Enclomiphene",
+      "May review a recent report.",
+      "no",
+      "$497",
+      "$1,838",
+      "It may review your report. No lab discount counted. Its $50 first test is counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/gala?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Forva Health",
+      "Enclomiphene",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$327",
+      "$1,872",
+      "If accepted, your report replaces its $79 first test. The clinic charges $237 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/forva-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "VevaMD",
+      "Enclomiphene",
+      "May review a recent report.",
+      "no",
+      "$248",
+      "$1,887",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/vevamd?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Healthspan",
+      "Enclomiphene",
+      "May review a report up to 6 months old.",
+      "no",
+      "$477",
+      "$1,908",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/healthspan?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "AlphaMD",
+      "Enclomiphene",
+      "May review a recent report.",
+      "no",
+      "unconfirmed",
+      "$1,957",
+      "It may review your report. No lab discount counted. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/alphamd?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Maximus",
+      "Enclomiphene",
+      "May review a report up to 6 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$179.99",
+      "$2,359.86",
+      "If accepted, your report replaces its $99.99 first test. The clinic charges $200 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/maximus?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "TestDepot",
+      "Enclomiphene",
+      "May review a report up to 3 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "$398",
+      "$2,388",
+      "If accepted, your report replaces its $119 first test. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/testdepot?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "FEEL30",
+      "Enclomiphene",
+      "May review a recent report.",
+      "yes",
+      "$248",
+      "$2,437",
+      "An accepted report lowers the intake fee from $99 to $49. Follow-up tests are in the price.",
+      "",
+      "https://trtcompare.co/providers/feel30?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Strut Health",
+      "Enclomiphene",
+      "May review a recent report.",
+      "yes",
+      "from $79",
+      "from $1,050.17",
+      "If accepted, your report replaces its $89 first test. The clinic charges $89 for the remaining tests.",
+      "",
+      "https://trtcompare.co/providers/strut-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Vita Bella Health",
+      "Enclomiphene",
+      "May review a report up to 6 months old.",
+      "no",
+      "from $317",
+      "from $1,907.42",
+      "It may review your report. No lab discount counted. Its $89 first test is counted. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "shipping",
+      "https://trtcompare.co/providers/vita-bella?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Freedom RX",
+      "Enclomiphene",
+      "May review a report up to 12 months old. Confirm that your report meets the clinic’s full requirements.",
+      "yes",
+      "from $149",
+      "from $1,959.42",
+      "If accepted, your report replaces its $109 first test. Its page does not price follow-up tests: two you order yourself are counted, $85.71 each.",
+      "",
+      "https://trtcompare.co/providers/freedom-rx?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
+    ],
+    [
+      "Hone Health",
+      "Enclomiphene",
+      "May review a report up to 3 months old. You still pay for the clinic’s test. Confirm that your report meets the clinic’s full requirements.",
+      "no",
+      "from $222",
+      "from $2,169",
+      "It may review your report. No lab discount counted. Its $45 first test is counted. Follow-up tests are in the price.",
+      "extra vials for higher doses",
+      "https://trtcompare.co/providers/hone-health?utm_source=github_pages&utm_medium=switch_study&utm_campaign=jan2027_switch"
     ]
-  ],
-  "notes": [
-    "Always keep a copy of your last two morning testosterone labs, current prescription label, and recent hematocrit/PSA panel before cancelling your current clinic.",
-    "Self-ordered Quest/Labcorp panels start at $58.65 with reader code RICHARD436 at Private MD Labs (outside NY/NJ/RI)."
-  ],
-  "relatedUrls": [
-    {
-      "label": "How to switch online TRT clinics without missing a dose",
-      "url": "https://trtcompare.co/switch"
-    },
-    {
-      "label": "Self-ordered Quest/Labcorp testosterone blood tests",
-      "url": "https://trtcompare.co/testosterone-test-online"
-    },
-    {
-      "label": "Cheapest online TRT clinics by first-year cash cost",
-      "url": "https://trtcompare.co/cheapest/online-trt-clinics"
-    }
   ]
 }

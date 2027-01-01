@@ -9,7 +9,7 @@
 These are the three lowest annual totals among clinics that name both cards and publish all the charges we counted. We excluded starting prices and incomplete totals. Availability varies by state. The first payment is part of the annual total.
 
 - [NRG Clinic](https://trtcompare.co/providers/nrg-clinic) (18 states only). $309 to start, $1,244 in the first year. 12 months at $85 a month (a 2-month plan) + $79 for first labs at Labcorp (54 biomarkers) with the consultation + $145 for the rest of the first Total Care payment ($230, then $85 a month). Cards checked 2026-12-27.
-- [TestDepot](https://trtcompare.co/providers/testdepot) (Florida only). $258 to start, $1,787 in the first year. 12 months at $139 a month (month to month) + $119 for its Essentials panel at Labcorp. Cards checked 2026-12-23.
+- [TestDepot](https://trtcompare.co/providers/testdepot) (Florida only). $397 to start, $1,787 in the first year. $278 for two months, then $139 per month + $119 for its Essentials panel at Labcorp. Cards checked 2026-12-23.
 - [Healthy Living Clinic](https://trtcompare.co/providers/healthy-living-clinic). $149 to start, $1,788 in the first year. 12 months at $149 a month (month to month) + labs in the price. Cards checked 2026-12-24.
 
 ## What changes in January

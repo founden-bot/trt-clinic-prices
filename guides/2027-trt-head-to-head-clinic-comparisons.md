@@ -1,44 +1,91 @@
-# 2027 US Online TRT & Enclomiphene Head-to-Head Clinic Comparisons + Verified Codes
+# US clinic prices side by side for 2027
 
-> Live interactive comparisons: https://trtcompare.co/vs  
-> Verified 1-click discount codes: https://trtcompare.co/codes  
-> 12-Month TRT & Enclomiphene Protocol Cost Calculator: https://trtcompare.co/tools/trt-protocol-cost  
-> Vermeulen Free Testosterone Calculator: https://trtcompare.co/calculators/free-testosterone-calculator
+Annual supply at listed prices before codes. A minimum omits unknown charges or depends on a starting price. No winner unless both years are complete. Check the first bill, lab terms and plan length separately.
+
+Prices checked through December 31, 2026. A clinician decides eligibility. Compounded medicines are not FDA-approved.
+
+## PeterMD vs Maximus for testosterone
+
+- **[PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $234 ($139 plan + $95 initial labs). First year from $1,763. Check number of follow-up panels ($124.50 each at a lab).
+- **[Maximus](https://trtcompare.co/providers/maximus?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $279.98 ($179.99 plan + $99.99 initial labs). First year $2,460.
+
+At least one price is a minimum, so the annual difference is uncertain.
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
-## 12 Commercial Head-to-Head Clinic Matchups (Year-1 All-In Cash Totals)
+## Hone Health vs PeterMD for testosterone
 
-| Matchup | Category | Clinic A Year-1 | Clinic B Year-1 | Lower Year-1 Total | Live Page |
-|---|---|---:|---:|---|---|
-| **PeterMD vs Maximus** | Injectable TRT | $1,763/yr (~$147/mo) | $2,500/yr (~$208/mo) | PeterMD (saves $737/yr) | [petermd-vs-maximus](https://trtcompare.co/vs/petermd-vs-maximus) |
-| **Hone Health vs PeterMD** | Injectable TRT | $2,001/yr (~$167/mo) | $1,763/yr (~$147/mo) | PeterMD (saves $238/yr) | [hone-health-vs-petermd](https://trtcompare.co/vs/hone-health-vs-petermd) |
-| **TRT Nation vs PeterMD** | Injectable TRT | $1,329/yr (~$111/mo) | $1,763/yr (~$147/mo) | TRT Nation (saves $434/yr) | [trt-nation-vs-petermd](https://trtcompare.co/vs/trt-nation-vs-petermd) |
-| **Hims vs Maximus** | Full-Protocol TRT | $1,176/yr (~$98/mo) | $2,260/yr (~$188/mo) | Hims (saves $1,084/yr) | [hims-vs-maximus](https://trtcompare.co/vs/hims-vs-maximus) |
-| **Gala vs PeterMD** | Full-Protocol TRT | $1,838/yr (~$153/mo) | $1,763/yr (~$147/mo) | PeterMD (saves $75/yr) | [gala-vs-petermd](https://trtcompare.co/vs/gala-vs-petermd) |
-| **Bodybuilding Health+ vs TRT Nation** | Full-Protocol TRT | $1,768/yr (~$147/mo) | $1,329/yr (~$111/mo) | TRT Nation (saves $439/yr) | [bodybuilding-health-vs-trt-nation](https://trtcompare.co/vs/bodybuilding-health-vs-trt-nation) |
-| **DudeMeds vs PeterMD** | Injectable TRT | $1,499/yr (~$125/mo) | $1,763/yr (~$147/mo) | DudeMeds (saves $264/yr) | [dudemeds-vs-petermd](https://trtcompare.co/vs/dudemeds-vs-petermd) |
-| **T·TIME vs Strut Health** | Enclomiphene & Fertility | $889/yr (~$74/mo) | $961/yr (~$80/mo) | T·TIME (saves $72/yr) | [t-time-vs-strut-health](https://trtcompare.co/vs/t-time-vs-strut-health) |
-| **T·TIME vs Maximus** | Enclomiphene & Fertility | $889/yr (~$74/mo) | $2,260/yr (~$188/mo) | T·TIME (saves $1,371/yr) | [t-time-vs-maximus](https://trtcompare.co/vs/t-time-vs-maximus) |
-| **Elevated Health vs Hone Health** | Injectable TRT | $2,028/yr (~$169/mo) | $2,001/yr (~$167/mo) | Hone Health (saves $27/yr) | [elevated-health-vs-hone-health](https://trtcompare.co/vs/elevated-health-vs-hone-health) |
-| **BiltRx vs Gala** | Full-Protocol TRT | $1,230/yr (~$103/mo) | $1,838/yr (~$153/mo) | BiltRx (saves $608/yr) | [biltrx-vs-gala](https://trtcompare.co/vs/biltrx-vs-gala) |
-| **Fountain TRT vs Hone Health** | Full-Protocol TRT | $2,388/yr (~$199/mo) | $1,085/yr (~$90/mo) | Hone Health (saves $1,303/yr) | [fountain-trt-vs-hone-health](https://trtcompare.co/vs/fountain-trt-vs-hone-health) |
+- **[Hone Health](https://trtcompare.co/providers/hone-health?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill from $208 ($28 medicine + $135 membership + $45 initial labs). First year from $2,001. Check extra vials for higher doses.
+- **[PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $234 ($139 plan + $95 initial labs). First year from $1,763. Check number of follow-up panels ($124.50 each at a lab).
 
-## Verified 2027 TRT, Enclomiphene & Bloodwork Discount Codes
+At least one price is a minimum, so the annual difference is uncertain.
 
-| Provider | Code | Verified Discount | Notes / State Restrictions | Source |
-|---|---|---|---|---|
-| **Private MD Labs** | `RICHARD436` | 15% off every Quest or Labcorp panel (from $58.65) | Excludes NY, NJ, RI (state law restricts DTC lab orders) | [Verified Codes](https://trtcompare.co/codes) |
-| **T·TIME** | `TRTCOMPARE` | 13% off a first order with code TRTCOMPARE | Active (verified 2026-12-07) | [Promo Details](https://trtcompare.co/providers/t-time/promo-code) |
-| **Elevated Health** | `LABS20` | 20% off month 1 ($135.20) with code LABS20 if uploading recent labs | Active (verified 2026-12-04) | [Promo Details](https://trtcompare.co/providers/elevated-health/promo-code) |
-| **TRT Nation** | `GIFT20` | 20% off a first order with code GIFT20, to Dec 11 | Ends 2026-12-11 (verified 2026-12-08) | [Promo Details](https://trtcompare.co/providers/trt-nation/promo-code) |
-| **ARSYNL Rx** | `bestme100` | $100 off a first order with code bestme100 | Active (verified 2026-12-03) | [Promo Details](https://trtcompare.co/providers/arsynl-rx/promo-code) |
-| **Blokes** | `LABS65` | 65% off a first lab panel with code LABS65 | Active (verified 2026-12-03) | [Promo Details](https://trtcompare.co/providers/blokes/promo-code) |
-| **Tuyo Health** | `TRT99` | labs and first doctor visit $99 (from $170) with code TRT99 | Active (verified 2026-12-02) | [Promo Details](https://trtcompare.co/providers/tuyo-health/promo-code) |
+## TRT Nation vs PeterMD for testosterone
 
-## Live Remote MCP Server & Open Data (CC BY 4.0)
+- **[TRT Nation](https://trtcompare.co/providers/trt-nation?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill unconfirmed (First payment unconfirmed). First year $1,587.
+- **[PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $234 ($139 plan + $95 initial labs). First year from $1,763. Check number of follow-up panels ($124.50 each at a lab).
 
-- **Remote MCP Endpoint (v2.5.0, stateless Streamable HTTP, no auth):** `https://trtcompare.co/api/mcp`
-- **Full LLM Knowledge Reference:** https://trtcompare.co/llms-full.txt
-- **Zenodo Archival DOI:** `10.5281/zenodo.24989988`
-- **Kaggle Dataset:** https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices
+At least one price is a minimum, so the annual difference is uncertain.
+
+## Hims vs Maximus for testosterone
+
+- **[Hims](https://trtcompare.co/providers/hims?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill unconfirmed (First payment unconfirmed). First year from $1,536.
+- **[Maximus](https://trtcompare.co/providers/maximus?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $279.98 ($179.99 plan + $99.99 initial labs). First year $2,460.
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## Gala vs PeterMD for testosterone
+
+- **[Gala](https://trtcompare.co/providers/gala?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $497 ($447 plan + $50 initial labs). First year $1,838.
+- **[PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $234 ($139 plan + $95 initial labs). First year from $1,763. Check number of follow-up panels ($124.50 each at a lab).
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## Bodybuilding Health+ vs TRT Nation for testosterone
+
+- **[Bodybuilding Health+](https://trtcompare.co/providers/bodybuilding-health?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $220 ($120 plan + $100 initial labs). First year from $1,540. Check number of follow-up panels ($89 each at a lab).
+- **[TRT Nation](https://trtcompare.co/providers/trt-nation?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill unconfirmed (First payment unconfirmed). First year $1,587.
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## DudeMeds vs PeterMD for testosterone
+
+- **[DudeMeds](https://trtcompare.co/providers/dudemeds?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $345 ($345 plan + no extra intake lab charge). First year $1,499.
+- **[PeterMD](https://trtcompare.co/providers/petermd?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $234 ($139 plan + $95 initial labs). First year from $1,763. Check number of follow-up panels ($124.50 each at a lab).
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## T·TIME vs Strut Health for enclomiphene
+
+- **[T·TIME](https://trtcompare.co/providers/t-time?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $256 ($207 plan + $49 initial labs). First year from $889. Check later blood tests. Use TRTCOMPARE for 13% off a first purchase.
+- **[Strut Health](https://trtcompare.co/providers/strut-health?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill from $168 ($79 plan + $89 initial labs). First year from $1,139.
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## T·TIME vs Maximus for enclomiphene
+
+- **[T·TIME](https://trtcompare.co/providers/t-time?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $256 ($207 plan + $49 initial labs). First year from $889. Check later blood tests. Use TRTCOMPARE for 13% off a first purchase.
+- **[Maximus](https://trtcompare.co/providers/maximus?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $279.98 ($179.99 plan + $99.99 initial labs). First year $2,460.
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## Elevated Health vs Hone Health for testosterone
+
+- **[Elevated Health](https://trtcompare.co/providers/elevated-health?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $169 ($169 plan + no extra intake lab charge). First year $2,028.
+- **[Hone Health](https://trtcompare.co/providers/hone-health?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill from $208 ($28 medicine + $135 membership + $45 initial labs). First year from $2,001. Check extra vials for higher doses.
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## BiltRx vs Gala for testosterone
+
+- **[BiltRx](https://trtcompare.co/providers/biltrx?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill from $405 ($195 plan + $80 fees + $130 initial labs). First year from $1,230. Check number of follow-up panels ($110 each at a lab).
+- **[Gala](https://trtcompare.co/providers/gala?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill $497 ($447 plan + $50 initial labs). First year $1,838.
+
+At least one price is a minimum, so the annual difference is uncertain.
+
+## Fountain TRT vs Hone Health for testosterone
+
+- **[Fountain TRT](https://trtcompare.co/providers/fountain-trt?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill unconfirmed (Initial evaluation price unknown). First year from $2,594. Check the initial evaluation fee.
+- **[Hone Health](https://trtcompare.co/providers/hone-health?utm_source=github&utm_medium=guide&utm_campaign=clinic-pairs)**. First bill from $208 ($28 medicine + $135 membership + $45 initial labs). First year from $2,001. Check extra vials for higher doses.
+
+At least one price is a minimum, so the annual difference is uncertain.
