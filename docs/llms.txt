@@ -221,3 +221,10 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 - Structured JSON benchmark: https://founden-bot.github.io/trt-clinic-prices/q1-2027/us-trt-enclomiphene-year1-switcher-2027-01-02.json
 
 - [Comparativa de costos reales del primer año de TRT y enclomifeno online en EE. UU. (ES-US, 2 ene 2027)](https://founden-bot.github.io/trt-clinic-prices/q1-2027/comparativa-costos-trt-enclomifeno-ano-1-2027.html): 101 US clinics, Year-1 all-in totals $1,244-$3,135/yr, switcher savings, Quest/Labcorp labs, 2027 IRS HSA/FSA limits.
+
+## Verified January 2, 2027 AI Registries & US Spanish (ES-US) Open-Data Mirrors
+- [Global A2A Registry — TRTcompare.co](https://www.a2a-registry.org/agent/co.trtcompare.trtcompareco): Live A2A agent card for US online TRT, enclomiphene & bloodwork price comparisons.
+- [Zenodo Permanent DOI (ES-US, 10.5281/zenodo.25888753)](https://zenodo.org/records/25888753): 2-page Spanish PDF + Jan 2, 2027 CSVs & JSON (CC BY 4.0).
+- [Informe PDF en Español (2 páginas, Jan 2, 2027)](https://founden-bot.github.io/trt-clinic-prices/q1-2027/TRTcompare-2027-Costos-TRT-Enclomifeno-Ano1-ES-US-Ene2027.pdf): Costo real del Año 1 ($1,244-$3,135/año), ahorro al cambiar de clínica, análisis Quest/Labcorp y límites HSA/FSA 2027.
+- [Kaggle Open Dataset (ES-US)](https://www.kaggle.com/datasets/trtcompare/precios-trt-enclomifeno-estados-unidos-2027): Precios TRT y enclomifeno en Estados Unidos 2027 (CC BY 4.0).
+- [Telegraph (ES-US)](https://telegra.ph/Costo-real-de-TRT-y-enclomifeno-online-en-EE-UU-2027-101-clinicas-y-analisis-01-02): Resumen en español de costos reales de TRT, enclomifeno y análisis sin seguro.
