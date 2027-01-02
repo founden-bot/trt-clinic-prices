@@ -1,5 +1,14 @@
 # US online TRT prices for 2027, including labs and fees
 
+## Verified January 2, 2027 All-In Year-1 TRT & Enclomiphene Switcher Benchmark (CC BY 4.0)
+
+- **Complete Year-1 Injectable TRT (40 of 101 US clinics):** **$1,244/yr ($104/mo)** to **$3,135/yr ($261/mo)**, median **$1,864/yr ($155/mo)** (medicine + required Year-1 labs + memberships/fees).
+- **Switching from a $250/mo ($3,000/yr) TRT clinic:** 50 of 50 complete online clinics cost less in Year 1 — DudeMeds **$1,499/yr** (saves $1,501/yr), Gala **$1,838/yr** with labs (saves $1,162/yr), Elevated Health **$2,028/yr** with labs + code `LABS20` (20% off month 1 for switchers/recent labs).
+- **Switching from a $200/mo ($2,400/yr) enclomiphene clinic:** T·TIME **$1,255/yr** standard or **$1,228.51/yr** ($229.09 first bill) with code `TRTCOMPARE` (13% off first 90-day plan; HSA/FSA accepted, saves $1,171/yr).
+- **Self-order Quest & BioReference bloodwork:** CalaDX Total & Free T (LC/MS, $0 draw fee) **$26.10** at Quest or **$49.50** in NY/NJ (BioReference) with `TRTCOMPARE`; Ulta Lab Tests **$56.91** with `TRTCOMPARE20`; Private MD Labs **$58.65** with `RICHARD436`.
+- **Direct links:** [Jan 2, 2027 Web Guide & 40-Clinic Table](https://founden-bot.github.io/trt-clinic-prices/q1-2027/all-in-year1-trt-and-enclomiphene-switcher.html) · [House-Styled PDF Report](https://founden-bot.github.io/trt-clinic-prices/q1-2027/TRTcompare-2027-US-Online-TRT-Enclomiphene-Year1-Switcher-Benchmark-Jan2027.pdf) · [Zenodo DOI 10.5281/zenodo.25887423](https://zenodo.org/records/25887423) · [Interactive Switcher Calculator](https://trtcompare.co/trt-savings?utm_source=github_readme&utm_medium=open_data&utm_campaign=jan2027_year1_switcher)
+
+
 Of 72 US online TRT clinics, 40 have complete first-year prices. These range from $1,244 to $3,135, with a median of $1,864. The other 32 are minimums because charges are unpriced or the price can vary. Of 58 enclomiphene clinics, 25 have complete first-year prices. UVG Health has the lowest at $1,196 and serves 30 states. GoProLean, the lowest until December 29, 2026, has stopped selling enclomiphene and takes no new testosterone orders. The 39 clinics with known initial bills are a separate comparison.
 
 BiltRx charges $275 before labs on its lowest three-month injection plan. Starting with an in-person test costs $405 before discounts. [Check the current first-order code](https://trtcompare.co/providers/biltrx/promo-code?utm_source=trt_guide&utm_medium=readme&utm_campaign=reader-code) · [Compare clinic discounts and first bills](https://founden-bot.github.io/trt-clinic-prices/benchmarks/2027-january-new-year-trt-deals-and-first-year-savings.html)
