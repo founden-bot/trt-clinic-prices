@@ -3,12 +3,8 @@
   "name": "co.trtcompare/trt-clinic-prices",
   "title": "TRTcompare.co: US online TRT clinic prices",
   "description": "90+ US TRT & enclomiphene clinics: 2027 first-year cash costs, labs, HSA/FSA & verified codes.",
-  "version": "3.6.0",
+  "version": "3.7.0",
   "websiteUrl": "https://trtcompare.co/assistants",
-  "repository": {
-    "url": "https://github.com/founden-bot/trt-clinic-prices",
-    "source": "github"
-  },
   "remotes": [
     {
       "type": "streamable-http",
