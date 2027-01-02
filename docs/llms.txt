@@ -230,3 +230,9 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 - [Telegraph (ES-US)](https://telegra.ph/Costo-real-de-TRT-y-enclomifeno-online-en-EE-UU-2027-101-clinicas-y-analisis-01-02): Resumen en español de costos reales de TRT, enclomifeno y análisis sin seguro.
 
 - [2027 Online TRT Clinic Refunds If Not Approved, Money at Risk & Cutoffs (101 Clinics)](https://founden-bot.github.io/trt-clinic-prices/q1-2027/refund-if-not-approved-and-cutoffs-2027.html): Interactive filter for $0-risk clinics (12), $0 with accepted labs (15), pay-after-approval billing (37), $99 median upfront loss, and live API https://trtcompare.co/api/v1/refund-policies (Markdown brief: https://trtcompare.co/ai/trt-refund-policies-2027.md).
+
+## January 2, 2027 Verified Bloodwork (Incl. NY, NJ & RI) & Diversified Cash-Pay Clinic Guide
+- [Interactive 2027 US State Bloodwork, Oral TRT, Enclomiphene & BYOL Calculator](https://founden-bot.github.io/trt-clinic-prices/tools/trt-bloodwork-and-oral-options-2027/): Verified Jan 2, 2027 standalone lab options including NY/NJ BioReference ($49.50 CalaDX code TRTCOMPARE), RI at-home ($69 Everlywell), and all-50-state upper-arm ($149 Pepti), plus oral capsules (Maximus, Rugiet), enclomiphene (eDrugstore Flex Dose, Pepti all-in), biomarker longevity (Geviti Plus), and BYOL clinics (Reboost, Elevated Health code LABS20, Gala).
+- [Downloadable 2-Page PDF Benchmark (Jan 2, 2027)](https://founden-bot.github.io/trt-clinic-prices/studies/TRTcompare-2027-US-Bloodwork-and-Diversified-TRT-Guide.pdf)
+- [Open-Access Zenodo Dataset & PDF (DOI: 10.5281/zenodo.25898376)](https://zenodo.org/records/25898376)
+- [Internet Archive Permanent PDF Copy](https://archive.org/details/trtcompare-2027-us-bloodwork-and-diversified-trt-guide)
