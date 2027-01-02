@@ -863,3 +863,9 @@ Verified **January 2, 2027** across **101 US online TRT and enclomiphene clinics
   - 14 refreshed January 2, 2027 Kaggle public datasets: `https://www.kaggle.com/trtcompare/datasets`
 
 *Not medical advice; compounded medications and enclomiphene are not FDA-approved. Some of the links are from our partners. We might earn a commission if you click one.*
+
+## January 2, 2027 Private Testosterone Bloodwork (NY, NJ, RI & All 50 States) & Diversified Cash-Pay Clinics
+
+- **Interactive US State Calculator:** [2027 Bloodwork, Oral TRT, Enclomiphene & BYOL Calculator](https://founden-bot.github.io/trt-clinic-prices/tools/trt-bloodwork-and-oral-options-2027/)
+- **2-Page PDF Benchmark (Jan 2, 2027):** [Download PDF](https://founden-bot.github.io/trt-clinic-prices/studies/TRTcompare-2027-US-Bloodwork-and-Diversified-TRT-Guide.pdf) · [Zenodo DOI 10.5281/zenodo.25898376](https://zenodo.org/records/25898376) · [Internet Archive Mirror](https://archive.org/details/trtcompare-2027-us-bloodwork-and-diversified-trt-guide)
+- **Live Comparison Rails on TRTcompare.co:** [Standalone Bloodwork & NY/NJ/RI Workarounds](https://trtcompare.co/bloodwork) · [Oral Testosterone Capsules](https://trtcompare.co/prices/oral-testosterone) · [Bring-Your-Own-Labs Clinics](https://trtcompare.co/prices/bring-your-own-labs) · [Pepti](https://trtcompare.co/providers/pepti) · [eDrugstore](https://trtcompare.co/providers/edrugstore) · [Geviti](https://trtcompare.co/providers/geviti)
