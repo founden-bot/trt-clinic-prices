@@ -845,3 +845,21 @@ Short 2-minute spoken summaries of our 2027 US TRT clinic price audit, January 1
 - [TRT prices in all 50 states and DC](docs/data/trt-state-first-year-2027.csv). Each row pairs the lowest complete price for a year of supply with the first payment on that same plan. The first payment is included in the annual price. A clinic can appear in more than one state. Check local visit requirements and eligibility with the clinic. Each row links to the full local table and CSV.
 - [Annual TRT prices and initial payments](data/trt-first-year-2027.csv) for 72 clinics. The 40 complete years are ordered by annual cost, followed by 32 minimums.
 - [Audio Briefings Podcast RSS](https://trtcompare.co/podcast.xml) ,  3 concise spoken 2027 TRT & HSA/FSA price briefings ([episode index](https://trtcompare.co/podcast?utm_source=github&utm_medium=referral&utm_campaign=dataset-2027)).
+
+## January 2, 2027 Non-ChatGPT AI Discovery & All-In Year-1 Benchmark
+
+Verified **January 2, 2027** across **101 US online TRT and enclomiphene clinics** (**237 plans**, **40 complete all-in Year-1 injectable TRT quotes** from **$1,244/yr ($104/mo)** at NRG Clinic to **$3,135/yr ($261/mo)** at Opt Health, median **$1,864/yr ($155/mo)**):
+
+- **Clinic switcher calculator (bring your own labs):** [trtcompare.co/switch](https://trtcompare.co/switch?utm_source=github&utm_medium=readme&utm_campaign=jan2027_year1_allin) — switching from $250/mo injectable TRT saves up to $1,501/yr (DudeMeds $1,499/yr, Gala $1,838/yr, Elevated Health $2,028/yr with code `LABS20`); switching from $200/mo enclomiphene saves up to $1,174/yr (Bodybuilding Health+ $1,226/yr, T·TIME $1,255/yr or $1,228.51/yr with code `TRTCOMPARE`).
+- **2027 IRS HSA / FSA card-acceptance comparison:** [trtcompare.co/prices/hsa-fsa](https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=readme&utm_campaign=jan2027_year1_allin) (2027 IRS HSA limits $4,500 self / $9,000 family; FSA $3,500).
+- **Self-order baseline testosterone bloodwork:** [trtcompare.co/testosterone-test-online](https://trtcompare.co/testosterone-test-online?utm_source=github&utm_medium=readme&utm_campaign=jan2027_year1_allin) — CalaDX Quest Total+Free LC/MS $26.10 with `TRTCOMPARE`, TestWell Labcorp $49.99, Ulta Lab Tests $56.91 with `TRTCOMPARE20`, Private MD Labs $58.65 with `RICHARD436`.
+- **Machine-readable AI & Agent Registries (MCP v3.7.0, 19 tools, CC BY 4.0):**
+  - Free Streamable HTTP MCP Endpoint: `https://trtcompare.co/api/mcp` ([docs](https://trtcompare.co/assistants))
+  - AI Catalog & Server Card: `https://trtcompare.co/.well-known/ai-catalog.json` | `https://trtcompare.co/.well-known/mcp/server-card.json`
+  - Global A2A Registry (live): `https://www.a2a-registry.org/agent/co.trtcompare.trtcompareco`
+  - IP402 Agent Registry (live): `agt_521709e6-0ec0-4a7c-8c0c-cacd6f26583e` (`registry.ip402.xyz`)
+  - Official MCP Registry (`co.trtcompare/trt-clinic-prices` v3.7.0), Glama, `mcp.directory` (MCP server + 2 agent skills), and `llmstxt.site`
+  - Permanent Zenodo DOI: `10.5281/zenodo.25887423`
+  - 14 refreshed January 2, 2027 Kaggle public datasets: `https://www.kaggle.com/trtcompare/datasets`
+
+*Not medical advice; compounded medications and enclomiphene are not FDA-approved. Some of the links are from our partners. We might earn a commission if you click one.*
