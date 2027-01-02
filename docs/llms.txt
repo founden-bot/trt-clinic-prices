@@ -208,3 +208,5 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 - [Live Markdown Brief](https://trtcompare.co/ai/trt-promo-codes-2027.md)
 - [Live JSON API (/api/v1/deals)](https://trtcompare.co/api/v1/deals)
 - [MCP Server v3.5.0 (`find_trt_promo_codes`)](https://trtcompare.co/api/mcp)
+
+- [2027 Insurance Denied TRT, Deductible Reset & Self-Order Baseline Labs](https://founden-bot.github.io/trt-clinic-prices/q1-2027/insurance-denied-and-baseline-labs.html): Complete 2027 cash-pay clinic totals, insurer cutoffs, and Quest/Labcorp self-order panels (live guide: https://trtcompare.co/prices/lost-coverage · Markdown brief: https://trtcompare.co/ai/trt-insurance-denied-2027.md · JSON API: https://trtcompare.co/api/v1/insurance-denial).
