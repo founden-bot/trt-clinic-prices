@@ -219,3 +219,5 @@ A January 1 start puts the next 12-week charge on March 26. Three calendar month
 - Complete Year-1 TRT CSV (40 clinics): https://founden-bot.github.io/trt-clinic-prices/q1-2027/us-trt-year1-all-in-costs-2027-01-02.csv
 - Enclomiphene & self-order bloodwork CSV (Quest/BioReference/Labcorp): https://founden-bot.github.io/trt-clinic-prices/q1-2027/us-enclomiphene-and-labs-2027-01-02.csv
 - Structured JSON benchmark: https://founden-bot.github.io/trt-clinic-prices/q1-2027/us-trt-enclomiphene-year1-switcher-2027-01-02.json
+
+- [Comparativa de costos reales del primer año de TRT y enclomifeno online en EE. UU. (ES-US, 2 ene 2027)](https://founden-bot.github.io/trt-clinic-prices/q1-2027/comparativa-costos-trt-enclomifeno-ano-1-2027.html): 101 US clinics, Year-1 all-in totals $1,244-$3,135/yr, switcher savings, Quest/Labcorp labs, 2027 IRS HSA/FSA limits.
