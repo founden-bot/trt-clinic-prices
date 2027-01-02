@@ -159,7 +159,7 @@
           <div>
             <h3>${x.name}</h3>
             <div class="price">${x.price(st)}</div>
-            <p class="meta">${x.sub}</p>
+            <p class="meta">${typeof x.sub === "function" ? x.sub(st) : x.sub}</p>
             ${x.code ? `<div style="margin-top:8px;"><span class="code">Code: ${x.code}</span></div>` : ""}
           </div>
           <a class="btn ${i===0 ? "" : "secondary"}" href="${x.url}">Compare full details &rarr;</a>
